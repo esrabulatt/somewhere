@@ -1,0 +1,689 @@
+{
+  "countries": {
+    "tr": "Türkiye",
+    "me": "Karadağ"
+  },
+  "vibes": {
+    "sea": {
+      "title": "Deniz ve plaj",
+      "description": "Koylar, berrak su ve tuzlu bir esinti."
+    },
+    "nightlife": {
+      "title": "Gece hayatı",
+      "description": "Barlar, canlı müzik ve sabaha kadar süren enerji."
+    },
+    "culture": {
+      "title": "Tarih ve kültür",
+      "description": "Eski sokaklar, müzeler ve katman katman geçmiş."
+    },
+    "nature": {
+      "title": "Doğa ve macera",
+      "description": "Orman, dağ, vadi ve biraz adrenalin."
+    },
+    "food": {
+      "title": "Gastronomi",
+      "description": "Yerel mutfak, pazarlar ve sokak lezzetleri."
+    },
+    "romantic": {
+      "title": "Romantik kaçamak",
+      "description": "Gün batımları, sakin köşeler ve iki kişilik anlar."
+    },
+    "wellness": {
+      "title": "Wellness",
+      "description": "Kaplıcalar, hamamlar ve insanı dinlendiren bir tempo."
+    },
+    "shopping": {
+      "title": "Alışveriş",
+      "description": "Çarşılar, el yapımı ürünler ve küçük tasarım dükkânları."
+    },
+    "local-life": {
+      "title": "Yerel yaşam",
+      "description": "Kahvehaneler, mahalleler ve oranın gündelik ritmi."
+    },
+    "photography": {
+      "title": "Fotoğraf ve keşif",
+      "description": "Işığın güzel, manzaranın unutulmaz olduğu yerler."
+    }
+  },
+  "cities": {
+    "kas": {
+      "summary": "Turkuaz koyları, dalış noktaları ve begonvilli sokaklarıyla yavaş tempolu bir Akdeniz kasabası."
+    },
+    "bozcaada": {
+      "summary": "Bağları, rüzgârı ve beyaz badanalı sokaklarıyla küçük ama karakterli bir Ege adası."
+    },
+    "ayvalik": {
+      "summary": "Zeytinyağı, taş Rum evleri ve Cunda'nın meyhaneleriyle lezzet odaklı bir Ege kıyısı."
+    },
+    "mardin": {
+      "summary": "Mezopotamya ovasına bakan taş konakları ve çok kültürlü mutfağıyla bir açık hava müzesi."
+    },
+    "safranbolu": {
+      "summary": "Osmanlı konakları, arasta çarşısı ve lokumuyla zamanın yavaş aktığı bir hafta sonu kasabası."
+    },
+    "istanbul": {
+      "summary": "Kadıköy'ün pazarlarından Beyoğlu'nun gecelerine, iki yakayı vapurla bağlayan bitmeyen bir enerji."
+    },
+    "bodrum": {
+      "summary": "Mavi koylar, tekne turları ve sabaha kadar süren eğlencesiyle Ege'nin hareketli yüzü."
+    },
+    "ayder": {
+      "summary": "Bulutların arasında yaylalar, kaplıca ve muhlamayla Karadeniz'in yeşil kalbi."
+    },
+    "kapadokya": {
+      "summary": "Peri bacaları, gün doğumunda balonlar ve kayalara oyulmuş kiliselerle masalsı bir coğrafya."
+    },
+    "fethiye": {
+      "summary": "Ölüdeniz'in turkuazı, Likya Yolu ve yamaç paraşütüyle deniz ile doğanın buluştuğu yer."
+    },
+    "gokceada": {
+      "summary": "Rum köyleri, organik kahvaltıları ve rüzgârlı koylarıyla kalabalıktan uzak bir ada."
+    },
+    "izmir": {
+      "summary": "Kordon'da gün batımı, Kemeraltı'nda kaybolmak ve boyoz ile başlayan sabahlar."
+    },
+    "kotor": {
+      "summary": "Fiyort benzeri bir körfezin dibinde, surlarla çevrili Orta Çağ sokakları."
+    }
+  },
+  "experiences": {
+    "kas-kekova-kayak": {
+      "title": "Kekova'da deniz kanosu",
+      "description": "Batık şehrin kalıntıları üzerinde kürek çekip Simena'nın kalesine kadar uzan.",
+      "tips": {
+        "1": "Rüzgâr öğleden sonra artar; turu sabah erken başlat.",
+        "2": "Batık kalıntıların üzerinde yüzmek yasak, sadece kanodan izlenebilir."
+      }
+    },
+    "kas-kaputas": {
+      "title": "Kaputaş Plajı",
+      "description": "İki yamaç arasına sıkışmış, rengi fotoğraflardaki kadar turkuaz bir koy.",
+      "tips": {
+        "1": "Plaja yaklaşık 180 basamakla iniliyor; yanına hafif bir çanta al.",
+        "2": "Gölgelik az; şemsiyeni ya da şapkanı unutma."
+      }
+    },
+    "kas-diving": {
+      "title": "Kaş'ta tüplü dalış",
+      "description": "Batık uçak, amfora yatakları ve berrak suyla Türkiye'nin en sevilen dalış noktalarından biri.",
+      "tips": {
+        "1": "Lisansın yoksa deneme dalışı (discovery) seçeneğini sor.",
+        "2": "Uçuştan önceki 24 saat içinde dalış yapma."
+      }
+    },
+    "kas-old-town-evening": {
+      "title": "Uzun Çarşı'da akşam",
+      "description": "Begonvilli sokaklarda yürüyüş, küçük meyhaneler ve limana bakan bir akşam yemeği.",
+      "tips": {
+        "1": "Yaz akşamları masa için önceden ara.",
+        "2": "Likya lahdinin yanındaki dondurmacılar gece yarısına kadar açık."
+      }
+    },
+    "bozcaada-vineyards": {
+      "title": "Bağ evlerinde şarap tadımı",
+      "description": "Adanın yerel üzümlerinden yapılan şarapları üreticisinden dinleyerek tat.",
+      "tips": {
+        "1": "Hasat zamanı (eylül) bağlar en canlı hâlinde.",
+        "2": "Tadımdan sonra araç kullanma; bisiklet ya da taksi tercih et."
+      }
+    },
+    "bozcaada-ayazma": {
+      "title": "Ayazma Plajı",
+      "description": "İnce kumu ve sığ suyuyla adanın en sevilen plajı.",
+      "tips": {
+        "1": "Hafta sonları öğlen dolar; sabah erken git.",
+        "2": "Plaja çarşıdan dolmuş kalkıyor."
+      }
+    },
+    "bozcaada-sunset-polente": {
+      "title": "Polente Feneri'nde gün batımı",
+      "description": "Rüzgâr türbinleri ve fenerin arasından güneşin denize battığını izle.",
+      "tips": {
+        "1": "Akşamları rüzgâr serin olur; bir hırka al.",
+        "2": "Dönüş yolu karanlık; yavaş sür."
+      }
+    },
+    "bozcaada-castle-streets": {
+      "title": "Kale ve eski sokaklar",
+      "description": "Rum ve Türk mahallelerinin kesiştiği beyaz badanalı sokaklarda kaybol.",
+      "tips": {
+        "1": "Kale pazartesileri kapalı olabilir; önceden kontrol et.",
+        "2": "Sabah erken saatlerde sokaklar fotoğraf için boş."
+      }
+    },
+    "ayvalik-cunda-streets": {
+      "title": "Cunda'nın taş evleri",
+      "description": "Restore edilmiş Rum evleri, sanat atölyeleri ve sardunyalı avlular arasında yürüyüş.",
+      "tips": {
+        "1": "Taksiyarhis Kilisesi'ni mutlaka içinden gör.",
+        "2": "Arnavut kaldırımı için rahat ayakkabı giy."
+      }
+    },
+    "ayvalik-seytan-sofrasi": {
+      "title": "Şeytan Sofrası",
+      "description": "Adaların arasına batan güneşi izlemek için Ayvalık'ın en sevilen tepesi.",
+      "tips": {
+        "1": "Gün batımından önce otopark dolar.",
+        "2": "Dilek ağacına bez bağlama geleneği var."
+      }
+    },
+    "ayvalik-olive-oil": {
+      "title": "Zeytinyağı fabrikası ziyareti",
+      "description": "Eski bir fabrikada sıkım sürecini öğren, sızma yağı ekmekle tat.",
+      "tips": {
+        "1": "Hasat (kasım–aralık) döneminde taze sıkım izlenebilir.",
+        "2": "Yağ alırken koyu renkli şişe tercih et."
+      }
+    },
+    "ayvalik-sarimsakli": {
+      "title": "Sarımsaklı Plajı",
+      "description": "Kilometrelerce uzanan ince kum ve sığ deniz; çocuklu aileler için ideal.",
+      "tips": {
+        "1": "Plajın batı ucu daha sakin.",
+        "2": "Öğleden sonra rüzgâr dalgayı artırabilir."
+      }
+    },
+    "mardin-old-town": {
+      "title": "Eski Mardin sokakları",
+      "description": "Merdivenli sokaklar, kemerli geçitler ve ovaya bakan taş konaklar.",
+      "tips": {
+        "1": "Gün batımında ovaya bakan teraslar çok güzel.",
+        "2": "Sokaklar dik; rahat ayakkabı şart."
+      }
+    },
+    "mardin-deyrulzafaran": {
+      "title": "Deyrulzafaran Manastırı",
+      "description": "Hâlâ ayakta olan en eski Süryani manastırlarından birinde rehberli gezi.",
+      "tips": {
+        "1": "Ziyaret saatleri ayinlere göre değişebilir.",
+        "2": "Omuzları kapatan kıyafet tercih et."
+      }
+    },
+    "mardin-bazaar": {
+      "title": "Mardin Çarşısı",
+      "description": "Bakırcılar, baharatçılar ve badem şekeri satan dükkânlarla dolu tarihi çarşı.",
+      "tips": {
+        "1": "Mırra kahvesini küçük yudumlarla iç; acıdır.",
+        "2": "Pazarlık yapmak normal karşılanır."
+      }
+    },
+    "mardin-kitchen": {
+      "title": "Mardin mutfağı",
+      "description": "Kaburga dolması, sembusek ve ikbebet gibi bölgeye özgü yemekleri dene.",
+      "tips": {
+        "1": "Kaburga dolması çoğu yerde önceden sipariş ister.",
+        "2": "Yemek sonrası bir fincan mırra iyi gider."
+      }
+    },
+    "safranbolu-mansions": {
+      "title": "Safranbolu konakları",
+      "description": "Kaymakamlar Evi gibi müze konaklarda Osmanlı ev yaşamını yakından gör.",
+      "tips": {
+        "1": "Birleşik müze bileti daha hesaplı.",
+        "2": "Konak içlerinde ayakkabılar çıkarılıyor."
+      }
+    },
+    "safranbolu-crystal-terrace": {
+      "title": "Kristal Cam Teras",
+      "description": "Tokatlı Kanyonu'nun 80 metre üzerinde, ayağının altı cam bir seyir terası.",
+      "tips": {
+        "1": "Sabah ışığı kanyonu daha iyi aydınlatır.",
+        "2": "Yükseklik korkun varsa kenardan izle."
+      }
+    },
+    "safranbolu-bazaar": {
+      "title": "Arasta Çarşısı ve lokum",
+      "description": "Demirciler, bakırcılar ve safranlı lokum satan dükkânlar arasında alışveriş.",
+      "tips": {
+        "1": "Lokumu tadımlık alıp sonra karar ver.",
+        "2": "El işi bakır ürünlerde imalatçıya sor."
+      }
+    },
+    "safranbolu-cinci-hamam": {
+      "title": "Cinci Hamamı",
+      "description": "17. yüzyıldan kalma, hâlâ çalışan tarihi bir hamamda kese ve köpük.",
+      "tips": {
+        "1": "Kadın ve erkek bölümleri ayrı.",
+        "2": "Kendi peştemalini getirebilirsin."
+      }
+    },
+    "istanbul-kadikoy-market": {
+      "title": "Kadıköy Çarşısı",
+      "description": "Balıkçılar, turşucular, peynirciler ve meyhaneler arasında bir lezzet yürüyüşü.",
+      "tips": {
+        "1": "Aç git; tadım ikramları bitmez.",
+        "2": "Cumartesi öğleden sonra çok kalabalık."
+      }
+    },
+    "istanbul-ferry": {
+      "title": "Vapurla karşıya geçmek",
+      "description": "Çay ve simitle, martıların eşliğinde iki kıta arasında yirmi dakika.",
+      "tips": {
+        "1": "Manzara için vapurun dış ve arka tarafında otur.",
+        "2": "Gün batımı seferleri en güzelleri."
+      }
+    },
+    "istanbul-beyoglu-night": {
+      "title": "Beyoğlu gecesi",
+      "description": "Çatı barları, caz kulüpleri ve geç saate kadar açık sokaklarla şehrin uyumayan yüzü.",
+      "tips": {
+        "1": "Popüler kulüplerde hafta sonu giriş için erken git.",
+        "2": "Kalabalıkta değerli eşyalarına dikkat et."
+      }
+    },
+    "istanbul-hamam": {
+      "title": "Tarihi hamam deneyimi",
+      "description": "Mimar Sinan imzalı bir hamamda göbek taşında ısınıp keseyle yenilen.",
+      "tips": {
+        "1": "Hafta sonu için önceden rezervasyon yap.",
+        "2": "Seanstan sonra bol su iç."
+      }
+    },
+    "istanbul-galata": {
+      "title": "Galata Kulesi ve çevresi",
+      "description": "Kuleden Haliç ve Boğaz'a bak, sonra Galata'nın merdivenli sokaklarında dolaş.",
+      "tips": {
+        "1": "Kuyruğu kısaltmak için açılış saatinde git.",
+        "2": "Kamondo Merdivenleri hemen aşağıda."
+      }
+    },
+    "bodrum-castle": {
+      "title": "Bodrum Kalesi",
+      "description": "Sualtı Arkeoloji Müzesi'ni barındıran, limana hâkim Ortaçağ kalesi.",
+      "tips": {
+        "1": "Öğle sıcağından kaçınmak için sabah git.",
+        "2": "Batık gemi salonunu kaçırma."
+      }
+    },
+    "bodrum-bar-street": {
+      "title": "Barlar Sokağı",
+      "description": "Sahil boyunca dizilen barlar ve kulüplerle Bodrum gecesinin merkezi.",
+      "tips": {
+        "1": "Gece yarısından sonra hareketlenir.",
+        "2": "Fiyatları menüden kontrol et; sahil hattı daha pahalı."
+      }
+    },
+    "bodrum-boat-trip": {
+      "title": "Koylar arası tekne turu",
+      "description": "Gün boyu koydan koya yüzme molalarıyla turkuaz bir mavi yolculuk.",
+      "tips": {
+        "1": "Öğle yemeğinin fiyata dahil olup olmadığını sor.",
+        "2": "Deniz tutmasına karşı önlemini al."
+      }
+    },
+    "bodrum-gumusluk-sunset": {
+      "title": "Gümüşlük'te gün batımı",
+      "description": "Tavşan Adası'na karşı, ayağın suya değerken balık ve meze.",
+      "tips": {
+        "1": "Kıyıdaki masalar için erken git.",
+        "2": "Antik Myndos kalıntıları suyun altında."
+      }
+    },
+    "ayder-plateau-walk": {
+      "title": "Huser Yaylası yürüyüşü",
+      "description": "Bulutların üstünde, ahşap yayla evleri arasında kolay bir yürüyüş.",
+      "tips": {
+        "1": "Hava çabuk değişir; yağmurluk al.",
+        "2": "Sis varsa işaretli yoldan ayrılma."
+      }
+    },
+    "ayder-hot-spring": {
+      "title": "Ayder Kaplıcası",
+      "description": "Yürüyüş sonrası yorgun kaslara iyi gelen sıcak termal su.",
+      "tips": {
+        "1": "Akşamüstü daha sakin olur.",
+        "2": "Termal sudan sonra soğuk havaya hemen çıkma."
+      }
+    },
+    "ayder-kackar-trek": {
+      "title": "Kaçkarlara doğru trekking",
+      "description": "Buzul gölleri ve kayalık zirvelerle deneyimli yürüyüşçüler için uzun bir parkur.",
+      "tips": {
+        "1": "Yerel bir rehberle yürümen önerilir.",
+        "2": "Yanına en az 2 litre su ve ara öğün al."
+      }
+    },
+    "ayder-muhlama": {
+      "title": "Muhlama ve yayla kahvaltısı",
+      "description": "Mısır unu, tereyağı ve uzayan peynirle Karadeniz'in efsane lezzeti.",
+      "tips": {
+        "1": "Muhlamayı sıcakken, ekmekle ye.",
+        "2": "Yanına Karadeniz çayı iste."
+      }
+    },
+    "kapadokya-balloon": {
+      "title": "Gün doğumunda balon uçuşu",
+      "description": "Yüzlerce balonla birlikte peri bacalarının üzerinde süzülmek.",
+      "tips": {
+        "1": "Rüzgâr uygun değilse uçuş iptal olur; ilk sabahlara ayarla.",
+        "2": "Sabahları serin; kat kat giyin."
+      }
+    },
+    "kapadokya-goreme-museum": {
+      "title": "Göreme Açık Hava Müzesi",
+      "description": "Kayalara oyulmuş kiliseler ve bin yıllık freskler.",
+      "tips": {
+        "1": "Karanlık Kilise ayrıca bilet istiyor ama değer.",
+        "2": "Freskleri flaşla fotoğraflamak yasak."
+      }
+    },
+    "kapadokya-valley-hike": {
+      "title": "Kızılçukur'da gün batımı yürüyüşü",
+      "description": "Kayaların kızıla döndüğü saatlerde vadiden geçen keyifli bir parkur.",
+      "tips": {
+        "1": "Dönüş için fener ya da telefon ışığı al.",
+        "2": "Parkurun bazı bölümleri tozlu; kapalı ayakkabı giy."
+      }
+    },
+    "kapadokya-pottery": {
+      "title": "Avanos'ta çömlek atölyesi",
+      "description": "Kızılırmak'ın çamuruyla ustasından çömlek çarkı dersi al.",
+      "tips": {
+        "1": "Yaptığın parçayı fırınlayıp kargoyla gönderebiliyorlar.",
+        "2": "Çamur sıçrar; eskimiş bir kıyafet giy."
+      }
+    },
+    "kapadokya-underground-city": {
+      "title": "Derinkuyu Yeraltı Şehri",
+      "description": "Sekiz kata kadar inen tüneller, ahırlar ve havalandırma bacaları.",
+      "tips": {
+        "1": "Bazı geçitler alçak ve dar; kapalı alan korkun varsa dikkat.",
+        "2": "İçerisi serin; ince bir ceket al."
+      }
+    },
+    "fethiye-oludeniz-paragliding": {
+      "title": "Ölüdeniz'de yamaç paraşütü",
+      "description": "Babadağ'dan kalkıp lagünün üzerinde tandem uçuş.",
+      "tips": {
+        "1": "Lisanslı firmalarla uç ve sigortayı sor.",
+        "2": "Mide hassasiyetin varsa uçuştan önce ağır yemek yeme."
+      }
+    },
+    "fethiye-butterfly-valley": {
+      "title": "Kelebekler Vadisi",
+      "description": "Sadece tekneyle ulaşılan, şelaleli bir vadi ve sessiz bir koy.",
+      "tips": {
+        "1": "Kelebekler en çok haziran–eylül arasında görülür.",
+        "2": "Vadide market yok; yiyeceğini yanında getir."
+      }
+    },
+    "fethiye-lycian-way": {
+      "title": "Likya Yolu'nda bir etap",
+      "description": "Faralya'dan kıyı boyunca, denize bakan patikalarda yarım günlük yürüyüş.",
+      "tips": {
+        "1": "Kırmızı-beyaz işaretleri takip et.",
+        "2": "Yaz öğlenlerinde yürüme; gölge çok az."
+      }
+    },
+    "fethiye-fish-market": {
+      "title": "Fethiye Balık Pazarı",
+      "description": "Balığını tezgâhtan seç, çevredeki restoranlar senin için pişirsin.",
+      "tips": {
+        "1": "Pişirme ücreti ayrı alınır; önceden sor.",
+        "2": "Akşam saatlerinde canlı müzik olur."
+      }
+    },
+    "gokceada-zeytinli": {
+      "title": "Zeytinli Köyü",
+      "description": "Taş Rum evleri, kahvehaneler ve meşhur dibek kahvesi.",
+      "tips": {
+        "1": "Köy kahvesinde sakızlı muhallebiyi dene.",
+        "2": "Köye giden yol dar; aracını girişte bırak."
+      }
+    },
+    "gokceada-aydincik": {
+      "title": "Aydıncık ve Tuz Gölü",
+      "description": "Rüzgâr sörfçülerinin sahili ve şifalı çamuruyla bilinen tuz gölü.",
+      "tips": {
+        "1": "Göl çamurunu cilde sürüp kuruduktan sonra denizde yıkan.",
+        "2": "Rüzgârlı günlerde şemsiye uçabilir; sabitle."
+      }
+    },
+    "gokceada-kalekoy": {
+      "title": "Kaleköy'de akşam",
+      "description": "Limana bakan tepede eski köy, aşağıda balıkçı lokantaları.",
+      "tips": {
+        "1": "Yukarı köyden gün batımını izle, sonra limana in.",
+        "2": "Hafta sonu restoranlar için yer ayırt."
+      }
+    },
+    "gokceada-organic-breakfast": {
+      "title": "Organik köy kahvaltısı",
+      "description": "Adanın keçi peyniri, zeytinleri ve reçelleriyle uzun bir kahvaltı.",
+      "tips": {
+        "1": "Kahvaltı genelde 11:00'e kadar servis edilir.",
+        "2": "Beğendiğin ürünleri üreticiden satın alabilirsin."
+      }
+    },
+    "izmir-kemeralti": {
+      "title": "Kemeraltı'nda kaybolmak",
+      "description": "Hanlar, sinagoglar, kahveciler ve sonsuz dükkânlarla tarihi çarşı.",
+      "tips": {
+        "1": "Kızlarağası Hanı'nda bir Türk kahvesi molası ver.",
+        "2": "Pazar günü birçok dükkân kapalı."
+      }
+    },
+    "izmir-kordon-sunset": {
+      "title": "Kordon'da gün batımı",
+      "description": "Çimlere otur, körfezin üzerinden batan güneşi izle.",
+      "tips": {
+        "1": "Bisiklet kiralayıp sahil boyunca sür.",
+        "2": "Akşam meltemi serin olur."
+      }
+    },
+    "izmir-alsancak-night": {
+      "title": "Alsancak'ta gece",
+      "description": "Kıbrıs Şehitleri Caddesi ve çevresindeki bar sokakları.",
+      "tips": {
+        "1": "Hafta içi de canlı; hafta sonu çok kalabalık.",
+        "2": "Dönüşte metro saatlerini kontrol et."
+      }
+    },
+    "izmir-urla-wine": {
+      "title": "Urla bağ yolu",
+      "description": "Butik şaraphaneler ve zeytinlikler arasında tadım rotası.",
+      "tips": {
+        "1": "Bazı şaraphaneler randevuyla tadım yapıyor.",
+        "2": "Tadım varsa bir sürücü belirle."
+      }
+    },
+    "kotor-old-town": {
+      "title": "Kotor eski şehri",
+      "description": "UNESCO listesindeki surların içinde dar sokaklar, meydanlar ve kediler.",
+      "tips": {
+        "1": "Kruvaziyer gemilerinin olduğu saatlerde çok kalabalık olur.",
+        "2": "Sabah erken saatlerde sokaklar boş."
+      }
+    },
+    "kotor-fortress-climb": {
+      "title": "Kaleye tırmanış",
+      "description": "Surlar boyunca çıkan merdivenlerle körfezin tamamını gören bir seyir noktası.",
+      "tips": {
+        "1": "Gün ortasının sıcağından kaçın.",
+        "2": "Yanına su al; yolda satış az."
+      }
+    },
+    "kotor-bay-boat": {
+      "title": "Körfezde tekne turu",
+      "description": "Dağların arasında uzanan körfezde koylar ve mağaralar.",
+      "tips": {
+        "1": "Mavi Mağara için sakin deniz gerekir.",
+        "2": "Güneş kremi ve şapka al."
+      }
+    },
+    "kotor-perast": {
+      "title": "Perast ve Kayalıklar Meryem Ana",
+      "description": "Barok sarayları ve yapay adadaki kilisesiyle küçük bir kıyı kasabası.",
+      "tips": {
+        "1": "Adaya küçük teknelerle birkaç dakikada geçilir.",
+        "2": "Kasaba yürüyerek gezilecek kadar küçük."
+      }
+    }
+  },
+  "routes": {
+    "kas-slow-coast": {
+      "title": "Kaş kıyısında yavaş günler",
+      "days": {
+        "1": "Koylar ve kasaba",
+        "2": "Kekova'da kürek",
+        "3": "Mavinin altı"
+      },
+      "notes": {
+        "d1-s1": "Kaş'tan dolmuşla yaklaşık 20 dakika; yol kenarındaki otopark küçük, erken git.",
+        "d2-s1": "Kaş'tan araçla yaklaşık 45 dakika; kano kiralama köyde."
+      }
+    },
+    "bozcaada-island-weekend": {
+      "title": "Bozcaada'da iki günlük kaçamak",
+      "days": {
+        "1": "Sokaklar ve bağlar",
+        "2": "Ayazma'da deniz"
+      },
+      "notes": {
+        "d1-s1": "Feribot Geyikli'den kalkıyor; araçla geçeceksen hafta sonu kuyruk olur.",
+        "d1-s3": "Gün batımından 45 dakika önce yola çık."
+      }
+    },
+    "ayvalik-cunda-days": {
+      "title": "Cunda ve zeytin rotası",
+      "days": {
+        "1": "Cunda'nın taş evleri",
+        "2": "Zeytin ve gün batımı"
+      },
+      "notes": {
+        "d2-s3": "Gün batımında çok kalabalık; 30 dakika erken git."
+      }
+    },
+    "mardin-stone-city": {
+      "title": "Taş şehir Mardin",
+      "days": {
+        "1": "Medreseler ve çarşı",
+        "2": "Manastır ve ova"
+      },
+      "notes": {
+        "d2-s1": "Şehir merkezinden taksiyle yaklaşık 15 dakika.",
+        "d2-s2": "Mardin'den araçla yaklaşık 30 dakika; şapka ve su al."
+      }
+    },
+    "safranbolu-weekend": {
+      "title": "Safranbolu'da konak hafta sonu",
+      "days": {
+        "1": "Konaklar arasında",
+        "2": "Kanyon ve köy"
+      },
+      "notes": {
+        "d2-s1": "Merkezden araçla yaklaşık 15 dakika; sabah ışığı daha iyi."
+      }
+    },
+    "istanbul-flavours": {
+      "title": "İki yakada lezzet turu",
+      "days": {
+        "1": "Kadıköy'ün tezgâhları",
+        "2": "Galata ve Beyoğlu"
+      },
+      "notes": {
+        "d1-s3": "İstanbulkart ile bin; seferler yaklaşık 20 dakikada bir.",
+        "d2-s3": "Hafta sonu için hamam rezervasyonunu önceden yap."
+      }
+    },
+    "istanbul-night-out": {
+      "title": "İstanbul geceleri",
+      "days": {
+        "1": "Beyoğlu gecesi",
+        "2": "Kadıköy'de konser"
+      },
+      "notes": {
+        "d1-s3": "Geç dönüşte metro ve vapur saatlerini kontrol et."
+      }
+    },
+    "bodrum-sea-and-night": {
+      "title": "Bodrum: deniz gündüz, eğlence gece",
+      "days": {
+        "1": "Kale ve marina",
+        "2": "Mavi yolculuk günü",
+        "3": "Gümüşlük'te gün batımı"
+      },
+      "notes": {
+        "d2-s1": "Turlar limandan 10:30 civarı kalkıyor; yerini bir gün önceden ayırt.",
+        "d3-s1": "Merkezden yaklaşık 30 dakika; gece dolmuşlar seyrek."
+      }
+    },
+    "ayder-plateau-trail": {
+      "title": "Ayder yayla rotası",
+      "days": {
+        "1": "Yaylaya varış",
+        "2": "Yayla yürüyüşü",
+        "3": "Kaçkarlara doğru"
+      },
+      "notes": {
+        "d1-s1": "Rize'den araçla yaklaşık 1,5 saat; yol virajlı.",
+        "d3-s1": "Erken başla; öğleden sonra sis çökebilir."
+      }
+    },
+    "kapadokya-sunrise": {
+      "title": "Kapadokya klasikleri",
+      "days": {
+        "1": "Balon ve Göreme",
+        "2": "Avanos'ta çamur"
+      },
+      "notes": {
+        "d1-s1": "Otelden alım 05:00 civarı; hava uygun değilse uçuş ertesi güne kayar."
+      }
+    },
+    "kapadokya-valleys": {
+      "title": "Vadiler ve yeraltı şehirleri",
+      "days": {
+        "1": "Vadilerde yürüyüş",
+        "2": "Yerin altında"
+      },
+      "notes": {
+        "d1-s2": "Gün batımından sonra dönüş için fener al.",
+        "d2-s1": "Göreme'den araçla yaklaşık 40 dakika."
+      }
+    },
+    "fethiye-lycian-blue": {
+      "title": "Likya'nın mavisi",
+      "days": {
+        "1": "Ölüdeniz'e süzül",
+        "2": "Kelebekler Vadisi",
+        "3": "Likya Yolu ve balık"
+      },
+      "notes": {
+        "d1-s1": "Uçuşlar sabah yapılıyor; saat rüzgâra göre değişebilir.",
+        "d2-s1": "Ölüdeniz'den tekneyle yaklaşık 30 dakika."
+      }
+    },
+    "gokceada-slow-island": {
+      "title": "Gökçeada'da yavaş ada hayatı",
+      "days": {
+        "1": "Rum köyleri",
+        "2": "Aydıncık ve tuz gölü"
+      },
+      "notes": {
+        "d1-s1": "Feribot Kabatepe'den kalkıyor; adada köyler arası araç şart."
+      }
+    },
+    "izmir-kordon-and-bazaar": {
+      "title": "Çarşıdan Kordon'a İzmir",
+      "days": {
+        "1": "Kemeraltı'nda kaybol",
+        "2": "Urla ve Alsancak"
+      },
+      "notes": {
+        "d2-s1": "Merkezden araçla yaklaşık 45 dakika."
+      }
+    },
+    "kotor-bay-days": {
+      "title": "Kotor körfezinde üç gün",
+      "days": {
+        "1": "Surların içinde",
+        "2": "Körfezde tekne",
+        "3": "Perast"
+      },
+      "notes": {
+        "d1-s2": "Yaklaşık 1.350 basamak; su al ve gün ortasından kaçın.",
+        "d3-s1": "Kotor'dan otobüsle yaklaşık 25 dakika."
+      }
+    }
+  }
+}

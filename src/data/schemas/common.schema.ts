@@ -1,0 +1,50 @@
+import { z } from 'zod';
+
+import { isValidBlurhash } from '@/shared/utils';
+
+const KEBAB_ID = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
+/** Dot-separated content key; segments follow the id alphabet so ids can be embedded. */
+const CONTENT_KEY = /^[a-z0-9-]+(?:\.[a-z0-9-]+)+$/;
+
+export const idSchema = z.string().regex(KEBAB_ID, { message: 'Ids must be lowercase kebab-case' });
+
+/** Key into the `content` i18n namespace. The text lives in the locale files, not the data. */
+export const contentKeySchema = z.string().regex(CONTENT_KEY, { message: 'Invalid content key' });
+
+export const coordinatesSchema = z.object({
+  latitude: z.number().min(-90).max(90),
+  longitude: z.number().min(-180).max(180),
+});
+
+export const httpsUrlSchema = z.url({ protocol: /^https$/ });
+
+export const blurhashSchema = z.string().refine(isValidBlurhash, { message: 'Invalid blurhash' });
+
+export const SEASONS = ['spring', 'summer', 'autumn', 'winter'] as const;
+export const seasonSchema = z.enum(SEASONS);
+
+export const BUDGET_LEVELS = ['low', 'medium', 'high'] as const;
+export const budgetLevelSchema = z.enum(BUDGET_LEVELS);
+
+export const TRAVELER_TYPES = ['solo', 'couple', 'friends', 'family'] as const;
+export const travelerTypeSchema = z.enum(TRAVELER_TYPES);
+
+export const TRAVEL_STYLES = ['relaxed', 'balanced', 'active'] as const;
+export const travelStyleSchema = z.enum(TRAVEL_STYLES);
+
+export const TRANSPORT_MODES = ['flight', 'car', 'train', 'bus'] as const;
+export const transportModeSchema = z.enum(TRANSPORT_MODES);
+
+/** An array whose items must not repeat. */
+export function uniqueArray<T extends z.ZodType>(item: T): z.ZodArray<T> {
+  return z.array(item).refine((values) => new Set(values).size === values.length, {
+    message: 'Values must be unique',
+  });
+}
+
+export type Coordinates = z.infer<typeof coordinatesSchema>;
+export type Season = z.infer<typeof seasonSchema>;
+export type BudgetLevel = z.infer<typeof budgetLevelSchema>;
+export type TravelerType = z.infer<typeof travelerTypeSchema>;
+export type TravelStyle = z.infer<typeof travelStyleSchema>;
+export type TransportMode = z.infer<typeof transportModeSchema>;

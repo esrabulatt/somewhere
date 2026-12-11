@@ -1,0 +1,689 @@
+{
+  "countries": {
+    "tr": "Türkiye",
+    "me": "Montenegro"
+  },
+  "vibes": {
+    "sea": {
+      "title": "Sea & beaches",
+      "description": "Coves, clear water and a salty breeze."
+    },
+    "nightlife": {
+      "title": "Nightlife",
+      "description": "Bars, live music and energy that lasts until morning."
+    },
+    "culture": {
+      "title": "History & culture",
+      "description": "Old streets, museums and layer upon layer of the past."
+    },
+    "nature": {
+      "title": "Nature & adventure",
+      "description": "Forests, mountains, valleys and a little adrenaline."
+    },
+    "food": {
+      "title": "Food & drink",
+      "description": "Local cooking, markets and street food."
+    },
+    "romantic": {
+      "title": "Romantic getaway",
+      "description": "Sunsets, quiet corners and moments for two."
+    },
+    "wellness": {
+      "title": "Wellness",
+      "description": "Hot springs, hammams and a pace that lets you unwind."
+    },
+    "shopping": {
+      "title": "Shopping",
+      "description": "Bazaars, handmade crafts and small design shops."
+    },
+    "local-life": {
+      "title": "Local life",
+      "description": "Coffee houses, neighbourhoods and the everyday rhythm of a place."
+    },
+    "photography": {
+      "title": "Photography & discovery",
+      "description": "Places with beautiful light and unforgettable views."
+    }
+  },
+  "cities": {
+    "kas": {
+      "summary": "A slow-paced Mediterranean town of turquoise coves, dive sites and bougainvillea-lined streets."
+    },
+    "bozcaada": {
+      "summary": "A small Aegean island full of character: vineyards, wind and whitewashed streets."
+    },
+    "ayvalik": {
+      "summary": "A food-lover's Aegean coast of olive oil, stone Greek houses and the tavernas of Cunda."
+    },
+    "mardin": {
+      "summary": "An open-air museum of stone mansions above the Mesopotamian plain, with a multicultural kitchen."
+    },
+    "safranbolu": {
+      "summary": "A weekend town where time runs slowly: Ottoman mansions, an old bazaar and Turkish delight."
+    },
+    "istanbul": {
+      "summary": "From Kadıköy's markets to Beyoğlu's nights, endless energy with ferries joining the two shores."
+    },
+    "bodrum": {
+      "summary": "The lively side of the Aegean: blue coves, boat trips and parties until sunrise."
+    },
+    "ayder": {
+      "summary": "The green heart of the Black Sea: plateaus above the clouds, hot springs and muhlama."
+    },
+    "kapadokya": {
+      "summary": "A fairy-tale landscape of rock chimneys, sunrise balloons and churches carved into stone."
+    },
+    "fethiye": {
+      "summary": "Where sea meets nature: the turquoise of Ölüdeniz, the Lycian Way and paragliding."
+    },
+    "gokceada": {
+      "summary": "An island away from the crowds, with Greek villages, organic breakfasts and windy bays."
+    },
+    "izmir": {
+      "summary": "Sunsets on the Kordon, getting lost in Kemeraltı and mornings that start with boyoz."
+    },
+    "kotor": {
+      "summary": "Walled medieval streets at the far end of a fjord-like bay."
+    }
+  },
+  "experiences": {
+    "kas-kekova-kayak": {
+      "title": "Sea kayaking in Kekova",
+      "description": "Paddle over the ruins of a sunken city all the way to the castle of Simena.",
+      "tips": {
+        "1": "The wind picks up in the afternoon, so start early.",
+        "2": "Swimming over the sunken ruins is not allowed; view them from the kayak."
+      }
+    },
+    "kas-kaputas": {
+      "title": "Kaputaş Beach",
+      "description": "A cove squeezed between two cliffs, as turquoise in person as in the photos.",
+      "tips": {
+        "1": "About 180 steps lead down to the beach; pack light.",
+        "2": "There is little shade, so bring an umbrella or a hat."
+      }
+    },
+    "kas-diving": {
+      "title": "Scuba diving in Kaş",
+      "description": "A sunken plane, amphora fields and clear water at one of Türkiye's favourite dive spots.",
+      "tips": {
+        "1": "Without a licence, ask for a discovery dive.",
+        "2": "Do not dive in the 24 hours before a flight."
+      }
+    },
+    "kas-old-town-evening": {
+      "title": "An evening on Uzun Çarşı",
+      "description": "A stroll through bougainvillea streets, small tavernas and dinner over the harbour.",
+      "tips": {
+        "1": "On summer evenings, call ahead for a table.",
+        "2": "The ice-cream shops by the Lycian tomb stay open until midnight."
+      }
+    },
+    "bozcaada-vineyards": {
+      "title": "Wine tasting at the vineyards",
+      "description": "Taste wines made from the island's local grapes and hear their story from the growers.",
+      "tips": {
+        "1": "The vineyards are at their liveliest during the September harvest.",
+        "2": "Do not drive after a tasting; take a bike or a taxi."
+      }
+    },
+    "bozcaada-ayazma": {
+      "title": "Ayazma Beach",
+      "description": "The island's favourite beach, with fine sand and shallow water.",
+      "tips": {
+        "1": "It fills up by noon at weekends, so go early.",
+        "2": "Minibuses run to the beach from the town centre."
+      }
+    },
+    "bozcaada-sunset-polente": {
+      "title": "Sunset at Polente Lighthouse",
+      "description": "Watch the sun sink into the sea between the wind turbines and the lighthouse.",
+      "tips": {
+        "1": "The evening wind is cool, so bring a cardigan.",
+        "2": "The road back is dark; drive slowly."
+      }
+    },
+    "bozcaada-castle-streets": {
+      "title": "The castle and old streets",
+      "description": "Get lost in the whitewashed streets where the Greek and Turkish quarters meet.",
+      "tips": {
+        "1": "The castle may be closed on Mondays; check before you go.",
+        "2": "Early in the morning the streets are empty for photos."
+      }
+    },
+    "ayvalik-cunda-streets": {
+      "title": "The stone houses of Cunda",
+      "description": "A walk among restored Greek houses, art studios and courtyards full of geraniums.",
+      "tips": {
+        "1": "Make sure to see the inside of the Taksiyarhis Church.",
+        "2": "Wear comfortable shoes for the cobblestones."
+      }
+    },
+    "ayvalik-seytan-sofrasi": {
+      "title": "Şeytan Sofrası",
+      "description": "Ayvalık's favourite hilltop for watching the sun set between the islands.",
+      "tips": {
+        "1": "The car park fills up before sunset.",
+        "2": "Locals tie ribbons on the wishing tree."
+      }
+    },
+    "ayvalik-olive-oil": {
+      "title": "Olive oil factory visit",
+      "description": "Learn how oil is pressed in an old factory and taste extra virgin oil with bread.",
+      "tips": {
+        "1": "During the November–December harvest you can watch fresh pressing.",
+        "2": "When buying oil, choose dark glass bottles."
+      }
+    },
+    "ayvalik-sarimsakli": {
+      "title": "Sarımsaklı Beach",
+      "description": "Kilometres of fine sand and shallow sea, ideal for families with children.",
+      "tips": {
+        "1": "The western end of the beach is quieter.",
+        "2": "The afternoon wind can make the waves bigger."
+      }
+    },
+    "mardin-old-town": {
+      "title": "The streets of old Mardin",
+      "description": "Stepped lanes, arched passages and stone mansions overlooking the plain.",
+      "tips": {
+        "1": "The terraces facing the plain are beautiful at sunset.",
+        "2": "The streets are steep; comfortable shoes are a must."
+      }
+    },
+    "mardin-deyrulzafaran": {
+      "title": "Deyrulzafaran Monastery",
+      "description": "A guided visit to one of the oldest Syriac monasteries still in use.",
+      "tips": {
+        "1": "Visiting hours can change around services.",
+        "2": "Wear clothes that cover your shoulders."
+      }
+    },
+    "mardin-bazaar": {
+      "title": "Mardin Bazaar",
+      "description": "A historic bazaar of coppersmiths, spice sellers and almond sugar shops.",
+      "tips": {
+        "1": "Sip mırra coffee slowly; it is bitter.",
+        "2": "Bargaining is expected."
+      }
+    },
+    "mardin-kitchen": {
+      "title": "Mardin cuisine",
+      "description": "Try regional dishes such as stuffed lamb ribs, sembusek and ikbebet.",
+      "tips": {
+        "1": "Stuffed ribs usually need to be ordered in advance.",
+        "2": "A cup of mırra goes well after the meal."
+      }
+    },
+    "safranbolu-mansions": {
+      "title": "The mansions of Safranbolu",
+      "description": "See Ottoman home life up close in museum mansions such as Kaymakamlar Evi.",
+      "tips": {
+        "1": "A combined museum ticket is cheaper.",
+        "2": "Shoes come off inside the mansions."
+      }
+    },
+    "safranbolu-crystal-terrace": {
+      "title": "Crystal Glass Terrace",
+      "description": "A viewing platform with a glass floor, 80 metres above Tokatlı Canyon.",
+      "tips": {
+        "1": "Morning light shows the canyon at its best.",
+        "2": "If you are afraid of heights, enjoy it from the edge."
+      }
+    },
+    "safranbolu-bazaar": {
+      "title": "The Arasta Bazaar and Turkish delight",
+      "description": "Shop among blacksmiths, coppersmiths and stalls selling saffron Turkish delight.",
+      "tips": {
+        "1": "Taste a sample before you buy.",
+        "2": "For handmade copper, ask for the maker."
+      }
+    },
+    "safranbolu-cinci-hamam": {
+      "title": "Cinci Hamam",
+      "description": "A scrub and foam wash in a 17th-century hammam that still runs today.",
+      "tips": {
+        "1": "There are separate sections for women and men.",
+        "2": "You can bring your own peshtemal towel."
+      }
+    },
+    "istanbul-kadikoy-market": {
+      "title": "Kadıköy Market",
+      "description": "A food walk among fishmongers, pickle shops, cheese stalls and tavernas.",
+      "tips": {
+        "1": "Go hungry; the free tastings never end.",
+        "2": "Saturday afternoons are very crowded."
+      }
+    },
+    "istanbul-ferry": {
+      "title": "Crossing by ferry",
+      "description": "Twenty minutes between two continents with tea, simit and the seagulls.",
+      "tips": {
+        "1": "Sit outside at the back for the view.",
+        "2": "Sunset crossings are the most beautiful."
+      }
+    },
+    "istanbul-beyoglu-night": {
+      "title": "A night in Beyoğlu",
+      "description": "Rooftop bars, jazz clubs and late-night streets: the city that never sleeps.",
+      "tips": {
+        "1": "Arrive early at popular clubs at weekends.",
+        "2": "Keep an eye on your valuables in the crowds."
+      }
+    },
+    "istanbul-hamam": {
+      "title": "A historic hammam",
+      "description": "Warm up on the marble stone of a Mimar Sinan hammam and leave renewed.",
+      "tips": {
+        "1": "Book ahead for weekends.",
+        "2": "Drink plenty of water afterwards."
+      }
+    },
+    "istanbul-galata": {
+      "title": "Galata Tower and around",
+      "description": "Look out over the Golden Horn and the Bosphorus, then wander Galata's stepped streets.",
+      "tips": {
+        "1": "Go at opening time to skip the queue.",
+        "2": "The Camondo Stairs are just below."
+      }
+    },
+    "bodrum-castle": {
+      "title": "Bodrum Castle",
+      "description": "A medieval castle above the harbour, home to the Museum of Underwater Archaeology.",
+      "tips": {
+        "1": "Go in the morning to avoid the midday heat.",
+        "2": "Do not miss the shipwreck hall."
+      }
+    },
+    "bodrum-bar-street": {
+      "title": "Bar Street",
+      "description": "The heart of Bodrum's nightlife, with bars and clubs along the shore.",
+      "tips": {
+        "1": "It gets going after midnight.",
+        "2": "Check the menu prices; the seafront is more expensive."
+      }
+    },
+    "bodrum-boat-trip": {
+      "title": "Cove-hopping boat trip",
+      "description": "A turquoise day on the water with swimming stops from cove to cove.",
+      "tips": {
+        "1": "Ask whether lunch is included in the price.",
+        "2": "Take something for seasickness if you need it."
+      }
+    },
+    "bodrum-gumusluk-sunset": {
+      "title": "Sunset in Gümüşlük",
+      "description": "Fish and meze facing Rabbit Island, with your feet almost in the water.",
+      "tips": {
+        "1": "Go early for the tables by the water.",
+        "2": "The ruins of ancient Myndos lie under the sea."
+      }
+    },
+    "ayder-plateau-walk": {
+      "title": "Walking the Huser Plateau",
+      "description": "An easy walk above the clouds among wooden highland houses.",
+      "tips": {
+        "1": "The weather changes fast; bring a rain jacket.",
+        "2": "In fog, stay on the marked path."
+      }
+    },
+    "ayder-hot-spring": {
+      "title": "Ayder hot springs",
+      "description": "Hot thermal water that soothes tired muscles after a hike.",
+      "tips": {
+        "1": "It is quieter in the late afternoon.",
+        "2": "Do not step straight out into the cold after the thermal water."
+      }
+    },
+    "ayder-kackar-trek": {
+      "title": "Trekking towards the Kaçkar Mountains",
+      "description": "A long trail with glacial lakes and rocky peaks for experienced hikers.",
+      "tips": {
+        "1": "Walking with a local guide is recommended.",
+        "2": "Carry at least 2 litres of water and snacks."
+      }
+    },
+    "ayder-muhlama": {
+      "title": "Muhlama and a highland breakfast",
+      "description": "The Black Sea's legendary dish of cornmeal, butter and stretchy cheese.",
+      "tips": {
+        "1": "Eat muhlama hot, with bread.",
+        "2": "Ask for a glass of Black Sea tea with it."
+      }
+    },
+    "kapadokya-balloon": {
+      "title": "Sunrise balloon flight",
+      "description": "Float over the fairy chimneys together with hundreds of balloons.",
+      "tips": {
+        "1": "Flights are cancelled in bad wind; book for your first mornings.",
+        "2": "Mornings are cold, so wear layers."
+      }
+    },
+    "kapadokya-goreme-museum": {
+      "title": "Göreme Open-Air Museum",
+      "description": "Churches carved into the rock and thousand-year-old frescoes.",
+      "tips": {
+        "1": "The Dark Church needs a separate ticket, but it is worth it.",
+        "2": "Flash photography of the frescoes is not allowed."
+      }
+    },
+    "kapadokya-valley-hike": {
+      "title": "Sunset hike in the Red Valley",
+      "description": "A pleasant trail through the valley as the rocks turn red.",
+      "tips": {
+        "1": "Bring a torch or use your phone light for the way back.",
+        "2": "Some sections are dusty; wear closed shoes."
+      }
+    },
+    "kapadokya-pottery": {
+      "title": "Pottery workshop in Avanos",
+      "description": "A potter's wheel lesson from a master, using clay from the Kızılırmak river.",
+      "tips": {
+        "1": "They can fire your piece and ship it to you.",
+        "2": "Clay splashes, so wear old clothes."
+      }
+    },
+    "kapadokya-underground-city": {
+      "title": "Derinkuyu Underground City",
+      "description": "Tunnels, stables and air shafts reaching down eight levels.",
+      "tips": {
+        "1": "Some passages are low and narrow; take care if you are claustrophobic.",
+        "2": "It is cool inside, so bring a light jacket."
+      }
+    },
+    "fethiye-oludeniz-paragliding": {
+      "title": "Paragliding over Ölüdeniz",
+      "description": "Take off from Babadağ for a tandem flight over the lagoon.",
+      "tips": {
+        "1": "Fly with licensed companies and ask about insurance.",
+        "2": "If you have a sensitive stomach, avoid a heavy meal before the flight."
+      }
+    },
+    "fethiye-butterfly-valley": {
+      "title": "Butterfly Valley",
+      "description": "A valley with a waterfall and a quiet bay, reachable only by boat.",
+      "tips": {
+        "1": "Butterflies are most common from June to September.",
+        "2": "There is no shop in the valley; bring your own food."
+      }
+    },
+    "fethiye-lycian-way": {
+      "title": "A stage of the Lycian Way",
+      "description": "A half-day walk from Faralya on coastal paths above the sea.",
+      "tips": {
+        "1": "Follow the red and white waymarks.",
+        "2": "Avoid walking at midday in summer; there is very little shade."
+      }
+    },
+    "fethiye-fish-market": {
+      "title": "Fethiye Fish Market",
+      "description": "Pick your fish at the counter and let the surrounding restaurants cook it.",
+      "tips": {
+        "1": "Cooking is charged separately; ask first.",
+        "2": "There is live music in the evenings."
+      }
+    },
+    "gokceada-zeytinli": {
+      "title": "Zeytinli Village",
+      "description": "Stone Greek houses, coffee houses and the famous stone-ground coffee.",
+      "tips": {
+        "1": "Try the mastic pudding at the village coffee house.",
+        "2": "The road into the village is narrow; park at the entrance."
+      }
+    },
+    "gokceada-aydincik": {
+      "title": "Aydıncık and the Salt Lake",
+      "description": "A windsurfers' beach and a salt lake known for its healing mud.",
+      "tips": {
+        "1": "Spread the mud on your skin, let it dry, then rinse in the sea.",
+        "2": "On windy days umbrellas can fly; anchor yours."
+      }
+    },
+    "gokceada-kalekoy": {
+      "title": "An evening in Kaleköy",
+      "description": "An old village on the hill above the harbour, with fish restaurants below.",
+      "tips": {
+        "1": "Watch the sunset from the upper village, then walk down to the harbour.",
+        "2": "Book restaurants ahead at weekends."
+      }
+    },
+    "gokceada-organic-breakfast": {
+      "title": "Organic village breakfast",
+      "description": "A long breakfast with the island's goat cheese, olives and jams.",
+      "tips": {
+        "1": "Breakfast is usually served until 11:00.",
+        "2": "You can buy the products you like from the producers."
+      }
+    },
+    "izmir-kemeralti": {
+      "title": "Getting lost in Kemeraltı",
+      "description": "A historic bazaar of inns, synagogues, coffee makers and endless shops.",
+      "tips": {
+        "1": "Stop for Turkish coffee at Kızlarağası Han.",
+        "2": "Many shops are closed on Sundays."
+      }
+    },
+    "izmir-kordon-sunset": {
+      "title": "Sunset on the Kordon",
+      "description": "Sit on the grass and watch the sun set over the bay.",
+      "tips": {
+        "1": "Rent a bike and ride along the seafront.",
+        "2": "The evening breeze is cool."
+      }
+    },
+    "izmir-alsancak-night": {
+      "title": "A night in Alsancak",
+      "description": "The bar streets around Kıbrıs Şehitleri Avenue.",
+      "tips": {
+        "1": "It is lively on weekdays too and very busy at weekends.",
+        "2": "Check the metro times for the way back."
+      }
+    },
+    "izmir-urla-wine": {
+      "title": "The Urla wine route",
+      "description": "A tasting route through boutique wineries and olive groves.",
+      "tips": {
+        "1": "Some wineries offer tastings by appointment only.",
+        "2": "If you are tasting, choose a designated driver."
+      }
+    },
+    "kotor-old-town": {
+      "title": "Kotor Old Town",
+      "description": "Narrow lanes, squares and cats inside UNESCO-listed walls.",
+      "tips": {
+        "1": "It gets very crowded when cruise ships are in.",
+        "2": "The streets are empty early in the morning."
+      }
+    },
+    "kotor-fortress-climb": {
+      "title": "Climbing to the fortress",
+      "description": "Steps along the walls lead to a viewpoint over the whole bay.",
+      "tips": {
+        "1": "Avoid the midday heat.",
+        "2": "Bring water; there is little for sale on the way."
+      }
+    },
+    "kotor-bay-boat": {
+      "title": "Boat trip around the bay",
+      "description": "Coves and sea caves in a bay that winds between the mountains.",
+      "tips": {
+        "1": "The Blue Cave needs a calm sea.",
+        "2": "Bring sunscreen and a hat."
+      }
+    },
+    "kotor-perast": {
+      "title": "Perast and Our Lady of the Rocks",
+      "description": "A small coastal town with baroque palaces and a church on a man-made island.",
+      "tips": {
+        "1": "Small boats take you to the island in a few minutes.",
+        "2": "The town is small enough to explore on foot."
+      }
+    }
+  },
+  "routes": {
+    "kas-slow-coast": {
+      "title": "Slow days on the Kaş coast",
+      "days": {
+        "1": "Coves and the old town",
+        "2": "Paddling in Kekova",
+        "3": "Under the blue"
+      },
+      "notes": {
+        "d1-s1": "About 20 minutes from Kaş by minibus; the roadside car park is small, so go early.",
+        "d2-s1": "About 45 minutes from Kaş by car; kayak rental is in the village."
+      }
+    },
+    "bozcaada-island-weekend": {
+      "title": "A two-day escape to Bozcaada",
+      "days": {
+        "1": "Streets and vineyards",
+        "2": "Sea at Ayazma"
+      },
+      "notes": {
+        "d1-s1": "The ferry leaves from Geyikli; expect queues for cars at weekends.",
+        "d1-s3": "Set off 45 minutes before sunset."
+      }
+    },
+    "ayvalik-cunda-days": {
+      "title": "Cunda and the olive route",
+      "days": {
+        "1": "The stone houses of Cunda",
+        "2": "Olives and sunset"
+      },
+      "notes": {
+        "d2-s3": "Very crowded at sunset; arrive 30 minutes early."
+      }
+    },
+    "mardin-stone-city": {
+      "title": "Mardin, the stone city",
+      "days": {
+        "1": "Madrasas and the bazaar",
+        "2": "The monastery and the plain"
+      },
+      "notes": {
+        "d2-s1": "About 15 minutes by taxi from the city centre.",
+        "d2-s2": "About 30 minutes from Mardin by car; bring a hat and water."
+      }
+    },
+    "safranbolu-weekend": {
+      "title": "A mansion weekend in Safranbolu",
+      "days": {
+        "1": "Among the mansions",
+        "2": "Canyon and village"
+      },
+      "notes": {
+        "d2-s1": "About 15 minutes by car from the centre; the morning light is better."
+      }
+    },
+    "istanbul-flavours": {
+      "title": "A food tour on both shores",
+      "days": {
+        "1": "The stalls of Kadıköy",
+        "2": "Galata and Beyoğlu"
+      },
+      "notes": {
+        "d1-s3": "Pay with an İstanbulkart; ferries run about every 20 minutes.",
+        "d2-s3": "Book the hammam ahead for weekends."
+      }
+    },
+    "istanbul-night-out": {
+      "title": "Istanbul nights",
+      "days": {
+        "1": "A night in Beyoğlu",
+        "2": "Live music in Kadıköy"
+      },
+      "notes": {
+        "d1-s3": "For a late return, check the metro and ferry times."
+      }
+    },
+    "bodrum-sea-and-night": {
+      "title": "Bodrum: sea by day, parties by night",
+      "days": {
+        "1": "The castle and the marina",
+        "2": "A day on the blue",
+        "3": "Sunset in Gümüşlük"
+      },
+      "notes": {
+        "d2-s1": "Tours leave the harbour around 10:30; book a day ahead.",
+        "d3-s1": "About 30 minutes from the centre; minibuses are rare at night."
+      }
+    },
+    "ayder-plateau-trail": {
+      "title": "The Ayder plateau trail",
+      "days": {
+        "1": "Arriving on the plateau",
+        "2": "Plateau walk",
+        "3": "Towards the Kaçkars"
+      },
+      "notes": {
+        "d1-s1": "About 1.5 hours by car from Rize on a winding road.",
+        "d3-s1": "Start early; fog can roll in during the afternoon."
+      }
+    },
+    "kapadokya-sunrise": {
+      "title": "Cappadocia classics",
+      "days": {
+        "1": "Balloons and Göreme",
+        "2": "Clay in Avanos"
+      },
+      "notes": {
+        "d1-s1": "Hotel pick-up is around 05:00; in bad weather the flight moves to the next day."
+      }
+    },
+    "kapadokya-valleys": {
+      "title": "Valleys and underground cities",
+      "days": {
+        "1": "Hiking the valleys",
+        "2": "Below ground"
+      },
+      "notes": {
+        "d1-s2": "Bring a torch for the way back after sunset.",
+        "d2-s1": "About 40 minutes from Göreme by car."
+      }
+    },
+    "fethiye-lycian-blue": {
+      "title": "The blue of Lycia",
+      "days": {
+        "1": "Glide over Ölüdeniz",
+        "2": "Butterfly Valley",
+        "3": "The Lycian Way and fresh fish"
+      },
+      "notes": {
+        "d1-s1": "Flights happen in the morning; times can change with the wind.",
+        "d2-s1": "About 30 minutes by boat from Ölüdeniz."
+      }
+    },
+    "gokceada-slow-island": {
+      "title": "Slow island life on Gökçeada",
+      "days": {
+        "1": "Greek villages",
+        "2": "Aydıncık and the salt lake"
+      },
+      "notes": {
+        "d1-s1": "The ferry leaves from Kabatepe; you need a car to get between villages."
+      }
+    },
+    "izmir-kordon-and-bazaar": {
+      "title": "Izmir, from the bazaar to the Kordon",
+      "days": {
+        "1": "Lost in Kemeraltı",
+        "2": "Urla and Alsancak"
+      },
+      "notes": {
+        "d2-s1": "About 45 minutes by car from the centre."
+      }
+    },
+    "kotor-bay-days": {
+      "title": "Three days on the Bay of Kotor",
+      "days": {
+        "1": "Inside the walls",
+        "2": "A boat on the bay",
+        "3": "Perast"
+      },
+      "notes": {
+        "d1-s2": "Around 1,350 steps; bring water and avoid midday.",
+        "d3-s1": "About 25 minutes from Kotor by bus."
+      }
+    }
+  }
+}
