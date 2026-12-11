@@ -1,0 +1,30 @@
+{
+  "app": {
+    "name": "Somewhere",
+    "tagline": "Where should I go?"
+  },
+  "common": {
+    "actions": {
+      "retry": "Try again",
+      "back": "Back",
+      "close": "Close"
+    },
+    "states": {
+      "loading": "Loading"
+    },
+    "a11y": {
+      "progress": "{{value}} percent",
+      "backHint": "Returns to the previous screen"
+    }
+  },
+  "errors": {
+    "generic": {
+      "title": "Something went wrong",
+      "message": "We couldn't load this content right now. Please try again in a moment."
+    },
+    "boundary": {
+      "title": "An unexpected error occurred",
+      "message": "The app couldn't show this screen. Trying again usually fixes it."
+    }
+  }
+}

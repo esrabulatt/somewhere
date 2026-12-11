@@ -1,0 +1,30 @@
+{
+  "app": {
+    "name": "Somewhere",
+    "tagline": "Nereye gitsem?"
+  },
+  "common": {
+    "actions": {
+      "retry": "Tekrar dene",
+      "back": "Geri",
+      "close": "Kapat"
+    },
+    "states": {
+      "loading": "Yükleniyor"
+    },
+    "a11y": {
+      "progress": "Yüzde {{value}}",
+      "backHint": "Önceki ekrana döner"
+    }
+  },
+  "errors": {
+    "generic": {
+      "title": "Bir şeyler ters gitti",
+      "message": "İçeriği şu an yükleyemedik. Lütfen birazdan tekrar dene."
+    },
+    "boundary": {
+      "title": "Beklenmedik bir hata oluştu",
+      "message": "Uygulama bu ekranı gösteremedi. Tekrar denemek genellikle sorunu çözer."
+    }
+  }
+}
