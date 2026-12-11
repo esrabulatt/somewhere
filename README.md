@@ -1,0 +1,91 @@
+# Somewhere: Nereye Gitsem?
+
+> "Don't choose a destination. Choose how you want to feel."
+
+Somewhere is a React Native and Expo app for iOS and Android. Instead of picking a city, the user picks the kind of experience they want (sea, history, food, nightlife and so on). The app then suggests destinations, explains why each one matches, and shows a day-by-day journey on a map.
+
+The product guide is in [`docs/Somewhere_Frontend_Uygulama_Rehberi.pdf`](docs/Somewhere_Frontend_Uygulama_Rehberi.pdf), and the development rules are in [`docs/Somewhere_Gelistirme_Promptu.md`](docs/Somewhere_Gelistirme_Promptu.md). Where the two conflict, the PDF wins.
+
+## Requirements
+
+- macOS, Windows or Linux
+- Node.js LTS through nvm. The version is pinned in `.nvmrc`.
+- Watchman, recommended on macOS (`brew install watchman`)
+- A device to run on:
+  - **Expo Go** on a phone that is on the same Wi-Fi network (the default target), or
+  - an iOS Simulator (needs Xcode) or an Android Emulator (needs Android Studio)
+
+Do not install the global `expo-cli` package. The Expo CLI comes with the project and runs through `npx expo`.
+
+## Setup
+
+```bash
+nvm install        # reads .nvmrc
+nvm use
+npm install        # also installs the Husky git hooks
+npm start          # then scan the QR code with Expo Go
+```
+
+The project path must not contain a `?` character. Jest and the ESLint import resolver read `?` as the start of a query string and cut the path there.
+
+## Scripts
+
+| Script                  | What it does                                                 |
+| ----------------------- | ------------------------------------------------------------ |
+| `npm start`             | Starts the Expo dev server                                   |
+| `npm run ios`           | Starts the dev server and opens the iOS Simulator            |
+| `npm run android`       | Starts the dev server and opens the Android Emulator         |
+| `npm run lint`          | Runs ESLint through `expo lint`                              |
+| `npm run lint:fix`      | Runs ESLint and fixes what it can                            |
+| `npm run format`        | Formats every file with Prettier                             |
+| `npm run format:check`  | Checks formatting without writing any files                  |
+| `npm run typecheck`     | Runs the TypeScript compiler without emitting output         |
+| `npm test`              | Runs the Jest tests                                          |
+| `npm run test:watch`    | Runs Jest in watch mode                                      |
+| `npm run test:coverage` | Runs Jest with coverage (the build fails below 80% of lines) |
+| `npm run doctor`        | Runs `expo-doctor`                                           |
+| `npm run validate`      | Runs typecheck, lint, format check and coverage in order     |
+
+Git hooks (Husky):
+
+- **pre-commit:** `lint-staged` runs `eslint --fix` and `prettier --write` on the staged files.
+- **pre-push:** `npm run typecheck && npm test`
+
+## Architecture
+
+- **Expo Router** for file-based navigation. The `app/` folder holds only thin route files. Each one reads its params and renders a screen from `src/features/*/screens`.
+- **Feature modules** live in `src/features/<feature>`. A feature exposes its public API through `index.ts`. Other code may import only from that barrel, and ESLint enforces this.
+- **Dependency direction:** `app → features → shared / theme / store / data / lib`. `shared/` never imports `features/`.
+- **Server state** (destinations, details, journeys) goes through TanStack Query, behind a `DataRepository` interface. The MVP uses a `MockRepository`, and a real API repository can later replace it in one line.
+- **Client state** (selections, form drafts, settings) lives in Zustand stores, persisted with AsyncStorage.
+- **Recommendation engine** (`src/features/recommendations/engine`): pure TypeScript only, with no React, React Native or store imports. It runs behind the repository, as a stand-in for the backend `POST /recommendations`. The UI only shows the `matchScore` and reasons it returns.
+- **Design tokens** for colours, spacing, typography, radius and shadows live in `src/theme`. Components never contain magic values.
+- **i18n**: every user-facing string comes from `src/i18n/locales/{tr,en}.json`. Turkish is the default.
+- **Path alias:** `@/` points to `src/`. Relative imports may go up at most one level.
+
+## Folder structure
+
+```
+somewhere/
+├── app/                 # Expo Router route files only
+├── src/
+│   ├── features/        # onboarding, vibes, preferences, recommendations,
+│   │                    # cities, routes, experiences, favorites, settings
+│   ├── shared/
+│   │   ├── ui/          # design system components
+│   │   ├── hooks/
+│   │   ├── utils/       # pure functions
+│   │   ├── constants/
+│   │   └── types/
+│   ├── theme/           # tokens + ThemeProvider
+│   ├── store/           # Zustand stores + storage adapter
+│   ├── data/            # mock data, zod schemas, repository
+│   ├── lib/             # queryClient, i18n setup
+│   └── i18n/locales/    # tr.json, en.json
+├── assets/              # images, fonts
+├── docs/                # product guide, rules, decision records
+├── .husky/              # git hooks
+├── eslint.config.js
+├── jest.config.js
+└── tsconfig.json
+```
