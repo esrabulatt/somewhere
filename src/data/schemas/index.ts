@@ -32,3 +32,9 @@ export { routeDaySchema, routeSchema, routeStopSchema } from './route.schema';
 export type { Route, RouteDay, RouteInput, RouteStop, RouteStopInput } from './route.schema';
 export { vibeSchema } from './vibe.schema';
 export type { Vibe, VibeId, VibeInput } from './vibe.schema';
+export {
+  MAX_TRIP_DAYS,
+  recommendationRequestSchema,
+  travelPreferencesSchema,
+} from './preferences.schema';
+export type { RecommendationRequest, TravelPreferences } from './preferences.schema';

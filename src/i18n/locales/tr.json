@@ -26,5 +26,56 @@
       "title": "Beklenmedik bir hata oluştu",
       "message": "Uygulama bu ekranı gösteremedi. Tekrar denemek genellikle sorunu çözer."
     }
+  },
+  "travel": {
+    "budget": {
+      "low": "Ekonomik",
+      "medium": "Orta",
+      "high": "Yüksek"
+    },
+    "season": {
+      "spring": "İlkbahar",
+      "summer": "Yaz",
+      "autumn": "Sonbahar",
+      "winter": "Kış"
+    },
+    "travelers": {
+      "solo": "Yalnız",
+      "couple": "Çift",
+      "friends": "Arkadaşlarla",
+      "family": "Aileyle"
+    },
+    "style": {
+      "relaxed": "Sakin",
+      "balanced": "Dengeli",
+      "active": "Hareketli"
+    },
+    "transport": {
+      "flight": "Uçak",
+      "car": "Araba",
+      "train": "Tren",
+      "bus": "Otobüs"
+    }
+  },
+  "recommendations": {
+    "why": {
+      "strongVibe": "{{vibe}} için çok güçlü bir seçenek (%{{score}} uyum)",
+      "goodVibe": "{{vibe}} açısından da iyi (%{{score}} uyum)",
+      "balancedMix": "Seçtiklerinin hepsini dengeli biçimde karşılıyor",
+      "budgetMatch": "Bütçene uygun ({{budget}})",
+      "seasonMatch": "Gitmek için iyi bir dönem ({{season}})",
+      "durationMatch": "Önerilen {{min}}–{{max}} günlük süre planına uyuyor",
+      "travelersMatch": "Kimle gittiğine uygun ({{travelers}})",
+      "styleMatch": "Seyahat temponla uyumlu ({{style}})"
+    },
+    "caveat": {
+      "weakVibe": "{{vibe}} açısından zayıf (%{{score}} uyum)",
+      "budgetMismatch": "Bütçe seviyesi tercihinden farklı ({{budget}})",
+      "seasonMismatch": "En iyi dönemi değil ({{season}})",
+      "durationMismatch": "Önerilen süre {{min}}–{{max}} gün",
+      "travelersMismatch": "Kimle gittiğine pek uygun değil ({{travelers}})",
+      "styleMismatch": "Seyahat temponla pek uyuşmayabilir ({{style}})",
+      "transportMismatch": "Seçtiğin ulaşımla gitmek kolay değil ({{transport}})"
+    }
   }
 }

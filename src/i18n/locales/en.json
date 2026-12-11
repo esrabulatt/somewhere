@@ -26,5 +26,56 @@
       "title": "An unexpected error occurred",
       "message": "The app couldn't show this screen. Trying again usually fixes it."
     }
+  },
+  "travel": {
+    "budget": {
+      "low": "Budget",
+      "medium": "Mid-range",
+      "high": "High-end"
+    },
+    "season": {
+      "spring": "Spring",
+      "summer": "Summer",
+      "autumn": "Autumn",
+      "winter": "Winter"
+    },
+    "travelers": {
+      "solo": "Solo",
+      "couple": "Couple",
+      "friends": "With friends",
+      "family": "With family"
+    },
+    "style": {
+      "relaxed": "Relaxed",
+      "balanced": "Balanced",
+      "active": "Active"
+    },
+    "transport": {
+      "flight": "Flight",
+      "car": "Car",
+      "train": "Train",
+      "bus": "Bus"
+    }
+  },
+  "recommendations": {
+    "why": {
+      "strongVibe": "A great pick for {{vibe}} ({{score}}% match)",
+      "goodVibe": "Also good for {{vibe}} ({{score}}% match)",
+      "balancedMix": "A balanced fit for everything you picked",
+      "budgetMatch": "Fits your budget ({{budget}})",
+      "seasonMatch": "A good time to go ({{season}})",
+      "durationMatch": "The suggested {{min}}–{{max}} days fit your plan",
+      "travelersMatch": "Suits who you are travelling with ({{travelers}})",
+      "styleMatch": "Matches your travel pace ({{style}})"
+    },
+    "caveat": {
+      "weakVibe": "Not much for {{vibe}} ({{score}}% match)",
+      "budgetMismatch": "Its price level differs from yours ({{budget}})",
+      "seasonMismatch": "Not its best season ({{season}})",
+      "durationMismatch": "The suggested stay is {{min}}–{{max}} days",
+      "travelersMismatch": "Not the best fit for who you are travelling with ({{travelers}})",
+      "styleMismatch": "May not suit your travel pace ({{style}})",
+      "transportMismatch": "Not easy to reach with your chosen transport ({{transport}})"
+    }
   }
 }

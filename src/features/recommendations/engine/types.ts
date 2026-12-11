@@ -1,0 +1,70 @@
+import type {
+  BudgetLevel,
+  City,
+  Season,
+  TransportMode,
+  TravelerType,
+  TravelStyle,
+  TravelPreferences,
+  VibeId,
+} from '@/data/schemas';
+
+export type RecommendationInput = {
+  /** In priority order; the first one matters most. */
+  selectedVibes: readonly VibeId[];
+  preferences?: TravelPreferences;
+};
+
+type VibeParams = { vibe: VibeId; score: number };
+
+/**
+ * One line of "Why this city?". The engine only returns an i18n key and raw values (ids,
+ * numbers); the UI turns the ids into labels and translates. Keys live under
+ * `recommendations.why` (reasons) and `recommendations.caveat` (things that may not fit).
+ */
+export type Explanation =
+  | { key: 'recommendations.why.strongVibe' | 'recommendations.why.goodVibe'; params: VibeParams }
+  | { key: 'recommendations.caveat.weakVibe'; params: VibeParams }
+  | { key: 'recommendations.why.balancedMix'; params: Record<string, never> }
+  | {
+      key: 'recommendations.why.budgetMatch' | 'recommendations.caveat.budgetMismatch';
+      params: { budget: BudgetLevel };
+    }
+  | {
+      key: 'recommendations.why.seasonMatch' | 'recommendations.caveat.seasonMismatch';
+      params: { season: Season };
+    }
+  | {
+      key: 'recommendations.why.durationMatch' | 'recommendations.caveat.durationMismatch';
+      params: { min: number; max: number };
+    }
+  | {
+      key: 'recommendations.why.travelersMatch' | 'recommendations.caveat.travelersMismatch';
+      params: { travelers: TravelerType };
+    }
+  | {
+      key: 'recommendations.why.styleMatch' | 'recommendations.caveat.styleMismatch';
+      params: { style: TravelStyle };
+    }
+  | { key: 'recommendations.caveat.transportMismatch'; params: { transport: TransportMode } };
+
+export type ExplanationKey = Explanation['key'];
+
+export type CityScore = {
+  /** Final 0-100 match shown to the user. */
+  matchScore: number;
+  /** Weighted vibe fit, 0-100. */
+  vibeScore: number;
+  /** Average preference fit, or null when no preference applied. */
+  preferenceScore: number | null;
+  /** Fit of the first (most important) vibe, used to break ties. */
+  primaryVibeScore: number;
+};
+
+export type RecommendationResult = CityScore & {
+  city: City;
+  /** Picked vibes this city fits well, in priority order. */
+  matchedVibes: VibeId[];
+  reasons: Explanation[];
+  caveats: Explanation[];
+};

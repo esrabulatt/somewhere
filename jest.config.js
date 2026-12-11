@@ -20,5 +20,11 @@ module.exports = {
     global: {
       lines: 80,
     },
+    // The recommendation engine is the core business logic: every line must be tested.
+    './src/features/recommendations/engine/': {
+      lines: 100,
+      statements: 100,
+      functions: 100,
+    },
   },
 };
