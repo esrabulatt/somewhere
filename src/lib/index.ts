@@ -1,0 +1,4 @@
+export { AppProviders, RootErrorBoundary, RootStack, useAppBootstrap } from './bootstrap';
+export type { AppProvidersProps } from './bootstrap';
+export { getDeviceLanguage, i18next, i18nResources, initI18n, resolveLanguage } from './i18n';
+export { createQueryClient, QUERY_DEFAULTS, queryClient } from './queryClient';
