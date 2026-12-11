@@ -14,7 +14,13 @@
     },
     "a11y": {
       "progress": "{{value}} percent",
-      "backHint": "Returns to the previous screen"
+      "backHint": "Returns to the previous screen",
+      "openDetailHint": "Opens the details"
+    },
+    "duration": {
+      "minutes": "{{minutes}} min",
+      "hours": "{{hours}} h",
+      "hoursMinutes": "{{hours}} h {{minutes}} min"
     }
   },
   "errors": {
@@ -77,5 +83,178 @@
       "styleMismatch": "May not suit your travel pace ({{style}})",
       "transportMismatch": "Not easy to reach with your chosen transport ({{transport}})"
     }
+  },
+  "navigation": {
+    "tabs": {
+      "discover": "Discover",
+      "explore": "Explore",
+      "saved": "Saved",
+      "journey": "My Journey",
+      "profile": "Profile"
+    }
+  },
+  "notFound": {
+    "title": "This page isn't here",
+    "message": "The link may be old or broken.",
+    "action": "Back to Discover"
+  },
+  "onboarding": {
+    "slides": {
+      "feel": {
+        "title": "Not where, but how",
+        "body": "Don't start with a city. Choose how you want to feel on this trip."
+      },
+      "match": {
+        "title": "Places that fit you",
+        "body": "We show the cities that best match your picks, and why they match."
+      },
+      "journey": {
+        "title": "Day by day",
+        "body": "Save the places you like, open their routes and plan your journey."
+      }
+    },
+    "actions": {
+      "next": "Next",
+      "skip": "Skip",
+      "start": "Let's go"
+    },
+    "a11y": {
+      "page": "Page {{current}} of {{total}}"
+    }
+  },
+  "vibes": {
+    "selection": {
+      "title": "How do you want to feel on your next trip?",
+      "subtitle": "Pick up to {{max}} experiences. Your first pick matters most.",
+      "count": "Selected: {{count}}/{{max}}",
+      "continue": "Continue",
+      "continueHint": "Pick at least one experience to continue",
+      "clear": "Clear",
+      "limitReached": "You can pick up to {{max}} experiences. Remove one to change.",
+      "cardHint": "Tap to select or remove",
+      "priority": "Priority {{order}}"
+    }
+  },
+  "preferences": {
+    "title": "Trip details",
+    "subtitle": "All optional; anything you leave empty won't affect the results.",
+    "sections": {
+      "budget": "Budget",
+      "duration": "How many days?",
+      "travelers": "Who with?",
+      "style": "Pace",
+      "season": "When?",
+      "transport": "Getting there"
+    },
+    "days": "{{days}} days",
+    "actions": {
+      "skip": "Skip",
+      "clear": "Clear",
+      "show": "Show results"
+    }
+  },
+  "results": {
+    "title": "Places for you",
+    "subtitle": "Ranked by what you picked",
+    "match": "{{score}}% match",
+    "matchA11y": "{{score}} percent match",
+    "editSearch": "Edit search",
+    "empty": {
+      "title": "No matches for these criteria",
+      "message": "Try relaxing your preferences or picking another experience.",
+      "action": "Edit preferences"
+    },
+    "noSelection": {
+      "title": "First, choose how you want to feel",
+      "message": "We'll rank the cities that fit your picks right here.",
+      "action": "Pick experiences"
+    }
+  },
+  "city": {
+    "sections": {
+      "why": "Why it suits you",
+      "caveats": "Good to know",
+      "facts": "At a glance",
+      "highlights": "Highlights",
+      "routes": "Suggested routes"
+    },
+    "facts": {
+      "seasons": "Best time",
+      "days": "Suggested stay",
+      "budget": "Budget",
+      "dayRange": "{{min}}–{{max}} days"
+    },
+    "unknown": "Information not available",
+    "routeDays": "{{days}}-day route",
+    "save": "Save",
+    "unsave": "Remove from saved",
+    "notFound": {
+      "title": "We couldn't find this city",
+      "message": "The link may be old, or the city is no longer listed."
+    }
+  },
+  "route": {
+    "day": "Day {{day}}",
+    "setJourney": "Make this my journey",
+    "isJourney": "This is your journey",
+    "notFound": {
+      "title": "We couldn't find this route",
+      "message": "The link may be old, or the route is no longer listed."
+    }
+  },
+  "experience": {
+    "sections": {
+      "about": "About",
+      "tips": "Tips"
+    },
+    "duration": "Duration",
+    "price": "Price",
+    "priceLevels": {
+      "0": "Free",
+      "1": "Affordable",
+      "2": "Moderate",
+      "3": "Expensive"
+    },
+    "notFound": {
+      "title": "We couldn't find this experience",
+      "message": "The link may be old, or the experience is no longer listed."
+    }
+  },
+  "favorites": {
+    "title": "Saved",
+    "empty": {
+      "title": "Nothing saved yet",
+      "message": "Save the cities you like and they'll all wait for you here.",
+      "action": "Start exploring"
+    }
+  },
+  "journey": {
+    "title": "My Journey",
+    "clear": "Clear journey",
+    "openCity": "Open city",
+    "empty": {
+      "title": "No journey picked yet",
+      "message": "Open a city's route and tap \"Make this my journey\".",
+      "action": "Browse suggestions"
+    }
+  },
+  "profile": {
+    "title": "Profile",
+    "language": "Language",
+    "languages": {
+      "system": "Device language",
+      "tr": "Türkçe",
+      "en": "English"
+    },
+    "theme": "Theme",
+    "themes": {
+      "system": "System",
+      "light": "Light",
+      "dark": "Dark"
+    },
+    "data": "My data",
+    "resetSelection": "Reset my picks",
+    "showOnboarding": "Show the intro again",
+    "version": "Version {{version}}"
   }
 }

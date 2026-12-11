@@ -7,3 +7,4 @@ export {
 } from './catalogueFixtures';
 export { createQueryWrapper, createTestQueryClient } from './queryWrapper';
 export { renderWithProviders } from './renderWithProviders';
+export { renderApp } from './renderApp';

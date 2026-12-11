@@ -2,4 +2,6 @@
 export const STORAGE_KEYS = {
   settings: 'somewhere.settings.v1',
   selection: 'somewhere.selection.v1',
+  favorites: 'somewhere.favorites.v1',
+  journey: 'somewhere.journey.v1',
 } as const;

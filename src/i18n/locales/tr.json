@@ -14,7 +14,13 @@
     },
     "a11y": {
       "progress": "Yüzde {{value}}",
-      "backHint": "Önceki ekrana döner"
+      "backHint": "Önceki ekrana döner",
+      "openDetailHint": "Ayrıntıları açar"
+    },
+    "duration": {
+      "minutes": "{{minutes}} dk",
+      "hours": "{{hours}} sa",
+      "hoursMinutes": "{{hours}} sa {{minutes}} dk"
     }
   },
   "errors": {
@@ -77,5 +83,178 @@
       "styleMismatch": "Seyahat temponla pek uyuşmayabilir ({{style}})",
       "transportMismatch": "Seçtiğin ulaşımla gitmek kolay değil ({{transport}})"
     }
+  },
+  "navigation": {
+    "tabs": {
+      "discover": "Keşfet",
+      "explore": "Öneriler",
+      "saved": "Kaydedilenler",
+      "journey": "Yolculuğum",
+      "profile": "Profil"
+    }
+  },
+  "notFound": {
+    "title": "Aradığın sayfa burada değil",
+    "message": "Bağlantı eski ya da hatalı olabilir.",
+    "action": "Keşfet'e dön"
+  },
+  "onboarding": {
+    "slides": {
+      "feel": {
+        "title": "Nereye değil, nasıl",
+        "body": "Şehir seçerek başlama. Bu seyahatte nasıl hissetmek istediğini seç."
+      },
+      "match": {
+        "title": "Sana uyan yerler",
+        "body": "Seçimlerine en çok uyan şehirleri, neden uyduklarıyla birlikte gösteriyoruz."
+      },
+      "journey": {
+        "title": "Gün gün plan",
+        "body": "Beğendiğin yeri kaydet, rotasını aç ve yolculuğunu planla."
+      }
+    },
+    "actions": {
+      "next": "İleri",
+      "skip": "Atla",
+      "start": "Başlayalım"
+    },
+    "a11y": {
+      "page": "Sayfa {{current}} / {{total}}"
+    }
+  },
+  "vibes": {
+    "selection": {
+      "title": "Bir sonraki seyahatinde nasıl hissetmek istersin?",
+      "subtitle": "En fazla {{max}} deneyim seç. İlk seçtiğin en önemlisi.",
+      "count": "Seçilen: {{count}}/{{max}}",
+      "continue": "Devam",
+      "continueHint": "Devam etmek için en az bir deneyim seç",
+      "clear": "Temizle",
+      "limitReached": "En fazla {{max}} deneyim seçebilirsin. Değiştirmek için birini kaldır.",
+      "cardHint": "Seçmek ya da kaldırmak için dokun",
+      "priority": "{{order}}. öncelik"
+    }
+  },
+  "preferences": {
+    "title": "Seyahat bilgileri",
+    "subtitle": "Hepsi isteğe bağlı; boş bıraktıkların sonucu etkilemez.",
+    "sections": {
+      "budget": "Bütçe",
+      "duration": "Kaç gün?",
+      "travelers": "Kiminle?",
+      "style": "Tempo",
+      "season": "Ne zaman?",
+      "transport": "Ulaşım"
+    },
+    "days": "{{days}} gün",
+    "actions": {
+      "skip": "Atla",
+      "clear": "Temizle",
+      "show": "Sonuçları göster"
+    }
+  },
+  "results": {
+    "title": "Sana uygun yerler",
+    "subtitle": "Seçtiklerine göre sıralandı",
+    "match": "%{{score}} uyum",
+    "matchA11y": "Yüzde {{score}} uyum",
+    "editSearch": "Aramayı düzenle",
+    "empty": {
+      "title": "Bu kriterlerle eşleşme bulamadık",
+      "message": "Tercihlerini gevşetmeyi ya da başka bir deneyim seçmeyi dene.",
+      "action": "Tercihleri düzenle"
+    },
+    "noSelection": {
+      "title": "Önce nasıl hissetmek istediğini seç",
+      "message": "Seçtiğin deneyimlere göre sana uygun şehirleri burada sıralayacağız.",
+      "action": "Deneyim seç"
+    }
+  },
+  "city": {
+    "sections": {
+      "why": "Neden sana uygun?",
+      "caveats": "Bilmen gerekenler",
+      "facts": "Kısa bilgi",
+      "highlights": "Öne çıkan deneyimler",
+      "routes": "Önerilen rotalar"
+    },
+    "facts": {
+      "seasons": "En iyi dönem",
+      "days": "Önerilen süre",
+      "budget": "Bütçe",
+      "dayRange": "{{min}}–{{max}} gün"
+    },
+    "unknown": "Bilgi mevcut değil",
+    "routeDays": "{{days}} günlük rota",
+    "save": "Kaydet",
+    "unsave": "Kayıtlılardan çıkar",
+    "notFound": {
+      "title": "Bu şehri bulamadık",
+      "message": "Bağlantı eski olabilir ya da şehir artık listede değil."
+    }
+  },
+  "route": {
+    "day": "{{day}}. gün",
+    "setJourney": "Yolculuğum olarak seç",
+    "isJourney": "Yolculuğun bu rota",
+    "notFound": {
+      "title": "Bu rotayı bulamadık",
+      "message": "Bağlantı eski olabilir ya da rota artık listede değil."
+    }
+  },
+  "experience": {
+    "sections": {
+      "about": "Hakkında",
+      "tips": "İpuçları"
+    },
+    "duration": "Süre",
+    "price": "Fiyat",
+    "priceLevels": {
+      "0": "Ücretsiz",
+      "1": "Uygun",
+      "2": "Orta",
+      "3": "Pahalı"
+    },
+    "notFound": {
+      "title": "Bu deneyimi bulamadık",
+      "message": "Bağlantı eski olabilir ya da deneyim artık listede değil."
+    }
+  },
+  "favorites": {
+    "title": "Kaydedilenler",
+    "empty": {
+      "title": "Henüz bir yer kaydetmedin",
+      "message": "Beğendiğin şehirleri kaydet; hepsi burada seni bekler.",
+      "action": "Keşfetmeye başla"
+    }
+  },
+  "journey": {
+    "title": "Yolculuğum",
+    "clear": "Yolculuğu temizle",
+    "openCity": "Şehri aç",
+    "empty": {
+      "title": "Henüz bir yolculuk seçmedin",
+      "message": "Bir şehrin rotasını aç ve \"Yolculuğum olarak seç\"e dokun.",
+      "action": "Önerilere göz at"
+    }
+  },
+  "profile": {
+    "title": "Profil",
+    "language": "Dil",
+    "languages": {
+      "system": "Cihaz dili",
+      "tr": "Türkçe",
+      "en": "English"
+    },
+    "theme": "Tema",
+    "themes": {
+      "system": "Sistem",
+      "light": "Açık",
+      "dark": "Koyu"
+    },
+    "data": "Verilerim",
+    "resetSelection": "Seçimlerimi sıfırla",
+    "showOnboarding": "Tanıtımı tekrar göster",
+    "version": "Sürüm {{version}}"
   }
 }

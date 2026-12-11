@@ -53,12 +53,13 @@ Git hooks (Husky):
 
 ## Architecture
 
-- **Expo Router** for file-based navigation. The `app/` folder holds only thin route files. Each one reads its params and renders a screen from `src/features/*/screens`.
+- **Expo Router** for file-based navigation. The `src/app/` folder holds only thin route files. Each one reads its params and renders a screen from `src/features/*/screens`.
+- **Navigation** (`src/lib/bootstrap`): a root stack with five tabs (Discover, Explore, Saved, My Journey, Profile), a `preferences` modal, the `city`, `route` and `experience` detail screens, and `+not-found`. Onboarding is shown once, gated with `Stack.Protected` on the persisted `hasSeenOnboarding` flag. Deep links stack on the tabs (`unstable_settings.anchor`). Paths are built only through `ROUTES` in `src/shared/constants`.
 - **Feature modules** live in `src/features/<feature>`. A feature exposes its public API through `index.ts`. Other code may import only from that barrel, and ESLint enforces this.
 - **Dependency direction:** `app → features → shared / theme / store / data / lib`. `shared/` never imports `features/`.
 - **Server state** (destinations, details, journeys) goes through TanStack Query, behind a `DataRepository` interface. The MVP uses a `MockRepository`, and a real API repository can later replace it in one line.
 - **Data layer** (`src/data`): zod schemas are the single source of the types (`z.infer`). The mock catalogue (`src/data/mock`) is validated with `datasetSchema` on first read, including every cross-reference between cities, routes and experiences. Records hold content keys, not text. The text lives in the `content` i18n namespace (`src/i18n/locales/content/{tr,en}.json`) and is read with `translateContent` / `useContentTranslation`. A test fails if any key is missing in either language. Query keys are defined in one place, `src/lib/queryKeys.ts`.
-- **Client state** (selections, form drafts, settings) lives in Zustand stores, persisted with AsyncStorage.
+- **Client state** (selections, settings, saved cities, the chosen journey) lives in Zustand stores, persisted with AsyncStorage. Persisted data is validated with zod when it is restored.
 - **Recommendation engine** (`src/features/recommendations/engine`): pure TypeScript only, with no React, React Native or store imports. It runs behind the repository, as a stand-in for the backend `POST /recommendations`. The UI only shows the `matchScore` and reasons it returns.
 - **Design tokens** for colours, spacing, typography, radius and shadows live in `src/theme`. Components never contain magic values.
 - **i18n**: every user-facing string comes from `src/i18n/locales/{tr,en}.json`. Turkish is the default.
@@ -68,8 +69,8 @@ Git hooks (Husky):
 
 ```
 somewhere/
-├── app/                 # Expo Router route files only
 ├── src/
+│   ├── app/             # Expo Router route files only
 │   ├── features/        # onboarding, vibes, preferences, recommendations,
 │   │                    # cities, routes, experiences, favorites, settings
 │   ├── shared/

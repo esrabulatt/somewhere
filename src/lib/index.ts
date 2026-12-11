@@ -1,4 +1,12 @@
-export { AppProviders, RootErrorBoundary, RootStack, useAppBootstrap } from './bootstrap';
+export {
+  AppProviders,
+  NotFoundScreen,
+  RootErrorBoundary,
+  ROOT_ANCHOR,
+  RootStack,
+  TabsLayout,
+  useAppBootstrap,
+} from './bootstrap';
 export type { AppProvidersProps } from './bootstrap';
 export {
   hasContentTranslation,
