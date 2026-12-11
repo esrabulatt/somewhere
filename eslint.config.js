@@ -102,8 +102,13 @@ module.exports = defineConfig([
     },
   },
   {
+    // The __DEV__-guarded logger is the single sanctioned console wrapper.
+    files: ['src/shared/utils/logger.ts'],
+    rules: { 'no-console': 'off' },
+  },
+  {
     // Node config files run outside the app bundle.
-    files: ['*.config.js'],
+    files: ['*.config.js', 'jest/*.js'],
     languageOptions: {
       sourceType: 'commonjs',
       globals: { __dirname: 'readonly', module: 'writable', require: 'readonly' },
