@@ -1,10 +1,13 @@
-import { StatusBar } from 'expo-status-bar';
 import { StyleSheet, Text, View } from 'react-native';
+
+import { StatusBar } from 'expo-status-bar';
+
+import { APP_NAME } from '@/shared/constants';
 
 export default function Index() {
   return (
     <View style={styles.container}>
-      <Text style={styles.title}>Somewhere</Text>
+      <Text style={styles.title}>{APP_NAME}</Text>
       <StatusBar style="auto" />
     </View>
   );
