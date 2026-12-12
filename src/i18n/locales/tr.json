@@ -24,7 +24,8 @@
       "minutes": "{{minutes}} dk",
       "hours": "{{hours}} sa",
       "hoursMinutes": "{{hours}} sa {{minutes}} dk"
-    }
+    },
+    "mapWebFallback": "Harita mobil uygulamada görünür."
   },
   "errors": {
     "generic": {

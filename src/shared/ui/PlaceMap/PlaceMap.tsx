@@ -9,19 +9,7 @@ import { useAppTheme, useThemedStyles } from '@/theme';
 
 import { makeStyles } from './PlaceMap.styles';
 
-import type { LatLng } from '@/shared/types';
-
-export type MapPoint = { id: string; title: string; coordinates: LatLng };
-
-export type PlaceMapProps = {
-  /** Map pins, in order; pass a memoised array. Nothing is drawn when the list is empty. */
-  points: readonly MapPoint[];
-  /** Joins the points with a line, in order (a route's stops). */
-  isPathShown?: boolean;
-  /** Spoken summary; the map itself is hidden from screen readers (lists carry the same data). */
-  accessibilityLabel: string;
-  testID?: string;
-};
+import type { PlaceMapProps } from './PlaceMap.types';
 
 /** A small map framing every point. Pan and zoom are off so it never steals page scrolling. */
 export function PlaceMap({

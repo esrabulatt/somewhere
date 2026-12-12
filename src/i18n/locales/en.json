@@ -24,7 +24,8 @@
       "minutes": "{{minutes}} min",
       "hours": "{{hours}} h",
       "hoursMinutes": "{{hours}} h {{minutes}} min"
-    }
+    },
+    "mapWebFallback": "The map is shown in the mobile app."
   },
   "errors": {
     "generic": {
