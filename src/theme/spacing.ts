@@ -28,4 +28,9 @@ export const sizes = {
   chipHeight: 44,
   headerHeight: 56,
   emptyStateMaxWidth: 320,
+  mapHeight: 220,
+  mapStrokeWidth: 4,
+  coverHeight: 280,
+  timelineDot: 12,
+  timelineLine: 2,
 } as const;

@@ -2,6 +2,8 @@ import { useCallback, useState } from 'react';
 
 import { useSelectionStore } from '@/store';
 
+import type { ToggleVibeResult } from '@/store';
+
 /** Selection state for the vibe grid, plus whether the "max 3" hint should show. */
 export function useVibeSelection() {
   const selectedVibes = useSelectionStore((state) => state.selectedVibes);
@@ -10,8 +12,10 @@ export function useVibeSelection() {
   const [isLimitMessageVisible, setIsLimitMessageVisible] = useState(false);
 
   const handleToggle = useCallback(
-    (vibeId: string) => {
-      setIsLimitMessageVisible(toggleVibe(vibeId) === 'limitReached');
+    (vibeId: string): ToggleVibeResult => {
+      const result = toggleVibe(vibeId);
+      setIsLimitMessageVisible(result === 'limitReached');
+      return result;
     },
     [toggleVibe],
   );

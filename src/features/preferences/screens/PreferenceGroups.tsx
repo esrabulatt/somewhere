@@ -3,6 +3,7 @@ import { useTranslation } from 'react-i18next';
 import { OptionGroup } from '../components/OptionGroup';
 import {
   BUDGET_LEVELS,
+  DURATION_LABELS,
   DURATION_OPTIONS,
   SEASONS,
   TRANSPORT_MODES,
@@ -27,15 +28,15 @@ export function PreferenceGroups({ draft, onChange }: PreferenceGroupsProps) {
       <OptionGroup
         title={t('preferences.sections.duration')}
         options={DURATION_OPTIONS}
-        selected={draft.durationDays}
-        getLabel={(days) => t('preferences.days', { days })}
+        selected={DURATION_OPTIONS.find((days) => days === draft.durationDays)}
+        getLabel={(days) => t(`preferences.durations.${DURATION_LABELS[days]}`)}
         onChange={(days) => onChange('durationDays', days)}
       />
       <OptionGroup
         title={t('preferences.sections.budget')}
         options={BUDGET_LEVELS}
         selected={draft.budget}
-        getLabel={(budget) => t(`travel.budget.${budget}`)}
+        getLabel={(budget) => t(`preferences.budgetOptions.${budget}`)}
         onChange={(budget) => onChange('budget', budget)}
       />
       <OptionGroup

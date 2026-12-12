@@ -1,15 +1,7 @@
 import { fireEvent, screen } from '@testing-library/react-native';
 
 import { useJourneyStore, useSelectionStore, useSettingsStore } from '@/store';
-import { renderApp } from '@/test';
-
-function firstOf<T>(items: readonly T[]): T {
-  const [item] = items;
-  if (item === undefined) {
-    throw new Error('Expected at least one item');
-  }
-  return item;
-}
+import { firstOf, renderApp } from '@/test';
 
 function resetStores({ hasSeenOnboarding }: { hasSeenOnboarding: boolean }) {
   useSettingsStore.setState({ hasSeenOnboarding, language: null, themePreference: 'system' });
@@ -51,7 +43,7 @@ describe('after onboarding', () => {
     await fireEvent.press(screen.getByTestId('vibes-continue'));
     expect(screen).toHavePathname('/preferences');
 
-    await fireEvent.press(await screen.findByRole('button', { name: 'Ekonomik' }));
+    await fireEvent.press(await screen.findByRole('button', { name: '₺ · Ekonomik' }));
     await fireEvent.press(screen.getByTestId('preferences-show'));
     expect(useSelectionStore.getState().preferences).toEqual({ budget: 'low' });
     expect(screen).toHavePathname('/explore');

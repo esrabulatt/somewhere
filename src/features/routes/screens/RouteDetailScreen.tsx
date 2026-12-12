@@ -5,7 +5,7 @@ import { useContentTranslation } from '@/lib';
 import { Button, DetailLayout, Text } from '@/shared/ui';
 import { useJourneyStore } from '@/store';
 
-import { RouteDays } from '../components/RouteDays';
+import { RouteDayPlanner } from '../components/RouteDayPlanner';
 import { useRoute } from '../hooks/useRoute';
 
 import type { Route } from '@/data';
@@ -39,7 +39,7 @@ function RouteDetailContent({ route }: { route: Route }) {
         {t('city.routeDays', { days: route.durationDays })}
       </Text>
       <JourneyButton routeId={route.id} />
-      <RouteDays route={route} />
+      <RouteDayPlanner route={route} />
     </>
   );
 }

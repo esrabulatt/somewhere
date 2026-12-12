@@ -146,11 +146,20 @@
       "season": "Ne zaman?",
       "transport": "Ulaşım"
     },
-    "days": "{{days}} gün",
     "actions": {
       "skip": "Atla",
       "clear": "Temizle",
       "show": "Sonuçları göster"
+    },
+    "durations": {
+      "weekend": "Hafta sonu",
+      "short": "3–5 gün",
+      "week": "1 hafta+"
+    },
+    "budgetOptions": {
+      "low": "₺ · Ekonomik",
+      "medium": "₺₺ · Orta",
+      "high": "₺₺₺ · Yüksek"
     }
   },
   "results": {
@@ -168,7 +177,8 @@
       "title": "Önce nasıl hissetmek istediğini seç",
       "message": "Seçtiğin deneyimlere göre sana uygun şehirleri burada sıralayacağız.",
       "action": "Deneyim seç"
-    }
+    },
+    "why": "Neden bu şehir?"
   },
   "city": {
     "sections": {
@@ -176,7 +186,9 @@
       "caveats": "Bilmen gerekenler",
       "facts": "Kısa bilgi",
       "highlights": "Öne çıkan deneyimler",
-      "routes": "Önerilen rotalar"
+      "routes": "Önerilen rotalar",
+      "vibes": "Deneyim uyumu",
+      "map": "Harita"
     },
     "facts": {
       "seasons": "En iyi dönem",
@@ -191,7 +203,10 @@
     "notFound": {
       "title": "Bu şehri bulamadık",
       "message": "Bağlantı eski olabilir ya da şehir artık listede değil."
-    }
+    },
+    "vibeFit": "{{vibe}}: %{{score}}",
+    "vibeFitA11y": "{{vibe}}: yüzde {{score}} uyum",
+    "mapA11y": "{{city}} haritası, {{count}} konum işaretli"
   },
   "route": {
     "day": "{{day}}. gün",
@@ -200,12 +215,16 @@
     "notFound": {
       "title": "Bu rotayı bulamadık",
       "message": "Bağlantı eski olabilir ya da rota artık listede değil."
-    }
+    },
+    "daysA11y": "Rota günleri",
+    "mapA11y": "{{day}}. günün rotası haritada, {{count}} durak",
+    "stopA11y": "{{order}}. durak: {{name}}"
   },
   "experience": {
     "sections": {
       "about": "Hakkında",
-      "tips": "İpuçları"
+      "tips": "İpuçları",
+      "location": "Konum"
     },
     "duration": "Süre",
     "price": "Fiyat",
@@ -218,7 +237,8 @@
     "notFound": {
       "title": "Bu deneyimi bulamadık",
       "message": "Bağlantı eski olabilir ya da deneyim artık listede değil."
-    }
+    },
+    "mapA11y": "{{title}} haritada işaretli"
   },
   "favorites": {
     "title": "Kaydedilenler",

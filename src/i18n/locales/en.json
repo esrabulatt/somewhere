@@ -146,11 +146,20 @@
       "season": "When?",
       "transport": "Getting there"
     },
-    "days": "{{days}} days",
     "actions": {
       "skip": "Skip",
       "clear": "Clear",
       "show": "Show results"
+    },
+    "durations": {
+      "weekend": "Weekend",
+      "short": "3–5 days",
+      "week": "A week+"
+    },
+    "budgetOptions": {
+      "low": "₺ · Budget",
+      "medium": "₺₺ · Mid-range",
+      "high": "₺₺₺ · Premium"
     }
   },
   "results": {
@@ -168,7 +177,8 @@
       "title": "First, choose how you want to feel",
       "message": "We'll rank the cities that fit your picks right here.",
       "action": "Pick experiences"
-    }
+    },
+    "why": "Why this city?"
   },
   "city": {
     "sections": {
@@ -176,7 +186,9 @@
       "caveats": "Good to know",
       "facts": "At a glance",
       "highlights": "Highlights",
-      "routes": "Suggested routes"
+      "routes": "Suggested routes",
+      "vibes": "Vibe fit",
+      "map": "Map"
     },
     "facts": {
       "seasons": "Best time",
@@ -191,7 +203,10 @@
     "notFound": {
       "title": "We couldn't find this city",
       "message": "The link may be old, or the city is no longer listed."
-    }
+    },
+    "vibeFit": "{{vibe}}: {{score}}%",
+    "vibeFitA11y": "{{vibe}}: {{score}} percent match",
+    "mapA11y": "Map of {{city}} with {{count}} places marked"
   },
   "route": {
     "day": "Day {{day}}",
@@ -200,12 +215,16 @@
     "notFound": {
       "title": "We couldn't find this route",
       "message": "The link may be old, or the route is no longer listed."
-    }
+    },
+    "daysA11y": "Route days",
+    "mapA11y": "Day {{day}} route on the map, {{count}} stops",
+    "stopA11y": "Stop {{order}}: {{name}}"
   },
   "experience": {
     "sections": {
       "about": "About",
-      "tips": "Tips"
+      "tips": "Tips",
+      "location": "Location"
     },
     "duration": "Duration",
     "price": "Price",
@@ -218,7 +237,8 @@
     "notFound": {
       "title": "We couldn't find this experience",
       "message": "The link may be old, or the experience is no longer listed."
-    }
+    },
+    "mapA11y": "{{title}} marked on the map"
   },
   "favorites": {
     "title": "Saved",

@@ -1,38 +1,42 @@
+import { useMemo } from 'react';
+
 import { View } from 'react-native';
 
-import { Image } from 'expo-image';
 import { useRouter } from 'expo-router';
 import { useTranslation } from 'react-i18next';
 
 import { useContentTranslation } from '@/lib';
 import { useFormatDuration } from '@/shared/hooks';
-import { DetailLayout, ListRow, Section, Text } from '@/shared/ui';
-import { useAppTheme, useThemedStyles } from '@/theme';
+import { DetailLayout, ListRow, PlaceMap, Section, Text } from '@/shared/ui';
+import { useThemedStyles } from '@/theme';
 
 import { useExperience } from '../hooks/useExperience';
 
 import { makeStyles } from './ExperienceDetailScreen.styles';
 
 import type { Experience } from '@/data';
+import type { CoverImage, MapPoint } from '@/shared/ui';
+
+function toCover(experience: Experience): CoverImage {
+  return experience.blurhash === undefined
+    ? { uri: experience.imageUrl }
+    : { uri: experience.imageUrl, blurhash: experience.blurhash };
+}
 
 function ExperienceDetailContent({ experience }: { experience: Experience }) {
   const { t } = useTranslation();
   const tc = useContentTranslation();
-  const theme = useAppTheme();
   const styles = useThemedStyles(makeStyles);
   const formatDuration = useFormatDuration();
+  const title = tc(experience.titleKey);
+  const points = useMemo<MapPoint[]>(
+    () => [{ id: experience.id, title, coordinates: experience.coordinates }],
+    [experience, title],
+  );
   return (
     <>
-      <Image
-        source={experience.imageUrl}
-        placeholder={experience.blurhash === undefined ? null : { blurhash: experience.blurhash }}
-        contentFit="cover"
-        transition={theme.motion.durationBase}
-        style={styles.cover}
-        accessible={false}
-      />
       <Text variant="h1" accessibilityRole="header">
-        {tc(experience.titleKey)}
+        {title}
       </Text>
       <View style={styles.facts}>
         <View style={styles.fact}>
@@ -52,6 +56,13 @@ function ExperienceDetailContent({ experience }: { experience: Experience }) {
       </View>
       <Section title={t('experience.sections.about')}>
         <Text variant="body">{tc(experience.descriptionKey)}</Text>
+      </Section>
+      <Section title={t('experience.sections.location')}>
+        <PlaceMap
+          points={points}
+          accessibilityLabel={t('experience.mapA11y', { title })}
+          testID="experience-map"
+        />
       </Section>
       {experience.tipsKeys.length > 0 && (
         <Section title={t('experience.sections.tips')}>
@@ -74,6 +85,7 @@ export function ExperienceDetailScreen({ experienceId }: { experienceId: string 
       onBackPress={router.back}
       notFoundTitle={t('experience.notFound.title')}
       notFoundMessage={t('experience.notFound.message')}
+      getCover={toCover}
     >
       {(experience) => <ExperienceDetailContent experience={experience} />}
     </DetailLayout>

@@ -8,7 +8,7 @@ import { useTranslation } from 'react-i18next';
 
 import { countryContentKey } from '@/data';
 import { useContentTranslation } from '@/lib';
-import { Card, Text } from '@/shared/ui';
+import { Card, ProgressBar, Text } from '@/shared/ui';
 import { useAppTheme, useThemedStyles } from '@/theme';
 
 import { makeStyles } from './CityResultCard.styles';
@@ -61,6 +61,15 @@ function CityResultCardComponent({ result, reasons, onPress }: CityResultCardPro
             </Text>
           </View>
         </View>
+        <ProgressBar
+          value={matchScore}
+          accessibilityLabel={t('results.matchA11y', { score: matchScore })}
+        />
+        {reasons.length > 0 && (
+          <Text variant="label" color="primary">
+            {t('results.why')}
+          </Text>
+        )}
         {reasons.slice(0, VISIBLE_REASONS).map((reason) => (
           <View key={reason} style={styles.reason}>
             <Ionicons

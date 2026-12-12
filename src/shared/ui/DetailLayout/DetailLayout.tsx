@@ -5,11 +5,13 @@ import { useThemedStyles } from '@/theme';
 import { EmptyState } from '../EmptyState';
 import { Header } from '../Header';
 import { ListSkeleton } from '../ListSkeleton';
+import { ParallaxScrollView } from '../ParallaxScrollView';
 import { QueryView } from '../QueryView';
 import { Screen } from '../Screen';
 
 import { DETAIL_SKELETON_HEIGHT, makeStyles } from './DetailLayout.styles';
 
+import type { CoverImage } from '../ParallaxScrollView';
 import type { QueryViewSource } from '../QueryView';
 import type { ReactNode } from 'react';
 
@@ -21,6 +23,8 @@ export type DetailLayoutProps<T> = {
   notFoundMessage: string;
   /** Header actions once the item has loaded (e.g. a save button). */
   renderActions?: (item: T) => ReactNode;
+  /** A cover photo turns the body into a parallax scroll view. */
+  getCover?: (item: T) => CoverImage;
   children: (item: T) => ReactNode;
 };
 
@@ -33,6 +37,7 @@ export function DetailLayout<T>({
   notFoundTitle,
   notFoundMessage,
   renderActions,
+  getCover,
   children,
 }: DetailLayoutProps<T>) {
   const styles = useThemedStyles(makeStyles);
@@ -50,9 +55,13 @@ export function DetailLayout<T>({
           <EmptyState icon="help-circle-outline" title={notFoundTitle} message={notFoundMessage} />
         }
       >
-        {(loaded) => (
-          <ScrollView contentContainerStyle={styles.content}>{children(loaded)}</ScrollView>
-        )}
+        {(loaded) =>
+          getCover ? (
+            <ParallaxScrollView cover={getCover(loaded)}>{children(loaded)}</ParallaxScrollView>
+          ) : (
+            <ScrollView contentContainerStyle={styles.content}>{children(loaded)}</ScrollView>
+          )
+        }
       </QueryView>
     </Screen>
   );

@@ -3,10 +3,14 @@ import mockAsyncStorage from '@react-native-async-storage/async-storage/jest/asy
 
 import { initI18n } from '@/lib/i18n';
 
+import type * as MapsMock from './jest/reactNativeMapsMock';
 import type * as SafeAreaMock from 'react-native-safe-area-context/jest/mock';
 import type * as Worklets from 'react-native-worklets';
 
 jest.mock('@react-native-async-storage/async-storage', () => mockAsyncStorage);
+jest.mock('react-native-maps', () =>
+  jest.requireActual<typeof MapsMock>('./jest/reactNativeMapsMock'),
+);
 jest.mock(
   'react-native-safe-area-context',
   () => jest.requireActual<typeof SafeAreaMock>('react-native-safe-area-context/jest/mock').default,

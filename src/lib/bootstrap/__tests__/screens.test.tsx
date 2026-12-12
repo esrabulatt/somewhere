@@ -56,8 +56,8 @@ describe('preferences modal', () => {
     useSelectionStore.setState({ preferences: { travelers: 'solo' } });
     await renderApp('/');
     await fireEvent.press(screen.getByTestId('vibes-continue'));
-    await fireEvent.press(screen.getByRole('button', { name: '3 gün' }));
-    await fireEvent.press(screen.getByRole('button', { name: '3 gün' }));
+    await fireEvent.press(screen.getByRole('button', { name: 'Hafta sonu' }));
+    await fireEvent.press(screen.getByRole('button', { name: 'Hafta sonu' }));
     await fireEvent.press(screen.getByRole('button', { name: 'Temizle' }));
     await fireEvent.press(screen.getByRole('button', { name: 'Kapat' }));
     expect(screen).toHavePathname('/');

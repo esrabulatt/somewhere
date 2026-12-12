@@ -9,7 +9,7 @@ import { Button, EmptyState, ListSkeleton, QueryView, Screen, Text } from '@/sha
 import { useJourneyStore } from '@/store';
 import { useThemedStyles } from '@/theme';
 
-import { RouteDays } from '../components/RouteDays';
+import { RouteDayPlanner } from '../components/RouteDayPlanner';
 import { useRoute } from '../hooks/useRoute';
 
 import { JOURNEY_SKELETON_HEIGHT, makeStyles } from './JourneyScreen.styles';
@@ -67,7 +67,7 @@ function JourneyRoute({ routeId }: { routeId: string }) {
               />
             </View>
           </View>
-          <RouteDays route={route} />
+          <RouteDayPlanner route={route} />
         </ScrollView>
       )}
     </QueryView>
