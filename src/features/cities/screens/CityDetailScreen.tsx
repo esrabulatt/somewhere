@@ -5,8 +5,7 @@ import { useTranslation } from 'react-i18next';
 
 import { countryContentKey } from '@/data';
 import { useContentTranslation } from '@/lib';
-import { DetailLayout, IconButton, Text } from '@/shared/ui';
-import { haptics } from '@/shared/utils';
+import { DetailLayout, FavoriteButton, Text } from '@/shared/ui';
 import { useFavoriteToggle } from '@/store';
 import { useThemedStyles } from '@/theme';
 
@@ -30,20 +29,8 @@ function toCover(city: City): CoverImage {
 }
 
 function SaveCityButton({ cityId }: { cityId: string }) {
-  const { t } = useTranslation();
   const [isSaved, toggle] = useFavoriteToggle('city', cityId);
-  return (
-    <IconButton
-      icon={isSaved ? 'heart' : 'heart-outline'}
-      accessibilityLabel={isSaved ? t('city.unsave') : t('city.save')}
-      isSelected={isSaved}
-      onPress={() => {
-        toggle();
-        haptics.light();
-      }}
-      testID="city-save"
-    />
-  );
+  return <FavoriteButton isSaved={isSaved} onToggle={toggle} testID="city-save" />;
 }
 
 function CityDetailContent({ city }: { city: City }) {

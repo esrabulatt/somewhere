@@ -7,7 +7,6 @@ export const SAVED_ROW_HEIGHT = 72;
 export function makeStyles(theme: Theme) {
   const { spacing } = theme;
   return StyleSheet.create({
-    list: { padding: spacing.lg, gap: spacing.md },
-    title: { marginBottom: spacing.sm },
+    header: { gap: spacing.lg, marginBottom: spacing.sm },
   });
 }

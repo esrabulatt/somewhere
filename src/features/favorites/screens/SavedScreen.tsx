@@ -1,60 +1,46 @@
-import { useCallback, useMemo } from 'react';
+import { useCallback, useState } from 'react';
 
-import { FlatList } from 'react-native';
+import { View } from 'react-native';
 
 import { useRouter } from 'expo-router';
 import { useTranslation } from 'react-i18next';
 
-import { countryContentKey } from '@/data';
-import { useCities } from '@/features/cities';
-import { useContentTranslation } from '@/lib';
 import { ROUTES } from '@/shared/constants';
-import { EmptyState, ListRow, ListSkeleton, QueryView, Screen, Text } from '@/shared/ui';
-import { useFavoritesStore } from '@/store';
+import { EmptyState, ListSkeleton, QueryView, Screen, Text } from '@/shared/ui';
 import { useThemedStyles } from '@/theme';
+
+import { SavedFilterBar } from '../components/SavedFilterBar';
+import { SavedList } from '../components/SavedList';
+import { useSavedItems } from '../hooks/useSavedItems';
 
 import { makeStyles, SAVED_ROW_HEIGHT } from './SavedScreen.styles';
 
-import type { City } from '@/data';
-import type { ListRenderItem } from 'react-native';
+import type { SavedFilter } from '../components/SavedFilterBar';
+import type { SavedItem, SavedItems } from '../components/SavedList';
 
 const SKELETON_COUNT = 3;
-const keyExtractor = (city: City) => city.id;
+const DETAIL_PATHS = { city: ROUTES.city, route: ROUTES.route, experience: ROUTES.experience };
 
-/** Saved tab: the cities the user saved, newest first. */
+const isNothingSaved = (items: SavedItems) =>
+  items.city.length + items.route.length + items.experience.length === 0;
+
+/** Saved tab: saved cities, routes and experiences, filterable by type. */
 export function SavedScreen() {
   const { t } = useTranslation();
-  const tc = useContentTranslation();
   const router = useRouter();
   const styles = useThemedStyles(makeStyles);
-  const savedIds = useFavoritesStore((state) => state.ids.city);
-  const citiesQuery = useCities();
-  const cities = citiesQuery.data;
-  const saved = useMemo(() => {
-    if (cities === undefined) {
-      return undefined;
-    }
-    const byId = new Map(cities.map((city) => [city.id, city]));
-    return savedIds.flatMap((id) => byId.get(id) ?? []);
-  }, [cities, savedIds]);
-
-  const renderCity = useCallback<ListRenderItem<City>>(
-    ({ item }) => (
-      <ListRow
-        icon="heart"
-        title={item.name}
-        subtitle={`${item.region}, ${tc(countryContentKey(item.countryCode))}`}
-        onPress={() => router.push(ROUTES.city(item.id))}
-      />
-    ),
-    [router, tc],
+  const [filter, setFilter] = useState<SavedFilter>('all');
+  const saved = useSavedItems();
+  const openItem = useCallback(
+    (item: SavedItem) => router.push(DETAIL_PATHS[item.kind](item.id)),
+    [router],
   );
 
   return (
     <Screen edges={['top', 'left', 'right']}>
       <QueryView
-        query={{ data: saved, isError: citiesQuery.isError, refetch: citiesQuery.refetch }}
-        isEmpty={(items) => items.length === 0}
+        query={saved}
+        isEmpty={isNothingSaved}
         loading={<ListSkeleton count={SKELETON_COUNT} itemHeight={SAVED_ROW_HEIGHT} />}
         empty={
           <EmptyState
@@ -67,15 +53,25 @@ export function SavedScreen() {
         }
       >
         {(items) => (
-          <FlatList
-            data={items}
-            keyExtractor={keyExtractor}
-            renderItem={renderCity}
-            contentContainerStyle={styles.list}
-            ListHeaderComponent={
-              <Text variant="h1" accessibilityRole="header" style={styles.title}>
-                {t('favorites.title')}
-              </Text>
+          <SavedList
+            items={items}
+            filter={filter}
+            onOpen={openItem}
+            header={
+              <View style={styles.header}>
+                <Text variant="h1" accessibilityRole="header">
+                  {t('favorites.title')}
+                </Text>
+                <SavedFilterBar
+                  value={filter}
+                  onChange={setFilter}
+                  counts={{
+                    city: items.city.length,
+                    route: items.route.length,
+                    experience: items.experience.length,
+                  }}
+                />
+              </View>
             }
           />
         )}

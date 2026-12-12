@@ -6,10 +6,12 @@ function createRepository() {
 }
 
 describe('MockRepository', () => {
-  it('lists vibes and cities', async () => {
+  it('lists vibes, cities, routes and experiences', async () => {
     const repository = createRepository();
     await expect(repository.getVibes()).resolves.toEqual([validVibe]);
     await expect(repository.getCities()).resolves.toEqual([validCity]);
+    await expect(repository.getRoutes()).resolves.toEqual([validRoute]);
+    await expect(repository.getExperiences()).resolves.toEqual([validExperience]);
   });
 
   it('finds records by id and returns null for unknown ids', async () => {

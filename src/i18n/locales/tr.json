@@ -7,7 +7,10 @@
     "actions": {
       "retry": "Tekrar dene",
       "back": "Geri",
-      "close": "Kapat"
+      "close": "Kapat",
+      "save": "Kaydet",
+      "unsave": "Kayıtlılardan çıkar",
+      "cancel": "Vazgeç"
     },
     "states": {
       "loading": "Yükleniyor"
@@ -198,8 +201,6 @@
     },
     "unknown": "Bilgi mevcut değil",
     "routeDays": "{{days}} günlük rota",
-    "save": "Kaydet",
-    "unsave": "Kayıtlılardan çıkar",
     "notFound": {
       "title": "Bu şehri bulamadık",
       "message": "Bağlantı eski olabilir ya da şehir artık listede değil."
@@ -244,8 +245,26 @@
     "title": "Kaydedilenler",
     "empty": {
       "title": "Henüz bir yer kaydetmedin",
-      "message": "Beğendiğin şehirleri kaydet; hepsi burada seni bekler.",
+      "message": "Beğendiğin şehirleri, rotaları ve deneyimleri kaydet; hepsi burada seni bekler.",
       "action": "Keşfetmeye başla"
+    },
+    "filtersA11y": "Kayıt türü",
+    "filters": {
+      "all": "Tümü ({{count}})",
+      "city": "Şehirler ({{count}})",
+      "route": "Rotalar ({{count}})",
+      "experience": "Deneyimler ({{count}})"
+    },
+    "sections": {
+      "city": "Şehirler",
+      "route": "Rotalar",
+      "experience": "Deneyimler"
+    },
+    "emptyKind": {
+      "city": "Kayıtlı şehir yok",
+      "route": "Kayıtlı rota yok",
+      "experience": "Kayıtlı deneyim yok",
+      "message": "Detay sayfalarındaki kalbe dokunarak kaydedebilirsin."
     }
   },
   "journey": {
@@ -274,7 +293,22 @@
     },
     "data": "Verilerim",
     "resetSelection": "Seçimlerimi sıfırla",
+    "clearFavorites": "Kaydedilenleri temizle",
     "showOnboarding": "Tanıtımı tekrar göster",
-    "version": "Sürüm {{version}}"
+    "version": "Sürüm {{version}}",
+    "confirm": {
+      "selection": {
+        "title": "Seçimlerin sıfırlansın mı?",
+        "message": "Seçtiğin vibe'lar ve seyahat tercihlerin silinecek.",
+        "confirm": "Sıfırla",
+        "done": "Seçimlerin sıfırlandı"
+      },
+      "favorites": {
+        "title": "Kaydedilenler temizlensin mi?",
+        "message": "Kaydettiğin tüm şehirler, rotalar ve deneyimler silinecek.",
+        "confirm": "Temizle",
+        "done": "Kaydedilenler temizlendi"
+      }
+    }
   }
 }

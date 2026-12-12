@@ -20,11 +20,13 @@ export const queryKeys = {
   },
   routes: {
     all: ['routes'] as const,
+    list: () => ['routes', 'list'] as const,
     detail: (routeId: string) => ['routes', 'detail', routeId] as const,
     byCity: (cityId: string) => ['routes', 'byCity', cityId] as const,
   },
   experiences: {
     all: ['experiences'] as const,
+    list: () => ['experiences', 'list'] as const,
     detail: (experienceId: string) => ['experiences', 'detail', experienceId] as const,
     byCity: (cityId: string) => ['experiences', 'byCity', cityId] as const,
   },

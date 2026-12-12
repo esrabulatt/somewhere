@@ -99,8 +99,7 @@ describe('saved tab', () => {
 });
 
 describe('profile tab', () => {
-  it('changes theme and language and resets the picks', async () => {
-    useSelectionStore.setState({ selectedVibes: ['sea'] });
+  it('changes theme and language', async () => {
     await renderApp('/profile');
     await fireEvent.press(await screen.findByRole('button', { name: 'Koyu' }));
     expect(useSettingsStore.getState().themePreference).toBe('dark');
@@ -111,8 +110,5 @@ describe('profile tab', () => {
     expect(useSettingsStore.getState().language).toBe('en');
     await fireEvent.press(screen.getByRole('button', { name: 'Cihaz dili' }));
     expect(useSettingsStore.getState().language).toBeNull();
-
-    await fireEvent.press(screen.getByRole('button', { name: 'Seçimlerimi sıfırla' }));
-    expect(useSelectionStore.getState().selectedVibes).toEqual([]);
   });
 });

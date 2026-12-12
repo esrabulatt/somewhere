@@ -56,12 +56,20 @@ export class MockRepository implements DataRepository {
     return (await this.read()).citiesById.get(id) ?? null;
   }
 
+  async getRoutes(): Promise<Route[]> {
+    return (await this.read()).dataset.routes;
+  }
+
   async getRouteById(id: string): Promise<Route | null> {
     return (await this.read()).routesById.get(id) ?? null;
   }
 
   async getRoutesByCity(cityId: string): Promise<Route[]> {
     return (await this.read()).dataset.routes.filter((route) => route.cityId === cityId);
+  }
+
+  async getExperiences(): Promise<Experience[]> {
+    return (await this.read()).dataset.experiences;
   }
 
   async getExperienceById(id: string): Promise<Experience | null> {

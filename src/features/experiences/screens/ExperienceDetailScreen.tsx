@@ -7,7 +7,8 @@ import { useTranslation } from 'react-i18next';
 
 import { useContentTranslation } from '@/lib';
 import { useFormatDuration } from '@/shared/hooks';
-import { DetailLayout, ListRow, PlaceMap, Section, Text } from '@/shared/ui';
+import { DetailLayout, FavoriteButton, ListRow, PlaceMap, Section, Text } from '@/shared/ui';
+import { useFavoriteToggle } from '@/store';
 import { useThemedStyles } from '@/theme';
 
 import { useExperience } from '../hooks/useExperience';
@@ -21,6 +22,11 @@ function toCover(experience: Experience): CoverImage {
   return experience.blurhash === undefined
     ? { uri: experience.imageUrl }
     : { uri: experience.imageUrl, blurhash: experience.blurhash };
+}
+
+function SaveExperienceButton({ experienceId }: { experienceId: string }) {
+  const [isSaved, toggle] = useFavoriteToggle('experience', experienceId);
+  return <FavoriteButton isSaved={isSaved} onToggle={toggle} testID="experience-save" />;
 }
 
 function ExperienceDetailContent({ experience }: { experience: Experience }) {
@@ -85,6 +91,7 @@ export function ExperienceDetailScreen({ experienceId }: { experienceId: string 
       onBackPress={router.back}
       notFoundTitle={t('experience.notFound.title')}
       notFoundMessage={t('experience.notFound.message')}
+      renderActions={(experience) => <SaveExperienceButton experienceId={experience.id} />}
       getCover={toCover}
     >
       {(experience) => <ExperienceDetailContent experience={experience} />}

@@ -2,13 +2,18 @@ import { useRouter } from 'expo-router';
 import { useTranslation } from 'react-i18next';
 
 import { useContentTranslation } from '@/lib';
-import { Button, DetailLayout, Text } from '@/shared/ui';
-import { useJourneyStore } from '@/store';
+import { Button, DetailLayout, FavoriteButton, Text } from '@/shared/ui';
+import { useFavoriteToggle, useJourneyStore } from '@/store';
 
 import { RouteDayPlanner } from '../components/RouteDayPlanner';
 import { useRoute } from '../hooks/useRoute';
 
 import type { Route } from '@/data';
+
+function SaveRouteButton({ routeId }: { routeId: string }) {
+  const [isSaved, toggle] = useFavoriteToggle('route', routeId);
+  return <FavoriteButton isSaved={isSaved} onToggle={toggle} testID="route-save" />;
+}
 
 function JourneyButton({ routeId }: { routeId: string }) {
   const { t } = useTranslation();
@@ -54,6 +59,7 @@ export function RouteDetailScreen({ routeId }: { routeId: string }) {
       onBackPress={router.back}
       notFoundTitle={t('route.notFound.title')}
       notFoundMessage={t('route.notFound.message')}
+      renderActions={(route) => <SaveRouteButton routeId={route.id} />}
     >
       {(route) => <RouteDetailContent route={route} />}
     </DetailLayout>

@@ -7,7 +7,10 @@
     "actions": {
       "retry": "Try again",
       "back": "Back",
-      "close": "Close"
+      "close": "Close",
+      "save": "Save",
+      "unsave": "Remove from saved",
+      "cancel": "Cancel"
     },
     "states": {
       "loading": "Loading"
@@ -198,8 +201,6 @@
     },
     "unknown": "Information not available",
     "routeDays": "{{days}}-day route",
-    "save": "Save",
-    "unsave": "Remove from saved",
     "notFound": {
       "title": "We couldn't find this city",
       "message": "The link may be old, or the city is no longer listed."
@@ -244,8 +245,26 @@
     "title": "Saved",
     "empty": {
       "title": "Nothing saved yet",
-      "message": "Save the cities you like and they'll all wait for you here.",
+      "message": "Save the cities, routes and experiences you like; they will all wait for you here.",
       "action": "Start exploring"
+    },
+    "filtersA11y": "Saved type",
+    "filters": {
+      "all": "All ({{count}})",
+      "city": "Cities ({{count}})",
+      "route": "Routes ({{count}})",
+      "experience": "Experiences ({{count}})"
+    },
+    "sections": {
+      "city": "Cities",
+      "route": "Routes",
+      "experience": "Experiences"
+    },
+    "emptyKind": {
+      "city": "No saved cities",
+      "route": "No saved routes",
+      "experience": "No saved experiences",
+      "message": "Tap the heart on any detail page to save it."
     }
   },
   "journey": {
@@ -274,7 +293,22 @@
     },
     "data": "My data",
     "resetSelection": "Reset my picks",
+    "clearFavorites": "Clear saved items",
     "showOnboarding": "Show the intro again",
-    "version": "Version {{version}}"
+    "version": "Version {{version}}",
+    "confirm": {
+      "selection": {
+        "title": "Reset your picks?",
+        "message": "Your selected vibes and travel preferences will be removed.",
+        "confirm": "Reset",
+        "done": "Your picks were reset"
+      },
+      "favorites": {
+        "title": "Clear saved items?",
+        "message": "All your saved cities, routes and experiences will be removed.",
+        "confirm": "Clear",
+        "done": "Saved items cleared"
+      }
+    }
   }
 }

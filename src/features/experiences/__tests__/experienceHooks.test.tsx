@@ -1,6 +1,6 @@
 import { renderHook, waitFor } from '@testing-library/react-native';
 
-import { useCityExperiences, useExperience } from '@/features/experiences';
+import { useCityExperiences, useExperience, useExperiences } from '@/features/experiences';
 import { createQueryWrapper } from '@/test';
 
 describe('useExperience', () => {
@@ -30,5 +30,15 @@ describe('useCityExperiences', () => {
     const cityIds = new Set(result.current.data?.map((item) => item.cityId));
     expect([...cityIds]).toEqual(['ayder']);
     expect(result.current.data?.length).toBeGreaterThanOrEqual(4);
+  });
+});
+
+describe('useExperiences', () => {
+  it('lists the experiences of every city', async () => {
+    const { result } = await renderHook(() => useExperiences(), { wrapper: createQueryWrapper() });
+    await waitFor(() => expect(result.current.isSuccess).toBe(true));
+    const ids = result.current.data?.map((item) => item.id);
+    expect(ids).toContain('kapadokya-balloon');
+    expect(ids).toContain('kas-kekova-kayak');
   });
 });

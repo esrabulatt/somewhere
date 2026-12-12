@@ -1,13 +1,14 @@
-import { ScrollView, View } from 'react-native';
+import { ScrollView } from 'react-native';
 
 import Constants from 'expo-constants';
 import { useTranslation } from 'react-i18next';
 
 import { SUPPORTED_LANGUAGES } from '@/shared/constants';
-import { Button, Screen, Section, Text } from '@/shared/ui';
-import { useSelectionStore, useSettingsStore } from '@/store';
+import { Screen, Text } from '@/shared/ui';
+import { useSettingsStore } from '@/store';
 import { themePreferences, useThemedStyles } from '@/theme';
 
+import { DataSettings } from '../components/DataSettings';
 import { SettingGroup } from '../components/SettingGroup';
 
 import { makeStyles } from './ProfileScreen.styles';
@@ -23,8 +24,6 @@ export function ProfileScreen() {
   const setLanguage = useSettingsStore((state) => state.setLanguage);
   const themePreference = useSettingsStore((state) => state.themePreference);
   const setThemePreference = useSettingsStore((state) => state.setThemePreference);
-  const resetOnboarding = useSettingsStore((state) => state.resetOnboarding);
-  const resetSelection = useSelectionStore((state) => state.resetSelection);
   const version = Constants.expoConfig?.version;
 
   return (
@@ -47,23 +46,7 @@ export function ProfileScreen() {
           getLabel={(option) => t(`profile.themes.${option}`)}
           onChange={setThemePreference}
         />
-        <Section title={t('profile.data')}>
-          <View style={styles.actions}>
-            <Button
-              variant="secondary"
-              icon="refresh"
-              label={t('profile.resetSelection')}
-              onPress={resetSelection}
-            />
-            <Button
-              variant="ghost"
-              icon="play-circle-outline"
-              label={t('profile.showOnboarding')}
-              onPress={resetOnboarding}
-              testID="profile-show-onboarding"
-            />
-          </View>
-        </Section>
+        <DataSettings />
         {version !== undefined && (
           <Text variant="caption" color="muted">
             {t('profile.version', { version })}

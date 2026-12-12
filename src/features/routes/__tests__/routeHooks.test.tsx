@@ -1,6 +1,6 @@
 import { renderHook, waitFor } from '@testing-library/react-native';
 
-import { useCityRoutes, useRoute } from '@/features/routes';
+import { useCityRoutes, useRoute, useRoutes } from '@/features/routes';
 import { createQueryWrapper } from '@/test';
 
 describe('useRoute', () => {
@@ -31,5 +31,15 @@ describe('useCityRoutes', () => {
       'istanbul-flavours',
       'istanbul-night-out',
     ]);
+  });
+});
+
+describe('useRoutes', () => {
+  it('lists the routes of every city', async () => {
+    const { result } = await renderHook(() => useRoutes(), { wrapper: createQueryWrapper() });
+    await waitFor(() => expect(result.current.isSuccess).toBe(true));
+    const cityIds = new Set(result.current.data?.map((route) => route.cityId));
+    expect(cityIds.has('istanbul')).toBe(true);
+    expect(cityIds.has('kas')).toBe(true);
   });
 });
