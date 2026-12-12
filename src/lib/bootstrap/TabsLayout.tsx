@@ -1,7 +1,9 @@
 import Ionicons from '@expo/vector-icons/Ionicons';
-import { Tabs } from 'expo-router';
+import { Redirect, Tabs } from 'expo-router';
 import { useTranslation } from 'react-i18next';
 
+import { ROUTES } from '@/shared/constants';
+import { useSettingsStore } from '@/store';
 import { useAppTheme } from '@/theme';
 
 import type { IconName } from '@/shared/types';
@@ -42,9 +44,17 @@ const TABS: readonly TabConfig[] = [
   },
 ];
 
+/**
+ * The tabs are the root anchor, so they stay reachable on first render; until onboarding
+ * is done they hand over to it instead of showing.
+ */
 export function TabsLayout() {
   const { t } = useTranslation();
   const { colors, typography, sizes } = useAppTheme();
+  const hasSeenOnboarding = useSettingsStore((state) => state.hasSeenOnboarding);
+  if (!hasSeenOnboarding) {
+    return <Redirect href={ROUTES.onboarding} />;
+  }
   return (
     <Tabs
       screenOptions={{

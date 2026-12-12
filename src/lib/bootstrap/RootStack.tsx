@@ -7,8 +7,9 @@ import { useAppTheme } from '@/theme';
 export const ROOT_ANCHOR = '(tabs)';
 
 /**
- * Root navigator. Onboarding is shown once: until it is completed every app screen is
- * protected and redirects to it, and afterwards onboarding itself redirects to the tabs.
+ * Root navigator. Onboarding is shown once: until it is completed the detail screens and
+ * the preferences modal redirect to it, and so do the tabs (from `TabsLayout`; the anchor
+ * must stay unguarded on first render). Afterwards onboarding redirects to the tabs.
  * Flipping `hasSeenOnboarding` is enough; Expo Router moves the user.
  */
 export function RootStack() {
@@ -24,8 +25,8 @@ export function RootStack() {
       <Stack.Protected guard={!hasSeenOnboarding} redirectTo={ROOT_ANCHOR}>
         <Stack.Screen name="onboarding" options={{ animation: 'fade' }} />
       </Stack.Protected>
+      <Stack.Screen name={ROOT_ANCHOR} />
       <Stack.Protected guard={hasSeenOnboarding} redirectTo="onboarding">
-        <Stack.Screen name={ROOT_ANCHOR} />
         <Stack.Screen name="preferences" options={{ presentation: 'modal' }} />
         <Stack.Screen name="city/[cityId]" />
         <Stack.Screen name="route/[routeId]" />

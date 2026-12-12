@@ -1,5 +1,6 @@
 /** Every in-app path, so screens never hand-build URLs. */
 export const ROUTES = {
+  onboarding: '/onboarding',
   discover: '/',
   explore: '/explore',
   saved: '/saved',
