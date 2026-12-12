@@ -8,10 +8,10 @@ import { Button, Screen } from '@/shared/ui';
 import { useSettingsStore } from '@/store';
 import { useThemedStyles } from '@/theme';
 
+import { useOnboardingPager } from './useOnboardingPager';
 import { OnboardingSlide } from '../components/OnboardingSlide';
 import { PageDots } from '../components/PageDots';
 import { ONBOARDING_SLIDES } from '../slides';
-import { useOnboardingPager } from './useOnboardingPager';
 
 import { makeStyles } from './OnboardingScreen.styles';
 

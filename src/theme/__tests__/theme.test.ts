@@ -24,6 +24,7 @@ function contrast(a: string, b: string): number {
 }
 
 const AA_NORMAL_TEXT = 4.5;
+const AA_NON_TEXT = 3;
 const TEXT_TOKENS = [
   'textPrimary',
   'textSecondary',
@@ -43,6 +44,16 @@ describe.each<[string, ColorPalette]>([
     for (const surface of SURFACES) {
       expect(contrast(palette[token], palette[surface])).toBeGreaterThanOrEqual(AA_NORMAL_TEXT);
     }
+  });
+
+  it('keeps outlines and indicators visible on every surface (WCAG 1.4.11)', () => {
+    for (const surface of SURFACES) {
+      expect(contrast(palette.borderStrong, palette[surface])).toBeGreaterThanOrEqual(AA_NON_TEXT);
+    }
+  });
+
+  it('keeps disabled labels readable', () => {
+    expect(contrast(palette.onDisabled, palette.disabled)).toBeGreaterThanOrEqual(AA_NORMAL_TEXT);
   });
 
   it('keeps onPrimary readable on primary and onAccent on accent', () => {

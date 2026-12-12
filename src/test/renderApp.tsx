@@ -7,7 +7,10 @@ import { ThemeProvider } from '@/theme';
 
 import { createTestQueryClient } from './queryWrapper';
 
+import type { ThemePreference } from '@/theme';
 import type { RenderRouterResult } from 'expo-router/testing-library';
+
+export type RenderAppOptions = { theme?: Exclude<ThemePreference, 'system'> };
 
 const SAFE_AREA_METRICS = {
   frame: { x: 0, y: 0, width: 390, height: 844 },
@@ -18,26 +21,34 @@ const SAFE_AREA_METRICS = {
  * The real root layout minus splash/font/i18n bootstrap (tests start with i18n ready),
  * with a fresh query client so cached data never leaks between tests.
  */
-function TestRootLayout() {
-  const client = createTestQueryClient();
-  return (
-    <SafeAreaProvider initialMetrics={SAFE_AREA_METRICS}>
-      <QueryClientProvider client={client}>
-        <ThemeProvider preference="light">
-          <RootStack />
-        </ThemeProvider>
-      </QueryClientProvider>
-    </SafeAreaProvider>
-  );
+function createTestRootLayout(theme: RenderAppOptions['theme'] = 'light') {
+  return function TestRootLayout() {
+    const client = createTestQueryClient();
+    return (
+      <SafeAreaProvider initialMetrics={SAFE_AREA_METRICS}>
+        <QueryClientProvider client={client}>
+          <ThemeProvider preference={theme}>
+            <RootStack />
+          </ThemeProvider>
+        </QueryClientProvider>
+      </SafeAreaProvider>
+    );
+  };
 }
 
 /** Renders every route in `src/app` with the app's navigators, starting at `initialUrl`. */
-export function renderApp(initialUrl = '/'): Promise<RenderRouterResult> {
+export function renderApp(
+  initialUrl = '/',
+  { theme }: RenderAppOptions = {},
+): Promise<RenderRouterResult> {
   return renderRouter(
     {
       appDir: 'src/app',
       overrides: {
-        _layout: { default: TestRootLayout, unstable_settings: { anchor: ROOT_ANCHOR } },
+        _layout: {
+          default: createTestRootLayout(theme),
+          unstable_settings: { anchor: ROOT_ANCHOR },
+        },
       },
     },
     { initialUrl },

@@ -1,4 +1,6 @@
-import { Pressable, View } from 'react-native';
+import { useMemo } from 'react';
+
+import { Pressable, useWindowDimensions, View } from 'react-native';
 
 import Ionicons from '@expo/vector-icons/Ionicons';
 import { useRouter } from 'expo-router';
@@ -10,13 +12,19 @@ import { useFormatDuration } from '@/shared/hooks';
 import { Text } from '@/shared/ui';
 import { useAppTheme, useThemedStyles } from '@/theme';
 
-import { makeStyles } from './RouteTimeline.styles';
+import { makeStyles, makeTimeStyles } from './RouteTimeline.styles';
 
 import type { RouteStop } from '@/data';
+import type { StyleProp, TextStyle } from 'react-native';
 
-type StopProps = { stop: RouteStop; order: number; isLast: boolean };
+type StopProps = {
+  stop: RouteStop;
+  order: number;
+  isLast: boolean;
+  timeStyle: StyleProp<TextStyle>;
+};
 
-function TimelineStop({ stop, order, isLast }: StopProps) {
+function TimelineStop({ stop, order, isLast, timeStyle }: StopProps) {
   const { t } = useTranslation();
   const tc = useContentTranslation();
   const router = useRouter();
@@ -41,7 +49,7 @@ function TimelineStop({ stop, order, isLast }: StopProps) {
       })}
       style={({ pressed }) => [styles.row, pressed && styles.pressed]}
     >
-      <Text variant="label" color="brand" style={styles.time}>
+      <Text variant="label" color="brand" style={timeStyle}>
         {stop.time ?? ''}
       </Text>
       <View style={styles.rail}>
@@ -74,6 +82,9 @@ function TimelineStop({ stop, order, isLast }: StopProps) {
 
 /** One day's stops as a vertical timeline: time, a dot on a rail, then the stop details. */
 export function RouteTimeline({ stops }: { stops: readonly RouteStop[] }) {
+  const theme = useAppTheme();
+  const { fontScale } = useWindowDimensions();
+  const timeStyles = useMemo(() => makeTimeStyles(theme, fontScale), [theme, fontScale]);
   return (
     <View>
       {stops.map((stop, index) => (
@@ -82,6 +93,7 @@ export function RouteTimeline({ stops }: { stops: readonly RouteStop[] }) {
           stop={stop}
           order={index + 1}
           isLast={index === stops.length - 1}
+          timeStyle={timeStyles.time}
         />
       ))}
     </View>

@@ -7,16 +7,18 @@
     "icon": "./assets/icon.png",
     "userInterfaceStyle": "automatic",
     "ios": {
-      "supportsTablet": true
+      "supportsTablet": true,
+      "bundleIdentifier": "com.somewhere.app"
     },
     "android": {
       "adaptiveIcon": {
-        "backgroundColor": "#E6F4FE",
+        "backgroundColor": "#1F4E5A",
         "foregroundImage": "./assets/android-icon-foreground.png",
         "backgroundImage": "./assets/android-icon-background.png",
         "monochromeImage": "./assets/android-icon-monochrome.png"
       },
-      "predictiveBackGestureEnabled": false
+      "predictiveBackGestureEnabled": false,
+      "package": "com.somewhere.app"
     },
     "web": {
       "favicon": "./assets/favicon.png"
@@ -34,7 +36,7 @@
           "resizeMode": "contain",
           "backgroundColor": "#F7F5F0",
           "dark": {
-            "image": "./assets/splash-icon.png",
+            "image": "./assets/splash-icon-dark.png",
             "backgroundColor": "#0E1A1F"
           }
         }
@@ -43,6 +45,9 @@
       "expo-asset"
     ],
     "scheme": "somewhere",
-    "backgroundColor": "#F7F5F0"
+    "backgroundColor": "#F7F5F0",
+    "experiments": {
+      "reactCompiler": true
+    }
   }
 }

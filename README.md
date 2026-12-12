@@ -59,13 +59,31 @@ Git hooks (Husky):
 - **Dependency direction:** `app → features → shared / theme / store / data / lib`. `shared/` never imports `features/`.
 - **Server state** (destinations, details, journeys) goes through TanStack Query, behind a `DataRepository` interface. The MVP uses a `MockRepository`, and a real API repository can later replace it in one line.
 - **Data layer** (`src/data`): zod schemas are the single source of the types (`z.infer`). The mock catalogue (`src/data/mock`) is validated with `datasetSchema` on first read, including every cross-reference between cities, routes and experiences. Records hold content keys, not text. The text lives in the `content` i18n namespace (`src/i18n/locales/content/{tr,en}.json`) and is read with `translateContent` / `useContentTranslation`. A test fails if any key is missing in either language. Query keys are defined in one place, `src/lib/queryKeys.ts`.
-- **Client state** (selections, settings, saved cities, the chosen journey) lives in Zustand stores, persisted with AsyncStorage. Persisted data is validated with zod when it is restored.
+- **Client state** (selections, settings, saved cities, routes and experiences, the chosen journey) lives in Zustand stores, persisted with AsyncStorage. Persisted data is validated with zod when it is restored.
 - **Recommendation engine** (`src/features/recommendations/engine`): pure TypeScript only, with no React, React Native or store imports. It runs behind the repository, as a stand-in for the backend `POST /recommendations`. The UI only shows the `matchScore` and reasons it returns.
-- **Maps** use `react-native-maps` through the shared `PlaceMap` component. It is bundled in Expo Go and needs no key in development. Store and development builds need Google Maps API keys set with the `react-native-maps` config plugin (`androidGoogleMapsApiKey`, `iosGoogleMapsApiKey`), read from an environment variable in `app.config.js`.
+- **Maps** use `react-native-maps` through the shared `PlaceMap` component. It is bundled in Expo Go and needs no key there. iOS uses Apple Maps and needs no key. Android development and store builds need a Google Maps key: set `GOOGLE_MAPS_API_KEY` in the environment (for example in `.env`, which git ignores) and `app.config.js` adds it to the `react-native-maps` config plugin as `androidGoogleMapsApiKey`.
 - **Motion and haptics:** animations run on the UI thread with Reanimated and respect the system "reduce motion" setting. Haptics go through `haptics` in `src/shared/utils` and fail silently on devices without them.
-- **Design tokens** for colours, spacing, typography, radius and shadows live in `src/theme`. Components never contain magic values.
+- **Performance:** the React Compiler is on (`experiments.reactCompiler` in `app.json`), and ESLint enforces its rules. List rows that receive callbacks are memoised and get stable props.
+- **Design tokens** for colours, spacing, typography, radius and shadows live in `src/theme`. Components never contain magic values. A test checks that every text colour meets WCAG AA (4.5:1) and that outlines and indicators reach 3:1, in both themes.
+- **Accessibility:** every touch target is at least 44pt, text scales with the system setting up to 1.6×, and an audit test (`src/lib/bootstrap/__tests__/a11yAudit.test.tsx`) renders every main screen in Turkish/light and English/dark, then checks that each control has an accessible name and that no untranslated key reaches the screen.
 - **i18n**: every user-facing string comes from `src/i18n/locales/{tr,en}.json`. Turkish is the default.
 - **Path alias:** `@/` points to `src/`. Relative imports may go up at most one level.
+
+## App identity
+
+- Name **Somewhere**, slug `somewhere`, scheme `somewhere://`.
+- Bundle identifier and Android package: `com.somewhere.app`. Change them before the first store build; they cannot change after release.
+- The icon, Android adaptive icon layers, favicon and splash images in `assets/` are a map pin drawn in the theme colours. The splash has its own image for dark mode.
+
+## Manual accessibility check
+
+Automated tests cannot replace a screen reader. Before a release, go through the main flow with VoiceOver (iOS) and TalkBack (Android):
+
+1. Onboarding: pages are announced, "Skip" and "Next" are reachable.
+2. Discover: each vibe card reads its name and selected state with its priority; a fourth pick explains the limit.
+3. Preferences → Explore: each result reads the city, place and match percentage.
+4. City, route and experience details: the back and save buttons are announced, day tabs and timeline stops read in order.
+5. Repeat with the largest system text size and with dark mode on.
 
 ## Folder structure
 

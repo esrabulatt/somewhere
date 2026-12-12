@@ -52,7 +52,7 @@ export const lightColors: ColorPalette = {
   accentMuted: '#F6E3D8',
   onAccent: '#FFFFFF',
   border: '#DCD7CC',
-  borderStrong: '#B7B0A2',
+  borderStrong: '#8C8576',
   error: '#B3261E',
   errorMuted: '#F9DEDC',
   success: '#256B43',
@@ -63,7 +63,7 @@ export const lightColors: ColorPalette = {
   overlay: 'rgba(20, 38, 46, 0.55)',
   shadow: '#0B1A20',
   disabled: '#E3DFD6',
-  onDisabled: '#6E7A7F',
+  onDisabled: '#525D62',
   transparent: 'transparent',
 };
 
@@ -84,7 +84,7 @@ export const darkColors: ColorPalette = {
   accentMuted: '#3D2A22',
   onAccent: '#0E1A1F',
   border: '#2B3E45',
-  borderStrong: '#465C64',
+  borderStrong: '#647A82',
   error: '#F2B8B5',
   errorMuted: '#4A2321',
   success: '#86D3A3',
@@ -95,6 +95,6 @@ export const darkColors: ColorPalette = {
   overlay: 'rgba(0, 0, 0, 0.6)',
   shadow: '#000000',
   disabled: '#24363D',
-  onDisabled: '#8A989C',
+  onDisabled: '#A3AFB3',
   transparent: 'transparent',
 };

@@ -1,4 +1,4 @@
-import { useCallback } from 'react';
+import { useCallback, useMemo } from 'react';
 
 import { FlatList, View } from 'react-native';
 
@@ -18,6 +18,7 @@ import type { RecommendationResult } from '../engine';
 import type { ListRenderItem } from 'react-native';
 
 const keyExtractor = (result: RecommendationResult) => result.city.id;
+const NO_REASONS: readonly string[] = [];
 
 export function ExploreResults({ results }: { results: readonly RecommendationResult[] }) {
   const { t } = useTranslation();
@@ -26,11 +27,21 @@ export function ExploreResults({ results }: { results: readonly RecommendationRe
   const explain = useExplanationText();
   const openCity = useCallback((cityId: string) => router.push(ROUTES.city(cityId)), [router]);
 
+  // Translated once per result list, so the memoised cards keep the same props on re-render.
+  const reasonsByCity = useMemo(
+    () => new Map(results.map((result) => [result.city.id, result.reasons.map(explain)])),
+    [results, explain],
+  );
+
   const renderResult = useCallback<ListRenderItem<RecommendationResult>>(
     ({ item }) => (
-      <CityResultCard result={item} reasons={item.reasons.map(explain)} onPress={openCity} />
+      <CityResultCard
+        result={item}
+        reasons={reasonsByCity.get(item.city.id) ?? NO_REASONS}
+        onPress={openCity}
+      />
     ),
-    [explain, openCity],
+    [reasonsByCity, openCity],
   );
 
   return (
