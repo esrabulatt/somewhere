@@ -14,6 +14,8 @@ export const fontFamilies = {
 } as const;
 
 export const typographyVariants = [
+  'hero',
+  'eyebrow',
   'display',
   'h1',
   'h2',
@@ -28,9 +30,28 @@ export type TypographyVariant = (typeof typographyVariants)[number];
 
 type TypographyStyle = Required<
   Pick<TextStyle, 'fontFamily' | 'fontSize' | 'lineHeight' | 'fontWeight' | 'letterSpacing'>
->;
+> &
+  Pick<TextStyle, 'textTransform'>;
 
 export const typography: Record<TypographyVariant, TypographyStyle> = {
+  /** Editorial cover title: wide-spaced capitals over a photo. Write the text in normal case. */
+  hero: {
+    fontFamily: fontFamilies.displaySemiBold,
+    fontSize: 34,
+    lineHeight: 44,
+    fontWeight: '600',
+    letterSpacing: 4,
+    textTransform: 'uppercase',
+  },
+  /** Small spaced line above a title, like a magazine kicker. */
+  eyebrow: {
+    fontFamily: fontFamilies.bodySemiBold,
+    fontSize: 12,
+    lineHeight: 16,
+    fontWeight: '600',
+    letterSpacing: 2.4,
+    textTransform: 'uppercase',
+  },
   display: {
     fontFamily: fontFamilies.displayBold,
     fontSize: 36,

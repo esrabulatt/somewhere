@@ -12,12 +12,15 @@ export const textColors = [
   'onPrimary',
   'error',
   'success',
+  'onImage',
 ] as const;
 export type TextColor = (typeof textColors)[number];
 
 export function makeStyles(theme: Theme) {
   const { colors, typography } = theme;
   return StyleSheet.create({
+    hero: typography.hero,
+    eyebrow: typography.eyebrow,
     display: typography.display,
     h1: typography.h1,
     h2: typography.h2,
@@ -35,6 +38,7 @@ export function makeStyles(theme: Theme) {
     onPrimary: { color: colors.onPrimary },
     error: { color: colors.error },
     success: { color: colors.success },
+    onImage: { color: colors.onImage },
     center: { textAlign: 'center' },
   });
 }

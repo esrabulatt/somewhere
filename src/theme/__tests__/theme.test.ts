@@ -18,6 +18,18 @@ function luminance(hex: string): number {
   return 0.2126 * r + 0.7152 * g + 0.0722 * b;
 }
 
+/** A `rgba(r, g, b, a)` colour laid over an opaque `#RRGGBB` one, as `#RRGGBB`. */
+function composite(rgba: string, under: string): string {
+  const [r = 0, g = 0, b = 0, alpha = 1] = (rgba.match(/[\d.]+/g) ?? []).map(Number);
+  return `#${[r, g, b]
+    .map((channel, index) => {
+      const below = Number.parseInt(under.slice(1 + index * 2, 3 + index * 2), 16);
+      const mixed = Math.round(channel * alpha + below * (1 - alpha));
+      return mixed.toString(16).padStart(2, '0');
+    })
+    .join('')}`;
+}
+
 function contrast(a: string, b: string): number {
   const [hi, lo] = [luminance(a), luminance(b)].sort((x, y) => y - x);
   return ((hi ?? 0) + 0.05) / ((lo ?? 0) + 0.05);
@@ -49,6 +61,15 @@ describe.each<[string, ColorPalette]>([
   it('keeps outlines and indicators visible on every surface (WCAG 1.4.11)', () => {
     for (const surface of SURFACES) {
       expect(contrast(palette.borderStrong, palette[surface])).toBeGreaterThanOrEqual(AA_NON_TEXT);
+    }
+  });
+
+  it('keeps text on a scrimmed photo readable even when the photo is white', () => {
+    const WHITE_PHOTO = '#FFFFFF';
+    for (const scrim of [palette.scrimSoft, palette.scrimStrong]) {
+      expect(contrast(palette.onImage, composite(scrim, WHITE_PHOTO))).toBeGreaterThanOrEqual(
+        AA_NORMAL_TEXT,
+      );
     }
   });
 

@@ -14,7 +14,13 @@ export type TextProps = RNTextProps & {
   isCentered?: boolean;
 };
 
-const HEADING_VARIANTS: ReadonlySet<TypographyVariant> = new Set(['display', 'h1', 'h2', 'h3']);
+const HEADING_VARIANTS: ReadonlySet<TypographyVariant> = new Set([
+  'hero',
+  'display',
+  'h1',
+  'h2',
+  'h3',
+]);
 
 export function Text({
   variant = 'body',

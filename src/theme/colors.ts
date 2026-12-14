@@ -33,6 +33,12 @@ export type ColorPalette = {
   disabled: string;
   onDisabled: string;
   transparent: string;
+  /** Text and icons on top of a photo; always light, whatever the theme. */
+  onImage: string;
+  /** Photo darkening where text sits (keeps onImage at WCAG AA even on a white photo). */
+  scrimSoft: string;
+  /** Photo darkening at the edges, behind the status bar and the scroll cue. */
+  scrimStrong: string;
 };
 
 export const lightColors: ColorPalette = {
@@ -65,6 +71,9 @@ export const lightColors: ColorPalette = {
   disabled: '#E3DFD6',
   onDisabled: '#525D62',
   transparent: 'transparent',
+  onImage: '#F7F5F0',
+  scrimSoft: 'rgba(8, 20, 26, 0.62)',
+  scrimStrong: 'rgba(8, 20, 26, 0.75)',
 };
 
 export const darkColors: ColorPalette = {
@@ -97,4 +106,7 @@ export const darkColors: ColorPalette = {
   disabled: '#24363D',
   onDisabled: '#A3AFB3',
   transparent: 'transparent',
+  onImage: '#F7F5F0',
+  scrimSoft: 'rgba(8, 20, 26, 0.62)',
+  scrimStrong: 'rgba(8, 20, 26, 0.75)',
 };

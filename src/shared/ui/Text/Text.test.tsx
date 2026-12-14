@@ -19,6 +19,26 @@ describe('Text', () => {
     expect(screen.getByText('Gövde')).toHaveProp('maxFontSizeMultiplier', 1.6);
   });
 
+  it('sets the editorial cover title as spaced capitals and a header', async () => {
+    await renderWithProviders(
+      <>
+        <Text variant="eyebrow" color="onImage">
+          Nereye değil, nasıl
+        </Text>
+        <Text variant="hero" color="onImage">
+          Seyahatin ruhu
+        </Text>
+      </>,
+    );
+    expect(screen.getByRole('header', { name: 'Seyahatin ruhu' })).toHaveStyle({
+      textTransform: 'uppercase',
+      color: '#F7F5F0',
+    });
+    expect(screen.getByRole('text', { name: 'Nereye değil, nasıl' })).toHaveStyle({
+      textTransform: 'uppercase',
+    });
+  });
+
   it('keeps an explicit accessibility role', async () => {
     await renderWithProviders(
       <Text variant="h2" accessibilityRole="link">
