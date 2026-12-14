@@ -15,7 +15,7 @@ describe('first launch', () => {
   it('opens onboarding, even for a deep link', async () => {
     await renderApp('/explore');
     expect(screen).toHavePathname('/onboarding');
-    expect(await screen.findByText('Nereye değil, nasıl')).toBeOnTheScreen();
+    expect(await screen.findByRole('header', { name: 'Seyahatin ruhu' })).toBeOnTheScreen();
   });
 
   it('remembers that onboarding was completed and moves on to Discover', async () => {

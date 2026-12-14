@@ -103,9 +103,13 @@
     "action": "Keşfet'e dön"
   },
   "onboarding": {
-    "slides": {
+    "hero": {
+      "eyebrow": "Nereye değil, nasıl",
+      "title": "Seyahatin ruhu"
+    },
+    "sections": {
       "feel": {
-        "title": "Nereye değil, nasıl",
+        "title": "Önce his",
         "body": "Şehir seçerek başlama. Bu seyahatte nasıl hissetmek istediğini seç."
       },
       "match": {
@@ -117,13 +121,17 @@
         "body": "Beğendiğin yeri kaydet, rotasını aç ve yolculuğunu planla."
       }
     },
+    "closing": {
+      "title": "Hazır olduğunda",
+      "body": "Birkaç his seç, sana uyan yerleri birlikte bulalım."
+    },
     "actions": {
-      "next": "İleri",
       "skip": "Atla",
+      "scrollCue": "Kaydır",
       "start": "Başlayalım"
     },
     "a11y": {
-      "page": "Sayfa {{current}} / {{total}}"
+      "scrollCueHint": "Tanıtımın devamına iner"
     }
   },
   "vibes": {

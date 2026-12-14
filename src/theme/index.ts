@@ -23,6 +23,7 @@ export {
   MAX_FONT_SIZE_MULTIPLIER,
   typography,
   typographyVariants,
+  uppercaseVariants,
 } from './typography';
 export type { TypographyVariant } from './typography';
 export { getVibeColor, vibeColors } from './vibeColors';

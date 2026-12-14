@@ -103,9 +103,13 @@
     "action": "Back to Discover"
   },
   "onboarding": {
-    "slides": {
+    "hero": {
+      "eyebrow": "Not where, but how",
+      "title": "The soul of travel"
+    },
+    "sections": {
       "feel": {
-        "title": "Not where, but how",
+        "title": "Feeling first",
         "body": "Don't start with a city. Choose how you want to feel on this trip."
       },
       "match": {
@@ -117,13 +121,17 @@
         "body": "Save the places you like, open their routes and plan your journey."
       }
     },
+    "closing": {
+      "title": "Whenever you're ready",
+      "body": "Pick a few feelings and we'll find the places that fit you."
+    },
     "actions": {
-      "next": "Next",
       "skip": "Skip",
+      "scrollCue": "Scroll",
       "start": "Let's go"
     },
     "a11y": {
-      "page": "Page {{current}} of {{total}}"
+      "scrollCueHint": "Moves down to the rest of the intro"
     }
   },
   "vibes": {

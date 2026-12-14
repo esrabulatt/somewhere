@@ -1,5 +1,6 @@
 import { screen } from '@testing-library/react-native';
 
+import { i18next } from '@/lib';
 import { renderWithProviders } from '@/test';
 
 import { Text } from './Text';
@@ -30,13 +31,21 @@ describe('Text', () => {
         </Text>
       </>,
     );
-    expect(screen.getByRole('header', { name: 'Seyahatin ruhu' })).toHaveStyle({
-      textTransform: 'uppercase',
-      color: '#F7F5F0',
-    });
-    expect(screen.getByRole('text', { name: 'Nereye değil, nasıl' })).toHaveStyle({
-      textTransform: 'uppercase',
-    });
+    const title = screen.getByRole('header', { name: 'Seyahatin ruhu' });
+    expect(title).toHaveTextContent('SEYAHATİN RUHU');
+    expect(title).toHaveStyle({ color: '#F7F5F0' });
+    expect(screen.getByRole('text', { name: 'Nereye değil, nasıl' })).toHaveTextContent(
+      'NEREYE DEĞİL, NASIL',
+    );
+  });
+
+  it('uses the English capitals in English', async () => {
+    await i18next.changeLanguage('en');
+    await renderWithProviders(<Text variant="hero">The soul of travel</Text>);
+    expect(screen.getByRole('header', { name: 'The soul of travel' })).toHaveTextContent(
+      'THE SOUL OF TRAVEL',
+    );
+    await i18next.changeLanguage('tr');
   });
 
   it('keeps an explicit accessibility role', async () => {

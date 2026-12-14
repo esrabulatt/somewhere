@@ -33,4 +33,8 @@ export const sizes = {
   coverHeight: 280,
   timelineDot: 12,
   timelineLine: 2,
+  /** Longest comfortable line of reading text on wide screens. */
+  readableWidth: 560,
+  /** Short decorative rule between a section number and its title. */
+  ruleWidth: 40,
 } as const;

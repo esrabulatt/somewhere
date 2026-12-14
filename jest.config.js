@@ -4,6 +4,7 @@ module.exports = {
   resolver: '<rootDir>/jest/resolver.js',
   moduleNameMapper: {
     '^@/(.*)$': '<rootDir>/src/$1',
+    '^@assets/(.*)$': '<rootDir>/assets/$1',
   },
   setupFilesAfterEnv: ['<rootDir>/jest.setup.ts'],
   testPathIgnorePatterns: ['/node_modules/', '/.expo/'],

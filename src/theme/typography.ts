@@ -30,8 +30,13 @@ export type TypographyVariant = (typeof typographyVariants)[number];
 
 type TypographyStyle = Required<
   Pick<TextStyle, 'fontFamily' | 'fontSize' | 'lineHeight' | 'fontWeight' | 'letterSpacing'>
-> &
-  Pick<TextStyle, 'textTransform'>;
+>;
+
+/**
+ * Variants set in capitals. `<Text>` uppercases them with the current language's rules
+ * (Turkish i → İ), which the `textTransform` style ignores on web and iOS.
+ */
+export const uppercaseVariants: ReadonlySet<TypographyVariant> = new Set(['hero', 'eyebrow']);
 
 export const typography: Record<TypographyVariant, TypographyStyle> = {
   /** Editorial cover title: wide-spaced capitals over a photo. Write the text in normal case. */
@@ -41,7 +46,6 @@ export const typography: Record<TypographyVariant, TypographyStyle> = {
     lineHeight: 44,
     fontWeight: '600',
     letterSpacing: 4,
-    textTransform: 'uppercase',
   },
   /** Small spaced line above a title, like a magazine kicker. */
   eyebrow: {
@@ -50,7 +54,6 @@ export const typography: Record<TypographyVariant, TypographyStyle> = {
     lineHeight: 16,
     fontWeight: '600',
     letterSpacing: 2.4,
-    textTransform: 'uppercase',
   },
   display: {
     fontFamily: fontFamilies.displayBold,

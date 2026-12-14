@@ -1,81 +1,88 @@
-import { useCallback } from 'react';
+import { useWindowDimensions, View } from 'react-native';
 
-import { FlatList, useWindowDimensions, View } from 'react-native';
-
+import { StatusBar } from 'expo-status-bar';
 import { useTranslation } from 'react-i18next';
+import Animated, {
+  useAnimatedRef,
+  useReducedMotion,
+  useScrollOffset,
+} from 'react-native-reanimated';
+import { SafeAreaView } from 'react-native-safe-area-context';
 
-import { Button, Screen } from '@/shared/ui';
+import { Button } from '@/shared/ui';
 import { useSettingsStore } from '@/store';
 import { useThemedStyles } from '@/theme';
 
-import { useOnboardingPager } from './useOnboardingPager';
-import { OnboardingSlide } from '../components/OnboardingSlide';
-import { PageDots } from '../components/PageDots';
-import { ONBOARDING_SLIDES } from '../slides';
+import { LandingHero } from '../components/LandingHero';
+import { RevealSection } from '../components/RevealSection';
+import { LANDING_SECTIONS } from '../sections';
 
 import { makeStyles } from './OnboardingScreen.styles';
 
-import type { OnboardingSlideConfig } from '../components/OnboardingSlide';
-import type { ListRenderItem } from 'react-native';
+const BOTTOM_EDGE = ['bottom'] as const;
 
-const keyExtractor = (slide: OnboardingSlideConfig) => slide.id;
+const toMarker = (index: number) => String(index + 1).padStart(2, '0');
 
-/** Three intro pages, shown once. Finishing (or skipping) unlocks the rest of the app. */
+/**
+ * First-launch landing: a full-screen cover, then the intro messages one by one as the
+ * page scrolls, then the call to start. Starting (or skipping) unlocks the rest of the app.
+ */
 export function OnboardingScreen() {
   const { t } = useTranslation();
   const styles = useThemedStyles(makeStyles);
-  const { width } = useWindowDimensions();
+  const { height } = useWindowDimensions();
+  const isReducedMotion = useReducedMotion();
   const completeOnboarding = useSettingsStore((state) => state.completeOnboarding);
-  const { listRef, index, isLast, handleScrollEnd, goNext } =
-    useOnboardingPager<OnboardingSlideConfig>(ONBOARDING_SLIDES.length, width);
+  const scrollRef = useAnimatedRef<Animated.ScrollView>();
+  const offset = useScrollOffset(scrollRef);
 
-  const renderSlide = useCallback<ListRenderItem<OnboardingSlideConfig>>(
-    ({ item }) => <OnboardingSlide slide={item} width={width} />,
-    [width],
-  );
-  const getItemLayout = useCallback(
-    (_: unknown, itemIndex: number) => ({
-      length: width,
-      offset: width * itemIndex,
-      index: itemIndex,
-    }),
-    [width],
-  );
+  const scrollPastHero = () => {
+    scrollRef.current?.scrollTo({ y: height, animated: !isReducedMotion });
+  };
 
   return (
-    <Screen>
-      <FlatList
-        ref={listRef}
-        data={ONBOARDING_SLIDES}
-        keyExtractor={keyExtractor}
-        renderItem={renderSlide}
-        getItemLayout={getItemLayout}
-        horizontal
-        pagingEnabled
-        showsHorizontalScrollIndicator={false}
-        onMomentumScrollEnd={handleScrollEnd}
-        style={styles.list}
-      />
-      <View style={styles.footer}>
-        <PageDots count={ONBOARDING_SLIDES.length} activeIndex={index} />
-        <View style={styles.actions}>
-          {isLast ? (
-            <View />
-          ) : (
-            <Button
-              variant="ghost"
-              label={t('onboarding.actions.skip')}
-              onPress={completeOnboarding}
-            />
-          )}
-          <Button
-            label={isLast ? t('onboarding.actions.start') : t('onboarding.actions.next')}
-            icon="arrow-forward"
-            onPress={isLast ? completeOnboarding : goNext}
-            testID="onboarding-primary"
+    <View style={styles.root}>
+      <StatusBar style="light" />
+      <Animated.ScrollView
+        ref={scrollRef}
+        scrollEventThrottle={16}
+        showsVerticalScrollIndicator={false}
+        testID="onboarding-scroll"
+      >
+        <LandingHero
+          offset={offset}
+          height={height}
+          onSkip={completeOnboarding}
+          onScrollCue={scrollPastHero}
+        />
+        {LANDING_SECTIONS.map((id, index) => (
+          <RevealSection
+            key={id}
+            offset={offset}
+            marker={toMarker(index)}
+            testID={`landing-section-${id}`}
+            title={t(`onboarding.sections.${id}.title`)}
+            body={t(`onboarding.sections.${id}.body`)}
           />
-        </View>
-      </View>
-    </Screen>
+        ))}
+        <RevealSection
+          offset={offset}
+          title={t('onboarding.closing.title')}
+          body={t('onboarding.closing.body')}
+          testID="landing-section-closing"
+        >
+          <View style={styles.cta}>
+            <Button
+              label={t('onboarding.actions.start')}
+              icon="arrow-forward"
+              onPress={completeOnboarding}
+              isFullWidth
+              testID="onboarding-primary"
+            />
+          </View>
+        </RevealSection>
+        <SafeAreaView edges={BOTTOM_EDGE} />
+      </Animated.ScrollView>
+    </View>
   );
 }

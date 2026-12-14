@@ -1,6 +1,8 @@
 import { Text as RNText } from 'react-native';
 
-import { MAX_FONT_SIZE_MULTIPLIER, useThemedStyles } from '@/theme';
+import { useTranslation } from 'react-i18next';
+
+import { MAX_FONT_SIZE_MULTIPLIER, uppercaseVariants, useThemedStyles } from '@/theme';
 
 import { makeStyles } from './Text.styles';
 
@@ -29,15 +31,23 @@ export function Text({
   style,
   maxFontSizeMultiplier = MAX_FONT_SIZE_MULTIPLIER,
   accessibilityRole,
+  accessibilityLabel,
+  children,
   ...rest
 }: TextProps) {
   const styles = useThemedStyles(makeStyles);
+  const { i18n } = useTranslation();
+  // Screen readers get the text in normal case; only the glyphs are capitals.
+  const isUppercase = uppercaseVariants.has(variant) && typeof children === 'string';
   return (
     <RNText
       {...rest}
+      accessibilityLabel={accessibilityLabel ?? (isUppercase ? children : undefined)}
       accessibilityRole={accessibilityRole ?? (HEADING_VARIANTS.has(variant) ? 'header' : 'text')}
       maxFontSizeMultiplier={maxFontSizeMultiplier}
       style={[styles[variant], styles[color], isCentered && styles.center, style]}
-    />
+    >
+      {isUppercase ? children.toLocaleUpperCase(i18n.language) : children}
+    </RNText>
   );
 }

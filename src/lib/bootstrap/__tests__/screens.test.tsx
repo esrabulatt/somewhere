@@ -12,16 +12,16 @@ beforeEach(() => {
 });
 
 describe('onboarding', () => {
-  it('pages forward and finishes on the last page', async () => {
+  it('starts from the end of the landing and lands on vibe selection', async () => {
     useSettingsStore.setState({ hasSeenOnboarding: false });
     await renderApp();
-    expect(screen.getByLabelText('Sayfa 1 / 3')).toBeOnTheScreen();
-    await fireEvent.press(screen.getByRole('button', { name: 'İleri' }));
-    await fireEvent.press(screen.getByRole('button', { name: 'İleri' }));
-    expect(screen.getByLabelText('Sayfa 3 / 3')).toBeOnTheScreen();
-    expect(screen.queryByRole('button', { name: 'Atla' })).toBeNull();
+    expect(screen.getByRole('header', { name: 'Seyahatin ruhu' })).toBeOnTheScreen();
     await fireEvent.press(screen.getByRole('button', { name: 'Başlayalım' }));
     expect(useSettingsStore.getState().hasSeenOnboarding).toBe(true);
+    expect(screen).toHavePathname('/');
+    expect(
+      await screen.findByText('Bir sonraki seyahatinde nasıl hissetmek istersin?'),
+    ).toBeOnTheScreen();
   });
 });
 
