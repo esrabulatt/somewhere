@@ -23,7 +23,11 @@ export function useHasVibeSelection(): boolean {
 export function useRecommendations(): UseQueryResult<RecommendationResult[]> {
   const selectedVibes = useSelectionStore((state) => state.selectedVibes);
   const preferences = useSelectionStore((state) => state.preferences);
-  const input = useMemo(() => ({ selectedVibes, preferences }), [selectedVibes, preferences]);
+  const filters = useSelectionStore((state) => state.filters);
+  const input = useMemo(
+    () => ({ selectedVibes, preferences, filters }),
+    [selectedVibes, preferences, filters],
+  );
 
   return useQuery({
     queryKey: queryKeys.recommendations.list(input),

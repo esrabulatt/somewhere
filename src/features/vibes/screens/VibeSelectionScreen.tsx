@@ -6,6 +6,7 @@ import { Image } from 'expo-image';
 import { useRouter } from 'expo-router';
 import { useTranslation } from 'react-i18next';
 
+import { TripFiltersPanel } from '@/features/preferences';
 import { MAX_SELECTED_VIBES, ROUTES } from '@/shared/constants';
 import { CoverCaption, EmptyState, QueryView, Screen, Skeleton, Text } from '@/shared/ui';
 import { useThemedStyles } from '@/theme';
@@ -57,6 +58,10 @@ export function VibeSelectionScreen() {
           titleVariant="h1"
         />
       </View>
+      <TripFiltersPanel />
+      <Text variant="h3" accessibilityRole="header">
+        {t('vibes.selection.pickTitle')}
+      </Text>
       <Text variant="body" color="secondary">
         {t('vibes.selection.subtitle', { max: MAX_SELECTED_VIBES })}
       </Text>

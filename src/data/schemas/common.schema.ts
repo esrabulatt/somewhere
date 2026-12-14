@@ -32,6 +32,13 @@ export const travelerTypeSchema = z.enum(TRAVELER_TYPES);
 export const TRAVEL_STYLES = ['relaxed', 'balanced', 'active'] as const;
 export const travelStyleSchema = z.enum(TRAVEL_STYLES);
 
+/** Destination groups the user can limit a search to. `domestic` means Türkiye. */
+export const DESTINATION_AREAS = ['domestic', 'balkans', 'europe', 'asia'] as const;
+export const destinationAreaSchema = z.enum(DESTINATION_AREAS);
+
+/** Prices are in Turkish lira for now; the field is explicit so the backend can add more. */
+export const currencySchema = z.literal('TRY');
+
 export const TRANSPORT_MODES = ['flight', 'car', 'train', 'bus'] as const;
 export const transportModeSchema = z.enum(TRANSPORT_MODES);
 
@@ -48,3 +55,5 @@ export type BudgetLevel = z.infer<typeof budgetLevelSchema>;
 export type TravelerType = z.infer<typeof travelerTypeSchema>;
 export type TravelStyle = z.infer<typeof travelStyleSchema>;
 export type TransportMode = z.infer<typeof transportModeSchema>;
+export type DestinationArea = z.infer<typeof destinationAreaSchema>;
+export type Currency = z.infer<typeof currencySchema>;

@@ -13,6 +13,10 @@ const SAMPLES: Record<Explanation['key'], Explanation> = {
     params: { vibe: 'Deniz', score: 65 },
   },
   'recommendations.why.balancedMix': { key: 'recommendations.why.balancedMix', params: {} },
+  'recommendations.why.withinBudget': {
+    key: 'recommendations.why.withinBudget',
+    params: { estimate: 16500, days: 3 },
+  },
   'recommendations.why.budgetMatch': {
     key: 'recommendations.why.budgetMatch',
     params: { budget: 'medium' },

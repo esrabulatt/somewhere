@@ -16,6 +16,8 @@ export const ENGINE_CONFIG = {
   /** Fit of a budget that is this many levels away, by distance 0, 1, 2. */
   budgetScoreByDistance: [100, 50, 0],
   maxResults: 10,
+  /** Trip length used to price a city when neither the user nor the city gives one. */
+  defaultTripDays: 3,
 } as const;
 
 export const FULL_SCORE = 100;

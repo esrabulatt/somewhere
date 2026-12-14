@@ -23,6 +23,7 @@ export const validCity: CityInput = {
   name: 'Kaş',
   countryCode: 'TR',
   region: 'Antalya',
+  destinationArea: 'domestic',
   coordinates: POINT,
   coverImageUrl: IMAGE,
   blurhash: 'LEHV6nWB2yk8pyo0adR*.7kCMdnj',

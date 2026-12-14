@@ -72,7 +72,7 @@ describe('useSelectionStore: persistence', () => {
     actions().setPreferences({ travelers: 'couple' });
     const raw = await AsyncStorage.getItem(STORAGE_KEYS.selection);
     expect(JSON.parse(raw ?? '{}')).toEqual({
-      state: { selectedVibes: ['sea'], preferences: { travelers: 'couple' } },
+      state: { selectedVibes: ['sea'], preferences: { travelers: 'couple' }, filters: {} },
       version: 0,
     });
   });
@@ -90,5 +90,40 @@ describe('useSelectionStore: persistence', () => {
     await rehydrateFrom({ selectedVibes: 'sea', preferences: { budget: 'luxury' } });
     expect(actions().selectedVibes).toEqual([]);
     expect(actions().preferences).toEqual({});
+  });
+});
+
+describe('useSelectionStore: trip filters', () => {
+  it('sets and clears the budget', () => {
+    actions().setBudgetAmount(20000);
+    expect(actions().filters).toEqual({ budgetAmount: 20000 });
+    actions().setBudgetAmount(undefined);
+    expect(actions().filters).toEqual({});
+  });
+
+  it('toggles areas and drops the list once it is empty', () => {
+    actions().toggleArea('balkans');
+    actions().toggleArea('europe');
+    expect(actions().filters.areas).toEqual(['balkans', 'europe']);
+    actions().toggleArea('balkans');
+    actions().toggleArea('europe');
+    expect(actions().filters).toEqual({});
+  });
+
+  it('restores saved filters and starts older saves without any', async () => {
+    await rehydrateFrom({
+      selectedVibes: ['sea'],
+      preferences: {},
+      filters: { budgetAmount: 15000, areas: ['asia'] },
+    });
+    expect(actions().filters).toEqual({ budgetAmount: 15000, areas: ['asia'] });
+    await rehydrateFrom({ selectedVibes: ['sea'], preferences: {} });
+    expect(actions().filters).toEqual({});
+  });
+
+  it('clears filters with the rest of the selection', () => {
+    actions().setBudgetAmount(20000);
+    actions().resetSelection();
+    expect(actions().filters).toEqual({});
   });
 });

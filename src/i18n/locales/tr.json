@@ -65,6 +65,12 @@
       "car": "Araba",
       "train": "Tren",
       "bus": "Otobüs"
+    },
+    "area": {
+      "domestic": "Yurt içi",
+      "balkans": "Balkanlar",
+      "europe": "Avrupa",
+      "asia": "Asya"
     }
   },
   "recommendations": {
@@ -76,7 +82,8 @@
       "seasonMatch": "Gitmek için iyi bir dönem ({{season}})",
       "durationMatch": "Önerilen {{min}}–{{max}} günlük süre planına uyuyor",
       "travelersMatch": "Kimle gittiğine uygun ({{travelers}})",
-      "styleMatch": "Seyahat temponla uyumlu ({{style}})"
+      "styleMatch": "Seyahat temponla uyumlu ({{style}})",
+      "withinBudget": "Kişi başı tahmini {{estimate}} ({{days}} gün), bütçene sığıyor"
     },
     "caveat": {
       "weakVibe": "{{vibe}} açısından zayıf (%{{score}} uyum)",
@@ -148,7 +155,21 @@
       "clear": "Temizle",
       "limitReached": "En fazla {{max}} deneyim seçebilirsin. Değiştirmek için birini kaldır.",
       "cardHint": "Seçmek ya da kaldırmak için dokun",
-      "priority": "{{order}}. öncelik"
+      "priority": "{{order}}. öncelik",
+      "pickTitle": "Nasıl hissetmek istersin?"
+    }
+  },
+  "filters": {
+    "title": "Bütçen ve rotan",
+    "budget": {
+      "label": "Kişi başı toplam bütçe",
+      "placeholder": "Örn. 20.000",
+      "currency": "₺",
+      "hint": "Ulaşım, konaklama ve günlük harcamalar dahil. Boş bırakırsan sınır koymayız."
+    },
+    "areas": {
+      "label": "Nereye?",
+      "hint": "Hiçbirini seçmezsen hepsine bakarız."
     }
   },
   "preferences": {
@@ -186,7 +207,7 @@
     "editSearch": "Aramayı düzenle",
     "empty": {
       "title": "Bu kriterlerle eşleşme bulamadık",
-      "message": "Tercihlerini gevşetmeyi ya da başka bir deneyim seçmeyi dene.",
+      "message": "Bütçeni artırmayı, başka bir bölge seçmeyi ya da tercihlerini gevşetmeyi dene.",
       "action": "Tercihleri düzenle"
     },
     "noSelection": {

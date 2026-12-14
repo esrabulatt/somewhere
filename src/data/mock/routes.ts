@@ -644,4 +644,112 @@ export const routes: RouteInput[] = [
       },
     ],
   ]),
+  route('sarajevo-old-town-days', 'sarajevo', 'culture', [
+    [
+      {
+        name: 'Başçarşı',
+        time: '10:00',
+        durationMinutes: 150,
+        coordinates: at(43.8597, 18.4313),
+        experienceId: 'sarajevo-bascarsija',
+      },
+      {
+        name: 'Kahvehane',
+        time: '13:30',
+        durationMinutes: 60,
+        coordinates: at(43.859, 18.43),
+        experienceId: 'sarajevo-coffee',
+      },
+      {
+        name: 'Žuta Tabija',
+        time: '18:30',
+        durationMinutes: 90,
+        coordinates: at(43.8617, 18.4384),
+        experienceId: 'sarajevo-yellow-fortress',
+        hasNote: true,
+      },
+    ],
+    [
+      {
+        name: 'Tunel Spasa',
+        time: '10:00',
+        durationMinutes: 120,
+        coordinates: at(43.8197, 18.3383),
+        experienceId: 'sarajevo-tunnel',
+        hasNote: true,
+      },
+    ],
+  ]),
+  route('lisbon-hills-days', 'lisbon', 'culture', [
+    [
+      {
+        name: 'Alfama',
+        time: '10:00',
+        durationMinutes: 180,
+        coordinates: at(38.7114, -9.13),
+        experienceId: 'lisbon-alfama',
+      },
+      {
+        name: 'Tramvay 28',
+        time: '14:30',
+        durationMinutes: 60,
+        coordinates: at(38.7139, -9.1334),
+        experienceId: 'lisbon-tram-28',
+        hasNote: true,
+      },
+      {
+        name: 'Fado evi',
+        time: '20:30',
+        durationMinutes: 150,
+        coordinates: at(38.7117, -9.129),
+        experienceId: 'lisbon-fado',
+      },
+    ],
+    [
+      {
+        name: 'Belém',
+        time: '10:00',
+        durationMinutes: 180,
+        coordinates: at(38.697, -9.2063),
+        experienceId: 'lisbon-belem',
+        hasNote: true,
+      },
+    ],
+  ]),
+  route('tbilisi-old-quarter-days', 'tbilisi', 'food', [
+    [
+      {
+        name: 'Eski Tiflis',
+        time: '10:00',
+        durationMinutes: 180,
+        coordinates: at(41.69, 44.807),
+        experienceId: 'tbilisi-old-town',
+      },
+      {
+        name: 'Narikala',
+        time: '15:00',
+        durationMinutes: 120,
+        coordinates: at(41.688, 44.8086),
+        experienceId: 'tbilisi-narikala',
+        hasNote: true,
+      },
+    ],
+    [
+      {
+        name: 'Abanotubani',
+        time: '10:00',
+        durationMinutes: 90,
+        coordinates: at(41.688, 44.811),
+        experienceId: 'tbilisi-sulphur-baths',
+        hasNote: true,
+      },
+      {
+        name: 'Gürcü sofrası',
+        time: '19:30',
+        durationMinutes: 150,
+        coordinates: at(41.6941, 44.8015),
+        experienceId: 'tbilisi-supra',
+      },
+    ],
+  ]),
 ];

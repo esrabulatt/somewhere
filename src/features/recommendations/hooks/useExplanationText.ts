@@ -4,6 +4,7 @@ import { useTranslation } from 'react-i18next';
 
 import { useVibes } from '@/features/vibes';
 import { useContentTranslation } from '@/lib';
+import { formatMoney } from '@/shared/utils';
 
 import type { Explanation } from '../engine';
 
@@ -12,7 +13,7 @@ import type { Explanation } from '../engine';
  * (vibe titles from the catalogue, budget/season/... from the travel vocabulary).
  */
 export function useExplanationText(): (explanation: Explanation) => string {
-  const { t } = useTranslation();
+  const { t, i18n } = useTranslation();
   const tc = useContentTranslation();
   const { data: vibes } = useVibes();
   const vibeTitleKeys = useMemo(
@@ -32,8 +33,9 @@ export function useExplanationText(): (explanation: Explanation) => string {
         ...('travelers' in params && { travelers: t(`travel.travelers.${params.travelers}`) }),
         ...('style' in params && { style: t(`travel.style.${params.style}`) }),
         ...('transport' in params && { transport: t(`travel.transport.${params.transport}`) }),
+        ...('estimate' in params && { estimate: formatMoney(params.estimate, i18n.language) }),
       });
     },
-    [t, tc, vibeTitleKeys],
+    [t, tc, vibeTitleKeys, i18n.language],
   );
 }

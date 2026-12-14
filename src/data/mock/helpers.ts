@@ -1,4 +1,4 @@
-import type { Coordinates } from '@/data/schemas';
+import type { Coordinates, TripCost } from '@/data/schemas';
 
 /**
  * Generated blurhashes (4x3) for the palettes the mock photos fall into. They only tint the
@@ -29,4 +29,12 @@ export function placeholderImageUrl(seed: string): string {
 
 export function at(latitude: number, longitude: number): Coordinates {
   return { latitude, longitude };
+}
+
+/**
+ * Illustrative whole-trip prices (TRY, per person) so budget search can be tried before the
+ * backend exists. They are rough placeholders, not researched prices; the API replaces them.
+ */
+export function mockTripCost(travelPerPerson: number, dailyPerPerson: number): TripCost {
+  return { currency: 'TRY', travelPerPerson, dailyPerPerson };
 }

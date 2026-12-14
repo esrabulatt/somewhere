@@ -5,6 +5,8 @@ import {
   budgetLevelSchema,
   contentKeySchema,
   coordinatesSchema,
+  currencySchema,
+  destinationAreaSchema,
   httpsUrlSchema,
   idSchema,
   seasonSchema,
@@ -15,6 +17,16 @@ import {
 } from './common.schema';
 
 const vibeScoreSchema = z.int().min(0).max(100);
+
+/**
+ * Backend estimate of a whole trip for one person: the return journey (from the user's
+ * departure city, or a typical one) plus accommodation, food and local spending per day.
+ */
+const tripCostSchema = z.object({
+  currency: currencySchema,
+  travelPerPerson: z.int().min(0),
+  dailyPerPerson: z.int().positive(),
+});
 
 const dayRangeSchema = z
   .object({ min: z.int().positive(), max: z.int().positive() })
@@ -31,12 +43,15 @@ export const citySchema = z.object({
   /** ISO 3166-1 alpha-2; the display name comes from the content locale files. */
   countryCode: z.string().regex(/^[A-Z]{2}$/),
   region: z.string().trim().min(1),
+  destinationArea: destinationAreaSchema,
   coordinates: coordinatesSchema,
   coverImageUrl: httpsUrlSchema,
   blurhash: blurhashSchema.optional(),
   summaryKey: contentKeySchema,
   vibeScores: z.record(idSchema, vibeScoreSchema),
   budgetLevel: budgetLevelSchema,
+  /** Missing means the price is not known; such cities are left out of budget searches. */
+  tripCost: tripCostSchema.optional(),
   bestSeasons: uniqueArray(seasonSchema),
   recommendedDays: dayRangeSchema.optional(),
   suitableFor: uniqueArray(travelerTypeSchema).min(1),
@@ -49,3 +64,4 @@ export const citySchema = z.object({
 export type City = z.infer<typeof citySchema>;
 export type CityInput = z.input<typeof citySchema>;
 export type DayRange = z.infer<typeof dayRangeSchema>;
+export type TripCost = z.infer<typeof tripCostSchema>;

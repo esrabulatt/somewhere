@@ -2,6 +2,7 @@ import { buildExplanation } from './buildExplanation';
 import { ENGINE_CONFIG } from './config';
 import { normalizeInput } from './normalizeInput';
 import { scoreCity } from './scoreCity';
+import { passesFilters } from './tripFilters';
 
 import type { CityScore, RecommendationInput, RecommendationResult } from './types';
 import type { City } from '@/data/schemas';
@@ -17,7 +18,8 @@ function compare(a: Scored, b: Scored): number {
 }
 
 /**
- * Best matches first, at most `maxResults`. Ties go to the stronger first vibe, then to
+ * Cities outside the trip filters (areas, budget) are dropped first. Then best matches
+ * first, at most `maxResults`. Ties go to the stronger first vibe, then to
  * alphabetical order. No selected vibe is a valid input and simply yields no results.
  */
 export function rankCities(
@@ -27,6 +29,9 @@ export function rankCities(
   const normalized = normalizeInput(input);
   const scored: Scored[] = [];
   for (const city of cities) {
+    if (!passesFilters(city, normalized.filters, normalized.preferences)) {
+      continue;
+    }
     const score = scoreCity(city, normalized);
     if (score) {
       scored.push({ ...score, city });

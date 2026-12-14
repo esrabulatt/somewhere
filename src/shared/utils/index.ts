@@ -3,6 +3,7 @@ export { clamp } from './clamp';
 export { confirmDestructive } from './confirm';
 export type { ConfirmOptions } from './confirm';
 export { firstParam } from './firstParam';
+export { formatAmount, formatMoney, parseAmount } from './formatMoney';
 export { haptics } from './haptics';
 export { isIconName } from './iconName';
 export { logger } from './logger';

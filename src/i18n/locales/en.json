@@ -65,6 +65,12 @@
       "car": "Car",
       "train": "Train",
       "bus": "Bus"
+    },
+    "area": {
+      "domestic": "Domestic",
+      "balkans": "Balkans",
+      "europe": "Europe",
+      "asia": "Asia"
     }
   },
   "recommendations": {
@@ -76,7 +82,8 @@
       "seasonMatch": "A good time to go ({{season}})",
       "durationMatch": "The suggested {{min}}–{{max}} days fit your plan",
       "travelersMatch": "Suits who you are travelling with ({{travelers}})",
-      "styleMatch": "Matches your travel pace ({{style}})"
+      "styleMatch": "Matches your travel pace ({{style}})",
+      "withinBudget": "About {{estimate}} per person for {{days}} days, within your budget"
     },
     "caveat": {
       "weakVibe": "Not much for {{vibe}} ({{score}}% match)",
@@ -148,7 +155,21 @@
       "clear": "Clear",
       "limitReached": "You can pick up to {{max}} experiences. Remove one to change.",
       "cardHint": "Tap to select or remove",
-      "priority": "Priority {{order}}"
+      "priority": "Priority {{order}}",
+      "pickTitle": "How do you want to feel?"
+    }
+  },
+  "filters": {
+    "title": "Your budget and where to",
+    "budget": {
+      "label": "Total budget per person",
+      "placeholder": "E.g. 20,000",
+      "currency": "₺",
+      "hint": "Travel, stay and daily spending included. Leave it empty for no limit."
+    },
+    "areas": {
+      "label": "Where?",
+      "hint": "Pick none to see them all."
     }
   },
   "preferences": {
@@ -186,7 +207,7 @@
     "editSearch": "Edit search",
     "empty": {
       "title": "No matches for these criteria",
-      "message": "Try relaxing your preferences or picking another experience.",
+      "message": "Try a higher budget, another region or looser preferences.",
       "action": "Edit preferences"
     },
     "noSelection": {

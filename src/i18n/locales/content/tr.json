@@ -1,7 +1,10 @@
 {
   "countries": {
     "tr": "Türkiye",
-    "me": "Karadağ"
+    "me": "Karadağ",
+    "ba": "Bosna-Hersek",
+    "pt": "Portekiz",
+    "ge": "Gürcistan"
   },
   "vibes": {
     "sea": {
@@ -84,6 +87,15 @@
     },
     "kotor": {
       "summary": "Fiyort benzeri bir körfezin dibinde, surlarla çevrili Orta Çağ sokakları."
+    },
+    "sarajevo": {
+      "summary": "Osmanlı çarşısıyla Avusturya caddelerinin buluştuğu, kahvesi ve hikâyesi bol bir vadi şehri."
+    },
+    "lisbon": {
+      "summary": "Yokuşlu sokakları, sarı tramvayları ve okyanus ışığıyla tepelere yayılmış bir başkent."
+    },
+    "tbilisi": {
+      "summary": "Ahşap balkonlu eski mahalleleri, kükürt hamamları ve cömert sofrasıyla canlı bir kafkas başkenti."
     }
   },
   "experiences": {
@@ -518,6 +530,102 @@
         "1": "Adaya küçük teknelerle birkaç dakikada geçilir.",
         "2": "Kasaba yürüyerek gezilecek kadar küçük."
       }
+    },
+    "sarajevo-bascarsija": {
+      "title": "Başçarşı",
+      "description": "Bakırcılar sokağı, Sebil çeşmesi ve Osmanlı döneminden kalma dükkânlar.",
+      "tips": {
+        "1": "Bakır işçiliğinde pazarlık yapılabilir.",
+        "2": "Akşamüstü ışığı fotoğraf için en güzel saat."
+      }
+    },
+    "sarajevo-coffee": {
+      "title": "Boşnak kahvesi",
+      "description": "Cezvede pişen kahve, lokum ve yavaş bir sohbet molası.",
+      "tips": {
+        "1": "Kahve şekersiz gelir; şekeri dişle tutup içmek gelenektir.",
+        "2": "Bazı kahvehaneler yalnızca nakit kabul eder."
+      }
+    },
+    "sarajevo-yellow-fortress": {
+      "title": "Sarı Tabya",
+      "description": "Şehrin üstündeki eski tabyadan gün batımında vadi manzarası.",
+      "tips": {
+        "1": "Ramazan akşamlarında iftar topu buradan atılır.",
+        "2": "Yokuş diktir; rahat ayakkabı giy."
+      }
+    },
+    "sarajevo-tunnel": {
+      "title": "Umut Tüneli",
+      "description": "Kuşatma yıllarında şehri dışarıya bağlayan tünel ve küçük müzesi.",
+      "tips": {
+        "1": "Şehir merkezinden taksiyle yaklaşık 20 dakika.",
+        "2": "Rehberli turlar hikâyeyi daha iyi anlatır."
+      }
+    },
+    "lisbon-alfama": {
+      "title": "Alfama",
+      "description": "Şehrin en eski mahallesinde dar merdivenler, çini cepheler ve seyir terasları.",
+      "tips": {
+        "1": "Sabah erken saatlerde sokaklar sakin.",
+        "2": "Miradouro de Santa Luzia terasından manzaraya bak."
+      }
+    },
+    "lisbon-tram-28": {
+      "title": "28 numaralı tramvay",
+      "description": "Tepeleri tırmanan sarı tramvayla şehrin eski yüzünü gezme.",
+      "tips": {
+        "1": "Sabah ilk seferlerde daha az kalabalık olur.",
+        "2": "Yankesicilere karşı çantana dikkat et."
+      }
+    },
+    "lisbon-belem": {
+      "title": "Belém",
+      "description": "Jerónimos Manastırı, Belém Kulesi ve meşhur pastéis de nata.",
+      "tips": {
+        "1": "Pastane önündeki kuyruk hızlı ilerler.",
+        "2": "Müzelerin çoğu pazartesi kapalı."
+      }
+    },
+    "lisbon-fado": {
+      "title": "Fado gecesi",
+      "description": "Küçük bir mekânda Portekiz hüznünü anlatan canlı fado müziği.",
+      "tips": {
+        "1": "Şarkı sırasında konuşmamak gelenektir.",
+        "2": "Popüler mekânlarda yer ayırtmak iyi olur."
+      }
+    },
+    "tbilisi-old-town": {
+      "title": "Eski Tiflis",
+      "description": "Ahşap balkonlu evler, dar sokaklar ve kilise kubbeleri.",
+      "tips": {
+        "1": "Sololaki mahallesinin giriş holleri görmeye değer.",
+        "2": "Yokuşlar için rahat ayakkabı giy."
+      }
+    },
+    "tbilisi-sulphur-baths": {
+      "title": "Kükürt hamamları",
+      "description": "Abanotubani'nin tuğla kubbeli hamamlarında sıcak kaynak suyu.",
+      "tips": {
+        "1": "Özel odaları önceden ayırtmak gerekebilir.",
+        "2": "Kese hizmeti ayrıca ücretlendirilir."
+      }
+    },
+    "tbilisi-supra": {
+      "title": "Gürcü sofrası",
+      "description": "Hinkali, haçapuri ve yerel şaraplarla uzun ve cömert bir akşam yemeği.",
+      "tips": {
+        "1": "Hinkalinin sapı yenmez, tabağın kenarına bırakılır.",
+        "2": "Yemekler paylaşmak için büyük gelir."
+      }
+    },
+    "tbilisi-narikala": {
+      "title": "Narikala Kalesi",
+      "description": "Teleferikle çıkılan kaleden eski şehre ve nehre geniş manzara.",
+      "tips": {
+        "1": "Teleferik için şehir kartı kullanılabilir.",
+        "2": "Gün batımında kalabalık artar."
+      }
     }
   },
   "routes": {
@@ -683,6 +791,39 @@
       "notes": {
         "d1-s2": "Yaklaşık 1.350 basamak; su al ve gün ortasından kaçın.",
         "d3-s1": "Kotor'dan otobüsle yaklaşık 25 dakika."
+      }
+    },
+    "sarajevo-old-town-days": {
+      "title": "Saraybosna'da iki gün",
+      "days": {
+        "1": "Çarşıdan tabyaya",
+        "2": "Kuşatmanın izinde"
+      },
+      "notes": {
+        "d1-s3": "Gün batımından yarım saat önce çıkmaya başla.",
+        "d2-s1": "Müze küçük; ziyaret yaklaşık bir saat sürer."
+      }
+    },
+    "lisbon-hills-days": {
+      "title": "Lizbon tepelerinde iki gün",
+      "days": {
+        "1": "Alfama ve fado",
+        "2": "Belém kıyısı"
+      },
+      "notes": {
+        "d1-s2": "Martim Moniz durağından binersen oturacak yer bulabilirsin.",
+        "d2-s1": "Şehir merkezinden 15 numaralı tramvayla gidilir."
+      }
+    },
+    "tbilisi-old-quarter-days": {
+      "title": "Tiflis'te iki gün",
+      "days": {
+        "1": "Eski şehir ve kale",
+        "2": "Hamam ve sofra"
+      },
+      "notes": {
+        "d1-s2": "Teleferik Rike Parkı'ndan kalkar.",
+        "d2-s1": "Hafta sonları özel odalar çabuk dolar."
       }
     }
   }

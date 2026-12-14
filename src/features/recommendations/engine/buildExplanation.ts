@@ -1,6 +1,7 @@
 import { ENGINE_CONFIG } from './config';
 import { checkPreferences } from './preferenceChecks';
 import { vibeFit } from './scoreCity';
+import { estimateTripCost, tripDays } from './tripFilters';
 
 import type { NormalizedInput } from './normalizeInput';
 import type { Explanation } from './types';
@@ -38,6 +39,14 @@ export function buildExplanation(city: City, input: NormalizedInput): CityExplan
   if (reasons.length === 0) {
     // Passed the threshold through an even spread of moderate scores.
     reasons.push({ key: 'recommendations.why.balancedMix', params: {} });
+  }
+
+  if (input.filters.budgetAmount !== undefined) {
+    const days = tripDays(city, input.preferences);
+    const estimate = estimateTripCost(city, days);
+    if (estimate !== null) {
+      reasons.push({ key: 'recommendations.why.withinBudget', params: { estimate, days } });
+    }
   }
 
   for (const { isMatch, explanation } of checkPreferences(city, input.preferences)) {

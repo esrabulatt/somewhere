@@ -6,7 +6,7 @@ import { MAX_SELECTED_VIBES, STORAGE_KEYS } from '@/shared/constants';
 
 import { zustandStorage } from './storage';
 
-import type { TravelPreferences, VibeId } from '@/data/schemas';
+import type { DestinationArea, TravelPreferences, TripFilters, VibeId } from '@/data/schemas';
 
 /** What `toggleVibe` did, so the UI can react (e.g. shake the card on `limitReached`). */
 export type ToggleVibeResult = 'added' | 'removed' | 'limitReached';
@@ -15,16 +15,21 @@ type SelectionState = {
   /** In picking order: index 0 is the most important vibe. */
   selectedVibes: VibeId[];
   preferences: TravelPreferences;
+  /** Budget and destination areas, chosen before the vibes. */
+  filters: TripFilters;
   toggleVibe: (vibeId: VibeId) => ToggleVibeResult;
   clearVibes: () => void;
   setPreferences: (preferences: TravelPreferences) => void;
   clearPreferences: () => void;
+  /** `undefined` removes the budget limit. */
+  setBudgetAmount: (amount: number | undefined) => void;
+  toggleArea: (area: DestinationArea) => void;
   resetSelection: () => void;
 };
 
-const INITIAL_SELECTION = { selectedVibes: [], preferences: {} } satisfies Pick<
+const INITIAL_SELECTION = { selectedVibes: [], preferences: {}, filters: {} } satisfies Pick<
   SelectionState,
-  'selectedVibes' | 'preferences'
+  'selectedVibes' | 'preferences' | 'filters'
 >;
 
 /**
@@ -51,22 +56,38 @@ export const useSelectionStore = create<SelectionState>()(
       clearVibes: () => set({ selectedVibes: [] }),
       setPreferences: (preferences) => set({ preferences }),
       clearPreferences: () => set({ preferences: {} }),
+      setBudgetAmount: (amount) => {
+        const { budgetAmount: _previous, ...rest } = get().filters;
+        set({ filters: amount === undefined ? rest : { ...rest, budgetAmount: amount } });
+      },
+      toggleArea: (area) => {
+        const { areas = [], ...rest } = get().filters;
+        const next = areas.includes(area)
+          ? areas.filter((item) => item !== area)
+          : [...areas, area];
+        set({ filters: next.length === 0 ? rest : { ...rest, areas: next } });
+      },
       resetSelection: () => set(INITIAL_SELECTION),
     }),
     {
       name: STORAGE_KEYS.selection,
       storage: zustandStorage,
-      partialize: ({ selectedVibes, preferences }) => ({ selectedVibes, preferences }),
+      partialize: ({ selectedVibes, preferences, filters }) => ({
+        selectedVibes,
+        preferences,
+        filters,
+      }),
       merge: (persisted, current) => {
         const parsed = recommendationRequestSchema.safeParse(persisted);
         if (!parsed.success) {
           return current;
         }
-        const { selectedVibes, preferences } = parsed.data;
+        const { selectedVibes, preferences, filters = {} } = parsed.data;
         return {
           ...current,
           selectedVibes: [...new Set(selectedVibes)].slice(0, MAX_SELECTED_VIBES),
           preferences,
+          filters,
         };
       },
     },

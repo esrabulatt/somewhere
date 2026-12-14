@@ -1,10 +1,13 @@
 export { citySchema } from './city.schema';
-export type { City, CityInput, DayRange } from './city.schema';
+export type { City, CityInput, DayRange, TripCost } from './city.schema';
 export {
   BUDGET_LEVELS,
   budgetLevelSchema,
   contentKeySchema,
   coordinatesSchema,
+  currencySchema,
+  DESTINATION_AREAS,
+  destinationAreaSchema,
   idSchema,
   SEASONS,
   seasonSchema,
@@ -18,6 +21,8 @@ export {
 export type {
   BudgetLevel,
   Coordinates,
+  Currency,
+  DestinationArea,
   Season,
   TransportMode,
   TravelerType,
@@ -33,8 +38,10 @@ export type { Route, RouteDay, RouteInput, RouteStop, RouteStopInput } from './r
 export { vibeSchema } from './vibe.schema';
 export type { Vibe, VibeId, VibeInput } from './vibe.schema';
 export {
+  MAX_BUDGET_AMOUNT,
   MAX_TRIP_DAYS,
   recommendationRequestSchema,
   travelPreferencesSchema,
+  tripFiltersSchema,
 } from './preferences.schema';
-export type { RecommendationRequest, TravelPreferences } from './preferences.schema';
+export type { RecommendationRequest, TravelPreferences, TripFilters } from './preferences.schema';

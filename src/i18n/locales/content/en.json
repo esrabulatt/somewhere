@@ -1,7 +1,10 @@
 {
   "countries": {
     "tr": "Türkiye",
-    "me": "Montenegro"
+    "me": "Montenegro",
+    "ba": "Bosnia and Herzegovina",
+    "pt": "Portugal",
+    "ge": "Georgia"
   },
   "vibes": {
     "sea": {
@@ -84,6 +87,15 @@
     },
     "kotor": {
       "summary": "Walled medieval streets at the far end of a fjord-like bay."
+    },
+    "sarajevo": {
+      "summary": "A valley city where an Ottoman bazaar meets Austro-Hungarian avenues, rich in coffee and stories."
+    },
+    "lisbon": {
+      "summary": "A capital spread over hills, with steep lanes, yellow trams and Atlantic light."
+    },
+    "tbilisi": {
+      "summary": "A lively Caucasus capital of wooden-balconied old quarters, sulphur baths and generous tables."
     }
   },
   "experiences": {
@@ -518,6 +530,102 @@
         "1": "Small boats take you to the island in a few minutes.",
         "2": "The town is small enough to explore on foot."
       }
+    },
+    "sarajevo-bascarsija": {
+      "title": "Baščaršija",
+      "description": "Coppersmiths' street, the Sebilj fountain and Ottoman-era shops.",
+      "tips": {
+        "1": "You can haggle over copperwork.",
+        "2": "Late-afternoon light is best for photos."
+      }
+    },
+    "sarajevo-coffee": {
+      "title": "Bosnian coffee",
+      "description": "Coffee brewed in a džezva, Turkish delight and an unhurried chat.",
+      "tips": {
+        "1": "It comes unsweetened; holding a sugar cube between your teeth is the custom.",
+        "2": "Some coffee houses take cash only."
+      }
+    },
+    "sarajevo-yellow-fortress": {
+      "title": "Yellow Fortress",
+      "description": "Sunset over the valley from an old bastion above the city.",
+      "tips": {
+        "1": "During Ramadan the iftar cannon is fired from here.",
+        "2": "The climb is steep; wear comfortable shoes."
+      }
+    },
+    "sarajevo-tunnel": {
+      "title": "Tunnel of Hope",
+      "description": "The tunnel that linked the city to the outside during the siege, and its small museum.",
+      "tips": {
+        "1": "About 20 minutes by taxi from the centre.",
+        "2": "A guided tour tells the story better."
+      }
+    },
+    "lisbon-alfama": {
+      "title": "Alfama",
+      "description": "Narrow stairways, tiled façades and viewpoints in the oldest quarter.",
+      "tips": {
+        "1": "The lanes are quiet early in the morning.",
+        "2": "Take in the view from Miradouro de Santa Luzia."
+      }
+    },
+    "lisbon-tram-28": {
+      "title": "Tram 28",
+      "description": "The old face of the city from a yellow tram climbing its hills.",
+      "tips": {
+        "1": "The first morning trams are less crowded.",
+        "2": "Mind your bag; pickpockets work this line."
+      }
+    },
+    "lisbon-belem": {
+      "title": "Belém",
+      "description": "Jerónimos Monastery, Belém Tower and the famous pastéis de nata.",
+      "tips": {
+        "1": "The queue at the pastry shop moves fast.",
+        "2": "Most museums are closed on Mondays."
+      }
+    },
+    "lisbon-fado": {
+      "title": "Fado night",
+      "description": "Live fado, Portugal's song of longing, in a small venue.",
+      "tips": {
+        "1": "Staying quiet during a song is the custom.",
+        "2": "Book ahead at popular places."
+      }
+    },
+    "tbilisi-old-town": {
+      "title": "Old Tbilisi",
+      "description": "Houses with wooden balconies, narrow lanes and church domes.",
+      "tips": {
+        "1": "The entrance halls of Sololaki are worth a look.",
+        "2": "Wear comfortable shoes for the slopes."
+      }
+    },
+    "tbilisi-sulphur-baths": {
+      "title": "Sulphur baths",
+      "description": "Hot spring water under the brick domes of Abanotubani.",
+      "tips": {
+        "1": "Private rooms may need booking ahead.",
+        "2": "A scrub costs extra."
+      }
+    },
+    "tbilisi-supra": {
+      "title": "Georgian feast",
+      "description": "A long, generous dinner of khinkali, khachapuri and local wine.",
+      "tips": {
+        "1": "The top knot of a khinkali is left on the plate.",
+        "2": "Dishes come large, made for sharing."
+      }
+    },
+    "tbilisi-narikala": {
+      "title": "Narikala Fortress",
+      "description": "A cable car up to the fortress, with wide views over the old town and river.",
+      "tips": {
+        "1": "The city card works on the cable car.",
+        "2": "It gets crowded at sunset."
+      }
     }
   },
   "routes": {
@@ -683,6 +791,39 @@
       "notes": {
         "d1-s2": "Around 1,350 steps; bring water and avoid midday.",
         "d3-s1": "About 25 minutes from Kotor by bus."
+      }
+    },
+    "sarajevo-old-town-days": {
+      "title": "Two days in Sarajevo",
+      "days": {
+        "1": "From the bazaar to the bastion",
+        "2": "In the footsteps of the siege"
+      },
+      "notes": {
+        "d1-s3": "Start walking up half an hour before sunset.",
+        "d2-s1": "The museum is small; a visit takes about an hour."
+      }
+    },
+    "lisbon-hills-days": {
+      "title": "Two days on Lisbon's hills",
+      "days": {
+        "1": "Alfama and fado",
+        "2": "The Belém waterfront"
+      },
+      "notes": {
+        "d1-s2": "Board at Martim Moniz to find a seat.",
+        "d2-s1": "Tram 15 runs there from the centre."
+      }
+    },
+    "tbilisi-old-quarter-days": {
+      "title": "Two days in Tbilisi",
+      "days": {
+        "1": "Old town and fortress",
+        "2": "Baths and a feast"
+      },
+      "notes": {
+        "d1-s2": "The cable car leaves from Rike Park.",
+        "d2-s1": "Private rooms fill up fast at weekends."
       }
     }
   }

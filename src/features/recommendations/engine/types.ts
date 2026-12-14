@@ -6,6 +6,7 @@ import type {
   TravelerType,
   TravelStyle,
   TravelPreferences,
+  TripFilters,
   VibeId,
 } from '@/data/schemas';
 
@@ -13,6 +14,8 @@ export type RecommendationInput = {
   /** In priority order; the first one matters most. */
   selectedVibes: readonly VibeId[];
   preferences?: TravelPreferences;
+  /** Hard limits: cities outside them are not recommended. */
+  filters?: TripFilters;
 };
 
 type VibeParams = { vibe: VibeId; score: number };
@@ -46,7 +49,12 @@ export type Explanation =
       key: 'recommendations.why.styleMatch' | 'recommendations.caveat.styleMismatch';
       params: { style: TravelStyle };
     }
-  | { key: 'recommendations.caveat.transportMismatch'; params: { transport: TransportMode } };
+  | { key: 'recommendations.caveat.transportMismatch'; params: { transport: TransportMode } }
+  | {
+      key: 'recommendations.why.withinBudget';
+      /** `estimate` is the whole trip for one person in TRY, over `days` days. */
+      params: { estimate: number; days: number };
+    };
 
 export type ExplanationKey = Explanation['key'];
 

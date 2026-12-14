@@ -373,4 +373,79 @@ export const experiences: ExperienceInput[] = [
     at: at(42.486, 18.699),
     palette: 'stone',
   }),
+  // Saraybosna
+  experience('sarajevo-bascarsija', 'sarajevo', ['culture', 'local-life', 'shopping'], {
+    minutes: 150,
+    price: 0,
+    at: at(43.8597, 18.4313),
+    palette: 'stone',
+  }),
+  experience('sarajevo-coffee', 'sarajevo', ['food', 'local-life'], {
+    minutes: 60,
+    price: 1,
+    at: at(43.859, 18.43),
+    palette: 'market',
+  }),
+  experience('sarajevo-yellow-fortress', 'sarajevo', ['photography', 'romantic'], {
+    minutes: 90,
+    price: 0,
+    at: at(43.8617, 18.4384),
+    palette: 'sunset',
+  }),
+  experience('sarajevo-tunnel', 'sarajevo', ['culture'], {
+    minutes: 120,
+    price: 1,
+    at: at(43.8197, 18.3383),
+    palette: 'stone',
+  }),
+  // Lizbon
+  experience('lisbon-alfama', 'lisbon', ['culture', 'photography', 'local-life'], {
+    minutes: 180,
+    price: 0,
+    at: at(38.7114, -9.13),
+    palette: 'stone',
+  }),
+  experience('lisbon-tram-28', 'lisbon', ['photography', 'local-life'], {
+    minutes: 60,
+    price: 1,
+    at: at(38.7139, -9.1334),
+    palette: 'city',
+  }),
+  experience('lisbon-belem', 'lisbon', ['culture', 'food'], {
+    minutes: 180,
+    price: 1,
+    at: at(38.697, -9.2063),
+    palette: 'sunset',
+  }),
+  experience('lisbon-fado', 'lisbon', ['nightlife', 'romantic'], {
+    minutes: 150,
+    price: 2,
+    at: at(38.7117, -9.129),
+    palette: 'night',
+  }),
+  // Tiflis
+  experience('tbilisi-old-town', 'tbilisi', ['culture', 'photography'], {
+    minutes: 180,
+    price: 0,
+    at: at(41.69, 44.807),
+    palette: 'stone',
+  }),
+  experience('tbilisi-sulphur-baths', 'tbilisi', ['wellness', 'romantic'], {
+    minutes: 90,
+    price: 2,
+    at: at(41.688, 44.811),
+    palette: 'valley',
+  }),
+  experience('tbilisi-supra', 'tbilisi', ['food', 'local-life'], {
+    minutes: 150,
+    price: 1,
+    at: at(41.6941, 44.8015),
+    palette: 'market',
+  }),
+  experience('tbilisi-narikala', 'tbilisi', ['photography', 'nature'], {
+    minutes: 120,
+    price: 1,
+    at: at(41.688, 44.8086),
+    palette: 'valley',
+  }),
 ];
