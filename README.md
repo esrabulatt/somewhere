@@ -75,6 +75,10 @@ Git hooks (Husky):
 - Bundle identifier and Android package: `com.somewhere.app`. Change them before the first store build; they cannot change after release.
 - The icon, Android adaptive icon layers, favicon and splash images in `assets/` are a map pin drawn in the theme colours. The splash has its own image for dark mode.
 
+## Photo credits
+
+- `assets/images/landing-cover.jpg`: aerial photo of a palm-lined beach by [Saud Edum](https://unsplash.com/photos/green-palm-tree-beside-blue-body-of-water-Mk-iBDS4CS0) on Unsplash, used under the [Unsplash License](https://unsplash.com/license). Resized to 1290 px wide.
+
 ## Manual accessibility check
 
 Automated tests cannot replace a screen reader. Before a release, go through the main flow with VoiceOver (iOS) and TalkBack (Android):
