@@ -1,7 +1,6 @@
 import { Pressable, View } from 'react-native';
 
 import Ionicons from '@expo/vector-icons/Ionicons';
-import { Image } from 'expo-image';
 import { useTranslation } from 'react-i18next';
 import Animated, {
   Extrapolation,
@@ -11,7 +10,7 @@ import Animated, {
 } from 'react-native-reanimated';
 import { SafeAreaView } from 'react-native-safe-area-context';
 
-import { ImageScrim, Text } from '@/shared/ui';
+import { ImageScrim, KenBurnsImage, Text } from '@/shared/ui';
 import { useAppTheme, useThemedStyles } from '@/theme';
 import landingCover from '@assets/images/landing-cover.jpg';
 
@@ -68,7 +67,7 @@ export function LandingHero({ offset, height, onSkip, onScrollCue }: LandingHero
   return (
     <View style={[styles.root, { height }]}>
       <Animated.View style={[styles.photo, photoStyle]}>
-        <Image source={landingCover} contentFit="cover" style={styles.photo} accessible={false} />
+        <KenBurnsImage source={landingCover} />
       </Animated.View>
       <ImageScrim />
       <SafeAreaView style={styles.overlay}>

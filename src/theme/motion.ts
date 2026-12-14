@@ -21,6 +21,12 @@ export const motion = {
   revealEndRatio: 0.7,
   /** How far (pt) a section slides up while it appears. */
   revealDistance: 24,
+  /** Slow "Ken Burns" drift of a cover photo: one leg of the loop (ms)… */
+  kenBurnsDuration: 14000,
+  /** …how far it zooms in… */
+  kenBurnsScale: 1.12,
+  /** …and how far (pt) it slides sideways. */
+  kenBurnsDrift: -16,
   favoritePopScale: 1.25,
   spring: { damping: 18, stiffness: 220, mass: 1 },
 } as const;

@@ -107,6 +107,9 @@
       "eyebrow": "Nereye değil, nasıl",
       "title": "Seyahatin ruhu"
     },
+    "launch": {
+      "start": "Keşfetmeye başla"
+    },
     "sections": {
       "feel": {
         "title": "Önce his",

@@ -20,6 +20,8 @@ export { CoverCaption } from './CoverCaption';
 export type { CoverCaptionProps } from './CoverCaption';
 export { ImageScrim } from './ImageScrim';
 export type { ImageScrimProps } from './ImageScrim';
+export { KenBurnsImage } from './KenBurnsImage';
+export type { KenBurnsImageProps } from './KenBurnsImage';
 export { ListRow } from './ListRow';
 export type { ListRowProps } from './ListRow';
 export { ListSkeleton } from './ListSkeleton';
