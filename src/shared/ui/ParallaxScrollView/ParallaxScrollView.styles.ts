@@ -3,9 +3,9 @@ import { StyleSheet } from 'react-native';
 import type { Theme } from '@/theme';
 
 export function makeStyles(theme: Theme) {
-  const { colors, spacing, sizes } = theme;
+  const { colors, spacing } = theme;
   return StyleSheet.create({
-    cover: { height: sizes.coverHeight, overflow: 'hidden', backgroundColor: colors.skeleton },
+    cover: { overflow: 'hidden', backgroundColor: colors.skeleton },
     image: { flex: 1 },
     content: {
       padding: spacing.lg,

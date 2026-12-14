@@ -136,6 +136,7 @@
   },
   "vibes": {
     "selection": {
+      "eyebrow": "Discover",
       "title": "How do you want to feel on your next trip?",
       "subtitle": "Pick up to {{max}} experiences. Your first pick matters most.",
       "count": "Selected: {{count}}/{{max}}",

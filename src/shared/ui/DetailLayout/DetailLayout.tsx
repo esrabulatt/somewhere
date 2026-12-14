@@ -11,6 +11,7 @@ import { Screen } from '../Screen';
 
 import { DETAIL_SKELETON_HEIGHT, makeStyles } from './DetailLayout.styles';
 
+import type { CoverCaptionProps } from '../CoverCaption';
 import type { CoverImage } from '../ParallaxScrollView';
 import type { QueryViewSource } from '../QueryView';
 import type { ReactNode } from 'react';
@@ -25,6 +26,8 @@ export type DetailLayoutProps<T> = {
   renderActions?: (item: T) => ReactNode;
   /** A cover photo turns the body into a parallax scroll view. */
   getCover?: (item: T) => CoverImage;
+  /** A title set on the cover photo (only with `getCover`). */
+  getCoverCaption?: (item: T) => CoverCaptionProps;
   children: (item: T) => ReactNode;
 };
 
@@ -38,6 +41,7 @@ export function DetailLayout<T>({
   notFoundMessage,
   renderActions,
   getCover,
+  getCoverCaption,
   children,
 }: DetailLayoutProps<T>) {
   const styles = useThemedStyles(makeStyles);
@@ -57,7 +61,12 @@ export function DetailLayout<T>({
       >
         {(loaded) =>
           getCover ? (
-            <ParallaxScrollView cover={getCover(loaded)}>{children(loaded)}</ParallaxScrollView>
+            <ParallaxScrollView
+              cover={getCover(loaded)}
+              {...(getCoverCaption && { caption: getCoverCaption(loaded) })}
+            >
+              {children(loaded)}
+            </ParallaxScrollView>
           ) : (
             <ScrollView contentContainerStyle={styles.content}>{children(loaded)}</ScrollView>
           )

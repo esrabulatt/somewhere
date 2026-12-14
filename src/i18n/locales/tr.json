@@ -136,6 +136,7 @@
   },
   "vibes": {
     "selection": {
+      "eyebrow": "Keşfet",
       "title": "Bir sonraki seyahatinde nasıl hissetmek istersin?",
       "subtitle": "En fazla {{max}} deneyim seç. İlk seçtiğin en önemlisi.",
       "count": "Seçilen: {{count}}/{{max}}",

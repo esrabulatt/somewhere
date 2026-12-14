@@ -16,6 +16,8 @@ export { Header } from './Header';
 export type { HeaderProps } from './Header';
 export { IconButton } from './IconButton';
 export type { IconButtonProps } from './IconButton';
+export { CoverCaption } from './CoverCaption';
+export type { CoverCaptionProps } from './CoverCaption';
 export { ImageScrim } from './ImageScrim';
 export type { ImageScrimProps } from './ImageScrim';
 export { ListRow } from './ListRow';

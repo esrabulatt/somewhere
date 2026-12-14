@@ -11,14 +11,19 @@ import Animated, {
 
 import { useAppTheme, useThemedStyles } from '@/theme';
 
+import { CoverCaption } from '../CoverCaption';
+
 import { makeStyles } from './ParallaxScrollView.styles';
 
+import type { CoverCaptionProps } from '../CoverCaption';
 import type { ReactNode } from 'react';
 
 export type CoverImage = { uri: string; blurhash?: string };
 
 export type ParallaxScrollViewProps = {
   cover: CoverImage;
+  /** A title set on the photo; the cover grows taller to hold it. */
+  caption?: CoverCaptionProps;
   children: ReactNode;
 };
 
@@ -26,13 +31,13 @@ export type ParallaxScrollViewProps = {
  * A scroll view with a full-width cover photo that moves at half speed and stretches when
  * pulled down. Runs on the UI thread; with "reduce motion" on, the cover scrolls normally.
  */
-export function ParallaxScrollView({ cover, children }: ParallaxScrollViewProps) {
+export function ParallaxScrollView({ cover, caption, children }: ParallaxScrollViewProps) {
   const { sizes, motion } = useAppTheme();
   const styles = useThemedStyles(makeStyles);
   const isReducedMotion = useReducedMotion();
   const scrollRef = useAnimatedRef<Animated.ScrollView>();
   const offset = useScrollOffset(scrollRef);
-  const height = sizes.coverHeight;
+  const height = caption === undefined ? sizes.coverHeight : sizes.coverHeightCaptioned;
 
   const coverStyle = useAnimatedStyle(() => {
     if (isReducedMotion) {
@@ -54,7 +59,7 @@ export function ParallaxScrollView({ cover, children }: ParallaxScrollViewProps)
 
   return (
     <Animated.ScrollView ref={scrollRef} scrollEventThrottle={16}>
-      <Animated.View style={[styles.cover, coverStyle]}>
+      <Animated.View style={[styles.cover, { height }, coverStyle]}>
         <Image
           source={cover.uri}
           placeholder={cover.blurhash === undefined ? null : { blurhash: cover.blurhash }}
@@ -63,6 +68,7 @@ export function ParallaxScrollView({ cover, children }: ParallaxScrollViewProps)
           style={styles.image}
           accessible={false}
         />
+        {caption === undefined ? null : <CoverCaption {...caption} />}
       </Animated.View>
       <View style={styles.content}>{children}</View>
     </Animated.ScrollView>

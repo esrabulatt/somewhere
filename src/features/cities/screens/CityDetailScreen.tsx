@@ -1,5 +1,3 @@
-import { View } from 'react-native';
-
 import { useRouter } from 'expo-router';
 import { useTranslation } from 'react-i18next';
 
@@ -7,7 +5,6 @@ import { countryContentKey } from '@/data';
 import { useContentTranslation } from '@/lib';
 import { DetailLayout, FavoriteButton, Text } from '@/shared/ui';
 import { useFavoriteToggle } from '@/store';
-import { useThemedStyles } from '@/theme';
 
 import { CityFacts } from '../components/CityFacts';
 import { CityHighlights } from '../components/CityHighlights';
@@ -16,8 +13,6 @@ import { CityMatch } from '../components/CityMatch';
 import { CityRoutes } from '../components/CityRoutes';
 import { CityVibeFit } from '../components/CityVibeFit';
 import { useCity } from '../hooks/useCity';
-
-import { makeStyles } from './CityDetailScreen.styles';
 
 import type { City } from '@/data';
 import type { CoverImage } from '@/shared/ui';
@@ -35,18 +30,9 @@ function SaveCityButton({ cityId }: { cityId: string }) {
 
 function CityDetailContent({ city }: { city: City }) {
   const tc = useContentTranslation();
-  const styles = useThemedStyles(makeStyles);
   return (
     <>
-      <View style={styles.intro}>
-        <Text variant="display" accessibilityRole="header">
-          {city.name}
-        </Text>
-        <Text variant="label" color="secondary">
-          {`${city.region}, ${tc(countryContentKey(city.countryCode))}`}
-        </Text>
-        <Text variant="body">{tc(city.summaryKey)}</Text>
-      </View>
+      <Text variant="body">{tc(city.summaryKey)}</Text>
       <CityMatch cityId={city.id} />
       <CityVibeFit city={city} />
       <CityFacts city={city} />
@@ -59,6 +45,7 @@ function CityDetailContent({ city }: { city: City }) {
 
 export function CityDetailScreen({ cityId }: { cityId: string }) {
   const { t } = useTranslation();
+  const tc = useContentTranslation();
   const router = useRouter();
   const query = useCity(cityId);
   return (
@@ -69,6 +56,10 @@ export function CityDetailScreen({ cityId }: { cityId: string }) {
       notFoundMessage={t('city.notFound.message')}
       renderActions={(city) => <SaveCityButton cityId={city.id} />}
       getCover={toCover}
+      getCoverCaption={(city) => ({
+        title: city.name,
+        eyebrow: `${city.region}, ${tc(countryContentKey(city.countryCode))}`,
+      })}
     >
       {(city) => <CityDetailContent city={city} />}
     </DetailLayout>

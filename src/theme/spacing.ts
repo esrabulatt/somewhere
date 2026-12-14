@@ -31,6 +31,10 @@ export const sizes = {
   mapHeight: 220,
   mapStrokeWidth: 4,
   coverHeight: 280,
+  /** Taller cover when a title is set on the photo. */
+  coverHeightCaptioned: 420,
+  /** Photo banner at the top of a tab. */
+  bannerHeight: 240,
   timelineDot: 12,
   timelineLine: 2,
   /** Longest comfortable line of reading text on wide screens. */

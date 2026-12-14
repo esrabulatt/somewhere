@@ -62,7 +62,9 @@ describe('after onboarding', () => {
 
   it('opens a city from a deep link and saves it', async () => {
     await renderApp('/city/kas');
-    expect(await screen.findByText('Kaş')).toBeOnTheScreen();
+    const title = await screen.findByRole('header', { name: 'Kaş' });
+    expect(title).toHaveTextContent('KAŞ');
+    expect(screen.getByText('ANTALYA, TÜRKİYE')).toBeOnTheScreen();
     await fireEvent.press(screen.getByTestId('city-save'));
     expect(screen.getByRole('button', { name: 'Kayıtlılardan çıkar' })).toBeOnTheScreen();
   });
