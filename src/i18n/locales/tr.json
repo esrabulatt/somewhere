@@ -108,7 +108,8 @@
       "title": "Seyahatin ruhu"
     },
     "launch": {
-      "start": "Keşfetmeye başla"
+      "start": "Keşfetmeye başla",
+      "swipeHint": "Keşfetmek için yukarı kaydır"
     },
     "sections": {
       "feel": {
@@ -218,7 +219,8 @@
     },
     "why": "Neden bu şehir?",
     "cost_one": "Kişi başı ≈ {{amount}} · {{count}} gün",
-    "cost_other": "Kişi başı ≈ {{amount}} · {{count}} gün"
+    "cost_other": "Kişi başı ≈ {{amount}} · {{count}} gün",
+    "position": "{{current}} / {{total}}"
   },
   "city": {
     "sections": {

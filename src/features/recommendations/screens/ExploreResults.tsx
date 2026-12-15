@@ -1,6 +1,6 @@
 import { useCallback, useMemo } from 'react';
 
-import { FlatList, View } from 'react-native';
+import { ScrollView, View } from 'react-native';
 
 import { useRouter } from 'expo-router';
 import { useTranslation } from 'react-i18next';
@@ -9,16 +9,12 @@ import { ROUTES } from '@/shared/constants';
 import { Button, Text } from '@/shared/ui';
 import { useThemedStyles } from '@/theme';
 
-import { CityResultCard } from '../components/CityResultCard';
+import { ResultCarousel } from '../components/ResultCarousel';
 import { useExplanationText } from '../hooks/useExplanationText';
 
 import { makeStyles } from './ExploreScreen.styles';
 
 import type { RecommendationResult } from '../engine';
-import type { ListRenderItem } from 'react-native';
-
-const keyExtractor = (result: RecommendationResult) => result.city.id;
-const NO_REASONS: readonly string[] = [];
 
 export function ExploreResults({ results }: { results: readonly RecommendationResult[] }) {
   const { t } = useTranslation();
@@ -33,39 +29,23 @@ export function ExploreResults({ results }: { results: readonly RecommendationRe
     [results, explain],
   );
 
-  const renderResult = useCallback<ListRenderItem<RecommendationResult>>(
-    ({ item }) => (
-      <CityResultCard
-        result={item}
-        reasons={reasonsByCity.get(item.city.id) ?? NO_REASONS}
-        onPress={openCity}
-      />
-    ),
-    [reasonsByCity, openCity],
-  );
-
   return (
-    <FlatList
-      data={results}
-      keyExtractor={keyExtractor}
-      renderItem={renderResult}
-      contentContainerStyle={styles.list}
-      ListHeaderComponent={
-        <View style={styles.intro}>
-          <Text variant="h1" accessibilityRole="header">
-            {t('results.title')}
-          </Text>
-          <Text variant="body" color="secondary">
-            {t('results.subtitle')}
-          </Text>
-          <Button
-            variant="ghost"
-            icon="options-outline"
-            label={t('results.editSearch')}
-            onPress={() => router.push(ROUTES.preferences)}
-          />
-        </View>
-      }
-    />
+    <ScrollView contentContainerStyle={styles.page}>
+      <View style={styles.intro}>
+        <Text variant="h1" accessibilityRole="header">
+          {t('results.title')}
+        </Text>
+        <Text variant="body" color="secondary">
+          {t('results.subtitle')}
+        </Text>
+        <Button
+          variant="ghost"
+          icon="options-outline"
+          label={t('results.editSearch')}
+          onPress={() => router.push(ROUTES.preferences)}
+        />
+      </View>
+      <ResultCarousel results={results} reasonsByCity={reasonsByCity} onOpenCity={openCity} />
+    </ScrollView>
   );
 }

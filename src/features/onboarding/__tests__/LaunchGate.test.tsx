@@ -1,4 +1,4 @@
-import { fireEvent, screen } from '@testing-library/react-native';
+import { fireEvent, screen, waitFor } from '@testing-library/react-native';
 
 import { useSelectionStore, useSettingsStore } from '@/store';
 import { renderApp } from '@/test';
@@ -17,8 +17,12 @@ describe('LaunchGate', () => {
     expect(screen.getByRole('header', { name: 'Seyahatin ruhu' })).toBeOnTheScreen();
     expect(screen.queryByText(DISCOVER_TITLE)).toBeNull();
 
+    expect(
+      screen.getByText('Keşfetmek için yukarı kaydır', { includeHiddenElements: true }),
+    ).toBeOnTheScreen();
+
     await fireEvent.press(screen.getByRole('button', { name: 'Keşfetmeye başla' }));
-    expect(screen.queryByTestId('launch-cover')).toBeNull();
+    await waitFor(() => expect(screen.queryByTestId('launch-cover')).toBeNull());
     expect(await screen.findByText(DISCOVER_TITLE)).toBeOnTheScreen();
   });
 

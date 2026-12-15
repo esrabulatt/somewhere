@@ -2,7 +2,8 @@ import { StyleSheet } from 'react-native';
 
 import type { Theme } from '@/theme';
 
-export const COVER_ASPECT_RATIO = 16 / 9;
+/** A taller photo than a list row: the card is a showcase in the results carousel. */
+export const COVER_ASPECT_RATIO = 4 / 3;
 
 export function makeStyles(theme: Theme) {
   const { colors, spacing, radius } = theme;

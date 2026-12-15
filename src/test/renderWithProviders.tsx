@@ -1,4 +1,5 @@
 import { render } from '@testing-library/react-native';
+import { GestureHandlerRootView } from 'react-native-gesture-handler';
 import { SafeAreaProvider } from 'react-native-safe-area-context';
 
 import { ThemeProvider } from '@/theme';
@@ -20,8 +21,10 @@ export function renderWithProviders(
   { theme = 'light' }: Options = {},
 ): Promise<RenderResult> {
   return render(
-    <SafeAreaProvider initialMetrics={SAFE_AREA_METRICS}>
-      <ThemeProvider preference={theme}>{ui}</ThemeProvider>
-    </SafeAreaProvider>,
+    <GestureHandlerRootView>
+      <SafeAreaProvider initialMetrics={SAFE_AREA_METRICS}>
+        <ThemeProvider preference={theme}>{ui}</ThemeProvider>
+      </SafeAreaProvider>
+    </GestureHandlerRootView>,
   );
 }

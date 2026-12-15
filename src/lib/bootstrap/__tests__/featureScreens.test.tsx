@@ -81,6 +81,15 @@ describe('city detail', () => {
     expect(screen.queryByTestId('city-vibe-sea')).toBeNull();
   });
 
+  it('keeps the back button and the city name in a bar pinned over the photo', async () => {
+    await renderApp('/city/kapadokya');
+    expect(
+      await screen.findByTestId('collapsing-header-title', { includeHiddenElements: true }),
+    ).toHaveTextContent('Kapadokya');
+    expect(screen.getByRole('button', { name: 'Geri' })).toBeOnTheScreen();
+    expect(screen.getByTestId('city-save')).toBeOnTheScreen();
+  });
+
   it('goes back to the tabs under a city opened from a link', async () => {
     await renderApp('/city/kas');
     await fireEvent.press(await screen.findByRole('button', { name: 'Geri' }));

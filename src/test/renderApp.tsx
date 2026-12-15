@@ -1,5 +1,6 @@
 import { QueryClientProvider } from '@tanstack/react-query';
 import { renderRouter } from 'expo-router/testing-library';
+import { GestureHandlerRootView } from 'react-native-gesture-handler';
 import { SafeAreaProvider } from 'react-native-safe-area-context';
 
 import { LaunchGate } from '@/features/onboarding';
@@ -30,19 +31,21 @@ function createTestRootLayout({ theme = 'light', withLaunchCover = false }: Rend
   return function TestRootLayout() {
     const client = createTestQueryClient();
     return (
-      <SafeAreaProvider initialMetrics={SAFE_AREA_METRICS}>
-        <QueryClientProvider client={client}>
-          <ThemeProvider preference={theme}>
-            {withLaunchCover ? (
-              <LaunchGate>
+      <GestureHandlerRootView>
+        <SafeAreaProvider initialMetrics={SAFE_AREA_METRICS}>
+          <QueryClientProvider client={client}>
+            <ThemeProvider preference={theme}>
+              {withLaunchCover ? (
+                <LaunchGate>
+                  <RootStack />
+                </LaunchGate>
+              ) : (
                 <RootStack />
-              </LaunchGate>
-            ) : (
-              <RootStack />
-            )}
-          </ThemeProvider>
-        </QueryClientProvider>
-      </SafeAreaProvider>
+              )}
+            </ThemeProvider>
+          </QueryClientProvider>
+        </SafeAreaProvider>
+      </GestureHandlerRootView>
     );
   };
 }

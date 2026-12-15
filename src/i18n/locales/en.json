@@ -108,7 +108,8 @@
       "title": "The soul of travel"
     },
     "launch": {
-      "start": "Start exploring"
+      "start": "Start exploring",
+      "swipeHint": "Swipe up to explore"
     },
     "sections": {
       "feel": {
@@ -218,7 +219,8 @@
     },
     "why": "Why this city?",
     "cost_one": "≈ {{amount}} per person · {{count}} day",
-    "cost_other": "≈ {{amount}} per person · {{count}} days"
+    "cost_other": "≈ {{amount}} per person · {{count}} days",
+    "position": "{{current}} of {{total}}"
   },
   "city": {
     "sections": {

@@ -2,6 +2,7 @@ import { ScrollView } from 'react-native';
 
 import { useThemedStyles } from '@/theme';
 
+import { CollapsingHeader } from '../CollapsingHeader';
 import { EmptyState } from '../EmptyState';
 import { Header } from '../Header';
 import { ListSkeleton } from '../ListSkeleton';
@@ -33,7 +34,11 @@ export type DetailLayoutProps<T> = {
 
 const SKELETON_COUNT = 3;
 
-/** Frame of every detail screen: back header, the four data states and a scrolling body. */
+/**
+ * Frame of every detail screen: back header, the four data states and a scrolling body.
+ * With a cover photo the loaded page runs edge to edge: the photo goes up behind the status
+ * bar and a bar with the back button and the title stays pinned on top as it scrolls.
+ */
 export function DetailLayout<T>({
   query,
   onBackPress,
@@ -46,12 +51,33 @@ export function DetailLayout<T>({
 }: DetailLayoutProps<T>) {
   const styles = useThemedStyles(makeStyles);
   const item = query.data ?? undefined;
+  const actions = item !== undefined && renderActions ? renderActions(item) : undefined;
+  if (item !== undefined && getCover) {
+    const caption = getCoverCaption?.(item);
+    return (
+      <Screen edges={['left', 'right']}>
+        <ParallaxScrollView
+          cover={getCover(item)}
+          isUnderStatusBar
+          {...(caption && { caption })}
+          renderOverlay={(offset, coverHeight) => (
+            <CollapsingHeader
+              offset={offset}
+              coverHeight={coverHeight}
+              onBackPress={onBackPress}
+              {...(caption && { title: caption.title })}
+              {...(actions !== undefined && { right: actions })}
+            />
+          )}
+        >
+          {children(item)}
+        </ParallaxScrollView>
+      </Screen>
+    );
+  }
   return (
     <Screen edges={['top', 'left', 'right']}>
-      <Header
-        onBackPress={onBackPress}
-        right={item !== undefined && renderActions ? renderActions(item) : undefined}
-      />
+      <Header onBackPress={onBackPress} right={actions} />
       <QueryView
         query={query}
         loading={<ListSkeleton count={SKELETON_COUNT} itemHeight={DETAIL_SKELETON_HEIGHT} />}
@@ -59,18 +85,9 @@ export function DetailLayout<T>({
           <EmptyState icon="help-circle-outline" title={notFoundTitle} message={notFoundMessage} />
         }
       >
-        {(loaded) =>
-          getCover ? (
-            <ParallaxScrollView
-              cover={getCover(loaded)}
-              {...(getCoverCaption && { caption: getCoverCaption(loaded) })}
-            >
-              {children(loaded)}
-            </ParallaxScrollView>
-          ) : (
-            <ScrollView contentContainerStyle={styles.content}>{children(loaded)}</ScrollView>
-          )
-        }
+        {(loaded) => (
+          <ScrollView contentContainerStyle={styles.content}>{children(loaded)}</ScrollView>
+        )}
       </QueryView>
     </Screen>
   );

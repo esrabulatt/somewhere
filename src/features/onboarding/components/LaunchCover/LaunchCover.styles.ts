@@ -8,5 +8,6 @@ export function makeStyles(theme: Theme) {
     root: { ...StyleSheet.absoluteFill, overflow: 'hidden', backgroundColor: colors.primary },
     content: { flex: 1, paddingHorizontal: spacing.xl, paddingBottom: spacing.xl },
     title: { flex: 1, justifyContent: 'center', alignItems: 'center', gap: spacing.md },
+    cue: { alignItems: 'center', gap: spacing.xxs, marginBottom: spacing.lg },
   });
 }

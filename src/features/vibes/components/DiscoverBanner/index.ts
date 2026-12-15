@@ -1,0 +1,1 @@
+export { DiscoverBanner } from './DiscoverBanner';

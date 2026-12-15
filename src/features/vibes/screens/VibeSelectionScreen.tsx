@@ -2,15 +2,14 @@ import { useCallback } from 'react';
 
 import { FlatList, View } from 'react-native';
 
-import { Image } from 'expo-image';
 import { useRouter } from 'expo-router';
 import { useTranslation } from 'react-i18next';
 
 import { MAX_SELECTED_VIBES, ROUTES } from '@/shared/constants';
-import { CoverCaption, EmptyState, QueryView, Screen, Skeleton, Text } from '@/shared/ui';
+import { EmptyState, QueryView, Screen, Skeleton, Text } from '@/shared/ui';
 import { useThemedStyles } from '@/theme';
-import discoverBanner from '@assets/images/landing-cover.jpg';
 
+import { DiscoverBanner } from '../components/DiscoverBanner';
 import { SelectionFooter } from '../components/SelectionFooter';
 import { VibeCard } from '../components/VibeCard';
 import { useVibes } from '../hooks/useVibes';
@@ -44,19 +43,7 @@ export function VibeSelectionScreen() {
 
   const intro = (
     <View style={styles.intro}>
-      <View style={styles.banner}>
-        <Image
-          source={discoverBanner}
-          contentFit="cover"
-          style={styles.bannerImage}
-          accessible={false}
-        />
-        <CoverCaption
-          eyebrow={t('vibes.selection.eyebrow')}
-          title={t('vibes.selection.title')}
-          titleVariant="h1"
-        />
-      </View>
+      <DiscoverBanner />
       <Text variant="body" color="secondary">
         {t('vibes.selection.subtitle', { max: MAX_SELECTED_VIBES })}
       </Text>
