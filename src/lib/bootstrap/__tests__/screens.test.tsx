@@ -7,7 +7,7 @@ import { renderApp } from '@/test';
 beforeEach(() => {
   useSettingsStore.setState({ hasSeenOnboarding: true, language: null, themePreference: 'system' });
   useSelectionStore.setState({ selectedVibes: [], preferences: {} });
-  useJourneyStore.setState({ routeId: null });
+  useJourneyStore.setState({ activeCityId: null, drafts: {} });
   useFavoritesStore.getState().clearFavorites();
 });
 

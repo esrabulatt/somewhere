@@ -6,7 +6,7 @@ import { firstOf, renderApp } from '@/test';
 function resetStores({ hasSeenOnboarding }: { hasSeenOnboarding: boolean }) {
   useSettingsStore.setState({ hasSeenOnboarding, language: null, themePreference: 'system' });
   useSelectionStore.setState({ selectedVibes: [], preferences: {} });
-  useJourneyStore.setState({ routeId: null });
+  useJourneyStore.setState({ activeCityId: null, drafts: {} });
 }
 
 describe('first launch', () => {
@@ -76,7 +76,7 @@ describe('after onboarding', () => {
     const title = await screen.findByRole('header', { name: 'Kaş' });
     expect(title).toHaveTextContent('KAŞ');
     expect(screen.getByText('ANTALYA, TÜRKİYE')).toBeOnTheScreen();
-    expect(screen.getByText('Kişi başı ₺16.500 (3 gün)')).toBeOnTheScreen();
+    expect(screen.getByTestId('plan-total')).toBeOnTheScreen();
     await fireEvent.press(screen.getByTestId('city-save'));
     expect(screen.getByRole('button', { name: 'Kayıtlılardan çıkar' })).toBeOnTheScreen();
   });
@@ -94,14 +94,15 @@ describe('after onboarding', () => {
   it('makes a route the journey shown on the My Journey tab', async () => {
     await renderApp('/route/kas-slow-coast');
     await fireEvent.press(await screen.findByTestId('route-set-journey'));
-    expect(useJourneyStore.getState().routeId).toBe('kas-slow-coast');
+    expect(useJourneyStore.getState().activeCityId).toBe('kas');
+    expect(useJourneyStore.getState().drafts.kas?.routeId).toBe('kas-slow-coast');
     expect(screen.getByRole('button', { name: 'Yolculuğun bu rota' })).toBeDisabled();
 
     await fireEvent.press(screen.getByRole('button', { name: 'Geri' }));
     await fireEvent.press(screen.getByTestId('tab-journey'));
-    expect(await screen.findByRole('button', { name: 'Şehri aç' })).toBeOnTheScreen();
-    await fireEvent.press(screen.getByRole('button', { name: 'Yolculuğu temizle' }));
-    expect(useJourneyStore.getState().routeId).toBeNull();
+    expect(await screen.findByRole('button', { name: 'Planı düzenle' })).toBeOnTheScreen();
+    await fireEvent.press(screen.getByRole('button', { name: 'Yolculuğu kaldır' }));
+    expect(useJourneyStore.getState().activeCityId).toBeNull();
   });
 
   it('can show onboarding again from the profile', async () => {
@@ -114,6 +115,6 @@ describe('after onboarding', () => {
     await renderApp();
     await fireEvent.press(screen.getByTestId('tab-journey'));
     expect(screen).toHavePathname('/journey');
-    expect(await screen.findByText('Henüz bir yolculuk seçmedin')).toBeOnTheScreen();
+    expect(await screen.findByText('Henüz bir yolculuk eklemedin')).toBeOnTheScreen();
   });
 });

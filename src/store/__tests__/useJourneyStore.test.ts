@@ -1,32 +1,87 @@
 import AsyncStorage from '@react-native-async-storage/async-storage';
 
 import { STORAGE_KEYS } from '@/shared/constants';
-import { useJourneyStore } from '@/store';
+import { EMPTY_TRIP_DRAFT, selectDraft, useJourneyStore } from '@/store';
 
 async function rehydrateFrom(state: unknown): Promise<void> {
   await AsyncStorage.setItem(STORAGE_KEYS.journey, JSON.stringify({ state, version: 0 }));
   await useJourneyStore.persist.rehydrate();
 }
 
+const draft = (cityId: string) => selectDraft(useJourneyStore.getState(), cityId);
+
 beforeEach(async () => {
   await AsyncStorage.clear();
-  useJourneyStore.getState().clearJourney();
+  useJourneyStore.setState({ activeCityId: null, drafts: {} });
 });
 
 describe('useJourneyStore', () => {
-  it('sets and clears the journey route', () => {
-    useJourneyStore.getState().setJourneyRoute('kas-slow-coast');
-    expect(useJourneyStore.getState().routeId).toBe('kas-slow-coast');
-    useJourneyStore.getState().clearJourney();
-    expect(useJourneyStore.getState().routeId).toBeNull();
+  it('starts with an empty plan for every city', () => {
+    expect(draft('kas')).toEqual(EMPTY_TRIP_DRAFT);
   });
 
-  it('restores a valid route id and ignores an invalid one', async () => {
-    await rehydrateFrom({ routeId: 'kas-slow-coast' });
-    expect(useJourneyStore.getState().routeId).toBe('kas-slow-coast');
+  it('keeps only the options the user changed', () => {
+    useJourneyStore.getState().setOption('kas', 'travelers', 3);
+    useJourneyStore.getState().setOption('kas', 'stay', 'luxury');
+    expect(draft('kas').options).toEqual({ travelers: 3, stay: 'luxury' });
+    expect(draft('bodrum')).toEqual(EMPTY_TRIP_DRAFT);
+  });
+
+  it('takes stops out and puts them back, and resets them with a new route', () => {
+    const { toggleStop, setRoute } = useJourneyStore.getState();
+    toggleStop('kapadokya', 'kapadokya-sunrise', 'd1-s2');
+    toggleStop('kapadokya', 'kapadokya-sunrise', 'd2-s1');
+    toggleStop('kapadokya', 'kapadokya-sunrise', 'd1-s2');
+    expect(draft('kapadokya')).toMatchObject({
+      routeId: 'kapadokya-sunrise',
+      removedStopIds: ['d2-s1'],
+    });
+
+    setRoute('kapadokya', 'kapadokya-sunrise');
+    expect(draft('kapadokya').removedStopIds).toEqual(['d2-s1']);
+    setRoute('kapadokya', 'kapadokya-valleys');
+    expect(draft('kapadokya')).toMatchObject({ routeId: 'kapadokya-valleys', removedStopIds: [] });
+
+    toggleStop('kapadokya', 'kapadokya-sunrise', 'd1-s1');
+    expect(draft('kapadokya')).toMatchObject({
+      routeId: 'kapadokya-sunrise',
+      removedStopIds: ['d1-s1'],
+    });
+  });
+
+  it('keeps the stops taken out when the same route becomes the journey', () => {
+    useJourneyStore.getState().toggleStop('kapadokya', 'kapadokya-sunrise', 'd1-s1');
+    useJourneyStore.getState().startJourney('kapadokya', 'kapadokya-sunrise');
+    expect(draft('kapadokya').removedStopIds).toEqual(['d1-s1']);
+  });
+
+  it('ticks packing items', () => {
+    useJourneyStore.getState().togglePacked('kas', 'sunscreen');
+    expect(draft('kas').packedItemIds).toEqual(['sunscreen']);
+    useJourneyStore.getState().togglePacked('kas', 'sunscreen');
+    expect(draft('kas').packedItemIds).toEqual([]);
+  });
+
+  it('makes a city the journey, optionally following a route, and clears it', () => {
+    useJourneyStore.getState().startJourney('kapadokya', 'kapadokya-valleys');
+    expect(useJourneyStore.getState().activeCityId).toBe('kapadokya');
+    expect(draft('kapadokya').routeId).toBe('kapadokya-valleys');
 
     useJourneyStore.getState().clearJourney();
-    await rehydrateFrom({ routeId: 'Not An Id' });
-    expect(useJourneyStore.getState().routeId).toBeNull();
+    expect(useJourneyStore.getState().activeCityId).toBeNull();
+    expect(draft('kapadokya').routeId).toBe('kapadokya-valleys');
+  });
+
+  it('restores a valid plan and ignores a broken one', async () => {
+    await rehydrateFrom({
+      activeCityId: 'kas',
+      drafts: { kas: { ...EMPTY_TRIP_DRAFT, options: { travelers: 2 } } },
+    });
+    expect(useJourneyStore.getState().activeCityId).toBe('kas');
+    expect(draft('kas').options).toEqual({ travelers: 2 });
+
+    useJourneyStore.setState({ activeCityId: null, drafts: {} });
+    await rehydrateFrom({ activeCityId: 'kas', drafts: { kas: { options: { travelers: 9 } } } });
+    expect(useJourneyStore.getState().activeCityId).toBeNull();
   });
 });

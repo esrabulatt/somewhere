@@ -3,7 +3,7 @@ import { useTranslation } from 'react-i18next';
 import { useContentTranslation } from '@/lib';
 import { useGoBack } from '@/shared/hooks';
 import { Button, DetailLayout, FavoriteButton, Text } from '@/shared/ui';
-import { useFavoriteToggle, useJourneyStore } from '@/store';
+import { selectDraft, useFavoriteToggle, useJourneyStore } from '@/store';
 
 import { RouteDayPlanner } from '../components/RouteDayPlanner';
 import { useRoute } from '../hooks/useRoute';
@@ -15,16 +15,19 @@ function SaveRouteButton({ routeId }: { routeId: string }) {
   return <FavoriteButton isSaved={isSaved} onToggle={toggle} testID="route-save" />;
 }
 
-function JourneyButton({ routeId }: { routeId: string }) {
+function JourneyButton({ route }: { route: Route }) {
   const { t } = useTranslation();
-  const isJourney = useJourneyStore((state) => state.routeId === routeId);
-  const setJourneyRoute = useJourneyStore((state) => state.setJourneyRoute);
+  const isJourney = useJourneyStore(
+    (state) =>
+      state.activeCityId === route.cityId && selectDraft(state, route.cityId).routeId === route.id,
+  );
+  const startJourney = useJourneyStore((state) => state.startJourney);
   return (
     <Button
       variant={isJourney ? 'secondary' : 'primary'}
       icon={isJourney ? 'checkmark-circle' : 'flag-outline'}
       label={isJourney ? t('route.isJourney') : t('route.setJourney')}
-      onPress={() => setJourneyRoute(routeId)}
+      onPress={() => startJourney(route.cityId, route.id)}
       isDisabled={isJourney}
       isFullWidth
       testID="route-set-journey"
@@ -43,7 +46,7 @@ function RouteDetailContent({ route }: { route: Route }) {
       <Text variant="label" color="secondary">
         {t('city.routeDays', { days: route.durationDays })}
       </Text>
-      <JourneyButton routeId={route.id} />
+      <JourneyButton route={route} />
       <RouteDayPlanner route={route} />
     </>
   );

@@ -1,6 +1,7 @@
 import { useTranslation } from 'react-i18next';
 
 import { countryContentKey } from '@/data';
+import { PlanActionBar, TripCalculator, TripPlanTabs, useTripPlan } from '@/features/planner';
 import { useContentTranslation } from '@/lib';
 import { useGoBack } from '@/shared/hooks';
 import { DetailLayout, FavoriteButton, Text } from '@/shared/ui';
@@ -30,14 +31,22 @@ function SaveCityButton({ cityId }: { cityId: string }) {
   return <FavoriteButton isSaved={isSaved} onToggle={toggle} testID="city-save" />;
 }
 
+function CityPlanBar({ city }: { city: City }) {
+  const plan = useTripPlan(city);
+  return <PlanActionBar city={city} plan={plan} />;
+}
+
 function CityDetailContent({ city }: { city: City }) {
   const tc = useContentTranslation();
+  const plan = useTripPlan(city);
   return (
     <>
       <Text variant="body">{tc(city.summaryKey)}</Text>
       <CityMatch cityId={city.id} />
       <CityVibeFit city={city} />
       <CityFacts city={city} />
+      <TripCalculator city={city} plan={plan} />
+      <TripPlanTabs cityId={city.id} plan={plan} />
       <CityHighlights city={city} />
       <CityStays city={city} />
       <CityDishes city={city} />
@@ -59,6 +68,7 @@ export function CityDetailScreen({ cityId }: { cityId: string }) {
       notFoundTitle={t('city.notFound.title')}
       notFoundMessage={t('city.notFound.message')}
       renderActions={(city) => <SaveCityButton cityId={city.id} />}
+      renderFooter={(city) => <CityPlanBar city={city} />}
       getCover={toCover}
       getCoverCaption={(city) => ({
         title: city.name,

@@ -1,3 +1,5 @@
+export { ActionBar } from './ActionBar';
+export type { ActionBarProps } from './ActionBar';
 export { Button } from './Button';
 export type { ButtonProps, ButtonVariant } from './Button';
 export { Card } from './Card';

@@ -29,6 +29,8 @@ export type DetailLayoutProps<T> = {
   getCover?: (item: T) => CoverImage;
   /** A title set on the cover photo (only with `getCover`). */
   getCoverCaption?: (item: T) => CoverCaptionProps;
+  /** A bar pinned under the page once the item has loaded (e.g. its main actions). */
+  renderFooter?: (item: T) => ReactNode;
   children: (item: T) => ReactNode;
 };
 
@@ -38,6 +40,7 @@ const SKELETON_COUNT = 3;
  * Frame of every detail screen: back header, the four data states and a scrolling body.
  * With a cover photo the loaded page runs edge to edge: the photo goes up behind the status
  * bar and a bar with the back button and the title stays pinned on top as it scrolls.
+ * An optional footer stays pinned under the page.
  */
 export function DetailLayout<T>({
   query,
@@ -47,11 +50,13 @@ export function DetailLayout<T>({
   renderActions,
   getCover,
   getCoverCaption,
+  renderFooter,
   children,
 }: DetailLayoutProps<T>) {
   const styles = useThemedStyles(makeStyles);
   const item = query.data ?? undefined;
   const actions = item !== undefined && renderActions ? renderActions(item) : undefined;
+  const footer = item !== undefined && renderFooter ? renderFooter(item) : null;
   if (item !== undefined && getCover) {
     const caption = getCoverCaption?.(item);
     return (
@@ -72,6 +77,7 @@ export function DetailLayout<T>({
         >
           {children(item)}
         </ParallaxScrollView>
+        {footer}
       </Screen>
     );
   }
@@ -89,6 +95,7 @@ export function DetailLayout<T>({
           <ScrollView contentContainerStyle={styles.content}>{children(loaded)}</ScrollView>
         )}
       </QueryView>
+      {footer}
     </Screen>
   );
 }

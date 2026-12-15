@@ -49,7 +49,7 @@ function collectText(
 function seedStores(url: string) {
   useSettingsStore.setState({ hasSeenOnboarding: url !== '/onboarding' });
   useSelectionStore.setState({ selectedVibes: ['sea', 'food'], preferences: {} });
-  useJourneyStore.setState({ routeId: 'kas-slow-coast' });
+  useJourneyStore.setState({ activeCityId: 'kas', drafts: {} });
   const { clearFavorites, toggleFavorite } = useFavoritesStore.getState();
   clearFavorites();
   toggleFavorite('city', 'kas');

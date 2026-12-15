@@ -237,8 +237,6 @@
     "facts": {
       "seasons": "En iyi dönem",
       "days": "Önerilen süre",
-      "tripCost": "Tahmini maliyet",
-      "tripCostValue": "Kişi başı {{amount}} ({{days}} gün)",
       "dayRange": "{{min}}–{{max}} gün"
     },
     "unknown": "Bilgi mevcut değil",
@@ -314,11 +312,17 @@
   },
   "journey": {
     "title": "Yolculuğum",
-    "clear": "Yolculuğu temizle",
-    "openCity": "Şehri aç",
+    "clear": "Yolculuğu kaldır",
+    "openCity": "Planı düzenle",
+    "budgetTitle": "Bütçe özeti",
+    "planTitle": "Gezi planı",
+    "planStops_one": "{{count}} durak",
+    "planStops_other": "{{count}} durak",
+    "packingTitle": "Hazırlık",
+    "setup": "{{people}} kişi · {{stay}} · {{transport}}",
     "empty": {
-      "title": "Henüz bir yolculuk seçmedin",
-      "message": "Bir şehrin rotasını aç ve \"Yolculuğum olarak seç\"e dokun.",
+      "title": "Henüz bir yolculuk eklemedin",
+      "message": "Bir şehrin sayfasında \"Yolculuğuma ekle\"ye dokun; planın, bütçen ve hazırlık listen burada toplanır.",
       "action": "Önerilere göz at"
     }
   },
@@ -354,6 +358,99 @@
         "confirm": "Temizle",
         "done": "Kaydedilenler temizlendi"
       }
+    }
+  },
+  "planner": {
+    "section": "Planın",
+    "calculator": {
+      "title": "Bütçeni hesapla",
+      "travelers": "Kişi sayısı",
+      "stay": "Konaklama tipi",
+      "transport": "Ulaşım",
+      "note": "Tahminidir; gerçek fiyatlar tarihe ve mevsime göre değişir."
+    },
+    "stay": {
+      "economy": "Ekonomik",
+      "boutique": "Butik",
+      "luxury": "Lüks"
+    },
+    "transport": {
+      "ground": "Otobüs / Araç",
+      "flight": "Uçak"
+    },
+    "budget": {
+      "total": "Toplam tahmini maliyet",
+      "perPerson": "Kişi başı {{amount}} · {{span}}",
+      "span_one": "{{count}} gün, {{nights}} gece",
+      "span_other": "{{count}} gün, {{nights}} gece",
+      "parts": {
+        "travel": "Ulaşım (gidiş-dönüş)",
+        "stay": "Konaklama",
+        "spending": "Yeme-içme ve gezme"
+      },
+      "fits": "Bütçene uyuyor",
+      "over": "Bütçeni aşıyor",
+      "remaining": "Kişi başı {{amount}} artıyor.",
+      "excess": "Kişi başı {{amount}} fazla; konaklamayı ya da ulaşımı değiştirmeyi dene.",
+      "shareA11y": "Bütçenin yüzde {{percent}} kadarı",
+      "none": "Keşfet'te bir bütçe girersen bu planın ona uyup uymadığını burada görürsün.",
+      "unknown": "Bu şehir için henüz fiyat bilgimiz yok."
+    },
+    "tabs": {
+      "a11y": "Plan bölümleri",
+      "itinerary": "Gezi Planı",
+      "packing": "Hazırlık Listesi"
+    },
+    "itinerary": {
+      "day": "{{day}}. Gün · {{title}}",
+      "parts": {
+        "morning": "Sabah",
+        "noon": "Öğle",
+        "evening": "Akşam"
+      },
+      "free": "Serbest zaman",
+      "remove": "{{name}} durağını plandan çıkar",
+      "restore": "{{name}} durağını plana geri ekle",
+      "removedTitle": "Plandan çıkardıkların",
+      "routesA11y": "Rota seç",
+      "openRoute": "Rotayı haritada gör",
+      "empty": "Bu şehir için henüz hazır bir gezi planı yok."
+    },
+    "packing": {
+      "season": "{{season}} için hazırlandı",
+      "progress": "{{done}}/{{total}} hazır",
+      "items": {
+        "id-card": "Kimlik kartı",
+        "passport": "Pasaport (vize gerekiyorsa vize)",
+        "currency": "Biraz yerel para ve kart",
+        "charger": "Şarj aleti ve powerbank",
+        "walking-shoes": "Rahat yürüyüş ayakkabısı",
+        "medicine": "Kişisel ilaçlar",
+        "sunscreen": "Güneş kremi",
+        "sun-hat": "Şapka ve güneş gözlüğü",
+        "swimwear": "Mayo ve havlu",
+        "light-jacket": "İnce bir ceket",
+        "umbrella": "Katlanır şemsiye",
+        "warm-coat": "Kalın mont",
+        "beanie-gloves": "Bere ve eldiven",
+        "daypack": "Küçük sırt çantası ve matara"
+      }
+    },
+    "actions": {
+      "add": "Yolculuğuma ekle",
+      "added": "Yolculuğumda",
+      "addedHint": "Yolculuğum sekmesini açar",
+      "map": "Haritada gör",
+      "mapA11y": "{{name}} konumunu harita uygulamasında açar",
+      "share": "Planı paylaş",
+      "shareA11y": "Rotayı ve bütçeyi metin olarak paylaşır",
+      "copied": "Kopyalandı"
+    },
+    "share": {
+      "title": "{{city}} gezi planım",
+      "budget": "Bütçe: {{total}} ({{people}} kişi, kişi başı {{perPerson}})",
+      "options": "{{stay}} konaklama · {{transport}}",
+      "footer": "Somewhere ile planlandı"
     }
   }
 }

@@ -237,8 +237,6 @@
     "facts": {
       "seasons": "Best time",
       "days": "Suggested stay",
-      "tripCost": "Estimated cost",
-      "tripCostValue": "{{amount}} per person ({{days}} days)",
       "dayRange": "{{min}}–{{max}} days"
     },
     "unknown": "Information not available",
@@ -314,11 +312,17 @@
   },
   "journey": {
     "title": "My Journey",
-    "clear": "Clear journey",
-    "openCity": "Open city",
+    "clear": "Remove the journey",
+    "openCity": "Edit the plan",
+    "budgetTitle": "Budget",
+    "planTitle": "Trip plan",
+    "planStops_one": "{{count}} stop",
+    "planStops_other": "{{count}} stops",
+    "packingTitle": "Packing",
+    "setup": "{{people}} people · {{stay}} · {{transport}}",
     "empty": {
-      "title": "No journey picked yet",
-      "message": "Open a city's route and tap \"Make this my journey\".",
+      "title": "No journey yet",
+      "message": "Tap \"Add to my journey\" on a city's page; your plan, budget and packing list will gather here.",
       "action": "Browse suggestions"
     }
   },
@@ -354,6 +358,99 @@
         "confirm": "Clear",
         "done": "Saved items cleared"
       }
+    }
+  },
+  "planner": {
+    "section": "Your plan",
+    "calculator": {
+      "title": "Work out your budget",
+      "travelers": "Travellers",
+      "stay": "Place to stay",
+      "transport": "Getting there",
+      "note": "An estimate; real prices change with the dates and the season."
+    },
+    "stay": {
+      "economy": "Budget",
+      "boutique": "Boutique",
+      "luxury": "Luxury"
+    },
+    "transport": {
+      "ground": "Bus / car",
+      "flight": "Plane"
+    },
+    "budget": {
+      "total": "Estimated total",
+      "perPerson": "{{amount}} per person · {{span}}",
+      "span_one": "{{count}} day, {{nights}} night",
+      "span_other": "{{count}} days, {{nights}} nights",
+      "parts": {
+        "travel": "Travel (return)",
+        "stay": "Stay",
+        "spending": "Food and getting around"
+      },
+      "fits": "Fits your budget",
+      "over": "Over your budget",
+      "remaining": "{{amount}} per person left over.",
+      "excess": "{{amount}} per person over; try another stay or way of travelling.",
+      "shareA11y": "{{percent}} percent of your budget",
+      "none": "Enter a budget in Discover to see here whether this plan fits it.",
+      "unknown": "We have no prices for this city yet."
+    },
+    "tabs": {
+      "a11y": "Plan sections",
+      "itinerary": "Trip plan",
+      "packing": "Packing list"
+    },
+    "itinerary": {
+      "day": "Day {{day}} · {{title}}",
+      "parts": {
+        "morning": "Morning",
+        "noon": "Afternoon",
+        "evening": "Evening"
+      },
+      "free": "Free time",
+      "remove": "Remove {{name}} from the plan",
+      "restore": "Put {{name}} back in the plan",
+      "removedTitle": "Taken out of the plan",
+      "routesA11y": "Choose a route",
+      "openRoute": "See the route on a map",
+      "empty": "There is no ready-made plan for this city yet."
+    },
+    "packing": {
+      "season": "Packed for {{season}}",
+      "progress": "{{done}} of {{total}} packed",
+      "items": {
+        "id-card": "ID card",
+        "passport": "Passport (and visa if needed)",
+        "currency": "Some local cash and a card",
+        "charger": "Charger and power bank",
+        "walking-shoes": "Comfortable walking shoes",
+        "medicine": "Personal medicines",
+        "sunscreen": "Sunscreen",
+        "sun-hat": "Hat and sunglasses",
+        "swimwear": "Swimwear and towel",
+        "light-jacket": "A light jacket",
+        "umbrella": "Folding umbrella",
+        "warm-coat": "Warm coat",
+        "beanie-gloves": "Beanie and gloves",
+        "daypack": "Small backpack and water bottle"
+      }
+    },
+    "actions": {
+      "add": "Add to my journey",
+      "added": "In my journey",
+      "addedHint": "Opens the My Journey tab",
+      "map": "See on map",
+      "mapA11y": "Opens {{name}} in your maps app",
+      "share": "Share the plan",
+      "shareA11y": "Shares the route and budget as text",
+      "copied": "Copied"
+    },
+    "share": {
+      "title": "My {{city}} trip plan",
+      "budget": "Budget: {{total}} ({{people}} people, {{perPerson}} each)",
+      "options": "{{stay}} stay · {{transport}}",
+      "footer": "Planned with Somewhere"
     }
   }
 }

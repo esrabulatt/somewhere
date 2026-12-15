@@ -8,3 +8,6 @@ export { haptics } from './haptics';
 export { isIconName } from './iconName';
 export { logger } from './logger';
 export { MAX_CENTRED_DELTA, regionAround, regionForPoints } from './mapRegion';
+export { mapUrl, openInMaps } from './openInMaps';
+export { shareText } from './shareText';
+export type { ShareOutcome } from './shareText';
