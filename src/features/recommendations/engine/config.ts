@@ -13,8 +13,6 @@ export const ENGINE_CONFIG = {
   goodVibeScore: 60,
   /** Fit of a list-based preference (season, travellers…) that the city does not offer. */
   listMissScore: 30,
-  /** Fit of a budget that is this many levels away, by distance 0, 1, 2. */
-  budgetScoreByDistance: [100, 50, 0],
   maxResults: 10,
   /** Trip length used to price a city when neither the user nor the city gives one. */
   defaultTripDays: 3,

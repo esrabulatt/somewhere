@@ -90,7 +90,7 @@ describe('profile data settings', () => {
   });
 
   it('asks before resetting the picks and clearing saved items', async () => {
-    useSelectionStore.setState({ selectedVibes: ['sea'], preferences: { budget: 'low' } });
+    useSelectionStore.setState({ selectedVibes: ['sea'], preferences: { season: 'summer' } });
     useFavoritesStore.getState().toggleFavorite('experience', 'kas-kekova-kayak');
     const alert = confirmNextAlert();
     await renderApp('/profile');

@@ -29,7 +29,6 @@ export const validCity: CityInput = {
   blurhash: 'LEHV6nWB2yk8pyo0adR*.7kCMdnj',
   summaryKey: 'cities.kas.summary',
   vibeScores: { sea: 92 },
-  budgetLevel: 'medium',
   bestSeasons: ['summer'],
   recommendedDays: { min: 3, max: 5 },
   suitableFor: ['couple'],

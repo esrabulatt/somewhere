@@ -17,6 +17,7 @@ export function makeStyles(theme: Theme) {
       borderRadius: radius.pill,
       backgroundColor: colors.primaryMuted,
     },
+    cost: { flexDirection: 'row', gap: spacing.sm, alignItems: 'center' },
     reason: { flexDirection: 'row', gap: spacing.sm, alignItems: 'flex-start' },
     reasonText: { flex: 1 },
   });

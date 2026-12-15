@@ -23,9 +23,6 @@ export const blurhashSchema = z.string().refine(isValidBlurhash, { message: 'Inv
 export const SEASONS = ['spring', 'summer', 'autumn', 'winter'] as const;
 export const seasonSchema = z.enum(SEASONS);
 
-export const BUDGET_LEVELS = ['low', 'medium', 'high'] as const;
-export const budgetLevelSchema = z.enum(BUDGET_LEVELS);
-
 export const TRAVELER_TYPES = ['solo', 'couple', 'friends', 'family'] as const;
 export const travelerTypeSchema = z.enum(TRAVELER_TYPES);
 
@@ -49,9 +46,17 @@ export function uniqueArray<T extends z.ZodType>(item: T): z.ZodArray<T> {
   });
 }
 
+/** An array of objects whose `id`s must not repeat (they are used as list keys). */
+export function uniqueById<T extends z.ZodType<{ id: string }>>(item: T) {
+  return z
+    .array(item)
+    .refine((values) => new Set(values.map((value) => value.id)).size === values.length, {
+      message: 'Ids must be unique',
+    });
+}
+
 export type Coordinates = z.infer<typeof coordinatesSchema>;
 export type Season = z.infer<typeof seasonSchema>;
-export type BudgetLevel = z.infer<typeof budgetLevelSchema>;
 export type TravelerType = z.infer<typeof travelerTypeSchema>;
 export type TravelStyle = z.infer<typeof travelStyleSchema>;
 export type TransportMode = z.infer<typeof transportModeSchema>;

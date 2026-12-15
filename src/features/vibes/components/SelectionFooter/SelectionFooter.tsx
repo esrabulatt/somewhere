@@ -32,11 +32,12 @@ export function SelectionFooter({
         </Text>
       )}
       <View style={styles.row}>
-        <Text variant="label" color="secondary">
+        <Text variant="label" color="secondary" style={styles.count}>
           {t('vibes.selection.count', { count, max: MAX_SELECTED_VIBES })}
         </Text>
         <Button
           variant="ghost"
+          isCompact
           label={t('vibes.selection.clear')}
           onPress={onClear}
           isDisabled={!hasSelection}

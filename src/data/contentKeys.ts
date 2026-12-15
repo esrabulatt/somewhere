@@ -9,7 +9,12 @@ export function countryContentKey(countryCode: string): string {
 export function collectContentKeys(dataset: Dataset): string[] {
   const keys = [
     ...dataset.vibes.flatMap((vibe) => [vibe.titleKey, vibe.descriptionKey]),
-    ...dataset.cities.flatMap((city) => [city.summaryKey, countryContentKey(city.countryCode)]),
+    ...dataset.cities.flatMap((city) => [
+      city.summaryKey,
+      countryContentKey(city.countryCode),
+      ...(city.stays ?? []).flatMap((stay) => [stay.nameKey, stay.conceptKey]),
+      ...(city.dishes ?? []).flatMap((dish) => [dish.nameKey, dish.descriptionKey]),
+    ]),
     ...dataset.experiences.flatMap((experience) => [
       experience.titleKey,
       experience.descriptionKey,

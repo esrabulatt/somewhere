@@ -27,7 +27,11 @@ describe('citySchema', () => {
     ['a vibe score above 100', { vibeScores: { sea: 101 } }],
     ['a fractional vibe score', { vibeScores: { sea: 50.5 } }],
     ['a lowercase country code', { countryCode: 'tr' }],
-    ['an unknown budget level', { budgetLevel: 'luxury' }],
+    ['an unknown destination area', { destinationArea: 'moon' }],
+    [
+      'a negative trip cost',
+      { tripCost: { currency: 'TRY', travelPerPerson: -1, dailyPerPerson: 1 } },
+    ],
     ['repeated seasons', { bestSeasons: ['summer', 'summer'] }],
     ['an inverted day range', { recommendedDays: { min: 5, max: 3 } }],
     ['no suitable traveller type', { suitableFor: [] }],

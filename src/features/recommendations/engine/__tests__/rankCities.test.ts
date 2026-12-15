@@ -56,7 +56,7 @@ describe('rankCities', () => {
   it('attaches scores and explanations to each result', () => {
     const [result] = rankCities([makeCity({ id: 'kas', vibeScores: { sea: 92 } })], {
       selectedVibes: ['sea'],
-      preferences: { budget: 'medium' },
+      preferences: { season: 'summer' },
     });
     // 92*0.7 + 100*0.3 = 94.4
     expect(result).toMatchObject({
@@ -64,7 +64,7 @@ describe('rankCities', () => {
       matchedVibes: ['sea'],
       reasons: [
         { key: 'recommendations.why.strongVibe', params: { vibe: 'sea', score: 92 } },
-        { key: 'recommendations.why.budgetMatch', params: { budget: 'medium' } },
+        { key: 'recommendations.why.seasonMatch', params: { season: 'summer' } },
       ],
       caveats: [],
     });

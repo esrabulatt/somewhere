@@ -16,6 +16,6 @@ export function makeStyles(theme: Theme) {
     },
     bannerImage: { ...StyleSheet.absoluteFill },
     skeletonGrid: { padding: spacing.lg, gap: spacing.md },
-    skeletonCell: { height: sizes.touchTarget * 3 },
+    skeletonCell: { height: sizes.vibeCardHeight },
   });
 }

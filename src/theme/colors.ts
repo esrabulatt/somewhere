@@ -39,6 +39,8 @@ export type ColorPalette = {
   scrimSoft: string;
   /** Photo darkening at the edges, behind the status bar and the scroll cue. */
   scrimStrong: string;
+  /** Barely-there darkening at the top of a photo card, where no text sits. */
+  scrimFaint: string;
 };
 
 export const lightColors: ColorPalette = {
@@ -74,6 +76,7 @@ export const lightColors: ColorPalette = {
   onImage: '#F7F5F0',
   scrimSoft: 'rgba(8, 20, 26, 0.62)',
   scrimStrong: 'rgba(8, 20, 26, 0.75)',
+  scrimFaint: 'rgba(8, 20, 26, 0.12)',
 };
 
 export const darkColors: ColorPalette = {
@@ -109,4 +112,5 @@ export const darkColors: ColorPalette = {
   onImage: '#F7F5F0',
   scrimSoft: 'rgba(8, 20, 26, 0.62)',
   scrimStrong: 'rgba(8, 20, 26, 0.75)',
+  scrimFaint: 'rgba(8, 20, 26, 0.12)',
 };

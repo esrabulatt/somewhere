@@ -1,5 +1,4 @@
 import type {
-  BudgetLevel,
   City,
   Season,
   TransportMode,
@@ -29,10 +28,6 @@ export type Explanation =
   | { key: 'recommendations.why.strongVibe' | 'recommendations.why.goodVibe'; params: VibeParams }
   | { key: 'recommendations.caveat.weakVibe'; params: VibeParams }
   | { key: 'recommendations.why.balancedMix'; params: Record<string, never> }
-  | {
-      key: 'recommendations.why.budgetMatch' | 'recommendations.caveat.budgetMismatch';
-      params: { budget: BudgetLevel };
-    }
   | {
       key: 'recommendations.why.seasonMatch' | 'recommendations.caveat.seasonMismatch';
       params: { season: Season };
@@ -75,4 +70,8 @@ export type RecommendationResult = CityScore & {
   matchedVibes: VibeId[];
   reasons: Explanation[];
   caveats: Explanation[];
+  /** Whole trip for one person (TRY) over `days` days, or null when the city has no price. */
+  estimate: TripEstimate | null;
 };
+
+export type TripEstimate = { amount: number; days: number };

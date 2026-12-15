@@ -1,4 +1,4 @@
-import { screen } from '@testing-library/react-native';
+import { screen, within } from '@testing-library/react-native';
 
 import { useSelectionStore, useSettingsStore } from '@/store';
 import { renderApp } from '@/test';
@@ -20,6 +20,9 @@ describe('budget and region search', () => {
     expect(screen.queryByText('Kotor')).toBeNull();
     expect(
       screen.getByText('Kişi başı tahmini ₺16.500 (3 gün), bütçene sığıyor'),
+    ).toBeOnTheScreen();
+    expect(
+      within(screen.getByTestId('result-kas-cost')).getByText('Kişi başı ≈ ₺16.500 · 3 gün'),
     ).toBeOnTheScreen();
   });
 

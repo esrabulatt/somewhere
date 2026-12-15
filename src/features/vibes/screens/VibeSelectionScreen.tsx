@@ -6,7 +6,6 @@ import { Image } from 'expo-image';
 import { useRouter } from 'expo-router';
 import { useTranslation } from 'react-i18next';
 
-import { TripFiltersPanel } from '@/features/preferences';
 import { MAX_SELECTED_VIBES, ROUTES } from '@/shared/constants';
 import { CoverCaption, EmptyState, QueryView, Screen, Skeleton, Text } from '@/shared/ui';
 import { useThemedStyles } from '@/theme';
@@ -25,7 +24,7 @@ import type { ListRenderItem } from 'react-native';
 const SKELETON_COUNT = 6;
 const keyExtractor = (vibe: Vibe) => vibe.id;
 
-/** Discover tab: pick 1-3 experiences in priority order, then go on to trip details. */
+/** Discover tab, step 1 of the search: pick 1-3 experiences in priority order. */
 export function VibeSelectionScreen() {
   const { t } = useTranslation();
   const router = useRouter();
@@ -58,10 +57,6 @@ export function VibeSelectionScreen() {
           titleVariant="h1"
         />
       </View>
-      <TripFiltersPanel />
-      <Text variant="h3" accessibilityRole="header">
-        {t('vibes.selection.pickTitle')}
-      </Text>
       <Text variant="body" color="secondary">
         {t('vibes.selection.subtitle', { max: MAX_SELECTED_VIBES })}
       </Text>
@@ -101,7 +96,7 @@ export function VibeSelectionScreen() {
         count={selectedVibes.length}
         isLimitMessageVisible={isLimitMessageVisible}
         onClear={handleClear}
-        onContinue={() => router.push(ROUTES.preferences)}
+        onContinue={() => router.push(ROUTES.trip)}
       />
     </Screen>
   );

@@ -1,10 +1,4 @@
-export {
-  BUDGET_LEVELS,
-  SEASONS,
-  TRANSPORT_MODES,
-  TRAVEL_STYLES,
-  TRAVELER_TYPES,
-} from '@/data/schemas';
+export { SEASONS, TRANSPORT_MODES, TRAVEL_STYLES, TRAVELER_TYPES } from '@/data/schemas';
 
 /** Trip lengths offered as choices, stored as a day count the engine can compare. */
 export const DURATION_OPTIONS = [2, 4, 7] as const;

@@ -10,6 +10,7 @@ export const textColors = [
   'brand',
   'accent',
   'onPrimary',
+  'onAccent',
   'error',
   'success',
   'onImage',
@@ -39,6 +40,7 @@ export function makeStyles(theme: Theme) {
     error: { color: colors.error },
     success: { color: colors.success },
     onImage: { color: colors.onImage },
+    onAccent: { color: colors.onAccent },
     center: { textAlign: 'center' },
   });
 }

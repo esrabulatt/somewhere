@@ -21,7 +21,7 @@ export function PreferencesScreen() {
 
   const showResults = (save: () => void) => {
     save();
-    router.navigate(ROUTES.explore);
+    router.dismissTo(ROUTES.explore);
   };
 
   return (

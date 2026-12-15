@@ -1,8 +1,6 @@
 export { citySchema } from './city.schema';
-export type { City, CityInput, DayRange, TripCost } from './city.schema';
+export type { City, CityInput, DayRange, Dish, Stay, TripCost } from './city.schema';
 export {
-  BUDGET_LEVELS,
-  budgetLevelSchema,
   contentKeySchema,
   coordinatesSchema,
   currencySchema,
@@ -19,7 +17,6 @@ export {
   travelStyleSchema,
 } from './common.schema';
 export type {
-  BudgetLevel,
   Coordinates,
   Currency,
   DestinationArea,

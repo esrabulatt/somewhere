@@ -21,6 +21,7 @@ function byHighlight(city: City) {
   return (a: Experience, b: Experience) => rank(a) - rank(b);
 }
 
+/** "Must see & do": the city's experiences with a line on each, its duration and cost. */
 export function CityHighlights({ city }: { city: City }) {
   const { t } = useTranslation();
   const tc = useContentTranslation();
@@ -36,17 +37,19 @@ export function CityHighlights({ city }: { city: City }) {
         empty={null}
       >
         {(experiences) =>
-          [...experiences]
-            .sort(byHighlight(city))
-            .map((experience) => (
-              <ListRow
-                key={experience.id}
-                icon="star-outline"
-                title={tc(experience.titleKey)}
-                subtitle={formatDuration(experience.durationMinutes)}
-                onPress={() => router.push(ROUTES.experience(experience.id))}
-              />
-            ))
+          [...experiences].sort(byHighlight(city)).map((experience) => (
+            <ListRow
+              key={experience.id}
+              icon="star-outline"
+              title={tc(experience.titleKey)}
+              subtitle={tc(experience.descriptionKey)}
+              detail={t('city.sightDetail', {
+                duration: formatDuration(experience.durationMinutes),
+                price: t(`experience.priceLevels.${experience.priceLevel}`),
+              })}
+              onPress={() => router.push(ROUTES.experience(experience.id))}
+            />
+          ))
         }
       </QueryView>
     </Section>

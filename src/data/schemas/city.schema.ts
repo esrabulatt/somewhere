@@ -2,7 +2,6 @@ import { z } from 'zod';
 
 import {
   blurhashSchema,
-  budgetLevelSchema,
   contentKeySchema,
   coordinatesSchema,
   currencySchema,
@@ -14,6 +13,7 @@ import {
   travelerTypeSchema,
   travelStyleSchema,
   uniqueArray,
+  uniqueById,
 } from './common.schema';
 
 const vibeScoreSchema = z.int().min(0).max(100);
@@ -26,6 +26,22 @@ const tripCostSchema = z.object({
   currency: currencySchema,
   travelPerPerson: z.int().min(0),
   dailyPerPerson: z.int().positive(),
+});
+
+/** A neighbourhood to stay in, what it is like, and a typical price for one night. */
+const staySchema = z.object({
+  id: idSchema,
+  nameKey: contentKeySchema,
+  conceptKey: contentKeySchema,
+  /** Average price of a night for a double room. */
+  nightlyPrice: z.object({ currency: currencySchema, amount: z.int().positive() }),
+});
+
+/** A local dish worth trying. */
+const dishSchema = z.object({
+  id: idSchema,
+  nameKey: contentKeySchema,
+  descriptionKey: contentKeySchema,
 });
 
 const dayRangeSchema = z
@@ -49,7 +65,6 @@ export const citySchema = z.object({
   blurhash: blurhashSchema.optional(),
   summaryKey: contentKeySchema,
   vibeScores: z.record(idSchema, vibeScoreSchema),
-  budgetLevel: budgetLevelSchema,
   /** Missing means the price is not known; such cities are left out of budget searches. */
   tripCost: tripCostSchema.optional(),
   bestSeasons: uniqueArray(seasonSchema),
@@ -58,6 +73,10 @@ export const citySchema = z.object({
   travelStyles: uniqueArray(travelStyleSchema).min(1),
   transportModes: uniqueArray(transportModeSchema).min(1),
   highlightExperienceIds: uniqueArray(idSchema),
+  /** Best areas to stay in, best first. Missing means not known yet. */
+  stays: uniqueById(staySchema).max(3).optional(),
+  /** Local dishes to try. Missing means not known yet. */
+  dishes: uniqueById(dishSchema).max(4).optional(),
   routeIds: uniqueArray(idSchema),
 });
 
@@ -65,3 +84,5 @@ export type City = z.infer<typeof citySchema>;
 export type CityInput = z.input<typeof citySchema>;
 export type DayRange = z.infer<typeof dayRangeSchema>;
 export type TripCost = z.infer<typeof tripCostSchema>;
+export type Stay = z.infer<typeof staySchema>;
+export type Dish = z.infer<typeof dishSchema>;

@@ -9,6 +9,7 @@ import { useTranslation } from 'react-i18next';
 import { countryContentKey } from '@/data';
 import { useContentTranslation } from '@/lib';
 import { Card, ProgressBar, Text } from '@/shared/ui';
+import { formatMoney } from '@/shared/utils';
 import { useAppTheme, useThemedStyles } from '@/theme';
 
 import { makeStyles } from './CityResultCard.styles';
@@ -25,17 +26,26 @@ export type CityResultCardProps = {
 const VISIBLE_REASONS = 2;
 
 function CityResultCardComponent({ result, reasons, onPress }: CityResultCardProps) {
-  const { t } = useTranslation();
+  const { t, i18n } = useTranslation();
   const tc = useContentTranslation();
   const theme = useAppTheme();
   const styles = useThemedStyles(makeStyles);
-  const { city, matchScore } = result;
+  const { city, matchScore, estimate } = result;
   const place = `${city.region}, ${tc(countryContentKey(city.countryCode))}`;
+  const cost =
+    estimate === null
+      ? null
+      : t('results.cost', {
+          amount: formatMoney(estimate.amount, i18n.language),
+          count: estimate.days,
+        });
 
   return (
     <Card
       onPress={() => onPress(city.id)}
-      accessibilityLabel={`${city.name}, ${place}, ${t('results.matchA11y', { score: matchScore })}`}
+      accessibilityLabel={[city.name, place, t('results.matchA11y', { score: matchScore }), cost]
+        .filter((part) => part !== null)
+        .join(', ')}
       accessibilityHint={t('common.a11y.openDetailHint')}
       testID={`result-${city.id}`}
     >
@@ -61,6 +71,18 @@ function CityResultCardComponent({ result, reasons, onPress }: CityResultCardPro
             </Text>
           </View>
         </View>
+        {cost !== null && (
+          <View style={styles.cost} testID={`result-${city.id}-cost`}>
+            <Ionicons
+              name="wallet-outline"
+              size={theme.sizes.iconSm}
+              color={theme.colors.textSecondary}
+            />
+            <Text variant="label" color="primary">
+              {cost}
+            </Text>
+          </View>
+        )}
         <ProgressBar
           value={matchScore}
           accessibilityLabel={t('results.matchA11y', { score: matchScore })}
@@ -70,8 +92,8 @@ function CityResultCardComponent({ result, reasons, onPress }: CityResultCardPro
             {t('results.why')}
           </Text>
         )}
-        {reasons.slice(0, VISIBLE_REASONS).map((reason) => (
-          <View key={reason} style={styles.reason}>
+        {reasons.slice(0, VISIBLE_REASONS).map((reason, index) => (
+          <View key={`${index}:${reason}`} style={styles.reason}>
             <Ionicons
               name="checkmark-circle"
               size={theme.sizes.iconSm}

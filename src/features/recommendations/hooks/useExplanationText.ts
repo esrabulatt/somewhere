@@ -10,7 +10,7 @@ import type { Explanation } from '../engine';
 
 /**
  * Turns an engine explanation into a sentence: ids in its params become translated labels
- * (vibe titles from the catalogue, budget/season/... from the travel vocabulary).
+ * (vibe titles from the catalogue, season/travellers/... from the travel vocabulary).
  */
 export function useExplanationText(): (explanation: Explanation) => string {
   const { t, i18n } = useTranslation();
@@ -28,7 +28,6 @@ export function useExplanationText(): (explanation: Explanation) => string {
       return t(explanation.key, {
         ...params,
         ...('vibe' in params && { vibe: vibeKey === undefined ? params.vibe : tc(vibeKey) }),
-        ...('budget' in params && { budget: t(`travel.budget.${params.budget}`) }),
         ...('season' in params && { season: t(`travel.season.${params.season}`) }),
         ...('travelers' in params && { travelers: t(`travel.travelers.${params.travelers}`) }),
         ...('style' in params && { style: t(`travel.style.${params.style}`) }),

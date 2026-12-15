@@ -80,10 +80,24 @@ describe('rankCities with filters', () => {
       filters: { budgetAmount: 20000, areas: ['domestic'] },
     });
     expect(results.map((result) => result.city.id)).toEqual(['cheap']);
+    expect(results[0]?.estimate).toEqual({ amount: 11000, days: 3 });
     expect(results[0]?.reasons).toContainEqual({
       key: 'recommendations.why.withinBudget',
       params: { estimate: 11000, days: 3 },
     });
+  });
+});
+
+describe('rankCities estimates', () => {
+  it('prices each result for the planned length, or leaves the price unknown', () => {
+    const results = rankCities(
+      [
+        makeCity({ id: 'priced', vibeScores: { sea: 90 }, tripCost: cost(1000, 2000) }),
+        makeCity({ id: 'unpriced', vibeScores: { sea: 80 } }),
+      ],
+      { selectedVibes: ['sea'], preferences: { durationDays: 4 } },
+    );
+    expect(results.map((result) => result.estimate)).toEqual([{ amount: 9000, days: 4 }, null]);
   });
 });
 

@@ -45,7 +45,7 @@ describe('preferences modal', () => {
   beforeEach(() => useSelectionStore.setState({ selectedVibes: ['sea'] }));
 
   it('skips by dropping any saved preferences', async () => {
-    useSelectionStore.setState({ preferences: { budget: 'high' } });
+    useSelectionStore.setState({ preferences: { season: 'winter' } });
     await renderApp('/preferences');
     await fireEvent.press(screen.getByRole('button', { name: 'Atla' }));
     expect(useSelectionStore.getState().preferences).toEqual({});
@@ -54,13 +54,15 @@ describe('preferences modal', () => {
 
   it('toggles an option off, clears the draft and closes without saving', async () => {
     useSelectionStore.setState({ preferences: { travelers: 'solo' } });
-    await renderApp('/');
-    await fireEvent.press(screen.getByTestId('vibes-continue'));
+    await renderApp('/trip');
+    await fireEvent.press(
+      await screen.findByRole('button', { name: 'Daha fazla tercih (süre, kiminle, mevsim)' }),
+    );
     await fireEvent.press(screen.getByRole('button', { name: 'Hafta sonu' }));
     await fireEvent.press(screen.getByRole('button', { name: 'Hafta sonu' }));
     await fireEvent.press(screen.getByRole('button', { name: 'Temizle' }));
     await fireEvent.press(screen.getByRole('button', { name: 'Kapat' }));
-    expect(screen).toHavePathname('/');
+    expect(screen).toHavePathname('/trip');
     expect(useSelectionStore.getState().preferences).toEqual({ travelers: 'solo' });
   });
 });

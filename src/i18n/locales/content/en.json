@@ -50,52 +50,432 @@
   },
   "cities": {
     "kas": {
-      "summary": "A slow-paced Mediterranean town of turquoise coves, dive sites and bougainvillea-lined streets."
+      "summary": "A slow-paced Mediterranean town of turquoise coves, dive sites and bougainvillea-lined streets.",
+      "stays": {
+        "center": {
+          "name": "Kaş centre (Uzunçarşı)",
+          "concept": "Boutique guesthouses in stone houses, a short walk from the harbour, bars and boat trips."
+        },
+        "peninsula": {
+          "name": "Çukurbağ Peninsula",
+          "concept": "Sea-view hotels and villas; quiet, with swimming from rocky platforms."
+        }
+      },
+      "dishes": {
+        "hibes": {
+          "name": "Hibeş",
+          "description": "An Antalya meze of tahini, lemon and chilli."
+        },
+        "piyaz": {
+          "name": "Antalya piyaz",
+          "description": "White bean salad dressed with tahini."
+        },
+        "seafood": {
+          "name": "Fresh fish and octopus",
+          "description": "The catch of the day or grilled octopus at the harbour restaurants."
+        }
+      }
     },
     "bozcaada": {
-      "summary": "A small Aegean island full of character: vineyards, wind and whitewashed streets."
+      "summary": "A small Aegean island full of character: vineyards, wind and whitewashed streets.",
+      "stays": {
+        "village": {
+          "name": "Market and Greek quarter",
+          "concept": "Boutique hotels in stone houses, lively streets at night, close to the castle."
+        },
+        "vineyards": {
+          "name": "Vineyards and the Ayazma road",
+          "concept": "Vineyard houses and bungalows; quiet, a bike ride from the coves."
+        }
+      },
+      "dishes": {
+        "tomato-jam": {
+          "name": "Tomato jam",
+          "description": "The island’s signature; have it at breakfast."
+        },
+        "kum-kurabiyesi": {
+          "name": "Kum kurabiyesi",
+          "description": "A crumbly shortbread made on the island."
+        },
+        "wine": {
+          "name": "Local wines",
+          "description": "Wines from island grapes such as Kuntra and Karalahna."
+        }
+      }
     },
     "ayvalik": {
-      "summary": "A food-lover's Aegean coast of olive oil, stone Greek houses and the tavernas of Cunda."
+      "summary": "A food-lover's Aegean coast of olive oil, stone Greek houses and the tavernas of Cunda.",
+      "stays": {
+        "old-town": {
+          "name": "Ayvalık old town",
+          "concept": "Guesthouses in restored Greek houses, right among the market and coffee houses."
+        },
+        "cunda": {
+          "name": "Cunda (Alibey Island)",
+          "concept": "Boutique hotels along the shore and long meyhane dinners."
+        }
+      },
+      "dishes": {
+        "toast": {
+          "name": "Ayvalık toast",
+          "description": "The famous toastie loaded with sucuk, cheese and toppings."
+        },
+        "lor-tatlisi": {
+          "name": "Lor tatlısı",
+          "description": "A syrupy local dessert made with curd cheese."
+        },
+        "olive-oil": {
+          "name": "Wild greens in olive oil",
+          "description": "Foraged greens cooked in the region’s olive oil."
+        }
+      }
     },
     "mardin": {
-      "summary": "An open-air museum of stone mansions above the Mesopotamian plain, with a multicultural kitchen."
+      "summary": "An open-air museum of stone mansions above the Mesopotamian plain, with a multicultural kitchen.",
+      "stays": {
+        "old-mardin": {
+          "name": "Old Mardin",
+          "concept": "Stone mansion hotels with terrace views over the Mesopotamian plain."
+        },
+        "midyat": {
+          "name": "Midyat",
+          "concept": "Syriac stone mansions; quieter and cheaper."
+        }
+      },
+      "dishes": {
+        "kaburga": {
+          "name": "Stuffed lamb ribs",
+          "description": "Lamb ribs stuffed with spiced rice and slow-cooked for hours."
+        },
+        "ikbebet": {
+          "name": "İkbebet",
+          "description": "Mardin’s boiled stuffed bulgur dumplings."
+        },
+        "sembusek": {
+          "name": "Sembusek",
+          "description": "Half-moon pastries filled with minced meat."
+        }
+      }
     },
     "safranbolu": {
-      "summary": "A weekend town where time runs slowly: Ottoman mansions, an old bazaar and Turkish delight."
+      "summary": "A weekend town where time runs slowly: Ottoman mansions, an old bazaar and Turkish delight.",
+      "stays": {
+        "carsi": {
+          "name": "Old bazaar",
+          "concept": "Hotels in Ottoman mansions, right on the cobbled lanes."
+        },
+        "baglar": {
+          "name": "Bağlar",
+          "concept": "Summer mansions with gardens; quiet and green."
+        }
+      },
+      "dishes": {
+        "lokum": {
+          "name": "Safranbolu Turkish delight",
+          "description": "Turkish delight with saffron and walnuts."
+        },
+        "bukme": {
+          "name": "Bükme",
+          "description": "A layered local pastry filled with meat or cheese."
+        },
+        "kuyu-kebabi": {
+          "name": "Pit-roasted lamb",
+          "description": "Lamb roasted for hours in an earth pit."
+        }
+      }
     },
     "istanbul": {
-      "summary": "From Kadıköy's markets to Beyoğlu's nights, endless energy with ferries joining the two shores."
+      "summary": "From Kadıköy's markets to Beyoğlu's nights, endless energy with ferries joining the two shores.",
+      "stays": {
+        "moda": {
+          "name": "Moda (Kadıköy)",
+          "concept": "Boutique hotels and flats with the seafront and cafés on your doorstep."
+        },
+        "galata": {
+          "name": "Galata and Cihangir",
+          "concept": "Boutique hotels in old buildings, close to Beyoğlu’s nightlife."
+        }
+      },
+      "dishes": {
+        "balik-ekmek": {
+          "name": "Fish sandwich",
+          "description": "Grilled fish in bread, by the ferry pier."
+        },
+        "midye": {
+          "name": "Stuffed mussels",
+          "description": "Mussels filled with spiced rice, with a squeeze of lemon."
+        },
+        "meze": {
+          "name": "Kadıköy market meze",
+          "description": "Pickles and meze from the delis and meyhanes in the market."
+        }
+      }
     },
     "bodrum": {
-      "summary": "The lively side of the Aegean: blue coves, boat trips and parties until sunrise."
+      "summary": "The lively side of the Aegean: blue coves, boat trips and parties until sunrise.",
+      "stays": {
+        "center": {
+          "name": "Bodrum centre (Kumbahçe)",
+          "concept": "Hotels within walking distance of the castle and the nightlife."
+        },
+        "gumusluk": {
+          "name": "Gümüşlük",
+          "concept": "A quiet fishing village with sunsets and seaside tables."
+        }
+      },
+      "dishes": {
+        "cokertme": {
+          "name": "Çökertme kebab",
+          "description": "Thin strips of meat on crisp potatoes with yoghurt."
+        },
+        "mandarin": {
+          "name": "Bodrum mandarins",
+          "description": "Fresh in winter; as sorbet or jam in summer."
+        },
+        "borulce": {
+          "name": "Samphire",
+          "description": "An Aegean meze of samphire with olive oil and garlic."
+        }
+      }
     },
     "ayder": {
-      "summary": "The green heart of the Black Sea: plateaus above the clouds, hot springs and muhlama."
+      "summary": "The green heart of the Black Sea: plateaus above the clouds, hot springs and muhlama.",
+      "stays": {
+        "plateau": {
+          "name": "Ayder plateau",
+          "concept": "Wooden mountain lodges near the hot springs and walking trails."
+        },
+        "firtina": {
+          "name": "Çamlıhemşin and Fırtına Valley",
+          "concept": "Riverside guesthouses among stone bridges and green slopes."
+        }
+      },
+      "dishes": {
+        "muhlama": {
+          "name": "Muhlama",
+          "description": "A hot dish of cornmeal, butter and stretchy cheese."
+        },
+        "hamsili-pilav": {
+          "name": "Anchovy rice",
+          "description": "Rice baked in a wrap of anchovies."
+        },
+        "laz-boregi": {
+          "name": "Laz böreği",
+          "description": "A Black Sea pastry filled with custard and soaked in syrup."
+        }
+      }
     },
     "kapadokya": {
-      "summary": "A fairy-tale landscape of rock chimneys, sunrise balloons and churches carved into stone."
+      "summary": "A fairy-tale landscape of rock chimneys, sunrise balloons and churches carved into stone.",
+      "stays": {
+        "goreme": {
+          "name": "Göreme",
+          "concept": "Cave hotels with balloon views from the terraces, close to everything."
+        },
+        "uchisar": {
+          "name": "Uçhisar",
+          "concept": "Stylish boutique hotels below the castle; quieter, with wide views."
+        }
+      },
+      "dishes": {
+        "testi-kebabi": {
+          "name": "Pottery kebab",
+          "description": "Meat cooked in a clay pot that is broken open at the table."
+        },
+        "manti": {
+          "name": "Kayseri mantı",
+          "description": "Tiny dumplings with yoghurt and butter sauce."
+        },
+        "wine": {
+          "name": "Cappadocian wines",
+          "description": "Emir and Kalecik Karası wines from volcanic soil."
+        }
+      }
     },
     "fethiye": {
-      "summary": "Where sea meets nature: the turquoise of Ölüdeniz, the Lycian Way and paragliding."
+      "summary": "Where sea meets nature: the turquoise of Ölüdeniz, the Lycian Way and paragliding.",
+      "stays": {
+        "oludeniz": {
+          "name": "Ölüdeniz and Hisarönü",
+          "concept": "Hotels near the beach, the base for paragliding and activities."
+        },
+        "paspatur": {
+          "name": "Fethiye centre (Paspatur)",
+          "concept": "Guesthouses in the old bazaar, near the boat trips and the fish market."
+        }
+      },
+      "dishes": {
+        "fish-market": {
+          "name": "Fish market",
+          "description": "Pick your fish at the stall and a restaurant next door cooks it."
+        },
+        "gozleme": {
+          "name": "Kayaköy gözleme",
+          "description": "Flatbreads with cheese or spinach, cooked on a griddle in the village."
+        }
+      }
     },
     "gokceada": {
-      "summary": "An island away from the crowds, with Greek villages, organic breakfasts and windy bays."
+      "summary": "An island away from the crowds, with Greek villages, organic breakfasts and windy bays.",
+      "stays": {
+        "villages": {
+          "name": "Zeytinliköy and Tepeköy",
+          "concept": "Restored Greek village houses with quiet lanes and dibek coffee."
+        },
+        "kalekoy": {
+          "name": "Kaleköy and Aydıncık",
+          "concept": "Hotels near the sea; windsurfing at Aydıncık."
+        }
+      },
+      "dishes": {
+        "dibek": {
+          "name": "Dibek coffee",
+          "description": "Coffee ground in a stone mortar and brewed in the village cafés."
+        },
+        "cheese": {
+          "name": "Goat cheese and olive oil",
+          "description": "The island’s organic goat cheese with local olive oil."
+        },
+        "octopus": {
+          "name": "Grilled octopus",
+          "description": "Fresh octopus at Kaleköy harbour."
+        }
+      }
     },
     "izmir": {
-      "summary": "Sunsets on the Kordon, getting lost in Kemeraltı and mornings that start with boyoz."
+      "summary": "Sunsets on the Kordon, getting lost in Kemeraltı and mornings that start with boyoz.",
+      "stays": {
+        "alsancak": {
+          "name": "Alsancak",
+          "concept": "Close to the seafront and bars; walkable to everything."
+        },
+        "konak": {
+          "name": "Konak and Kemeraltı",
+          "concept": "Boutique hotels next to the historic bazaar."
+        }
+      },
+      "dishes": {
+        "boyoz": {
+          "name": "Boyoz",
+          "description": "A flaky pastry eaten with a boiled egg in the morning."
+        },
+        "kumru": {
+          "name": "Kumru",
+          "description": "A sesame bun with sucuk, cheese and tomato."
+        },
+        "gevrek": {
+          "name": "Gevrek",
+          "description": "İzmir’s sesame bread ring, with tea."
+        }
+      }
     },
     "kotor": {
-      "summary": "Walled medieval streets at the far end of a fjord-like bay."
+      "summary": "Walled medieval streets at the far end of a fjord-like bay.",
+      "stays": {
+        "old-town": {
+          "name": "Old Town (Stari Grad)",
+          "concept": "Hotels in stone buildings inside the walls; everything is walkable."
+        },
+        "dobrota": {
+          "name": "Dobrota",
+          "concept": "Quiet apartments on the bay, with morning swims."
+        }
+      },
+      "dishes": {
+        "prsut": {
+          "name": "Njeguši ham and cheese",
+          "description": "Air-dried ham and cheese from the mountain village of Njeguši."
+        },
+        "black-risotto": {
+          "name": "Black risotto",
+          "description": "Risotto cooked with cuttlefish ink."
+        },
+        "buzara": {
+          "name": "Buzara",
+          "description": "Mussels or prawns in white wine and garlic."
+        }
+      }
     },
     "sarajevo": {
-      "summary": "A valley city where an Ottoman bazaar meets Austro-Hungarian avenues, rich in coffee and stories."
+      "summary": "A valley city where an Ottoman bazaar meets Austro-Hungarian avenues, rich in coffee and stories.",
+      "stays": {
+        "bascarsija": {
+          "name": "Baščaršija",
+          "concept": "Guesthouses inside the old bazaar, with mosques and coffee houses at the door."
+        },
+        "center": {
+          "name": "Marijin Dvor and centre",
+          "concept": "Modern hotels on the tram line, with quieter evenings."
+        }
+      },
+      "dishes": {
+        "cevapi": {
+          "name": "Ćevapi",
+          "description": "Small grilled sausages in somun bread with onion."
+        },
+        "burek": {
+          "name": "Burek",
+          "description": "A coiled Bosnian pie filled with minced meat."
+        },
+        "coffee": {
+          "name": "Bosnian coffee",
+          "description": "Served in a džezva with Turkish delight and sugar cubes."
+        }
+      }
     },
     "lisbon": {
-      "summary": "A capital spread over hills, with steep lanes, yellow trams and Atlantic light."
+      "summary": "A capital spread over hills, with steep lanes, yellow trams and Atlantic light.",
+      "stays": {
+        "baixa": {
+          "name": "Baixa and Chiado",
+          "concept": "Central hotels by the trams, squares and shops."
+        },
+        "alfama": {
+          "name": "Alfama",
+          "concept": "Guesthouses in narrow lanes, with fado and viewpoints."
+        }
+      },
+      "dishes": {
+        "pastel": {
+          "name": "Pastel de nata",
+          "description": "A custard tart in crisp pastry, with cinnamon."
+        },
+        "bacalhau": {
+          "name": "Bacalhau à Brás",
+          "description": "Salt cod with potatoes and egg."
+        },
+        "bifana": {
+          "name": "Bifana",
+          "description": "A sandwich of garlicky marinated pork."
+        }
+      }
     },
     "tbilisi": {
-      "summary": "A lively Caucasus capital of wooden-balconied old quarters, sulphur baths and generous tables."
+      "summary": "A lively Caucasus capital of wooden-balconied old quarters, sulphur baths and generous tables.",
+      "stays": {
+        "old-tbilisi": {
+          "name": "Old Tbilisi (Abanotubani)",
+          "concept": "Historic hotels next to the sulphur baths."
+        },
+        "sololaki": {
+          "name": "Sololaki",
+          "concept": "Flats in old balconied buildings, among cafés and wine bars."
+        }
+      },
+      "dishes": {
+        "khachapuri": {
+          "name": "Adjarian khachapuri",
+          "description": "A boat-shaped bread with cheese and egg."
+        },
+        "khinkali": {
+          "name": "Khinkali",
+          "description": "Large soup dumplings eaten by hand."
+        },
+        "churchkhela": {
+          "name": "Churchkhela",
+          "description": "Strings of walnuts dipped in grape must."
+        }
+      }
     }
   },
   "experiences": {

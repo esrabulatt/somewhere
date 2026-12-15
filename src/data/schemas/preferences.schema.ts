@@ -1,7 +1,6 @@
 import { z } from 'zod';
 
 import {
-  budgetLevelSchema,
   destinationAreaSchema,
   idSchema,
   seasonSchema,
@@ -19,7 +18,6 @@ export const MAX_TRIP_DAYS = 30;
  * but the mock catalogue has no travel times yet, so the local engine ignores it.
  */
 export const travelPreferencesSchema = z.object({
-  budget: budgetLevelSchema.optional(),
   durationDays: z.int().min(1).max(MAX_TRIP_DAYS).optional(),
   travelers: travelerTypeSchema.optional(),
   travelStyle: travelStyleSchema.optional(),

@@ -13,6 +13,13 @@ export function makeStyles(theme: Theme) {
       borderTopColor: colors.border,
       backgroundColor: colors.surface,
     },
-    row: { flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center' },
+    row: {
+      flexDirection: 'row',
+      justifyContent: 'space-between',
+      alignItems: 'center',
+      gap: spacing.md,
+    },
+    /** Gives way first on a narrow screen or with large text, so the button never overflows. */
+    count: { flexShrink: 1 },
   });
 }

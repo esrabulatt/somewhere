@@ -56,7 +56,6 @@ describe('scoreCity: with preferences', () => {
     const result = score(city, {
       selectedVibes: ['sea'],
       preferences: {
-        budget: 'medium', // 100
         durationDays: 4, // 100, within 3-5
         season: 'summer', // 100
         travelers: 'couple', // 30, not offered
@@ -65,30 +64,13 @@ describe('scoreCity: with preferences', () => {
         departureCity: 'İstanbul', // ignored by the local engine
       },
     });
-    // preferences: 530 / 6 = 88.33; total = 92*0.7 + 88.33*0.3 = 90.9
+    // preferences: 430 / 5 = 86; total = 92*0.7 + 86*0.3 = 90.2
     expect(result).toEqual({
-      matchScore: 91,
+      matchScore: 90,
       vibeScore: 92,
-      preferenceScore: 88,
+      preferenceScore: 86,
       primaryVibeScore: 92,
     });
-  });
-
-  it.each([
-    ['medium', 100],
-    ['high', 50],
-    ['low', 50],
-  ] as const)('scores a %s budget against a medium city as %i', (budget, expected) => {
-    expect(score(city, { selectedVibes: ['sea'], preferences: { budget } })?.preferenceScore).toBe(
-      expected,
-    );
-  });
-
-  it('scores a budget two levels away as zero', () => {
-    const luxury = makeCity({ id: 'lux', vibeScores: { sea: 92 }, budgetLevel: 'high' });
-    expect(
-      score(luxury, { selectedVibes: ['sea'], preferences: { budget: 'low' } })?.preferenceScore,
-    ).toBe(0);
   });
 
   it('scores list preferences the city does not offer at 30', () => {

@@ -2,10 +2,10 @@ import { buildExplanation } from './buildExplanation';
 import { ENGINE_CONFIG } from './config';
 import { normalizeInput } from './normalizeInput';
 import { scoreCity } from './scoreCity';
-import { passesFilters } from './tripFilters';
+import { estimateTripCost, passesFilters, tripDays } from './tripFilters';
 
-import type { CityScore, RecommendationInput, RecommendationResult } from './types';
-import type { City } from '@/data/schemas';
+import type { CityScore, RecommendationInput, RecommendationResult, TripEstimate } from './types';
+import type { City, TravelPreferences } from '@/data/schemas';
 
 type Scored = CityScore & { city: City };
 
@@ -40,5 +40,15 @@ export function rankCities(
   return scored
     .sort(compare)
     .slice(0, ENGINE_CONFIG.maxResults)
-    .map((entry) => ({ ...entry, ...buildExplanation(entry.city, normalized) }));
+    .map((entry) => ({
+      ...entry,
+      ...buildExplanation(entry.city, normalized),
+      estimate: estimateFor(entry.city, normalized.preferences),
+    }));
+}
+
+function estimateFor(city: City, preferences: TravelPreferences): TripEstimate | null {
+  const days = tripDays(city, preferences);
+  const amount = estimateTripCost(city, days);
+  return amount === null ? null : { amount, days };
 }

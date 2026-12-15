@@ -1,7 +1,7 @@
-import { useRouter } from 'expo-router';
 import { useTranslation } from 'react-i18next';
 
 import { useContentTranslation } from '@/lib';
+import { useGoBack } from '@/shared/hooks';
 import { Button, DetailLayout, FavoriteButton, Text } from '@/shared/ui';
 import { useFavoriteToggle, useJourneyStore } from '@/store';
 
@@ -51,12 +51,12 @@ function RouteDetailContent({ route }: { route: Route }) {
 
 export function RouteDetailScreen({ routeId }: { routeId: string }) {
   const { t } = useTranslation();
-  const router = useRouter();
+  const goBack = useGoBack();
   const query = useRoute(routeId);
   return (
     <DetailLayout
       query={query}
-      onBackPress={router.back}
+      onBackPress={goBack}
       notFoundTitle={t('route.notFound.title')}
       notFoundMessage={t('route.notFound.message')}
       renderActions={(route) => <SaveRouteButton routeId={route.id} />}

@@ -58,8 +58,68 @@ A new optional `filters` field is added. Unlike `preferences`, it does not affec
 
 `estimate` is a raw number (TRY). The app formats it in the user's language, e.g. "₺16.500".
 
-## 4. Note on the frontend mock data
+7. Add an `estimate` field to every result (whether or not a budget was given). The app shows it on the result card as "≈ ₺16.500 per person · 3 days":
 
-The `tripCost` values in `src/data/mock/cities.ts` are **illustrative placeholders, not researched prices**. They are there only so the feature can be tried before the backend exists. Once the API is ready, only `recommendationService` and the repository change.
+```json
+{ "estimate": { "amount": 16500, "days": 3 } }
+```
+
+If the city has no `tripCost`, send `"estimate": null`.
+
+In the frontend, "Domestic / Abroad" are not separate fields: "Domestic" sends `areas: ["domestic"]`; "Abroad" sends `["balkans", "europe", "asia"]` or a subset of them.
+
+## 4. Removed fields
+
+The budget level is no longer used; the typed amount replaces it:
+
+- `City.budgetLevel` (`"low" | "medium" | "high"`) has been removed.
+- `preferences.budget` has been removed from the request. If the backend sends these fields anyway, the frontend ignores them.
+
+On the city page, the "Estimated cost" line is calculated with the same formula from `tripCost` (with no trip length given, using `recommendedDays.min`).
+
+## 5. City guide fields (`City`)
+
+The city page has "Where to stay" and "What to eat" sections. Both fields are optional; if one is missing or empty, its section is not shown.
+
+| Field | Type | Required | Description |
+|---|---|---|---|
+| `stays` | array (at most 3) | no | Best areas to stay in, best first. Ids must not repeat. |
+| `stays[].id` | kebab-case id | yes | Unique within the city. |
+| `stays[].nameKey` | content key | yes | The area's name (e.g. `cities.kapadokya.stays.goreme.name`). |
+| `stays[].conceptKey` | content key | yes | One sentence on what staying there is like. |
+| `stays[].nightlyPrice` | `{ currency: "TRY", amount: integer > 0 }` | yes | Average price of one night in a double room. |
+| `dishes` | array (at most 4) | no | Local dishes worth trying. Ids must not repeat. |
+| `dishes[].id` | kebab-case id | yes | Unique within the city. |
+| `dishes[].nameKey` | content key | yes | The dish's name. |
+| `dishes[].descriptionKey` | content key | yes | One sentence about the dish. |
+
+"Must see & do" uses the city's existing experiences: description, `durationMinutes` and `priceLevel`. It needs no new field.
+
+Example:
+
+```json
+{
+  "id": "kapadokya",
+  "stays": [
+    {
+      "id": "goreme",
+      "nameKey": "cities.kapadokya.stays.goreme.name",
+      "conceptKey": "cities.kapadokya.stays.goreme.concept",
+      "nightlyPrice": { "currency": "TRY", "amount": 4500 }
+    }
+  ],
+  "dishes": [
+    {
+      "id": "testi-kebabi",
+      "nameKey": "cities.kapadokya.dishes.testi-kebabi.name",
+      "descriptionKey": "cities.kapadokya.dishes.testi-kebabi.description"
+    }
+  ]
+}
+```
+
+## 6. Note on the frontend mock data
+
+The `tripCost` values in `src/data/mock/cities.ts` and the nightly prices in `src/data/mock/cityGuides.ts` are **illustrative placeholders, not researched prices**. They are there only so the feature can be tried before the backend exists. Once the API is ready, only `recommendationService` and the repository change.
 
 The reference implementation of these rules, with tests, is in `src/features/recommendations/engine/tripFilters.ts`.

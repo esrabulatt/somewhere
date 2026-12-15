@@ -5,8 +5,13 @@ import type { Theme } from '@/theme';
 export function makeStyles(theme: Theme) {
   const { colors, spacing, radius, sizes, typography } = theme;
   return StyleSheet.create({
-    root: { gap: spacing.lg },
     group: { gap: spacing.sm },
+    labelRow: {
+      flexDirection: 'row',
+      justifyContent: 'space-between',
+      alignItems: 'center',
+      gap: spacing.sm,
+    },
     inputRow: {
       flexDirection: 'row',
       alignItems: 'center',
@@ -24,6 +29,5 @@ export function makeStyles(theme: Theme) {
       minHeight: sizes.touchTarget,
       color: colors.textPrimary,
     },
-    chips: { flexDirection: 'row', flexWrap: 'wrap', gap: spacing.sm },
   });
 }

@@ -50,52 +50,432 @@
   },
   "cities": {
     "kas": {
-      "summary": "Turkuaz koyları, dalış noktaları ve begonvilli sokaklarıyla yavaş tempolu bir Akdeniz kasabası."
+      "summary": "Turkuaz koyları, dalış noktaları ve begonvilli sokaklarıyla yavaş tempolu bir Akdeniz kasabası.",
+      "stays": {
+        "center": {
+          "name": "Kaş merkez (Uzunçarşı)",
+          "concept": "Taş evlerde butik pansiyonlar; liman, barlar ve tekne turları yürüme mesafesinde."
+        },
+        "peninsula": {
+          "name": "Çukurbağ Yarımadası",
+          "concept": "Deniz manzaralı oteller ve villalar; sakin, kayalık platformlardan denize giriş."
+        }
+      },
+      "dishes": {
+        "hibes": {
+          "name": "Hibeş",
+          "description": "Tahin, limon ve acı biberle yapılan Antalya usulü meze."
+        },
+        "piyaz": {
+          "name": "Antalya piyazı",
+          "description": "Tahinli sosla servis edilen fasulye salatası."
+        },
+        "seafood": {
+          "name": "Taze balık ve ahtapot",
+          "description": "Limandaki lokantalarda günün balığı ya da ızgara ahtapot."
+        }
+      }
     },
     "bozcaada": {
-      "summary": "Bağları, rüzgârı ve beyaz badanalı sokaklarıyla küçük ama karakterli bir Ege adası."
+      "summary": "Bağları, rüzgârı ve beyaz badanalı sokaklarıyla küçük ama karakterli bir Ege adası.",
+      "stays": {
+        "village": {
+          "name": "Çarşı ve Rum Mahallesi",
+          "concept": "Taş evlerde butik oteller; akşamları canlı sokaklar ve kaleye yakınlık."
+        },
+        "vineyards": {
+          "name": "Bağlar ve Ayazma yolu",
+          "concept": "Bağ evleri ve bungalovlar; sessiz, koylara bisikletle yakın."
+        }
+      },
+      "dishes": {
+        "tomato-jam": {
+          "name": "Domates reçeli",
+          "description": "Adanın simgesi; kahvaltıda mutlaka dene."
+        },
+        "kum-kurabiyesi": {
+          "name": "Kum kurabiyesi",
+          "description": "Ağızda dağılan, adaya özgü bir kurabiye."
+        },
+        "wine": {
+          "name": "Yerel şaraplar",
+          "description": "Kuntra ve Karalahna gibi ada üzümlerinden şaraplar."
+        }
+      }
     },
     "ayvalik": {
-      "summary": "Zeytinyağı, taş Rum evleri ve Cunda'nın meyhaneleriyle lezzet odaklı bir Ege kıyısı."
+      "summary": "Zeytinyağı, taş Rum evleri ve Cunda'nın meyhaneleriyle lezzet odaklı bir Ege kıyısı.",
+      "stays": {
+        "old-town": {
+          "name": "Ayvalık çarşı",
+          "concept": "Restore edilmiş Rum evlerinde pansiyonlar; pazar ve kahvehanelerin ortasında."
+        },
+        "cunda": {
+          "name": "Cunda (Alibey Adası)",
+          "concept": "Sahil boyunca butik oteller; akşamları meyhane sofraları."
+        }
+      },
+      "dishes": {
+        "toast": {
+          "name": "Ayvalık tostu",
+          "description": "Sucuk, kaşar ve bol garnitürle doldurulmuş meşhur tost."
+        },
+        "lor-tatlisi": {
+          "name": "Lor tatlısı",
+          "description": "Lor peyniriyle yapılan şerbetli yerel tatlı."
+        },
+        "olive-oil": {
+          "name": "Zeytinyağlı otlar",
+          "description": "Bölgenin zeytinyağıyla pişmiş kekik, şevketibostan gibi otlar."
+        }
+      }
     },
     "mardin": {
-      "summary": "Mezopotamya ovasına bakan taş konakları ve çok kültürlü mutfağıyla bir açık hava müzesi."
+      "summary": "Mezopotamya ovasına bakan taş konakları ve çok kültürlü mutfağıyla bir açık hava müzesi.",
+      "stays": {
+        "old-mardin": {
+          "name": "Eski Mardin",
+          "concept": "Taş konak otelleri; teraslardan Mezopotamya ovası manzarası."
+        },
+        "midyat": {
+          "name": "Midyat",
+          "concept": "Süryani taş konakları; daha sakin ve uygun fiyatlı."
+        }
+      },
+      "dishes": {
+        "kaburga": {
+          "name": "Kaburga dolması",
+          "description": "Pirinç ve baharatla doldurulup saatlerce pişen kuzu kaburga."
+        },
+        "ikbebet": {
+          "name": "İkbebet",
+          "description": "Mardin usulü, haşlanarak pişen içli köfte."
+        },
+        "sembusek": {
+          "name": "Sembusek",
+          "description": "Kıymalı, yarım ay şeklinde fırın böreği."
+        }
+      }
     },
     "safranbolu": {
-      "summary": "Osmanlı konakları, arasta çarşısı ve lokumuyla zamanın yavaş aktığı bir hafta sonu kasabası."
+      "summary": "Osmanlı konakları, arasta çarşısı ve lokumuyla zamanın yavaş aktığı bir hafta sonu kasabası.",
+      "stays": {
+        "carsi": {
+          "name": "Çarşı",
+          "concept": "Osmanlı konaklarında oteller; arnavut kaldırımlı sokakların içinde."
+        },
+        "baglar": {
+          "name": "Bağlar",
+          "concept": "Bahçeli yazlık konaklar; sessiz ve yeşil."
+        }
+      },
+      "dishes": {
+        "lokum": {
+          "name": "Safranbolu lokumu",
+          "description": "Safranlı ve cevizli lokum çeşitleri."
+        },
+        "bukme": {
+          "name": "Bükme",
+          "description": "Kıymalı ya da peynirli, kat kat yöresel börek."
+        },
+        "kuyu-kebabi": {
+          "name": "Kuyu kebabı",
+          "description": "Toprak kuyuda saatlerce pişen kuzu eti."
+        }
+      }
     },
     "istanbul": {
-      "summary": "Kadıköy'ün pazarlarından Beyoğlu'nun gecelerine, iki yakayı vapurla bağlayan bitmeyen bir enerji."
+      "summary": "Kadıköy'ün pazarlarından Beyoğlu'nun gecelerine, iki yakayı vapurla bağlayan bitmeyen bir enerji.",
+      "stays": {
+        "moda": {
+          "name": "Moda (Kadıköy)",
+          "concept": "Butik otel ve daireler; sahil yürüyüşü ve kafeler kapında."
+        },
+        "galata": {
+          "name": "Galata ve Cihangir",
+          "concept": "Tarihi binalarda butik oteller; Beyoğlu’nun gece hayatına yakın."
+        }
+      },
+      "dishes": {
+        "balik-ekmek": {
+          "name": "Balık ekmek",
+          "description": "İskelede, ekmek arası ızgara balık."
+        },
+        "midye": {
+          "name": "Midye dolma",
+          "description": "Baharatlı pilavla doldurulmuş midye; limonla."
+        },
+        "meze": {
+          "name": "Kadıköy çarşı mezeleri",
+          "description": "Çarşıdaki şarküteri ve meyhanelerden turşu ve mezeler."
+        }
+      }
     },
     "bodrum": {
-      "summary": "Mavi koylar, tekne turları ve sabaha kadar süren eğlencesiyle Ege'nin hareketli yüzü."
+      "summary": "Mavi koylar, tekne turları ve sabaha kadar süren eğlencesiyle Ege'nin hareketli yüzü.",
+      "stays": {
+        "center": {
+          "name": "Bodrum merkez (Kumbahçe)",
+          "concept": "Kaleye ve gece hayatına yürüme mesafesinde oteller."
+        },
+        "gumusluk": {
+          "name": "Gümüşlük",
+          "concept": "Sakin balıkçı köyü; gün batımı ve deniz kenarı sofralar."
+        }
+      },
+      "dishes": {
+        "cokertme": {
+          "name": "Çökertme kebabı",
+          "description": "Çıtır patates üstünde yoğurtlu, ince et."
+        },
+        "mandarin": {
+          "name": "Bodrum mandalinası",
+          "description": "Kışın taze, yazın sorbe ya da reçel olarak."
+        },
+        "borulce": {
+          "name": "Deniz börülcesi",
+          "description": "Zeytinyağı ve sarımsakla yapılan Ege mezesi."
+        }
+      }
     },
     "ayder": {
-      "summary": "Bulutların arasında yaylalar, kaplıca ve muhlamayla Karadeniz'in yeşil kalbi."
+      "summary": "Bulutların arasında yaylalar, kaplıca ve muhlamayla Karadeniz'in yeşil kalbi.",
+      "stays": {
+        "plateau": {
+          "name": "Ayder yaylası merkezi",
+          "concept": "Ahşap dağ evleri; kaplıcaya ve yürüyüş parkurlarına yakın."
+        },
+        "firtina": {
+          "name": "Çamlıhemşin ve Fırtına Vadisi",
+          "concept": "Dere kenarında pansiyonlar; taş köprüler ve yeşillik."
+        }
+      },
+      "dishes": {
+        "muhlama": {
+          "name": "Muhlama",
+          "description": "Mısır unu, tereyağı ve uzayan peynirle yapılan sıcak yemek."
+        },
+        "hamsili-pilav": {
+          "name": "Hamsili pilav",
+          "description": "Hamsiyle sarılıp fırında pişen pilav."
+        },
+        "laz-boregi": {
+          "name": "Laz böreği",
+          "description": "Muhallebili, şerbetli Karadeniz tatlısı."
+        }
+      }
     },
     "kapadokya": {
-      "summary": "Peri bacaları, gün doğumunda balonlar ve kayalara oyulmuş kiliselerle masalsı bir coğrafya."
+      "summary": "Peri bacaları, gün doğumunda balonlar ve kayalara oyulmuş kiliselerle masalsı bir coğrafya.",
+      "stays": {
+        "goreme": {
+          "name": "Göreme",
+          "concept": "Mağara oteller; teraslardan balon manzarası, her yere yakın."
+        },
+        "uchisar": {
+          "name": "Uçhisar",
+          "concept": "Kalenin eteğinde şık butik oteller; daha sakin ve manzaralı."
+        }
+      },
+      "dishes": {
+        "testi-kebabi": {
+          "name": "Testi kebabı",
+          "description": "Toprak testide pişen et; masada testi kırılarak servis edilir."
+        },
+        "manti": {
+          "name": "Kayseri mantısı",
+          "description": "Yoğurt ve tereyağlı sosla minik mantılar."
+        },
+        "wine": {
+          "name": "Kapadokya şarapları",
+          "description": "Volkanik topraktan Emir ve Kalecik Karası şarapları."
+        }
+      }
     },
     "fethiye": {
-      "summary": "Ölüdeniz'in turkuazı, Likya Yolu ve yamaç paraşütüyle deniz ile doğanın buluştuğu yer."
+      "summary": "Ölüdeniz'in turkuazı, Likya Yolu ve yamaç paraşütüyle deniz ile doğanın buluştuğu yer.",
+      "stays": {
+        "oludeniz": {
+          "name": "Ölüdeniz ve Hisarönü",
+          "concept": "Plaja yakın oteller; yamaç paraşütü ve aktivitelerin merkezi."
+        },
+        "paspatur": {
+          "name": "Fethiye merkez (Paspatur)",
+          "concept": "Eski çarşıda pansiyonlar; tekne turlarına ve balık pazarına yakın."
+        }
+      },
+      "dishes": {
+        "fish-market": {
+          "name": "Balık pazarı",
+          "description": "Balığını tezgâhtan seç, çevredeki lokantalar pişirsin."
+        },
+        "gozleme": {
+          "name": "Kayaköy gözlemesi",
+          "description": "Köy kadınlarının sacda pişirdiği peynirli, ıspanaklı gözleme."
+        }
+      }
     },
     "gokceada": {
-      "summary": "Rum köyleri, organik kahvaltıları ve rüzgârlı koylarıyla kalabalıktan uzak bir ada."
+      "summary": "Rum köyleri, organik kahvaltıları ve rüzgârlı koylarıyla kalabalıktan uzak bir ada.",
+      "stays": {
+        "villages": {
+          "name": "Zeytinliköy ve Tepeköy",
+          "concept": "Restore Rum köy evleri; dibek kahvesi ve sessiz sokaklar."
+        },
+        "kalekoy": {
+          "name": "Kaleköy ve Aydıncık",
+          "concept": "Denize yakın oteller; Aydıncık’ta rüzgâr sörfü."
+        }
+      },
+      "dishes": {
+        "dibek": {
+          "name": "Dibek kahvesi",
+          "description": "Taş dibekte dövülen, köy kahvehanelerinde pişen kahve."
+        },
+        "cheese": {
+          "name": "Keçi peyniri ve zeytinyağı",
+          "description": "Adanın organik keçi peyniri, yerel zeytinyağıyla."
+        },
+        "octopus": {
+          "name": "Izgara ahtapot",
+          "description": "Kaleköy limanında taze ahtapot."
+        }
+      }
     },
     "izmir": {
-      "summary": "Kordon'da gün batımı, Kemeraltı'nda kaybolmak ve boyoz ile başlayan sabahlar."
+      "summary": "Kordon'da gün batımı, Kemeraltı'nda kaybolmak ve boyoz ile başlayan sabahlar.",
+      "stays": {
+        "alsancak": {
+          "name": "Alsancak",
+          "concept": "Kordon’a ve barlara yakın; her yere yürüyerek ulaşılır."
+        },
+        "konak": {
+          "name": "Konak ve Kemeraltı",
+          "concept": "Tarihi çarşının yanında butik oteller."
+        }
+      },
+      "dishes": {
+        "boyoz": {
+          "name": "Boyoz",
+          "description": "Sabahları haşlanmış yumurtayla yenen kat kat hamur işi."
+        },
+        "kumru": {
+          "name": "Kumru",
+          "description": "Susamlı ekmek arası sucuk, kaşar ve domates."
+        },
+        "gevrek": {
+          "name": "Gevrek",
+          "description": "İzmir’in simidi; çayla birlikte."
+        }
+      }
     },
     "kotor": {
-      "summary": "Fiyort benzeri bir körfezin dibinde, surlarla çevrili Orta Çağ sokakları."
+      "summary": "Fiyort benzeri bir körfezin dibinde, surlarla çevrili Orta Çağ sokakları.",
+      "stays": {
+        "old-town": {
+          "name": "Eski Şehir (Stari Grad)",
+          "concept": "Surların içinde taş binalarda oteller; her şey yürüme mesafesinde."
+        },
+        "dobrota": {
+          "name": "Dobrota",
+          "concept": "Koy kenarında sakin apart oteller; sabah yüzmeleri."
+        }
+      },
+      "dishes": {
+        "prsut": {
+          "name": "Njeguši jambonu ve peyniri",
+          "description": "Dağ köyü Njeguši’nin kurutulmuş jambonu ve peyniri."
+        },
+        "black-risotto": {
+          "name": "Siyah risotto",
+          "description": "Mürekkep balığı mürekkebiyle pişen risotto."
+        },
+        "buzara": {
+          "name": "Buzara",
+          "description": "Beyaz şarap ve sarımsaklı midye ya da karides."
+        }
+      }
     },
     "sarajevo": {
-      "summary": "Osmanlı çarşısıyla Avusturya caddelerinin buluştuğu, kahvesi ve hikâyesi bol bir vadi şehri."
+      "summary": "Osmanlı çarşısıyla Avusturya caddelerinin buluştuğu, kahvesi ve hikâyesi bol bir vadi şehri.",
+      "stays": {
+        "bascarsija": {
+          "name": "Başçarşı",
+          "concept": "Tarihi çarşının içinde pansiyonlar; camiler ve kahveciler kapında."
+        },
+        "center": {
+          "name": "Marijin Dvor ve merkez",
+          "concept": "Modern oteller; tramvay hattında, sakin akşamlar."
+        }
+      },
+      "dishes": {
+        "cevapi": {
+          "name": "Ćevapi",
+          "description": "Somun ekmeğinde, soğanlı küçük ızgara köfteler."
+        },
+        "burek": {
+          "name": "Burek",
+          "description": "Kıymalı, sarmal Boşnak böreği."
+        },
+        "coffee": {
+          "name": "Boşnak kahvesi",
+          "description": "Cezvede, lokum ve şekerle servis edilir."
+        }
+      }
     },
     "lisbon": {
-      "summary": "Yokuşlu sokakları, sarı tramvayları ve okyanus ışığıyla tepelere yayılmış bir başkent."
+      "summary": "Yokuşlu sokakları, sarı tramvayları ve okyanus ışığıyla tepelere yayılmış bir başkent.",
+      "stays": {
+        "baixa": {
+          "name": "Baixa ve Chiado",
+          "concept": "Merkezde oteller; tramvaylar, meydanlar ve dükkânlar yanında."
+        },
+        "alfama": {
+          "name": "Alfama",
+          "concept": "Dar sokaklarda konuk evleri; fado ve manzara noktaları."
+        }
+      },
+      "dishes": {
+        "pastel": {
+          "name": "Pastel de nata",
+          "description": "Tarçınla yenen, çıtır hamurlu yumurtalı tart."
+        },
+        "bacalhau": {
+          "name": "Bacalhau à Brás",
+          "description": "Tuzlu morina, patates ve yumurtayla."
+        },
+        "bifana": {
+          "name": "Bifana",
+          "description": "Sarımsaklı, marine domuz eti sandviçi."
+        }
+      }
     },
     "tbilisi": {
-      "summary": "Ahşap balkonlu eski mahalleleri, kükürt hamamları ve cömert sofrasıyla canlı bir kafkas başkenti."
+      "summary": "Ahşap balkonlu eski mahalleleri, kükürt hamamları ve cömert sofrasıyla canlı bir kafkas başkenti.",
+      "stays": {
+        "old-tbilisi": {
+          "name": "Eski Tiflis (Abanotubani)",
+          "concept": "Kükürt hamamlarının yanında tarihi oteller."
+        },
+        "sololaki": {
+          "name": "Sololaki",
+          "concept": "Balkonlu eski binalarda daireler; kafeler ve şarap barları."
+        }
+      },
+      "dishes": {
+        "khachapuri": {
+          "name": "Acharuli haçapuri",
+          "description": "Tekne şeklinde, peynir ve yumurtalı ekmek."
+        },
+        "khinkali": {
+          "name": "Hinkali",
+          "description": "Etli suyu içinde, elle yenen büyük mantılar."
+        },
+        "churchkhela": {
+          "name": "Çurçhela",
+          "description": "Üzüm şırasına batırılmış ceviz dizisi."
+        }
+      }
     }
   },
   "experiences": {

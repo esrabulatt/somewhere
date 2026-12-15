@@ -7,17 +7,17 @@ import {
   useSharedValue,
   withRepeat,
   withSequence,
-  withSpring,
   withTiming,
 } from 'react-native-reanimated';
 
 import { useAppTheme } from '@/theme';
 
 /**
- * Selected cards grow slightly and fade into the vibe colour; a refused pick shakes.
- * With "reduce motion" on, the colour changes instantly and nothing moves.
+ * A selected card's outline fades in; a refused pick shakes the card. Nothing grows, so a
+ * card never leaves its column. With "reduce motion" on, the outline appears instantly and
+ * nothing moves.
  */
-export function useVibeCardAnimation(isSelected: boolean, tint: string) {
+export function useVibeCardAnimation(isSelected: boolean) {
   const { colors, motion } = useAppTheme();
   const isReducedMotion = useReducedMotion();
   const selection = useSharedValue(isSelected ? 1 : 0);
@@ -25,8 +25,8 @@ export function useVibeCardAnimation(isSelected: boolean, tint: string) {
 
   useEffect(() => {
     const target = isSelected ? 1 : 0;
-    selection.set(isReducedMotion ? target : withSpring(target, motion.spring));
-  }, [isSelected, isReducedMotion, motion.spring, selection]);
+    selection.set(isReducedMotion ? target : withTiming(target, { duration: motion.durationFast }));
+  }, [isSelected, isReducedMotion, motion.durationFast, selection]);
 
   const shake = useCallback(() => {
     if (isReducedMotion) {
@@ -42,14 +42,10 @@ export function useVibeCardAnimation(isSelected: boolean, tint: string) {
     );
   }, [isReducedMotion, motion, shakeX]);
 
-  const animatedStyle = useAnimatedStyle(() => ({
-    backgroundColor: interpolateColor(selection.value, [0, 1], [colors.surface, tint]),
-    borderColor: interpolateColor(selection.value, [0, 1], [colors.border, tint]),
-    transform: [
-      { scale: 1 + (motion.selectedScale - 1) * selection.value },
-      { translateX: shakeX.value },
-    ],
+  const cardStyle = useAnimatedStyle(() => ({ transform: [{ translateX: shakeX.value }] }));
+  const ringStyle = useAnimatedStyle(() => ({
+    borderColor: interpolateColor(selection.value, [0, 1], [colors.transparent, colors.accent]),
   }));
 
-  return { animatedStyle, shake };
+  return { cardStyle, ringStyle, shake };
 }

@@ -1,14 +1,66 @@
-import { at, BLURHASH, mockTripCost, placeholderImageUrl } from './helpers';
+import { CITY_GUIDES } from './cityGuides';
+import { at, BLURHASH, mockTripCost, unsplashImageUrl } from './helpers';
 
 import type { CityInput } from '@/data/schemas';
 
 type CityDraft = Omit<CityInput, 'summaryKey' | 'coverImageUrl'>;
 
+/** Each city's cover: an Unsplash photo of the place itself (credited in the README). */
+const COVER_PHOTOS: Record<string, string> = {
+  kas: 'photo-1660675587832-4dc3ae3147a4',
+  bozcaada: 'photo-1624454526190-a5afc598fdbf',
+  ayvalik: 'photo-1683488721249-6accf6b578f7',
+  mardin: 'photo-1646146013124-e78f97c43593',
+  safranbolu: 'photo-1678719887881-a897f3823e29',
+  istanbul: 'photo-1752272140468-870fad593d5e',
+  bodrum: 'photo-1760197045829-221c11482607',
+  ayder: 'photo-1540063366917-7b9d9a911efb',
+  kapadokya: 'photo-1787117230742-4ca4f2ac8bfa',
+  fethiye: 'photo-1641630649458-13135455aaf7',
+  gokceada: 'photo-1691262276554-95998686689a',
+  izmir: 'photo-1701428588034-5893b2512a68',
+  kotor: 'photo-1614122027743-50a9e6e8002f',
+  sarajevo: 'photo-1634817819320-c193d2127241',
+  lisbon: 'photo-1792537610075-947c25f7d970',
+  tbilisi: 'photo-1784889760780-4a1aa7de9251',
+};
+
+function coverPhoto(cityId: string): string {
+  const photoId = COVER_PHOTOS[cityId];
+  if (photoId === undefined) {
+    throw new Error(`No cover photo for mock city "${cityId}"`);
+  }
+  return photoId;
+}
+
+/** Stays and dishes from `CITY_GUIDES`, with their content keys filled in. */
+function guide(cityId: string): Pick<CityInput, 'stays' | 'dishes'> {
+  const entry = CITY_GUIDES[cityId];
+  if (entry === undefined) {
+    return {};
+  }
+  const base = `cities.${cityId}`;
+  return {
+    stays: entry.stays.map(([id, amount]) => ({
+      id,
+      nameKey: `${base}.stays.${id}.name`,
+      conceptKey: `${base}.stays.${id}.concept`,
+      nightlyPrice: { currency: 'TRY', amount },
+    })),
+    dishes: entry.dishes.map((id) => ({
+      id,
+      nameKey: `${base}.dishes.${id}.name`,
+      descriptionKey: `${base}.dishes.${id}.description`,
+    })),
+  };
+}
+
 function city(draft: CityDraft): CityInput {
   return {
     ...draft,
+    ...guide(draft.id),
     summaryKey: `cities.${draft.id}.summary`,
-    coverImageUrl: placeholderImageUrl(`city-${draft.id}`),
+    coverImageUrl: unsplashImageUrl(coverPhoto(draft.id)),
   };
 }
 
@@ -33,7 +85,6 @@ export const cities: CityInput[] = [
       'local-life': 60,
       photography: 85,
     },
-    budgetLevel: 'medium',
     tripCost: mockTripCost(4500, 4000),
     bestSeasons: ['spring', 'summer', 'autumn'],
     recommendedDays: { min: 3, max: 5 },
@@ -63,7 +114,6 @@ export const cities: CityInput[] = [
       'local-life': 70,
       photography: 82,
     },
-    budgetLevel: 'high',
     tripCost: mockTripCost(2500, 5500),
     bestSeasons: ['summer', 'autumn'],
     recommendedDays: { min: 2, max: 3 },
@@ -93,7 +143,6 @@ export const cities: CityInput[] = [
       'local-life': 78,
       photography: 75,
     },
-    budgetLevel: 'medium',
     tripCost: mockTripCost(2500, 3500),
     bestSeasons: ['spring', 'summer', 'autumn'],
     recommendedDays: { min: 2, max: 4 },
@@ -127,7 +176,6 @@ export const cities: CityInput[] = [
       'local-life': 88,
       photography: 92,
     },
-    budgetLevel: 'low',
     tripCost: mockTripCost(5000, 2500),
     bestSeasons: ['spring', 'autumn'],
     recommendedDays: { min: 2, max: 3 },
@@ -157,7 +205,6 @@ export const cities: CityInput[] = [
       'local-life': 75,
       photography: 80,
     },
-    budgetLevel: 'low',
     tripCost: mockTripCost(1500, 2500),
     bestSeasons: ['spring', 'autumn', 'winter'],
     recommendedDays: { min: 1, max: 2 },
@@ -191,7 +238,6 @@ export const cities: CityInput[] = [
       'local-life': 85,
       photography: 88,
     },
-    budgetLevel: 'high',
     tripCost: mockTripCost(3000, 5000),
     bestSeasons: ['spring', 'summer', 'autumn', 'winter'],
     recommendedDays: { min: 3, max: 5 },
@@ -221,7 +267,6 @@ export const cities: CityInput[] = [
       'local-life': 40,
       photography: 70,
     },
-    budgetLevel: 'high',
     tripCost: mockTripCost(4500, 6500),
     bestSeasons: ['summer'],
     recommendedDays: { min: 4, max: 7 },
@@ -251,7 +296,6 @@ export const cities: CityInput[] = [
       'local-life': 80,
       photography: 90,
     },
-    budgetLevel: 'low',
     tripCost: mockTripCost(5000, 2800),
     bestSeasons: ['summer'],
     recommendedDays: { min: 3, max: 4 },
@@ -281,7 +325,6 @@ export const cities: CityInput[] = [
       'local-life': 60,
       photography: 97,
     },
-    budgetLevel: 'medium',
     tripCost: mockTripCost(4000, 4500),
     bestSeasons: ['spring', 'autumn'],
     recommendedDays: { min: 2, max: 3 },
@@ -315,7 +358,6 @@ export const cities: CityInput[] = [
       'local-life': 50,
       photography: 85,
     },
-    budgetLevel: 'medium',
     tripCost: mockTripCost(4500, 4000),
     bestSeasons: ['spring', 'summer', 'autumn'],
     recommendedDays: { min: 4, max: 7 },
@@ -349,7 +391,6 @@ export const cities: CityInput[] = [
       'local-life': 82,
       photography: 78,
     },
-    budgetLevel: 'low',
     tripCost: mockTripCost(2500, 3000),
     bestSeasons: ['summer', 'autumn'],
     recommendedDays: { min: 3, max: 5 },
@@ -379,7 +420,6 @@ export const cities: CityInput[] = [
       'local-life': 88,
       photography: 65,
     },
-    budgetLevel: 'medium',
     tripCost: mockTripCost(3000, 3500),
     bestSeasons: ['spring', 'summer', 'autumn'],
     recommendedDays: { min: 2, max: 4 },
@@ -409,7 +449,6 @@ export const cities: CityInput[] = [
       'local-life': 55,
       photography: 90,
     },
-    budgetLevel: 'medium',
     tripCost: mockTripCost(11000, 4500),
     bestSeasons: ['spring', 'summer', 'autumn'],
     recommendedDays: { min: 3, max: 4 },
@@ -439,7 +478,6 @@ export const cities: CityInput[] = [
       'local-life': 85,
       photography: 80,
     },
-    budgetLevel: 'low',
     tripCost: mockTripCost(9000, 3000),
     bestSeasons: ['spring', 'summer', 'autumn'],
     recommendedDays: { min: 3, max: 4 },
@@ -469,7 +507,6 @@ export const cities: CityInput[] = [
       'local-life': 80,
       photography: 90,
     },
-    budgetLevel: 'high',
     tripCost: mockTripCost(14000, 7000),
     bestSeasons: ['spring', 'summer', 'autumn'],
     recommendedDays: { min: 4, max: 5 },
@@ -499,7 +536,6 @@ export const cities: CityInput[] = [
       'local-life': 85,
       photography: 80,
     },
-    budgetLevel: 'low',
     tripCost: mockTripCost(8000, 2800),
     bestSeasons: ['spring', 'autumn'],
     recommendedDays: { min: 3, max: 5 },

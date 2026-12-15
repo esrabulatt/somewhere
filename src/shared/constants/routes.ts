@@ -7,6 +7,8 @@ export const ROUTES = {
   journey: '/journey',
   profile: '/profile',
   preferences: '/preferences',
+  /** Step 2 of the search: budget and where to go. */
+  trip: '/trip',
   city: (cityId: string) => `/city/${encodeURIComponent(cityId)}`,
   route: (routeId: string) => `/route/${encodeURIComponent(routeId)}`,
   experience: (experienceId: string) => `/experience/${encodeURIComponent(experienceId)}`,

@@ -50,12 +50,41 @@ describe('city detail', () => {
   it('lists the user picks first in the vibe fit and pins experiences on the map', async () => {
     useSelectionStore.setState({ selectedVibes: ['food'] });
     await renderApp('/city/kas');
-    const bars = await screen.findAllByRole('progressbar', { name: /uyum$/ });
-    expect(bars[0]).toHaveAccessibleName(/^Gastronomi: yüzde \d+ uyum$/);
+    const badges = await screen.findAllByTestId(/^city-vibe-/);
+    expect(badges[0]).toHaveAccessibleName(/^Gastronomi: yüzde \d+ uyum$/);
 
     const map = await screen.findByTestId('city-map');
     expect(map).toHaveAccessibleName(/^Kaş haritası, \d+ konum işaretli$/);
     expect(await within(map).findAllByTestId('map-marker')).not.toHaveLength(0);
+  });
+
+  it('shows what to see, where to stay and what to eat', async () => {
+    await renderApp('/city/kapadokya');
+    expect(await screen.findByRole('header', { name: 'Mutlaka gör & yap' })).toBeOnTheScreen();
+    expect(await screen.findByText('3 sa · Pahalı')).toBeOnTheScreen();
+
+    const stay = screen.getByTestId('city-stay-goreme');
+    expect(within(stay).getByText('Göreme')).toBeOnTheScreen();
+    expect(within(stay).getByText('Gecelik ort. ₺4.500')).toBeOnTheScreen();
+    expect(screen.getByTestId('city-stay-uchisar')).toBeOnTheScreen();
+
+    expect(screen.getByRole('header', { name: 'Ne yenir?' })).toBeOnTheScreen();
+    expect(
+      within(screen.getByTestId('city-dish-testi-kebabi')).getByText('Testi kebabı'),
+    ).toBeOnTheScreen();
+  });
+
+  it('leaves out vibes the city does not offer', async () => {
+    useSelectionStore.setState({ selectedVibes: ['sea'] });
+    await renderApp('/city/kapadokya');
+    expect(await screen.findAllByTestId(/^city-vibe-/)).not.toHaveLength(0);
+    expect(screen.queryByTestId('city-vibe-sea')).toBeNull();
+  });
+
+  it('goes back to the tabs under a city opened from a link', async () => {
+    await renderApp('/city/kas');
+    await fireEvent.press(await screen.findByRole('button', { name: 'Geri' }));
+    expect(screen).toHavePathname('/');
   });
 });
 

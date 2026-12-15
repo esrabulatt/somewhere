@@ -41,4 +41,8 @@ export const sizes = {
   readableWidth: 560,
   /** Short decorative rule between a section number and its title. */
   ruleWidth: 40,
+  /** Photo card in the experience grid. */
+  vibeCardHeight: 200,
+  /** Outline of a selected photo card. */
+  selectionRing: 3,
 } as const;

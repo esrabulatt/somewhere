@@ -17,10 +17,6 @@ const SAMPLES: Record<Explanation['key'], Explanation> = {
     key: 'recommendations.why.withinBudget',
     params: { estimate: 16500, days: 3 },
   },
-  'recommendations.why.budgetMatch': {
-    key: 'recommendations.why.budgetMatch',
-    params: { budget: 'medium' },
-  },
   'recommendations.why.seasonMatch': {
     key: 'recommendations.why.seasonMatch',
     params: { season: 'summer' },
@@ -40,10 +36,6 @@ const SAMPLES: Record<Explanation['key'], Explanation> = {
   'recommendations.caveat.weakVibe': {
     key: 'recommendations.caveat.weakVibe',
     params: { vibe: 'Gece', score: 20 },
-  },
-  'recommendations.caveat.budgetMismatch': {
-    key: 'recommendations.caveat.budgetMismatch',
-    params: { budget: 'high' },
   },
   'recommendations.caveat.seasonMismatch': {
     key: 'recommendations.caveat.seasonMismatch',

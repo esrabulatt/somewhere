@@ -11,7 +11,6 @@ export function makeCity(overrides: Partial<City> & Pick<City, 'id'>): City {
     coverImageUrl: 'https://example.com/city.jpg',
     summaryKey: `cities.${overrides.id}.summary`,
     vibeScores: {},
-    budgetLevel: 'medium',
     bestSeasons: ['summer'],
     recommendedDays: { min: 3, max: 5 },
     suitableFor: ['solo', 'friends'],

@@ -43,6 +43,15 @@ describe('Button', () => {
     },
   );
 
+  it('keeps an unavailable text button clear instead of a grey pill', async () => {
+    await renderWithProviders(
+      <Button label="Temizle" variant="ghost" onPress={jest.fn()} isDisabled isCompact />,
+    );
+    expect(screen.getByRole('button', { name: 'Temizle' })).toHaveStyle({
+      backgroundColor: 'transparent',
+    });
+  });
+
   it('accepts an accessibility hint', async () => {
     await renderWithProviders(
       <Button label="Devam" accessibilityHint="Tercihlere geçer" onPress={jest.fn()} isFullWidth />,

@@ -27,6 +27,14 @@ export function placeholderImageUrl(seed: string): string {
   return `https://picsum.photos/seed/somewhere-${seed}/1200/800`;
 }
 
+/**
+ * A photo from Unsplash (free licence, credited in the README), cropped to a card-friendly
+ * size. `photoId` is the `photo-…` part of the image address.
+ */
+export function unsplashImageUrl(photoId: string): string {
+  return `https://images.unsplash.com/${photoId}?w=900&q=75&auto=format&fit=crop`;
+}
+
 export function at(latitude: number, longitude: number): Coordinates {
   return { latitude, longitude };
 }

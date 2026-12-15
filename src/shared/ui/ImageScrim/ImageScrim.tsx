@@ -4,21 +4,34 @@ import { useAppTheme } from '@/theme';
 
 import { styles } from './ImageScrim.styles';
 
-export type ImageScrimProps = { testID?: string };
+export type ImageScrimProps = {
+  /**
+   * `cover` (full-screen photo): strong behind the status bar, soft where text sits, strong
+   * at the bottom. `bottom` (photo card): nearly clear at the top, darkest under the text.
+   */
+  variant?: 'cover' | 'bottom';
+  testID?: string;
+};
 
-/** Stops: strong behind the status bar, soft where text sits, strong again at the bottom. */
-const LOCATIONS = [0, 0.25, 0.75, 1] as const;
+const COVER_LOCATIONS = [0, 0.25, 0.75, 1] as const;
+/** Text on a card starts below the middle, where the scrim is already at least `scrimSoft`. */
+const BOTTOM_LOCATIONS = [0, 0.45, 1] as const;
 
 /**
  * Darkens a photo so `onImage` text stays readable (WCAG AA even on a white photo).
  * Place it over the image and under the text; it ignores touches and screen readers.
  */
-export function ImageScrim({ testID }: ImageScrimProps) {
+export function ImageScrim({ variant = 'cover', testID }: ImageScrimProps) {
   const { colors } = useAppTheme();
+  const isCover = variant === 'cover';
   return (
     <LinearGradient
-      colors={[colors.scrimStrong, colors.scrimSoft, colors.scrimSoft, colors.scrimStrong]}
-      locations={LOCATIONS}
+      colors={
+        isCover
+          ? [colors.scrimStrong, colors.scrimSoft, colors.scrimSoft, colors.scrimStrong]
+          : [colors.scrimFaint, colors.scrimSoft, colors.scrimStrong]
+      }
+      locations={isCover ? COVER_LOCATIONS : BOTTOM_LOCATIONS}
       style={styles.fill}
       accessibilityElementsHidden
       importantForAccessibility="no-hide-descendants"

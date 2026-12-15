@@ -20,6 +20,7 @@ export type ButtonProps = {
   isDisabled?: boolean;
   isLoading?: boolean;
   isFullWidth?: boolean;
+  isCompact?: boolean;
   accessibilityHint?: string;
   testID?: string;
 };
@@ -38,6 +39,7 @@ export function Button({
   isDisabled = false,
   isLoading = false,
   isFullWidth = false,
+  isCompact = false,
   accessibilityHint,
   testID,
 }: ButtonProps) {
@@ -60,8 +62,9 @@ export function Button({
         styles.base,
         styles[variant],
         pressed && styles[`${variant}Pressed`],
-        isInactive && styles.disabled,
+        isInactive && (variant === 'ghost' ? styles.ghostDisabled : styles.disabled),
         isFullWidth && styles.fullWidth,
+        isCompact && styles.compact,
       ]}
     >
       {isLoading ? (

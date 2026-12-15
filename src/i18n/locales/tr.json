@@ -38,11 +38,6 @@
     }
   },
   "travel": {
-    "budget": {
-      "low": "Ekonomik",
-      "medium": "Orta",
-      "high": "Yüksek"
-    },
     "season": {
       "spring": "İlkbahar",
       "summer": "Yaz",
@@ -78,7 +73,6 @@
       "strongVibe": "{{vibe}} için çok güçlü bir seçenek (%{{score}} uyum)",
       "goodVibe": "{{vibe}} açısından da iyi (%{{score}} uyum)",
       "balancedMix": "Seçtiklerinin hepsini dengeli biçimde karşılıyor",
-      "budgetMatch": "Bütçene uygun ({{budget}})",
       "seasonMatch": "Gitmek için iyi bir dönem ({{season}})",
       "durationMatch": "Önerilen {{min}}–{{max}} günlük süre planına uyuyor",
       "travelersMatch": "Kimle gittiğine uygun ({{travelers}})",
@@ -87,7 +81,6 @@
     },
     "caveat": {
       "weakVibe": "{{vibe}} açısından zayıf (%{{score}} uyum)",
-      "budgetMismatch": "Bütçe seviyesi tercihinden farklı ({{budget}})",
       "seasonMismatch": "En iyi dönemi değil ({{season}})",
       "durationMismatch": "Önerilen süre {{min}}–{{max}} gün",
       "travelersMismatch": "Kimle gittiğine pek uygun değil ({{travelers}})",
@@ -155,28 +148,41 @@
       "clear": "Temizle",
       "limitReached": "En fazla {{max}} deneyim seçebilirsin. Değiştirmek için birini kaldır.",
       "cardHint": "Seçmek ya da kaldırmak için dokun",
-      "priority": "{{order}}. öncelik",
-      "pickTitle": "Nasıl hissetmek istersin?"
+      "priority": "{{order}}. öncelik"
     }
   },
   "filters": {
+    "step": "2. adım",
     "title": "Bütçen ve rotan",
-    "budget": {
-      "label": "Kişi başı toplam bütçe",
-      "placeholder": "Örn. 20.000",
-      "currency": "₺",
-      "hint": "Ulaşım, konaklama ve günlük harcamalar dahil. Boş bırakırsan sınır koymayız."
+    "subtitle": "Seçtiğin deneyimlere uyan yerleri bütçene ve rotana göre süzelim.",
+    "scope": {
+      "label": "Nereye?",
+      "all": "Tümü",
+      "domestic": "Yurt içi",
+      "abroad": "Yurt dışı"
     },
     "areas": {
-      "label": "Nereye?",
-      "hint": "Hiçbirini seçmezsen hepsine bakarız."
-    }
+      "label": "Hangi bölgeler?",
+      "hint": "En az bir bölge seçili kalır."
+    },
+    "budget": {
+      "label": "Kişi başı toplam bütçe",
+      "slider": "Bütçe kaydırıcısı",
+      "noLimit": "Sınır yok",
+      "placeholder": "Örn. 20.000",
+      "currency": "₺",
+      "hint": "Ulaşım, konaklama ve günlük harcamalar dahil. Kaydırıcıyı en sağa çekersen ya da tutarı silersen sınır koymayız."
+    },
+    "count_one": "Bu seçimlere uyan {{count}} yer var",
+    "count_other": "Bu seçimlere uyan {{count}} yer var",
+    "none": "Bu seçimlere uyan yer yok. Bütçeyi artırmayı ya da rotayı genişletmeyi dene.",
+    "more": "Daha fazla tercih (süre, kiminle, mevsim)",
+    "show": "Önerileri göster"
   },
   "preferences": {
     "title": "Seyahat bilgileri",
     "subtitle": "Hepsi isteğe bağlı; boş bıraktıkların sonucu etkilemez.",
     "sections": {
-      "budget": "Bütçe",
       "duration": "Kaç gün?",
       "travelers": "Kiminle?",
       "style": "Tempo",
@@ -192,11 +198,6 @@
       "weekend": "Hafta sonu",
       "short": "3–5 gün",
       "week": "1 hafta+"
-    },
-    "budgetOptions": {
-      "low": "₺ · Ekonomik",
-      "medium": "₺₺ · Orta",
-      "high": "₺₺₺ · Yüksek"
     }
   },
   "results": {
@@ -215,22 +216,27 @@
       "message": "Seçtiğin deneyimlere göre sana uygun şehirleri burada sıralayacağız.",
       "action": "Deneyim seç"
     },
-    "why": "Neden bu şehir?"
+    "why": "Neden bu şehir?",
+    "cost_one": "Kişi başı ≈ {{amount}} · {{count}} gün",
+    "cost_other": "Kişi başı ≈ {{amount}} · {{count}} gün"
   },
   "city": {
     "sections": {
       "why": "Neden sana uygun?",
       "caveats": "Bilmen gerekenler",
       "facts": "Kısa bilgi",
-      "highlights": "Öne çıkan deneyimler",
+      "highlights": "Mutlaka gör & yap",
       "routes": "Önerilen rotalar",
       "vibes": "Deneyim uyumu",
-      "map": "Harita"
+      "map": "Harita",
+      "stays": "Nerede kalınır?",
+      "dishes": "Ne yenir?"
     },
     "facts": {
       "seasons": "En iyi dönem",
       "days": "Önerilen süre",
-      "budget": "Bütçe",
+      "tripCost": "Tahmini maliyet",
+      "tripCostValue": "Kişi başı {{amount}} ({{days}} gün)",
       "dayRange": "{{min}}–{{max}} gün"
     },
     "unknown": "Bilgi mevcut değil",
@@ -241,7 +247,10 @@
     },
     "vibeFit": "{{vibe}}: %{{score}}",
     "vibeFitA11y": "{{vibe}}: yüzde {{score}} uyum",
-    "mapA11y": "{{city}} haritası, {{count}} konum işaretli"
+    "mapA11y": "{{city}} haritası, {{count}} konum işaretli",
+    "nightlyPrice": "Gecelik ort. {{amount}}",
+    "sightDetail": "{{duration}} · {{price}}",
+    "staysNote": "Çift kişilik oda için tahmini ortalama fiyatlar."
   },
   "route": {
     "day": "{{day}}. gün",

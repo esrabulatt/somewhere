@@ -3,7 +3,7 @@ import { View } from 'react-native';
 import Ionicons from '@expo/vector-icons/Ionicons';
 import { useTranslation } from 'react-i18next';
 
-import { useExplanationText, useRecommendations } from '@/features/recommendations';
+import { explanationId, useExplanationText, useRecommendations } from '@/features/recommendations';
 import { ProgressBar, Section, Text } from '@/shared/ui';
 import { useAppTheme, useThemedStyles } from '@/theme';
 
@@ -43,7 +43,7 @@ export function CityMatch({ cityId }: { cityId: string }) {
         />
         {result.reasons.map((reason) => (
           <Line
-            key={reason.key}
+            key={explanationId(reason)}
             icon="checkmark-circle"
             color={theme.colors.success}
             text={explain(reason)}
@@ -54,7 +54,7 @@ export function CityMatch({ cityId }: { cityId: string }) {
         <Section title={t('city.sections.caveats')}>
           {result.caveats.map((caveat) => (
             <Line
-              key={caveat.key}
+              key={explanationId(caveat)}
               icon="information-circle"
               color={theme.colors.warning}
               text={explain(caveat)}

@@ -21,6 +21,8 @@ export function makeStyles(theme: Theme) {
       gap: spacing.sm,
     },
     fullWidth: { alignSelf: 'stretch' },
+    /** Tighter sides for a secondary action sharing a row with text. */
+    compact: { minHeight: sizes.touchTarget, paddingHorizontal: spacing.md },
     primary: { backgroundColor: colors.primary, borderColor: colors.primary },
     primaryPressed: { backgroundColor: colors.primaryPressed, borderColor: colors.primaryPressed },
     secondary: { backgroundColor: colors.surface, borderColor: colors.borderStrong },
@@ -28,5 +30,7 @@ export function makeStyles(theme: Theme) {
     ghost: { backgroundColor: colors.transparent, borderColor: colors.transparent },
     ghostPressed: { backgroundColor: colors.surfaceMuted, borderColor: colors.surfaceMuted },
     disabled: { backgroundColor: colors.disabled, borderColor: colors.disabled },
+    /** A text-only button stays text-only when unavailable: no grey pill. */
+    ghostDisabled: { backgroundColor: colors.transparent, borderColor: colors.transparent },
   });
 }

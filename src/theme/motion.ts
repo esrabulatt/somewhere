@@ -5,7 +5,6 @@ export const motion = {
   durationSlow: 600,
   durationPulse: 900,
   pressedScale: 0.97,
-  selectedScale: 1.03,
   pressedOpacity: 0.85,
   shakeDistance: 8,
   shakeStepDuration: 50,

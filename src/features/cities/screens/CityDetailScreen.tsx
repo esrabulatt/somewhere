@@ -1,16 +1,18 @@
-import { useRouter } from 'expo-router';
 import { useTranslation } from 'react-i18next';
 
 import { countryContentKey } from '@/data';
 import { useContentTranslation } from '@/lib';
+import { useGoBack } from '@/shared/hooks';
 import { DetailLayout, FavoriteButton, Text } from '@/shared/ui';
 import { useFavoriteToggle } from '@/store';
 
+import { CityDishes } from '../components/CityDishes';
 import { CityFacts } from '../components/CityFacts';
 import { CityHighlights } from '../components/CityHighlights';
 import { CityMap } from '../components/CityMap';
 import { CityMatch } from '../components/CityMatch';
 import { CityRoutes } from '../components/CityRoutes';
+import { CityStays } from '../components/CityStays';
 import { CityVibeFit } from '../components/CityVibeFit';
 import { useCity } from '../hooks/useCity';
 
@@ -37,6 +39,8 @@ function CityDetailContent({ city }: { city: City }) {
       <CityVibeFit city={city} />
       <CityFacts city={city} />
       <CityHighlights city={city} />
+      <CityStays city={city} />
+      <CityDishes city={city} />
       <CityMap city={city} />
       <CityRoutes cityId={city.id} />
     </>
@@ -46,12 +50,12 @@ function CityDetailContent({ city }: { city: City }) {
 export function CityDetailScreen({ cityId }: { cityId: string }) {
   const { t } = useTranslation();
   const tc = useContentTranslation();
-  const router = useRouter();
+  const goBack = useGoBack();
   const query = useCity(cityId);
   return (
     <DetailLayout
       query={query}
-      onBackPress={router.back}
+      onBackPress={goBack}
       notFoundTitle={t('city.notFound.title')}
       notFoundMessage={t('city.notFound.message')}
       renderActions={(city) => <SaveCityButton cityId={city.id} />}

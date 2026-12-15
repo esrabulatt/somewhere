@@ -38,7 +38,7 @@ describe('useRecommendations', () => {
 
   it('applies stored preferences', async () => {
     useSelectionStore.getState().toggleVibe('sea');
-    useSelectionStore.getState().setPreferences({ budget: 'low' });
+    useSelectionStore.getState().setPreferences({ season: 'summer' });
     const { result } = await renderHook(() => useRecommendations(), {
       wrapper: createQueryWrapper(),
     });

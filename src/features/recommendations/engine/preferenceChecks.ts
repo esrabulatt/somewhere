@@ -1,5 +1,3 @@
-import { BUDGET_LEVELS } from '@/data/schemas';
-
 import { ENGINE_CONFIG, FULL_SCORE } from './config';
 
 import type { Explanation } from './types';
@@ -19,25 +17,6 @@ function listCheck(isMatch: boolean, match: Explanation, miss: Explanation): Pre
     : { score: ENGINE_CONFIG.listMissScore, isMatch, explanation: miss };
 }
 
-function budgetCheck(
-  city: City,
-  budget: NonNullable<TravelPreferences['budget']>,
-): PreferenceCheck {
-  const distance = Math.abs(
-    BUDGET_LEVELS.indexOf(city.budgetLevel) - BUDGET_LEVELS.indexOf(budget),
-  );
-  const score = ENGINE_CONFIG.budgetScoreByDistance[distance] ?? 0;
-  const isMatch = distance === 0;
-  const params = { budget: city.budgetLevel };
-  return {
-    score,
-    isMatch,
-    explanation: isMatch
-      ? { key: 'recommendations.why.budgetMatch', params }
-      : { key: 'recommendations.caveat.budgetMismatch', params },
-  };
-}
-
 function durationCheck(city: City, days: number): PreferenceCheck | null {
   const range = city.recommendedDays;
   if (!range) {
@@ -55,12 +34,11 @@ function durationCheck(city: City, days: number): PreferenceCheck | null {
 /**
  * One check per preference the user filled in and the city has data for. Season,
  * travellers, travel style and transport are list matches (100 when offered, else
- * `listMissScore`); budget scores by distance; duration must fall in the city's range.
+ * `listMissScore`); duration must fall in the city's range.
  */
 export function checkPreferences(city: City, preferences: TravelPreferences): PreferenceCheck[] {
-  const { budget, durationDays, season, travelers, travelStyle, transport } = preferences;
+  const { durationDays, season, travelers, travelStyle, transport } = preferences;
   const checks: (PreferenceCheck | null)[] = [
-    budget === undefined ? null : budgetCheck(city, budget),
     durationDays === undefined ? null : durationCheck(city, durationDays),
     season === undefined
       ? null

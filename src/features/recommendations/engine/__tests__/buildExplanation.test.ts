@@ -52,7 +52,6 @@ describe('buildExplanation: preferences', () => {
     const result = explain(city, {
       selectedVibes: ['sea'],
       preferences: {
-        budget: 'medium',
         durationDays: 3,
         season: 'summer',
         travelers: 'solo',
@@ -61,7 +60,6 @@ describe('buildExplanation: preferences', () => {
       },
     });
     expect(result.reasons.slice(1)).toEqual([
-      { key: 'recommendations.why.budgetMatch', params: { budget: 'medium' } },
       { key: 'recommendations.why.durationMatch', params: { min: 3, max: 5 } },
       { key: 'recommendations.why.seasonMatch', params: { season: 'summer' } },
       { key: 'recommendations.why.travelersMatch', params: { travelers: 'solo' } },
@@ -74,7 +72,6 @@ describe('buildExplanation: preferences', () => {
     const result = explain(city, {
       selectedVibes: ['sea'],
       preferences: {
-        budget: 'high',
         durationDays: 7,
         season: 'winter',
         travelers: 'family',
@@ -83,7 +80,6 @@ describe('buildExplanation: preferences', () => {
       },
     });
     expect(result.caveats).toEqual([
-      { key: 'recommendations.caveat.budgetMismatch', params: { budget: 'medium' } },
       { key: 'recommendations.caveat.durationMismatch', params: { min: 3, max: 5 } },
       { key: 'recommendations.caveat.seasonMismatch', params: { season: 'winter' } },
       { key: 'recommendations.caveat.travelersMismatch', params: { travelers: 'family' } },

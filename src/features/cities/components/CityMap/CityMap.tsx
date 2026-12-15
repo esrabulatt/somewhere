@@ -29,6 +29,7 @@ export function CityMap({ city }: { city: City }) {
     <Section title={t('city.sections.map')}>
       <PlaceMap
         points={points}
+        center={city.coordinates}
         accessibilityLabel={t('city.mapA11y', { city: city.name, count: points.length })}
         testID="city-map"
       />

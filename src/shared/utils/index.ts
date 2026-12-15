@@ -7,4 +7,4 @@ export { formatAmount, formatMoney, parseAmount } from './formatMoney';
 export { haptics } from './haptics';
 export { isIconName } from './iconName';
 export { logger } from './logger';
-export { regionForPoints } from './mapRegion';
+export { MAX_CENTRED_DELTA, regionAround, regionForPoints } from './mapRegion';

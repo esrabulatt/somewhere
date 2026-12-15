@@ -1,6 +1,7 @@
 export { buildExplanation } from './buildExplanation';
 export type { CityExplanation } from './buildExplanation';
 export { ENGINE_CONFIG } from './config';
+export { explanationId } from './explanationId';
 export { normalizeInput } from './normalizeInput';
 export type { NormalizedInput } from './normalizeInput';
 export { checkPreferences } from './preferenceChecks';
@@ -14,4 +15,5 @@ export type {
   ExplanationKey,
   RecommendationInput,
   RecommendationResult,
+  TripEstimate,
 } from './types';

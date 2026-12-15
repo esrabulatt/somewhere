@@ -2,11 +2,10 @@ import { useMemo } from 'react';
 
 import { View } from 'react-native';
 
-import { useRouter } from 'expo-router';
 import { useTranslation } from 'react-i18next';
 
 import { useContentTranslation } from '@/lib';
-import { useFormatDuration } from '@/shared/hooks';
+import { useFormatDuration, useGoBack } from '@/shared/hooks';
 import { DetailLayout, FavoriteButton, ListRow, PlaceMap, Section, Text } from '@/shared/ui';
 import { useFavoriteToggle } from '@/store';
 import { useThemedStyles } from '@/theme';
@@ -83,12 +82,12 @@ function ExperienceDetailContent({ experience }: { experience: Experience }) {
 
 export function ExperienceDetailScreen({ experienceId }: { experienceId: string }) {
   const { t } = useTranslation();
-  const router = useRouter();
+  const goBack = useGoBack();
   const query = useExperience(experienceId);
   return (
     <DetailLayout
       query={query}
-      onBackPress={router.back}
+      onBackPress={goBack}
       notFoundTitle={t('experience.notFound.title')}
       notFoundMessage={t('experience.notFound.message')}
       renderActions={(experience) => <SaveExperienceButton experienceId={experience.id} />}

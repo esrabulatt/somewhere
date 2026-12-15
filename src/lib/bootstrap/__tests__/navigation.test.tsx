@@ -1,4 +1,4 @@
-import { fireEvent, screen } from '@testing-library/react-native';
+import { fireEvent, screen, within } from '@testing-library/react-native';
 
 import { useJourneyStore, useSelectionStore, useSettingsStore } from '@/store';
 import { firstOf, renderApp } from '@/test';
@@ -37,15 +37,26 @@ describe('after onboarding', () => {
     expect(screen).toHavePathname('/');
   });
 
-  it('goes from vibes through the preferences modal to results and a city', async () => {
+  it('goes from vibes through the budget step and the preferences modal to a city', async () => {
     const app = await renderApp();
     await fireEvent.press(await screen.findByTestId('vibe-sea'));
+    expect(
+      within(screen.getByTestId('vibe-sea-badge', { includeHiddenElements: true })).getByText('1', {
+        includeHiddenElements: true,
+      }),
+    ).toBeTruthy();
+    expect(screen.getByTestId('vibe-sea')).toBeSelected();
     await fireEvent.press(screen.getByTestId('vibes-continue'));
+    expect(screen).toHavePathname('/trip');
+
+    await fireEvent.press(
+      await screen.findByRole('button', { name: 'Daha fazla tercih (süre, kiminle, mevsim)' }),
+    );
     expect(screen).toHavePathname('/preferences');
 
-    await fireEvent.press(await screen.findByRole('button', { name: '₺ · Ekonomik' }));
+    await fireEvent.press(await screen.findByRole('button', { name: 'Yalnız' }));
     await fireEvent.press(screen.getByTestId('preferences-show'));
-    expect(useSelectionStore.getState().preferences).toEqual({ budget: 'low' });
+    expect(useSelectionStore.getState().preferences).toEqual({ travelers: 'solo' });
     expect(screen).toHavePathname('/explore');
 
     await fireEvent.press(firstOf(await screen.findAllByTestId(/^result-/)));
@@ -65,6 +76,7 @@ describe('after onboarding', () => {
     const title = await screen.findByRole('header', { name: 'Kaş' });
     expect(title).toHaveTextContent('KAŞ');
     expect(screen.getByText('ANTALYA, TÜRKİYE')).toBeOnTheScreen();
+    expect(screen.getByText('Kişi başı ₺16.500 (3 gün)')).toBeOnTheScreen();
     await fireEvent.press(screen.getByTestId('city-save'));
     expect(screen.getByRole('button', { name: 'Kayıtlılardan çıkar' })).toBeOnTheScreen();
   });

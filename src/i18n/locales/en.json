@@ -38,11 +38,6 @@
     }
   },
   "travel": {
-    "budget": {
-      "low": "Budget",
-      "medium": "Mid-range",
-      "high": "High-end"
-    },
     "season": {
       "spring": "Spring",
       "summer": "Summer",
@@ -78,7 +73,6 @@
       "strongVibe": "A great pick for {{vibe}} ({{score}}% match)",
       "goodVibe": "Also good for {{vibe}} ({{score}}% match)",
       "balancedMix": "A balanced fit for everything you picked",
-      "budgetMatch": "Fits your budget ({{budget}})",
       "seasonMatch": "A good time to go ({{season}})",
       "durationMatch": "The suggested {{min}}–{{max}} days fit your plan",
       "travelersMatch": "Suits who you are travelling with ({{travelers}})",
@@ -87,7 +81,6 @@
     },
     "caveat": {
       "weakVibe": "Not much for {{vibe}} ({{score}}% match)",
-      "budgetMismatch": "Its price level differs from yours ({{budget}})",
       "seasonMismatch": "Not its best season ({{season}})",
       "durationMismatch": "The suggested stay is {{min}}–{{max}} days",
       "travelersMismatch": "Not the best fit for who you are travelling with ({{travelers}})",
@@ -155,28 +148,41 @@
       "clear": "Clear",
       "limitReached": "You can pick up to {{max}} experiences. Remove one to change.",
       "cardHint": "Tap to select or remove",
-      "priority": "Priority {{order}}",
-      "pickTitle": "How do you want to feel?"
+      "priority": "Priority {{order}}"
     }
   },
   "filters": {
-    "title": "Your budget and where to",
-    "budget": {
-      "label": "Total budget per person",
-      "placeholder": "E.g. 20,000",
-      "currency": "₺",
-      "hint": "Travel, stay and daily spending included. Leave it empty for no limit."
+    "step": "Step 2",
+    "title": "Your budget and route",
+    "subtitle": "Let’s narrow the places that fit your experiences to your budget and route.",
+    "scope": {
+      "label": "Where to?",
+      "all": "All",
+      "domestic": "Türkiye",
+      "abroad": "Abroad"
     },
     "areas": {
-      "label": "Where?",
-      "hint": "Pick none to see them all."
-    }
+      "label": "Which regions?",
+      "hint": "At least one region stays selected."
+    },
+    "budget": {
+      "label": "Total budget per person",
+      "slider": "Budget slider",
+      "noLimit": "No limit",
+      "placeholder": "e.g. 20,000",
+      "currency": "₺",
+      "hint": "Travel, stay and daily spending included. Drag the slider to the far right or clear the amount for no limit."
+    },
+    "count_one": "{{count}} place fits these choices",
+    "count_other": "{{count}} places fit these choices",
+    "none": "Nothing fits these choices. Try a bigger budget or a wider route.",
+    "more": "More preferences (length, who with, season)",
+    "show": "Show recommendations"
   },
   "preferences": {
     "title": "Trip details",
     "subtitle": "All optional; anything you leave empty won't affect the results.",
     "sections": {
-      "budget": "Budget",
       "duration": "How many days?",
       "travelers": "Who with?",
       "style": "Pace",
@@ -192,11 +198,6 @@
       "weekend": "Weekend",
       "short": "3–5 days",
       "week": "A week+"
-    },
-    "budgetOptions": {
-      "low": "₺ · Budget",
-      "medium": "₺₺ · Mid-range",
-      "high": "₺₺₺ · Premium"
     }
   },
   "results": {
@@ -215,22 +216,27 @@
       "message": "We'll rank the cities that fit your picks right here.",
       "action": "Pick experiences"
     },
-    "why": "Why this city?"
+    "why": "Why this city?",
+    "cost_one": "≈ {{amount}} per person · {{count}} day",
+    "cost_other": "≈ {{amount}} per person · {{count}} days"
   },
   "city": {
     "sections": {
       "why": "Why it suits you",
       "caveats": "Good to know",
       "facts": "At a glance",
-      "highlights": "Highlights",
+      "highlights": "Must see & do",
       "routes": "Suggested routes",
       "vibes": "Vibe fit",
-      "map": "Map"
+      "map": "Map",
+      "stays": "Where to stay",
+      "dishes": "What to eat"
     },
     "facts": {
       "seasons": "Best time",
       "days": "Suggested stay",
-      "budget": "Budget",
+      "tripCost": "Estimated cost",
+      "tripCostValue": "{{amount}} per person ({{days}} days)",
       "dayRange": "{{min}}–{{max}} days"
     },
     "unknown": "Information not available",
@@ -241,7 +247,10 @@
     },
     "vibeFit": "{{vibe}}: {{score}}%",
     "vibeFitA11y": "{{vibe}}: {{score}} percent match",
-    "mapA11y": "Map of {{city}} with {{count}} places marked"
+    "mapA11y": "Map of {{city}} with {{count}} places marked",
+    "nightlyPrice": "Avg. {{amount}} a night",
+    "sightDetail": "{{duration}} · {{price}}",
+    "staysNote": "Estimated average prices for a double room."
   },
   "route": {
     "day": "Day {{day}}",

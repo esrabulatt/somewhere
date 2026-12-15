@@ -53,8 +53,8 @@ describe('useSelectionStore: vibes', () => {
 describe('useSelectionStore: preferences', () => {
   it('sets, clears and resets', () => {
     actions().toggleVibe('sea');
-    actions().setPreferences({ budget: 'low', durationDays: 3 });
-    expect(actions().preferences).toEqual({ budget: 'low', durationDays: 3 });
+    actions().setPreferences({ season: 'summer', durationDays: 3 });
+    expect(actions().preferences).toEqual({ season: 'summer', durationDays: 3 });
     actions().clearPreferences();
     expect(actions().preferences).toEqual({});
     expect(actions().selectedVibes).toEqual(['sea']);
@@ -80,14 +80,14 @@ describe('useSelectionStore: persistence', () => {
   it('restores a valid saved selection, de-duplicated and capped', async () => {
     await rehydrateFrom({
       selectedVibes: ['sea', 'sea', 'food', 'culture', 'nature'],
-      preferences: { budget: 'high' },
+      preferences: { season: 'winter' },
     });
     expect(actions().selectedVibes).toEqual(['sea', 'food', 'culture']);
-    expect(actions().preferences).toEqual({ budget: 'high' });
+    expect(actions().preferences).toEqual({ season: 'winter' });
   });
 
   it('ignores saved data that no longer matches the schema', async () => {
-    await rehydrateFrom({ selectedVibes: 'sea', preferences: { budget: 'luxury' } });
+    await rehydrateFrom({ selectedVibes: 'sea', preferences: { season: 'monsoon' } });
     expect(actions().selectedVibes).toEqual([]);
     expect(actions().preferences).toEqual({});
   });
@@ -101,12 +101,13 @@ describe('useSelectionStore: trip filters', () => {
     expect(actions().filters).toEqual({});
   });
 
-  it('toggles areas and drops the list once it is empty', () => {
-    actions().toggleArea('balkans');
-    actions().toggleArea('europe');
+  it('sets areas without repeats and drops an empty list', () => {
+    actions().setAreas(['balkans', 'europe', 'balkans']);
     expect(actions().filters.areas).toEqual(['balkans', 'europe']);
-    actions().toggleArea('balkans');
-    actions().toggleArea('europe');
+    actions().setAreas([]);
+    expect(actions().filters).toEqual({});
+    actions().setAreas(['domestic']);
+    actions().setAreas(undefined);
     expect(actions().filters).toEqual({});
   });
 
