@@ -13,7 +13,7 @@ export type RecommendationInput = {
   /** In priority order; the first one matters most. */
   selectedVibes: readonly VibeId[];
   preferences?: TravelPreferences;
-  /** Hard limits: cities outside them are not recommended. */
+  /** Limits: cities outside them come up only when nothing is inside (see `SearchLimit`). */
   filters?: TripFilters;
 };
 
@@ -45,8 +45,10 @@ export type Explanation =
       params: { style: TravelStyle };
     }
   | { key: 'recommendations.caveat.transportMismatch'; params: { transport: TransportMode } }
+  | { key: 'recommendations.why.closestMatch'; params: Record<string, never> }
+  | { key: 'recommendations.caveat.outsideAreas'; params: Record<string, never> }
   | {
-      key: 'recommendations.why.withinBudget';
+      key: 'recommendations.why.withinBudget' | 'recommendations.caveat.overBudget';
       /** `estimate` is the whole trip for one person in TRY, over `days` days. */
       params: { estimate: number; days: number };
     };
@@ -64,8 +66,16 @@ export type CityScore = {
   primaryVibeScore: number;
 };
 
+/**
+ * What a search asks for: a minimum fit for the picked vibes, a budget and areas. When no
+ * city meets them all, the closest ones are recommended and say which they miss.
+ */
+export type SearchLimit = 'vibes' | 'budget' | 'areas';
+
 export type RecommendationResult = CityScore & {
   city: City;
+  /** The limits this result misses; empty for a full match, the same for the whole list. */
+  relaxed: readonly SearchLimit[];
   /** Picked vibes this city fits well, in priority order. */
   matchedVibes: VibeId[];
   reasons: Explanation[];

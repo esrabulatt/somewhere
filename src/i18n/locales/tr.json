@@ -78,6 +78,7 @@
       "strongVibe": "{{vibe}} için çok güçlü bir seçenek (%{{score}} uyum)",
       "goodVibe": "{{vibe}} açısından da iyi (%{{score}} uyum)",
       "balancedMix": "Seçtiklerinin hepsini dengeli biçimde karşılıyor",
+      "closestMatch": "Seçtiklerine en yakın yerlerden biri",
       "seasonMatch": "Gitmek için iyi bir dönem ({{season}})",
       "durationMatch": "Önerilen {{min}}–{{max}} günlük süre planına uyuyor",
       "travelersMatch": "Kimle gittiğine uygun ({{travelers}})",
@@ -86,6 +87,8 @@
     },
     "caveat": {
       "weakVibe": "{{vibe}} açısından zayıf (%{{score}} uyum)",
+      "overBudget": "Kişi başı tahmini {{estimate}} ({{days}} gün), bütçeni aşıyor",
+      "outsideAreas": "Seçtiğin bölgenin dışında",
       "seasonMismatch": "En iyi dönemi değil ({{season}})",
       "durationMismatch": "Önerilen süre {{min}}–{{max}} gün",
       "travelersMismatch": "Kimle gittiğine pek uygun değil ({{travelers}})",
@@ -180,7 +183,8 @@
     },
     "count_one": "Bu seçimlere uyan {{count}} yer var",
     "count_other": "Bu seçimlere uyan {{count}} yer var",
-    "none": "Bu seçimlere uyan yer yok. Bütçeyi artırmayı ya da rotayı genişletmeyi dene.",
+    "closest_one": "Tam uyan yer yok; sana en yakın {{count}} öneri hazır",
+    "closest_other": "Tam uyan yer yok; sana en yakın {{count}} öneri hazır",
     "more": "Daha fazla tercih (süre, kiminle, mevsim)",
     "show": "Önerileri göster"
   },
@@ -211,10 +215,11 @@
     "match": "%{{score}} uyum",
     "matchA11y": "Yüzde {{score}} uyum",
     "editSearch": "Aramayı düzenle",
-    "empty": {
-      "title": "Bu kriterlerle eşleşme bulamadık",
-      "message": "Bütçeni artırmayı, başka bir bölge seçmeyi ya da tercihlerini gevşetmeyi dene.",
-      "action": "Tercihleri düzenle"
+    "closestTitle": "Sana en yakın yerler",
+    "closest": {
+      "vibes": "Seçtiğin deneyimlere tam uyan yer yok; en yakın olanları gösteriyoruz.",
+      "budget": "Bu bütçeye sığan yer yok; en uygun fiyatlıları öne aldık.",
+      "areas": "Seçtiğin bölgede henüz yerimiz yok; başka bölgelerden öneriler getirdik."
     },
     "noSelection": {
       "title": "Önce nasıl hissetmek istediğini seç",
@@ -500,15 +505,8 @@
     "cost_other": "Kişi başı ≈ {{amount}} · {{count}} gün",
     "routes_one": "{{count}} hazır rota",
     "routes_other": "{{count}} hazır rota",
-    "empty": {
-      "title": "Bu bütçeye uyan şehir yok",
-      "message": "Bütçeyi kaldırıp bölgenin bütün şehirlerine bakabilirsin.",
-      "action": "Tüm bütçeleri göster"
-    },
-    "soon": {
-      "title": "Bu bölge yakında",
-      "message": "{{region}} için rotalar üzerinde çalışıyoruz."
-    },
+    "overBudget": "Bu bütçeye sığan şehir yok; bölgenin en uygun fiyatlı şehirlerinden başladık.",
+    "elsewhere": "{{region}} için rotalar üzerinde çalışıyoruz. Bu arada şu yerlere bakabilirsin:",
     "notFound": {
       "title": "Bu bölgeyi bulamadık",
       "message": "Bağlantı eski olabilir."

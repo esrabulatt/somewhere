@@ -53,9 +53,7 @@ describe('budget and route step', () => {
     expect(filters().budgetAmount).toBe(20000);
     await fireEvent.changeText(screen.getByTestId('filters-budget'), '1000');
     expect(
-      await screen.findByText(
-        'Bu seçimlere uyan yer yok. Bütçeyi artırmayı ya da rotayı genişletmeyi dene.',
-      ),
+      await screen.findByText(/^Tam uyan yer yok; sana en yakın \d+ öneri hazır$/),
     ).toBeOnTheScreen();
     await fireEvent.changeText(screen.getByTestId('filters-budget'), '');
     expect(filters().budgetAmount).toBeUndefined();

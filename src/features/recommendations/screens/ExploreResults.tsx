@@ -16,11 +16,14 @@ import { makeStyles } from './ExploreScreen.styles';
 
 import type { RecommendationResult } from '../engine';
 
+/** The ranked cities; when none meets the whole search, says what the closest ones miss. */
 export function ExploreResults({ results }: { results: readonly RecommendationResult[] }) {
   const { t } = useTranslation();
   const router = useRouter();
   const styles = useThemedStyles(makeStyles);
   const explain = useExplanationText();
+  const relaxed = results[0]?.relaxed ?? [];
+  const isExact = relaxed.length === 0;
   const openCity = useCallback((cityId: string) => router.push(ROUTES.city(cityId)), [router]);
 
   // Translated once per result list, so the memoised cards keep the same props on re-render.
@@ -33,10 +36,12 @@ export function ExploreResults({ results }: { results: readonly RecommendationRe
     <ScrollView contentContainerStyle={styles.page}>
       <View style={styles.intro}>
         <Text variant="h1" accessibilityRole="header">
-          {t('results.title')}
+          {t(isExact ? 'results.title' : 'results.closestTitle')}
         </Text>
         <Text variant="body" color="secondary">
-          {t('results.subtitle')}
+          {isExact
+            ? t('results.subtitle')
+            : relaxed.map((limit) => t(`results.closest.${limit}`)).join(' ')}
         </Text>
         <Button
           variant="ghost"

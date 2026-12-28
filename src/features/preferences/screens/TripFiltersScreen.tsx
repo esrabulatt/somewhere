@@ -14,14 +14,16 @@ import { TripScopePicker } from '../components/TripScopePicker';
 import { makeStyles } from './TripFiltersScreen.styles';
 
 /**
- * Step 2 of the search, after the vibes: where to go and how much to spend. Both are hard
- * limits on the results; the live count shows what is left before moving on.
+ * Step 2 of the search, after the vibes: where to go and how much to spend. The live
+ * count shows how many places fit, or how many come closest when none does.
  */
 export function TripFiltersScreen() {
   const { t } = useTranslation();
   const router = useRouter();
   const styles = useThemedStyles(makeStyles);
-  const count = useRecommendations().data?.length;
+  const results = useRecommendations().data;
+  const count = results?.length ?? 0;
+  const isExact = results?.[0]?.relaxed.length === 0;
 
   return (
     <Screen edges={['top', 'bottom', 'left', 'right']}>
@@ -48,14 +50,14 @@ export function TripFiltersScreen() {
         />
       </ScrollView>
       <View style={styles.footer}>
-        {count !== undefined && (
+        {count > 0 && (
           <Text
             variant="bodySmall"
-            color={count === 0 ? 'accent' : 'secondary'}
+            color={isExact ? 'secondary' : 'accent'}
             accessibilityLiveRegion="polite"
             testID="filters-count"
           >
-            {count === 0 ? t('filters.none') : t('filters.count', { count })}
+            {t(isExact ? 'filters.count' : 'filters.closest', { count })}
           </Text>
         )}
         <Button

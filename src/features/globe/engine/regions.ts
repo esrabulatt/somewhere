@@ -116,6 +116,36 @@ export function citiesForRegion(
     .sort((a, b) => (cityTripCost(a) ?? Infinity) - (cityTripCost(b) ?? Infinity));
 }
 
+export type RegionSearch = {
+  cities: City[];
+  /** Why these are not simply the region's cities within the budget, if they are not. */
+  instead: 'over-budget' | 'elsewhere' | null;
+};
+
+/**
+ * What to show for a region, cheapest first and never empty while there are cities: those
+ * within the budget, else the region's others, else (no city there yet) cities elsewhere.
+ */
+export function searchRegion(
+  cities: readonly City[],
+  region: DestinationArea,
+  budget: BudgetLimit,
+): RegionSearch {
+  const fitting = citiesForRegion(cities, region, budget);
+  if (fitting.length > 0) {
+    return { cities: fitting, instead: null };
+  }
+  const inRegion = citiesForRegion(cities, region, undefined);
+  if (inRegion.length > 0) {
+    return { cities: inRegion, instead: 'over-budget' };
+  }
+  const byCost = [...cities].sort(
+    (a, b) => (cityTripCost(a) ?? Infinity) - (cityTripCost(b) ?? Infinity),
+  );
+  const affordable = byCost.filter((city) => fitsBudget(city, budget));
+  return { cities: affordable.length > 0 ? affordable : byCost, instead: 'elsewhere' };
+}
+
 /** Reads a `?budget=` link parameter: a whole positive number, or no limit. */
 export function parseBudgetParam(value: string): number | undefined {
   const amount = Number(value);

@@ -488,7 +488,7 @@ export const cities: CityInput[] = [
     id: 'sarajevo',
     name: 'Saraybosna',
     countryCode: 'BA',
-    region: 'Bosna-Hersek',
+    region: 'Saraybosna Kantonu',
     destinationArea: 'balkans',
     coordinates: at(43.8563, 18.4131),
     blurhash: BLURHASH.stone,

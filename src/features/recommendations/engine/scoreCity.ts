@@ -12,7 +12,8 @@ export function vibeFit(city: City, vibeId: VibeId): number {
   return city.vibeScores[vibeId] ?? 0;
 }
 
-function weightedVibeScore(city: City, selectedVibes: readonly VibeId[]): number {
+/** The city's fit for all the picked vibes, the first ones counting more. */
+export function weightedVibeScore(city: City, selectedVibes: readonly VibeId[]): number {
   const weights = ENGINE_CONFIG.vibeOrderWeights[selectedVibes.length - 1] ?? [];
   return selectedVibes.reduce(
     (total, vibeId, index) => total + vibeFit(city, vibeId) * (weights[index] ?? 0),
@@ -29,13 +30,17 @@ function average(values: readonly number[]): number | null {
  * 100% when no preference applies). Returns null when the city is eliminated, i.e. its vibe
  * fit is below `minVibeScore` or nothing was selected.
  */
-export function scoreCity(city: City, input: NormalizedInput): CityScore | null {
+export function scoreCity(
+  city: City,
+  input: NormalizedInput,
+  minVibeScore: number = ENGINE_CONFIG.minVibeScore,
+): CityScore | null {
   const [primaryVibe] = input.selectedVibes;
   if (primaryVibe === undefined) {
     return null;
   }
   const vibeScore = weightedVibeScore(city, input.selectedVibes);
-  if (vibeScore < ENGINE_CONFIG.minVibeScore) {
+  if (vibeScore < minVibeScore) {
     return null;
   }
   const preferenceScore = average(checkPreferences(city, input.preferences).map((c) => c.score));

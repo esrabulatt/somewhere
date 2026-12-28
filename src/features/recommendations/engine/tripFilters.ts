@@ -15,20 +15,20 @@ export function estimateTripCost(city: City, days: number): number | null {
   return city.tripCost.travelPerPerson + days * city.tripCost.dailyPerPerson;
 }
 
+/** Whether the city is in one of the chosen areas (or none were chosen). */
+export function isInAreas(city: City, { areas }: TripFilters): boolean {
+  return areas === undefined || areas.length === 0 || areas.includes(city.destinationArea);
+}
+
 /**
- * Whether a city may be recommended at all. Outside the chosen areas, or over budget, it is
- * left out; with a budget set, a city without a price is left out too, since it cannot be
- * shown to fit.
+ * Whether the trip fits the budget. With a budget set, a city without a price does not, since
+ * it cannot be shown to fit.
  */
-export function passesFilters(
+export function isWithinBudget(
   city: City,
-  filters: TripFilters,
+  { budgetAmount }: TripFilters,
   preferences: TravelPreferences,
 ): boolean {
-  const { areas, budgetAmount } = filters;
-  if (areas !== undefined && areas.length > 0 && !areas.includes(city.destinationArea)) {
-    return false;
-  }
   if (budgetAmount === undefined) {
     return true;
   }

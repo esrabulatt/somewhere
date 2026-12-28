@@ -78,6 +78,7 @@
       "strongVibe": "A great pick for {{vibe}} ({{score}}% match)",
       "goodVibe": "Also good for {{vibe}} ({{score}}% match)",
       "balancedMix": "A balanced fit for everything you picked",
+      "closestMatch": "One of the closest places to what you picked",
       "seasonMatch": "A good time to go ({{season}})",
       "durationMatch": "The suggested {{min}}–{{max}} days fit your plan",
       "travelersMatch": "Suits who you are travelling with ({{travelers}})",
@@ -86,6 +87,8 @@
     },
     "caveat": {
       "weakVibe": "Not much for {{vibe}} ({{score}}% match)",
+      "overBudget": "About {{estimate}} per person for {{days}} days, over your budget",
+      "outsideAreas": "Outside the region you chose",
       "seasonMismatch": "Not its best season ({{season}})",
       "durationMismatch": "The suggested stay is {{min}}–{{max}} days",
       "travelersMismatch": "Not the best fit for who you are travelling with ({{travelers}})",
@@ -180,7 +183,8 @@
     },
     "count_one": "{{count}} place fits these choices",
     "count_other": "{{count}} places fit these choices",
-    "none": "Nothing fits these choices. Try a bigger budget or a wider route.",
+    "closest_one": "Nothing fits exactly; {{count}} close picks are ready",
+    "closest_other": "Nothing fits exactly; {{count}} close picks are ready",
     "more": "More preferences (length, who with, season)",
     "show": "Show recommendations"
   },
@@ -211,10 +215,11 @@
     "match": "{{score}}% match",
     "matchA11y": "{{score}} percent match",
     "editSearch": "Edit search",
-    "empty": {
-      "title": "No matches for these criteria",
-      "message": "Try a higher budget, another region or looser preferences.",
-      "action": "Edit preferences"
+    "closestTitle": "The closest places for you",
+    "closest": {
+      "vibes": "Nothing fits your experiences exactly, so here are the closest.",
+      "budget": "Nothing fits this budget, so the cheapest come first.",
+      "areas": "We have no places in that region yet, so these are from elsewhere."
     },
     "noSelection": {
       "title": "First, choose how you want to feel",
@@ -500,15 +505,8 @@
     "cost_other": "≈ {{amount}} per person · {{count}} days",
     "routes_one": "{{count}} ready-made route",
     "routes_other": "{{count}} ready-made routes",
-    "empty": {
-      "title": "No city fits this budget",
-      "message": "Drop the budget to see every city in the region.",
-      "action": "Show any budget"
-    },
-    "soon": {
-      "title": "This region is coming soon",
-      "message": "We are working on routes for {{region}}."
-    },
+    "overBudget": "No city fits this budget, so here are the region's cities, cheapest first.",
+    "elsewhere": "We are working on routes for {{region}}. Meanwhile, have a look at these:",
     "notFound": {
       "title": "We could not find this region",
       "message": "The link may be out of date."

@@ -2,7 +2,7 @@ import { useRouter } from 'expo-router';
 import { useTranslation } from 'react-i18next';
 
 import { ROUTES } from '@/shared/constants';
-import { EmptyState, ListSkeleton, QueryView, Screen } from '@/shared/ui';
+import { EmptyState, ErrorState, ListSkeleton, QueryView, Screen } from '@/shared/ui';
 
 import { ExploreResults } from './ExploreResults';
 import { useHasVibeSelection, useRecommendations } from '../hooks/useRecommendations';
@@ -23,17 +23,10 @@ export function ExploreScreen() {
       {hasSelection ? (
         <QueryView
           query={query}
+          // A search always finds something, so an empty answer is a fault, not a result.
           isEmpty={(results) => results.length === 0}
           loading={<ListSkeleton count={SKELETON_COUNT} itemHeight={RESULT_SKELETON_HEIGHT} />}
-          empty={
-            <EmptyState
-              icon="search-outline"
-              title={t('results.empty.title')}
-              message={t('results.empty.message')}
-              actionLabel={t('results.empty.action')}
-              onActionPress={() => router.push(ROUTES.preferences)}
-            />
-          }
+          empty={<ErrorState onRetry={() => void query.refetch()} />}
         >
           {(results) => <ExploreResults results={results} />}
         </QueryView>

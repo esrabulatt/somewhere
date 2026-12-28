@@ -4,9 +4,9 @@ import { buildExplanation } from '../buildExplanation';
 import { ENGINE_CONFIG } from '../config';
 import { normalizeInput } from '../normalizeInput';
 import { rankCities } from '../rankCities';
-import { estimateTripCost, passesFilters, tripDays } from '../tripFilters';
+import { estimateTripCost, isInAreas, isWithinBudget, tripDays } from '../tripFilters';
 
-import type { TripCost } from '@/data/schemas';
+import type { TripCost, TripFilters } from '@/data/schemas';
 
 const cost = (travelPerPerson: number, dailyPerPerson: number): TripCost => ({
   currency: 'TRY',
@@ -34,7 +34,7 @@ describe('estimateTripCost', () => {
   });
 });
 
-describe('passesFilters', () => {
+describe('isInAreas and isWithinBudget', () => {
   const kas = makeCity({
     id: 'kas',
     tripCost: cost(4500, 4000),
@@ -43,23 +43,26 @@ describe('passesFilters', () => {
   const kotor = makeCity({ id: 'kotor', destinationArea: 'balkans', tripCost: cost(11000, 4500) });
 
   it('lets everything through without filters', () => {
-    expect(passesFilters(kas, {}, {})).toBe(true);
-    expect(passesFilters(kas, { areas: [] }, {})).toBe(true);
+    expect(isInAreas(kas, {})).toBe(true);
+    expect(isInAreas(kas, { areas: [] })).toBe(true);
+    expect(isWithinBudget(kas, {}, {})).toBe(true);
   });
 
   it('keeps only the chosen areas', () => {
-    expect(passesFilters(kas, { areas: ['balkans'] }, {})).toBe(false);
-    expect(passesFilters(kotor, { areas: ['balkans', 'europe'] }, {})).toBe(true);
+    expect(isInAreas(kas, { areas: ['balkans'] })).toBe(false);
+    expect(isInAreas(kotor, { areas: ['balkans', 'europe'] })).toBe(true);
   });
 
   it('keeps a city whose trip fits the budget, for the planned number of days', () => {
-    expect(passesFilters(kas, { budgetAmount: 20000 }, {})).toBe(true);
-    expect(passesFilters(kas, { budgetAmount: 16500 }, {})).toBe(true);
-    expect(passesFilters(kas, { budgetAmount: 20000 }, { durationDays: 5 })).toBe(false);
+    expect(isWithinBudget(kas, { budgetAmount: 20000 }, {})).toBe(true);
+    expect(isWithinBudget(kas, { budgetAmount: 16500 }, {})).toBe(true);
+    expect(isWithinBudget(kas, { budgetAmount: 20000 }, { durationDays: 5 })).toBe(false);
   });
 
   it('leaves out a city without a price when there is a budget', () => {
-    expect(passesFilters(makeCity({ id: 'unknown' }), { budgetAmount: 1_000_000 }, {})).toBe(false);
+    expect(isWithinBudget(makeCity({ id: 'unknown' }), { budgetAmount: 1_000_000 }, {})).toBe(
+      false,
+    );
   });
 });
 
@@ -84,6 +87,51 @@ describe('rankCities with filters', () => {
     expect(results[0]?.reasons).toContainEqual({
       key: 'recommendations.why.withinBudget',
       params: { estimate: 11000, days: 3 },
+    });
+  });
+});
+
+describe('rankCities when nothing meets every limit', () => {
+  const cities = [
+    makeCity({ id: 'dear', vibeScores: { sea: 95 }, tripCost: cost(9000, 9000) }),
+    makeCity({ id: 'cheap', vibeScores: { sea: 60 }, tripCost: cost(2000, 3000) }),
+    makeCity({ id: 'dry', vibeScores: { sea: 10 }, tripCost: cost(1000, 1000) }),
+    makeCity({
+      id: 'abroad',
+      destinationArea: 'europe',
+      vibeScores: { sea: 90 },
+      tripCost: cost(1000, 5000),
+    }),
+  ];
+  const search = (filters: TripFilters) => {
+    const results = rankCities(cities, { selectedVibes: ['sea'], filters });
+    return { ids: results.map(({ city }) => city.id), first: results[0] };
+  };
+
+  it('goes over the budget rather than offer a city that does not suit the vibes', () => {
+    const { ids, first } = search({ budgetAmount: 5000 });
+    expect(ids).toEqual(['cheap', 'abroad', 'dear']);
+    expect(first?.relaxed).toEqual(['budget']);
+  });
+
+  it('goes over the budget inside the area, cheapest first, and says so', () => {
+    const { ids, first } = search({ budgetAmount: 1000, areas: ['domestic'] });
+    expect(ids).toEqual(['cheap', 'dear']);
+    expect(first?.relaxed).toEqual(['budget']);
+    expect(first?.caveats).toContainEqual({
+      key: 'recommendations.caveat.overBudget',
+      params: { estimate: 11000, days: 3 },
+    });
+    expect(first?.reasons.map(({ key }) => key)).not.toContain('recommendations.why.withinBudget');
+  });
+
+  it('leaves the area only when it has no city at all, still within the budget', () => {
+    const { ids, first } = search({ budgetAmount: 20000, areas: ['africa'] });
+    expect(ids).toEqual(['abroad', 'cheap']);
+    expect(first?.relaxed).toEqual(['areas']);
+    expect(first?.caveats).toContainEqual({
+      key: 'recommendations.caveat.outsideAreas',
+      params: {},
     });
   });
 });

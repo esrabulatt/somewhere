@@ -1,7 +1,7 @@
 import { ENGINE_CONFIG } from './config';
 import { checkPreferences } from './preferenceChecks';
-import { vibeFit } from './scoreCity';
-import { estimateTripCost, tripDays } from './tripFilters';
+import { vibeFit, weightedVibeScore } from './scoreCity';
+import { estimateTripCost, isInAreas, isWithinBudget, tripDays } from './tripFilters';
 
 import type { NormalizedInput } from './normalizeInput';
 import type { Explanation } from './types';
@@ -37,15 +37,27 @@ export function buildExplanation(city: City, input: NormalizedInput): CityExplan
     }
   }
   if (reasons.length === 0) {
-    // Passed the threshold through an even spread of moderate scores.
-    reasons.push({ key: 'recommendations.why.balancedMix', params: {} });
+    // Either an even spread of moderate scores, or only the nearest thing to the picks.
+    const isMatch = weightedVibeScore(city, input.selectedVibes) >= ENGINE_CONFIG.minVibeScore;
+    reasons.push({
+      key: isMatch ? 'recommendations.why.balancedMix' : 'recommendations.why.closestMatch',
+      params: {},
+    });
   }
 
+  if (!isInAreas(city, input.filters)) {
+    caveats.push({ key: 'recommendations.caveat.outsideAreas', params: {} });
+  }
   if (input.filters.budgetAmount !== undefined) {
     const days = tripDays(city, input.preferences);
     const estimate = estimateTripCost(city, days);
     if (estimate !== null) {
-      reasons.push({ key: 'recommendations.why.withinBudget', params: { estimate, days } });
+      const params = { estimate, days };
+      if (isWithinBudget(city, input.filters, input.preferences)) {
+        reasons.push({ key: 'recommendations.why.withinBudget', params });
+      } else {
+        caveats.push({ key: 'recommendations.caveat.overBudget', params });
+      }
     }
   }
 

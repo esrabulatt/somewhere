@@ -19,7 +19,8 @@ export {
   parseBudgetParam,
   regionAreas,
   regionForAreas,
+  searchRegion,
   subregionsOf,
   summariseRegion,
 } from './regions';
-export type { BudgetLimit, GlobeRegion, RegionSummary } from './regions';
+export type { BudgetLimit, GlobeRegion, RegionSearch, RegionSummary } from './regions';

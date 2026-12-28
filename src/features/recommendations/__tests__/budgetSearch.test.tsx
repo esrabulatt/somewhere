@@ -26,18 +26,17 @@ describe('budget and region search', () => {
     ).toBeOnTheScreen();
   });
 
-  it('explains an empty result when nothing fits', async () => {
+  it('shows the closest places and says why when nothing fits', async () => {
     useSelectionStore.setState({
       selectedVibes: ['sea'],
       preferences: {},
       filters: { budgetAmount: 1000 },
     });
     await renderApp('/explore');
-    expect(await screen.findByText('Bu kriterlerle eşleşme bulamadık')).toBeOnTheScreen();
+    expect(await screen.findByRole('header', { name: 'Sana en yakın yerler' })).toBeOnTheScreen();
     expect(
-      screen.getByText(
-        'Bütçeni artırmayı, başka bir bölge seçmeyi ya da tercihlerini gevşetmeyi dene.',
-      ),
+      screen.getByText('Bu bütçeye sığan yer yok; en uygun fiyatlıları öne aldık.'),
     ).toBeOnTheScreen();
+    expect(screen.getAllByTestId(/^result-.+-cost$/).length).toBeGreaterThan(0);
   });
 });

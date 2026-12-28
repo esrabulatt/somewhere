@@ -20,11 +20,11 @@ describe('region screen', () => {
     expect(screen).toHavePathname('/city/safranbolu');
   });
 
-  it('offers every budget when nothing fits', async () => {
+  it("shows the region's cities when none fits the budget", async () => {
     await renderApp('/region/europe?budget=5000');
-    expect(await screen.findByText('Bu bütçeye uyan şehir yok')).toBeOnTheScreen();
-    await fireEvent.press(screen.getByRole('button', { name: 'Tüm bütçeleri göster' }));
-    expect(await screen.findByTestId('region-city-lisbon')).toBeOnTheScreen();
+    expect(await screen.findByText(/^Bu bütçeye sığan şehir yok/)).toBeOnTheScreen();
+    expect(screen.getByTestId('region-city-lisbon')).toBeOnTheScreen();
+    await fireEvent.press(screen.getByTestId('region-budget'));
     expect(screen.queryByTestId('region-budget')).toBeNull();
   });
 
@@ -34,9 +34,12 @@ describe('region screen', () => {
     expect(screen).toHaveSearchParams({ area: 'balkans' });
   });
 
-  it('says a region without cities is coming soon', async () => {
+  it('offers cities elsewhere for a region that has none yet', async () => {
     await renderApp('/region/middle-east');
-    expect(await screen.findByText('Bu bölge yakında')).toBeOnTheScreen();
+    expect(
+      await screen.findByText(/^Orta Doğu için rotalar üzerinde çalışıyoruz/),
+    ).toBeOnTheScreen();
+    expect(screen.getAllByTestId(/^region-city-/).length).toBeGreaterThan(0);
   });
 
   it('does not know an unknown region', async () => {

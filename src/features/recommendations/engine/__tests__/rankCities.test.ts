@@ -21,9 +21,18 @@ describe('rankCities', () => {
     expect(ids(rankCities(cities, { selectedVibes: ['sea'] }))).toEqual(['top', 'mid']);
   });
 
-  it('returns nothing when every city is eliminated', () => {
-    const cities = [makeCity({ id: 'dry', vibeScores: { sea: 0 } })];
-    expect(rankCities(cities, { selectedVibes: ['sea'] })).toEqual([]);
+  it('offers the closest cities when none reaches the vibe threshold', () => {
+    const cities = [
+      makeCity({ id: 'dry', vibeScores: { sea: 0 } }),
+      makeCity({ id: 'damp', vibeScores: { sea: 30 } }),
+    ];
+    const results = rankCities(cities, { selectedVibes: ['sea'] });
+    expect(ids(results)).toEqual(['damp', 'dry']);
+    expect(results[0]).toMatchObject({
+      relaxed: ['vibes'],
+      reasons: [{ key: 'recommendations.why.closestMatch' }],
+      caveats: [{ key: 'recommendations.caveat.weakVibe' }],
+    });
   });
 
   it('breaks ties on the first vibe, then alphabetically', () => {
@@ -62,6 +71,7 @@ describe('rankCities', () => {
     expect(result).toMatchObject({
       matchScore: 94,
       matchedVibes: ['sea'],
+      relaxed: [],
       reasons: [
         { key: 'recommendations.why.strongVibe', params: { vibe: 'sea', score: 92 } },
         { key: 'recommendations.why.seasonMatch', params: { season: 'summer' } },

@@ -11,7 +11,7 @@ import { Chip, EmptyState, Header, ListSkeleton, QueryView, Screen, Text } from 
 import { formatMoney } from '@/shared/utils';
 import { useThemedStyles } from '@/theme';
 
-import { citiesForRegion, parseBudgetParam } from '../engine';
+import { parseBudgetParam, searchRegion } from '../engine';
 import { RegionCityCard } from './RegionCityCard';
 
 import { makeStyles, REGION_SKELETON_HEIGHT } from './RegionScreen.styles';
@@ -27,8 +27,7 @@ function RegionList({ area, budget, cities }: RegionListProps) {
   const router = useRouter();
   const styles = useThemedStyles(makeStyles);
   const region = t(`travel.area.${area}`);
-  const inRegion = citiesForRegion(cities, area, undefined);
-  const shown = citiesForRegion(cities, area, budget);
+  const { cities: shown, instead } = searchRegion(cities, area, budget);
   const clearBudget = () => router.replace(ROUTES.region(area));
   const intro = (
     <View style={styles.intro}>
@@ -39,7 +38,9 @@ function RegionList({ area, budget, cities }: RegionListProps) {
         {region}
       </Text>
       <Text variant="bodySmall" color="secondary">
-        {t('region.count', { count: shown.length })}
+        {instead === null
+          ? t('region.count', { count: shown.length })
+          : t(instead === 'elsewhere' ? 'region.elsewhere' : 'region.overBudget', { region })}
       </Text>
       {budget !== undefined && (
         <View style={styles.filters}>
@@ -55,36 +56,22 @@ function RegionList({ area, budget, cities }: RegionListProps) {
       )}
     </View>
   );
-  const empty =
-    inRegion.length === 0 ? (
-      <EmptyState
-        icon="time-outline"
-        title={t('region.soon.title')}
-        message={t('region.soon.message', { region })}
-      />
-    ) : (
-      <EmptyState
-        icon="wallet-outline"
-        title={t('region.empty.title')}
-        message={t('region.empty.message')}
-        actionLabel={t('region.empty.action')}
-        onActionPress={clearBudget}
-      />
-    );
   return (
     <FlatList
       data={shown}
       keyExtractor={(city) => city.id}
       renderItem={({ item }) => <RegionCityCard city={item} />}
       ListHeaderComponent={intro}
-      ListEmptyComponent={empty}
       contentContainerStyle={styles.list}
       testID="region-list"
     />
   );
 }
 
-/** A region's cities within the budget picked on the globe, cheapest first. */
+/**
+ * A region's cities within the budget picked on the globe, cheapest first; when there are
+ * none, the closest alternatives and why.
+ */
 export function RegionScreen({ area, budget }: { area: string; budget: string }) {
   const { t } = useTranslation();
   const goBack = useGoBack(ROUTES.discover);

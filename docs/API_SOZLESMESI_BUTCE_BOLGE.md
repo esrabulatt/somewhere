@@ -28,7 +28,7 @@ Example:
 
 ## 2. Request: `POST /recommendations`
 
-A new optional `filters` field is added. Unlike `preferences`, it does not affect scoring; it is a **hard limit**.
+A new optional `filters` field is added. Unlike `preferences`, it does not affect scoring; it is a **limit** that is let go of only when nothing meets it (rule 8).
 
 ```json
 {
@@ -65,6 +65,14 @@ A new optional `filters` field is added. Unlike `preferences`, it does not affec
 ```
 
 If the city has no `tripCost`, send `"estimate": null`.
+
+8. **A search never comes back empty.** If no city meets every limit, let go of them in this order and stop at the first step that finds a city: `budget` → vibe threshold (`vibes`) → `budget` + `vibes` → `areas` → `areas` + `budget` → `areas` + `vibes` → all three. Every result carries what was let go in `relaxed` (`[]` for a full match), and the app tells the user. When the budget was let go, sort by `estimate.amount`, cheapest first. Such results also need these lines:
+
+| When | List | Line |
+|---|---|---|
+| over budget (instead of `withinBudget`) | `caveats` | `{ "key": "recommendations.caveat.overBudget", "params": { "estimate": 23500, "days": 3 } }` |
+| outside the chosen areas | `caveats` | `{ "key": "recommendations.caveat.outsideAreas", "params": {} }` |
+| below the vibe threshold, with no strong or good vibe | `reasons` | `{ "key": "recommendations.why.closestMatch", "params": {} }` |
 
 In the frontend, "Domestic / Abroad" are not separate fields: "Domestic" sends `areas: ["domestic"]`; "Abroad" sends every other area or a subset of them. The regions on the home screen are whole continents: "Europe" sends `["europe", "balkans"]`, "Asia" sends `["asia", "middle-east"]`, and their subregions send only their own area.
 
@@ -122,7 +130,7 @@ Example:
 
 The `tripCost` values in `src/data/mock/cities.ts` and the nightly prices in `src/data/mock/cityGuides.ts` are **illustrative placeholders, not researched prices**. They are there only so the feature can be tried before the backend exists. Once the API is ready, only `recommendationService` and the repository change.
 
-The reference implementation of these rules, with tests, is in `src/features/recommendations/engine/tripFilters.ts`.
+The reference implementation of these rules, with tests, is in `src/features/recommendations/engine/` (`tripFilters.ts` and `rankCities.ts`).
 
 ## 7. Experiences on the home screen
 
