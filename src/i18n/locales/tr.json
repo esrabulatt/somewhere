@@ -18,7 +18,9 @@
     "a11y": {
       "progress": "Yüzde {{value}}",
       "backHint": "Önceki ekrana döner",
-      "openDetailHint": "Ayrıntıları açar"
+      "openDetailHint": "Ayrıntıları açar",
+      "showPassword": "Şifreyi göster",
+      "hidePassword": "Şifreyi gizle"
     },
     "duration": {
       "minutes": "{{minutes}} dk",
@@ -374,6 +376,60 @@
         "confirm": "Temizle",
         "done": "Kaydedilenler temizlendi"
       }
+    }
+  },
+  "account": {
+    "eyebrow": "Üyelik",
+    "trial": "Deneme modu: gerçek bir hesap açılmaz, e-posta gönderilmez ve bilgilerin saklanmaz. Lütfen gerçek şifreni yazma.",
+    "guest": {
+      "title": "Yolculuğuna adını yaz",
+      "message": "Üye olmak isteğe bağlı. Uygulamanın tamamını üye olmadan da kullanabilirsin."
+    },
+    "signUp": {
+      "title": "Aramıza katıl",
+      "subtitle": "Adın, e-postan ve bir şifre yeterli.",
+      "submit": "Üye ol",
+      "toSignIn": "Zaten üye misin? Giriş yap"
+    },
+    "signIn": {
+      "title": "Tekrar hoş geldin",
+      "subtitle": "E-postan ve şifrenle devam et.",
+      "submit": "Giriş yap",
+      "forgot": "Şifremi unuttum",
+      "toSignUp": "Hesabın yok mu? Üye ol"
+    },
+    "forgot": {
+      "title": "Şifreni yenile",
+      "subtitle": "E-posta adresini yaz, sana bir yenileme bağlantısı gönderelim.",
+      "submit": "Bağlantı gönder",
+      "done": "Bu adresle bir hesap varsa yenileme bağlantısı birazdan gelir. Gelmezse istenmeyen e-postalara da bak.",
+      "back": "Girişe dön"
+    },
+    "fields": {
+      "name": "Adın",
+      "email": "E-posta",
+      "password": "Şifre",
+      "newPassword": "Şifre",
+      "passwordHint": "En az {{count}} karakter"
+    },
+    "fieldErrors": {
+      "nameRequired": "Adını yaz",
+      "emailRequired": "E-posta adresini yaz",
+      "emailInvalid": "Geçerli bir e-posta adresi yaz, örneğin ad@ornek.com",
+      "passwordRequired": "Şifreni yaz",
+      "passwordTooShort": "Şifre en az {{count}} karakter olmalı"
+    },
+    "errors": {
+      "email-taken": "Bu e-postayla bir hesap var. Giriş yapmayı dene.",
+      "invalid-credentials": "E-posta ya da şifre hatalı.",
+      "unknown": "Şu an bağlanamadık. Birazdan tekrar dene."
+    },
+    "signOut": "Çıkış yap",
+    "delete": {
+      "action": "Hesabımı sil",
+      "title": "Hesabın silinsin mi?",
+      "message": "Hesabın kalıcı olarak silinir. Bu cihazda kaydettiğin yerler kalır.",
+      "confirm": "Hesabı sil"
     }
   },
   "planner": {

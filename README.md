@@ -59,6 +59,7 @@ Git hooks (Husky):
 - **Dependency direction:** `app → features → shared / theme / store / data / lib`. `shared/` never imports `features/`.
 - **Server state** (destinations, details, journeys) goes through TanStack Query, behind a `DataRepository` interface. The MVP uses a `MockRepository`, and a real API repository can later replace it in one line.
 - **Data layer** (`src/data`): zod schemas are the single source of the types (`z.infer`). The mock catalogue (`src/data/mock`) is validated with `datasetSchema` on first read, including every cross-reference between cities, routes and experiences. Records hold content keys, not text. The text lives in the `content` i18n namespace (`src/i18n/locales/content/{tr,en}.json`) and is read with `translateContent` / `useContentTranslation`. A test fails if any key is missing in either language. Query keys are defined in one place, `src/lib/queryKeys.ts`.
+- **Membership** (`src/features/account`) is optional and runs in trial mode until there is a server: `TrialAuthClient` keeps members in memory and sends nothing. `IS_ACCOUNTS_ENABLED` hides it from released builds. The server's side is described in `docs/API_SOZLESMESI_UYELIK.md`.
 - **Client state** (selections, settings, saved cities, routes and experiences, the chosen journey) lives in Zustand stores. All but the selections are persisted with AsyncStorage and validated with zod when restored; the search starts empty every time, and reloading the web page also returns to the home screen (`startAtHome`, run from `index.js` before the router).
 - **Recommendation engine** (`src/features/recommendations/engine`): pure TypeScript only, with no React, React Native or store imports. It runs behind the repository, as a stand-in for the backend `POST /recommendations`. The UI only shows the `matchScore` and reasons it returns.
 - **Maps** use `react-native-maps` through the shared `PlaceMap` component. It is bundled in Expo Go and needs no key there. iOS uses Apple Maps and needs no key. Android development and store builds need a Google Maps key: set `GOOGLE_MAPS_API_KEY` in the environment (for example in `.env`, which git ignores) and `app.config.js` adds it to the `react-native-maps` config plugin as `androidGoogleMapsApiKey`.
@@ -217,7 +218,7 @@ somewhere/
 ├── src/
 │   ├── app/             # Expo Router route files only
 │   ├── features/        # onboarding, vibes, preferences, recommendations,
-│   │                    # cities, routes, experiences, favorites, settings
+│   │                    # cities, routes, experiences, favorites, settings, account
 │   ├── shared/
 │   │   ├── ui/          # design system components
 │   │   ├── hooks/

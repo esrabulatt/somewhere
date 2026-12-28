@@ -18,7 +18,9 @@
     "a11y": {
       "progress": "{{value}} percent",
       "backHint": "Returns to the previous screen",
-      "openDetailHint": "Opens the details"
+      "openDetailHint": "Opens the details",
+      "showPassword": "Show password",
+      "hidePassword": "Hide password"
     },
     "duration": {
       "minutes": "{{minutes}} min",
@@ -374,6 +376,60 @@
         "confirm": "Clear",
         "done": "Saved items cleared"
       }
+    }
+  },
+  "account": {
+    "eyebrow": "Membership",
+    "trial": "Trial mode: no real account is made, no email is sent and your details are not kept. Please do not use a real password.",
+    "guest": {
+      "title": "Put your name on the journey",
+      "message": "Joining is optional. You can use the whole app without an account."
+    },
+    "signUp": {
+      "title": "Join us",
+      "subtitle": "Your name, email and a password are enough.",
+      "submit": "Sign up",
+      "toSignIn": "Already a member? Sign in"
+    },
+    "signIn": {
+      "title": "Welcome back",
+      "subtitle": "Continue with your email and password.",
+      "submit": "Sign in",
+      "forgot": "Forgot password",
+      "toSignUp": "No account yet? Sign up"
+    },
+    "forgot": {
+      "title": "Reset your password",
+      "subtitle": "Enter your email address and we will send you a reset link.",
+      "submit": "Send link",
+      "done": "If this address has an account, a reset link will arrive shortly. If not, check your spam folder too.",
+      "back": "Back to sign in"
+    },
+    "fields": {
+      "name": "Your name",
+      "email": "Email",
+      "password": "Password",
+      "newPassword": "Password",
+      "passwordHint": "At least {{count}} characters"
+    },
+    "fieldErrors": {
+      "nameRequired": "Enter your name",
+      "emailRequired": "Enter your email address",
+      "emailInvalid": "Enter a valid email address, such as name@example.com",
+      "passwordRequired": "Enter your password",
+      "passwordTooShort": "The password needs at least {{count}} characters"
+    },
+    "errors": {
+      "email-taken": "This email already has an account. Try signing in.",
+      "invalid-credentials": "The email or password is wrong.",
+      "unknown": "We could not connect. Please try again shortly."
+    },
+    "signOut": "Sign out",
+    "delete": {
+      "action": "Delete my account",
+      "title": "Delete your account?",
+      "message": "Your account will be deleted for good. Places saved on this device stay.",
+      "confirm": "Delete account"
     }
   },
   "planner": {

@@ -6,6 +6,9 @@ export const ROUTES = {
   saved: '/saved',
   journey: '/journey',
   profile: '/profile',
+  signUp: '/sign-up',
+  signIn: '/sign-in',
+  forgotPassword: '/forgot-password',
   preferences: '/preferences',
   /** Step 2 of the search: budget and where to go. */
   trip: '/trip',
