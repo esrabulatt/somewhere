@@ -241,7 +241,13 @@
     "facts": {
       "seasons": "En iyi dönem",
       "days": "Önerilen süre",
-      "dayRange": "{{min}}–{{max}} gün"
+      "dayRange": "{{min}}–{{max}} gün",
+      "months": {
+        "spring": "Mar – May",
+        "summer": "Haz – Ağu",
+        "autumn": "Eyl – Kas",
+        "winter": "Ara – Şub"
+      }
     },
     "unknown": "Bilgi mevcut değil",
     "routeDays": "{{days}} günlük rota",
@@ -249,11 +255,12 @@
       "title": "Bu şehri bulamadık",
       "message": "Bağlantı eski olabilir ya da şehir artık listede değil."
     },
-    "vibeFit": "{{vibe}}: %{{score}}",
+    "bestVibe": "En güçlü yanı",
+    "yourPick": "Seçimin",
+    "vibeScore": "%{{score}}",
     "vibeFitA11y": "{{vibe}}: yüzde {{score}} uyum",
     "mapA11y": "{{city}} haritası, {{count}} konum işaretli",
     "nightlyPrice": "Gecelik ort. {{amount}}",
-    "sightDetail": "{{duration}} · {{price}}",
     "staysNote": "Çift kişilik oda için tahmini ortalama fiyatlar."
   },
   "route": {

@@ -241,7 +241,13 @@
     "facts": {
       "seasons": "Best time",
       "days": "Suggested stay",
-      "dayRange": "{{min}}–{{max}} days"
+      "dayRange": "{{min}}–{{max}} days",
+      "months": {
+        "spring": "Mar – May",
+        "summer": "Jun – Aug",
+        "autumn": "Sep – Nov",
+        "winter": "Dec – Feb"
+      }
     },
     "unknown": "Information not available",
     "routeDays": "{{days}}-day route",
@@ -249,11 +255,12 @@
       "title": "We couldn't find this city",
       "message": "The link may be old, or the city is no longer listed."
     },
-    "vibeFit": "{{vibe}}: {{score}}%",
+    "bestVibe": "What it does best",
+    "yourPick": "Your pick",
+    "vibeScore": "{{score}}%",
     "vibeFitA11y": "{{vibe}}: {{score}} percent match",
     "mapA11y": "Map of {{city}} with {{count}} places marked",
     "nightlyPrice": "Avg. {{amount}} a night",
-    "sightDetail": "{{duration}} · {{price}}",
     "staysNote": "Estimated average prices for a double room."
   },
   "route": {

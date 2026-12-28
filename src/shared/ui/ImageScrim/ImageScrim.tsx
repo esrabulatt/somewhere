@@ -14,8 +14,8 @@ export type ImageScrimProps = {
 };
 
 const COVER_LOCATIONS = [0, 0.25, 0.75, 1] as const;
-/** Text on a card starts below the middle, where the scrim is already at least `scrimSoft`. */
-const BOTTOM_LOCATIONS = [0, 0.45, 1] as const;
+/** The top of a card stays clear; its text starts below the middle, on `scrimSoft` or darker. */
+const BOTTOM_LOCATIONS = [0, 0.22, 0.48, 1] as const;
 
 /**
  * Darkens a photo so `onImage` text stays readable (WCAG AA even on a white photo).
@@ -29,7 +29,7 @@ export function ImageScrim({ variant = 'cover', testID }: ImageScrimProps) {
       colors={
         isCover
           ? [colors.scrimStrong, colors.scrimSoft, colors.scrimSoft, colors.scrimStrong]
-          : [colors.scrimFaint, colors.scrimSoft, colors.scrimStrong]
+          : [colors.scrimFaint, colors.scrimFaint, colors.scrimSoft, colors.scrimStrong]
       }
       locations={isCover ? COVER_LOCATIONS : BOTTOM_LOCATIONS}
       style={styles.fill}

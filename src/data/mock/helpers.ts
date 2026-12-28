@@ -20,11 +20,12 @@ export const BLURHASH = {
 export type Palette = keyof typeof BLURHASH;
 
 /**
- * Royalty-free placeholder photo (Lorem Picsum, sourced from Unsplash). The seed keeps the
- * image stable between launches. Real photos will come from the API's image CDN.
+ * A photo from Wikimedia Commons (credited in the README), 960 px wide. `path` is the file's
+ * place there, e.g. `9/94/Name.jpg`.
  */
-export function placeholderImageUrl(seed: string): string {
-  return `https://picsum.photos/seed/somewhere-${seed}/1200/800`;
+export function wikimediaImageUrl(path: string): string {
+  const file = path.slice(path.lastIndexOf('/') + 1);
+  return `https://thumb.wikimedia.org/wikipedia/commons/thumb/${path}/960px-${file}`;
 }
 
 /**

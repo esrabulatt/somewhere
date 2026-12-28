@@ -4,6 +4,7 @@ import {
   getVibeColor,
   lightColors,
   resolveColorScheme,
+  onVibeGlow,
   vibeColors,
 } from '@/theme';
 
@@ -89,6 +90,19 @@ describe('vibe colours', () => {
     (_token, color) => {
       for (const stop of color.gradient) {
         expect(contrast(color.onGradient, stop)).toBeGreaterThanOrEqual(AA_NORMAL_TEXT);
+      }
+    },
+  );
+
+  it.each(Object.entries(vibeColors))(
+    '%s stands out on dark and light surfaces',
+    (_token, color) => {
+      for (const surface of [darkColors.background, darkColors.surface]) {
+        expect(contrast(color.glow, surface)).toBeGreaterThanOrEqual(AA_NON_TEXT);
+      }
+      expect(contrast(onVibeGlow, color.glow)).toBeGreaterThanOrEqual(AA_NORMAL_TEXT);
+      for (const surface of [lightColors.background, lightColors.surface]) {
+        expect(contrast(color.tint, surface)).toBeGreaterThanOrEqual(AA_NON_TEXT);
       }
     },
   );

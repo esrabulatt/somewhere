@@ -4,7 +4,7 @@ import Ionicons from '@expo/vector-icons/Ionicons';
 import { useTranslation } from 'react-i18next';
 
 import { explanationId, useExplanationText, useRecommendations } from '@/features/recommendations';
-import { ProgressBar, Section, Text } from '@/shared/ui';
+import { Card, ProgressBar, Section, Text } from '@/shared/ui';
 import { useAppTheme, useThemedStyles } from '@/theme';
 
 import { makeStyles } from './CityMatch.styles';
@@ -28,6 +28,7 @@ function Line({ icon, color, text }: { icon: IconName; color: string; text: stri
 export function CityMatch({ cityId }: { cityId: string }) {
   const { t } = useTranslation();
   const theme = useAppTheme();
+  const styles = useThemedStyles(makeStyles);
   const explain = useExplanationText();
   const { data } = useRecommendations();
   const result = data?.find((item) => item.city.id === cityId);
@@ -52,14 +53,16 @@ export function CityMatch({ cityId }: { cityId: string }) {
       </Section>
       {result.caveats.length > 0 && (
         <Section title={t('city.sections.caveats')}>
-          {result.caveats.map((caveat) => (
-            <Line
-              key={explanationId(caveat)}
-              icon="information-circle"
-              color={theme.colors.warning}
-              text={explain(caveat)}
-            />
-          ))}
+          <Card style={styles.caveats}>
+            {result.caveats.map((caveat) => (
+              <Line
+                key={explanationId(caveat)}
+                icon="information-circle"
+                color={theme.colors.warning}
+                text={explain(caveat)}
+              />
+            ))}
+          </Card>
         </Section>
       )}
     </>

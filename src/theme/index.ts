@@ -26,7 +26,7 @@ export {
   uppercaseVariants,
 } from './typography';
 export type { TypographyVariant } from './typography';
-export { getVibeColor, vibeColors } from './vibeColors';
+export { getVibeColor, onVibeGlow, vibeColors } from './vibeColors';
 export { globeColors } from './globe';
 export type { GlobeColor } from './globe';
 export type { VibeColor, VibeColorToken } from './vibeColors';

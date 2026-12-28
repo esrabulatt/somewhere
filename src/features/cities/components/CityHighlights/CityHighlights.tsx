@@ -1,16 +1,16 @@
-import { useRouter } from 'expo-router';
+import { ScrollView } from 'react-native';
+
 import { useTranslation } from 'react-i18next';
 
 import { useCityExperiences } from '@/features/experiences';
-import { useContentTranslation } from '@/lib';
-import { ROUTES } from '@/shared/constants';
-import { useFormatDuration } from '@/shared/hooks';
-import { ListRow, ListSkeleton, QueryView, Section } from '@/shared/ui';
+import { ListSkeleton, QueryView, Section } from '@/shared/ui';
+import { useAppTheme, useThemedStyles } from '@/theme';
+
+import { SightPoster } from './SightPoster';
+
+import { makeStyles, POSTER } from './CityHighlights.styles';
 
 import type { City, Experience } from '@/data';
-
-const ROW_HEIGHT = 72;
-const SKELETON_COUNT = 3;
 
 /** The city's highlighted experiences first, in the catalogue's order. */
 function byHighlight(city: City) {
@@ -21,36 +21,34 @@ function byHighlight(city: City) {
   return (a: Experience, b: Experience) => rank(a) - rank(b);
 }
 
-/** "Must see & do": the city's experiences with a line on each, its duration and cost. */
+/** "Must see & do": the city's experiences as a row of posters to swipe through. */
 export function CityHighlights({ city }: { city: City }) {
   const { t } = useTranslation();
-  const tc = useContentTranslation();
-  const router = useRouter();
-  const formatDuration = useFormatDuration();
+  const { spacing } = useAppTheme();
+  const styles = useThemedStyles(makeStyles);
   const query = useCityExperiences(city.id);
   return (
     <Section title={t('city.sections.highlights')}>
       <QueryView
         query={query}
         isEmpty={(items) => items.length === 0}
-        loading={<ListSkeleton count={SKELETON_COUNT} itemHeight={ROW_HEIGHT} />}
+        loading={<ListSkeleton count={1} itemHeight={POSTER.minHeight} />}
         empty={null}
       >
-        {(experiences) =>
-          [...experiences].sort(byHighlight(city)).map((experience) => (
-            <ListRow
-              key={experience.id}
-              icon="star-outline"
-              title={tc(experience.titleKey)}
-              subtitle={tc(experience.descriptionKey)}
-              detail={t('city.sightDetail', {
-                duration: formatDuration(experience.durationMinutes),
-                price: t(`experience.priceLevels.${experience.priceLevel}`),
-              })}
-              onPress={() => router.push(ROUTES.experience(experience.id))}
-            />
-          ))
-        }
+        {(experiences) => (
+          <ScrollView
+            horizontal
+            showsHorizontalScrollIndicator={false}
+            snapToInterval={POSTER.width + spacing.md}
+            decelerationRate="fast"
+            style={styles.row}
+            contentContainerStyle={styles.rowContent}
+          >
+            {[...experiences].sort(byHighlight(city)).map((experience, index) => (
+              <SightPoster key={experience.id} experience={experience} number={index + 1} />
+            ))}
+          </ScrollView>
+        )}
       </QueryView>
     </Section>
   );

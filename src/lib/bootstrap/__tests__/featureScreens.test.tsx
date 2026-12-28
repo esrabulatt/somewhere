@@ -47,11 +47,12 @@ describe('results', () => {
 });
 
 describe('city detail', () => {
-  it('lists the user picks first in the vibe fit and pins experiences on the map', async () => {
+  it('leads the vibe fit with the best one, then the user picks, and pins experiences on the map', async () => {
     useSelectionStore.setState({ selectedVibes: ['food'] });
     await renderApp('/city/kas');
     const badges = await screen.findAllByTestId(/^city-vibe-/);
-    expect(badges[0]).toHaveAccessibleName(/^Gastronomi: yüzde \d+ uyum$/);
+    expect(badges[0]).toHaveAccessibleName(/^Deniz ve huzur: yüzde \d+ uyum$/);
+    expect(badges[1]).toHaveAccessibleName(/^Gastronomi: yüzde \d+ uyum, Seçimin$/);
 
     const map = await screen.findByTestId('city-map');
     expect(map).toHaveAccessibleName(/^Kaş haritası, \d+ konum işaretli$/);
@@ -61,7 +62,9 @@ describe('city detail', () => {
   it('shows what to see, where to stay and what to eat', async () => {
     await renderApp('/city/kapadokya');
     expect(await screen.findByRole('header', { name: 'Mutlaka gör & yap' })).toBeOnTheScreen();
-    expect(await screen.findByText('3 sa · Pahalı')).toBeOnTheScreen();
+    const balloon = await screen.findByTestId('city-sight-kapadokya-balloon');
+    expect(balloon).toHaveAccessibleName(/, 3 sa, Pahalı$/);
+    expect(within(balloon).getByText('Pahalı')).toBeOnTheScreen();
 
     const stay = screen.getByTestId('city-stay-goreme');
     expect(within(stay).getByText('Göreme')).toBeOnTheScreen();
@@ -72,6 +75,18 @@ describe('city detail', () => {
     expect(
       within(screen.getByTestId('city-dish-testi-kebabi')).getByText('Testi kebabı'),
     ).toBeOnTheScreen();
+  });
+
+  it('says the best seasons and the recommended stay in words', async () => {
+    await renderApp('/city/bodrum');
+    expect(await screen.findByLabelText('En iyi dönem: Yaz (Haz – Ağu)')).toBeOnTheScreen();
+    expect(screen.getByLabelText('Önerilen süre: 4–7 gün')).toBeOnTheScreen();
+  });
+
+  it('opens an experience from its poster', async () => {
+    await renderApp('/city/bodrum');
+    await fireEvent.press(await screen.findByTestId('city-sight-bodrum-castle'));
+    expect(screen).toHavePathname('/experience/bodrum-castle');
   });
 
   it('leaves out vibes the city does not offer', async () => {
