@@ -1,6 +1,6 @@
 import AsyncStorage from '@react-native-async-storage/async-storage';
 
-import { MAX_SELECTED_VIBES, STORAGE_KEYS } from '@/shared/constants';
+import { MAX_SELECTED_VIBES } from '@/shared/constants';
 import { useSelectionStore } from '@/store';
 
 const initialState = useSelectionStore.getState();
@@ -10,11 +10,6 @@ beforeEach(async () => {
   useSelectionStore.setState(initialState, true);
   await AsyncStorage.clear();
 });
-
-async function rehydrateFrom(state: unknown): Promise<void> {
-  await AsyncStorage.setItem(STORAGE_KEYS.selection, JSON.stringify({ state, version: 0 }));
-  await useSelectionStore.persist.rehydrate();
-}
 
 describe('useSelectionStore: vibes', () => {
   it('starts empty', () => {
@@ -66,30 +61,12 @@ describe('useSelectionStore: preferences', () => {
   });
 });
 
-describe('useSelectionStore: persistence', () => {
-  it('persists only the data fields', async () => {
+describe('useSelectionStore: a clean start', () => {
+  it('saves nothing, so the next start begins with an empty search', async () => {
     actions().toggleVibe('sea');
     actions().setPreferences({ travelers: 'couple' });
-    const raw = await AsyncStorage.getItem(STORAGE_KEYS.selection);
-    expect(JSON.parse(raw ?? '{}')).toEqual({
-      state: { selectedVibes: ['sea'], preferences: { travelers: 'couple' }, filters: {} },
-      version: 0,
-    });
-  });
-
-  it('restores a valid saved selection, de-duplicated and capped', async () => {
-    await rehydrateFrom({
-      selectedVibes: ['sea', 'sea', 'food', 'culture', 'nature'],
-      preferences: { season: 'winter' },
-    });
-    expect(actions().selectedVibes).toEqual(['sea', 'food', 'culture']);
-    expect(actions().preferences).toEqual({ season: 'winter' });
-  });
-
-  it('ignores saved data that no longer matches the schema', async () => {
-    await rehydrateFrom({ selectedVibes: 'sea', preferences: { season: 'monsoon' } });
-    expect(actions().selectedVibes).toEqual([]);
-    expect(actions().preferences).toEqual({});
+    actions().setBudgetAmount(20000);
+    expect(await AsyncStorage.getAllKeys()).toEqual([]);
   });
 });
 
@@ -108,17 +85,6 @@ describe('useSelectionStore: trip filters', () => {
     expect(actions().filters).toEqual({});
     actions().setAreas(['domestic']);
     actions().setAreas(undefined);
-    expect(actions().filters).toEqual({});
-  });
-
-  it('restores saved filters and starts older saves without any', async () => {
-    await rehydrateFrom({
-      selectedVibes: ['sea'],
-      preferences: {},
-      filters: { budgetAmount: 15000, areas: ['asia'] },
-    });
-    expect(actions().filters).toEqual({ budgetAmount: 15000, areas: ['asia'] });
-    await rehydrateFrom({ selectedVibes: ['sea'], preferences: {} });
     expect(actions().filters).toEqual({});
   });
 
