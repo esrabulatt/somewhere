@@ -76,6 +76,7 @@ describe('detail screens', () => {
 
   it('lists a city routes and opens one', async () => {
     await renderApp('/city/kas');
+    expect(await screen.findByText('3 günlük rota · Deniz ve huzur')).toBeOnTheScreen();
     await fireEvent.press(await screen.findByTestId('city-route-kas-slow-coast'));
     expect(screen).toHavePathname('/route/kas-slow-coast');
     expect(await screen.findByText('1. gün')).toBeOnTheScreen();

@@ -1213,6 +1213,325 @@
         "d1-s2": "The cable car leaves from Rike Park.",
         "d2-s1": "Private rooms fill up fast at weekends."
       }
+    },
+    "kas-lycian-cities": {
+      "title": "Ancient cities of Lycia",
+      "days": {
+        "1": "From Xanthos to Patara",
+        "2": "Kalkan and Kaş"
+      },
+      "notes": {
+        "d1-s1": "About an hour from Kaş by car; there is little shade, so bring water and a hat.",
+        "d1-s4": "The beach is closed at night during the sea turtle nesting season."
+      }
+    },
+    "kas-active-days": {
+      "title": "Canyon, diving and kayaking",
+      "days": {
+        "1": "Walking the canyon",
+        "2": "Under the sea",
+        "3": "Kayaking in Kekova"
+      },
+      "notes": {
+        "d1-s1": "The water is cold even in summer; wear water shoes with grip."
+      }
+    },
+    "bozcaada-sea-days": {
+      "title": "Two days in the island's bays",
+      "days": {
+        "1": "From Ayazma to Polente",
+        "2": "Harbour and castle"
+      },
+      "notes": {
+        "d1-s1": "The water is cool here; the southern bays are calmer on windy days."
+      }
+    },
+    "bozcaada-vineyards-and-hills": {
+      "title": "Vineyards, hills and the old quarter",
+      "days": {
+        "1": "Museum and vineyard road",
+        "2": "The island from above"
+      },
+      "notes": {
+        "d1-s3": "If you plan to taste wine, take a taxi or shuttle instead of driving."
+      }
+    },
+    "ayvalik-old-town": {
+      "title": "The old face of Ayvalık",
+      "days": {
+        "1": "Streets and olives",
+        "2": "Cunda's museums"
+      },
+      "notes": {
+        "d1-s1": "A former Greek church; visit outside prayer times.",
+        "d2-s2": "Next to the windmill on the hill; a good tea stop with a view of the bay."
+      }
+    },
+    "ayvalik-beach-days": {
+      "title": "Beach days in Ayvalık",
+      "days": {
+        "1": "A long day at Sarımsaklı",
+        "2": "Cunda's quiet cove"
+      },
+      "notes": {
+        "d2-s1": "The last stretch is a narrow road; go by car or bike."
+      }
+    },
+    "mardin-midyat-stones": {
+      "title": "The stonework of Midyat",
+      "days": {
+        "1": "Midyat and Mor Gabriel",
+        "2": "The terraces of Mardin"
+      },
+      "notes": {
+        "d1-s1": "About an hour from Mardin by car; the terrace is great for photos.",
+        "d1-s3": "Visits are guided; wear clothes that cover shoulders and knees."
+      }
+    },
+    "mardin-faiths-and-flavours": {
+      "title": "Faiths and flavours",
+      "days": {
+        "1": "From mosque to church",
+        "2": "The monastery and Savur"
+      },
+      "notes": {
+        "d2-s2": "About an hour from Mardin by car; plan to head back before dark."
+      }
+    },
+    "safranbolu-canyon-days": {
+      "title": "Canyon, aqueduct and cave",
+      "days": {
+        "1": "Tokatlı Canyon",
+        "2": "Below ground, then the baths"
+      },
+      "notes": {
+        "d1-s1": "Stairs lead down into the canyon; wear comfortable shoes.",
+        "d2-s1": "It stays cool inside even in summer; bring a light layer."
+      }
+    },
+    "safranbolu-old-trades": {
+      "title": "Inns, craftsmen and village houses",
+      "days": {
+        "1": "The old bazaar",
+        "2": "Yörük Village"
+      },
+      "notes": {
+        "d2-s1": "About 20 minutes from Safranbolu by car."
+      }
+    },
+    "istanbul-historic-peninsula": {
+      "title": "The Historic Peninsula",
+      "days": {
+        "1": "Sultanahmet",
+        "2": "Bazaars and Süleymaniye"
+      },
+      "notes": {
+        "d1-s3": "The palace is closed on Tuesdays.",
+        "d1-s4": "It closes to visitors for a while at prayer times.",
+        "d2-s1": "The bazaar is closed on Sundays."
+      }
+    },
+    "istanbul-bosphorus": {
+      "title": "Two days along the Bosphorus",
+      "days": {
+        "1": "The European shore",
+        "2": "The Asian shore"
+      },
+      "notes": {
+        "d1-s1": "The palace is closed on Mondays.",
+        "d2-s3": "Find a spot on the Salacak shore for the sunset."
+      }
+    },
+    "bodrum-peninsula-bays": {
+      "title": "Bays of the peninsula",
+      "days": {
+        "1": "From Bitez to Turgutreis",
+        "2": "Boat and sunset"
+      },
+      "notes": {
+        "d1-s2": "About half an hour from central Bodrum by car; minibuses run too."
+      }
+    },
+    "bodrum-ancient-city": {
+      "title": "From Halicarnassus to today",
+      "days": {
+        "1": "Ancient Halicarnassus",
+        "2": "Art and windmills"
+      },
+      "notes": {
+        "d1-s1": "The remains of one of the seven wonders of the ancient world."
+      }
+    },
+    "ayder-storm-valley": {
+      "title": "The Fırtına Valley",
+      "days": {
+        "1": "Bridges, castle, waterfall",
+        "2": "Above the clouds"
+      },
+      "notes": {
+        "d1-s4": "The last part of the road is narrow and winding; take care in the rain."
+      }
+    },
+    "ayder-cloud-plateaus": {
+      "title": "The Sal and Pokut plateaus",
+      "days": {
+        "1": "Wooden plateau houses",
+        "2": "A slow day in Ayder"
+      },
+      "notes": {
+        "d1-s1": "The road up is rough; a four-wheel-drive ride from here is the easiest way."
+      }
+    },
+    "kapadokya-villages": {
+      "title": "Rock villages and castles",
+      "days": {
+        "1": "From Zelve to Avanos",
+        "2": "Ortahisar and Mustafapaşa"
+      },
+      "notes": {
+        "d2-s3": "The passages are low and narrow; stay near the entrance if tight spaces bother you."
+      }
+    },
+    "fethiye-ancient-lycia": {
+      "title": "Rock tombs and a ghost village",
+      "days": {
+        "1": "Tlos and the canyon",
+        "2": "Kayaköy and Gemiler"
+      },
+      "notes": {
+        "d1-s2": "About 45 minutes from Fethiye by car."
+      }
+    },
+    "fethiye-easy-beaches": {
+      "title": "Easy days by the sea",
+      "days": {
+        "1": "Ölüdeniz",
+        "2": "To the valley by boat"
+      },
+      "notes": {
+        "d1-s1": "It fills up on summer afternoons; go early in the morning."
+      }
+    },
+    "gokceada-west-coast": {
+      "title": "The island's hidden bays",
+      "days": {
+        "1": "The west coast",
+        "2": "Yıldız Bay and Aydıncık"
+      },
+      "notes": {
+        "d1-s2": "There are few facilities at these bays; bring water and food."
+      }
+    },
+    "gokceada-villages": {
+      "title": "Through the stone villages",
+      "days": {
+        "1": "Zeytinli and Dereköy",
+        "2": "Village table and the shore"
+      },
+      "notes": {
+        "d1-s2": "Most of the houses are empty; stay out of the ruins."
+      }
+    },
+    "izmir-ephesus-sirince": {
+      "title": "Ephesus and Şirince",
+      "days": {
+        "1": "Ancient city and hill village",
+        "2": "The heart of İzmir"
+      },
+      "notes": {
+        "d1-s1": "About an hour from İzmir by car; visit before the midday heat."
+      }
+    },
+    "izmir-cesme-alacati": {
+      "title": "Çeşme, Alaçatı and Urla",
+      "days": {
+        "1": "The Çeşme peninsula",
+        "2": "Urla"
+      },
+      "notes": {
+        "d1-s1": "About an hour from İzmir by car."
+      }
+    },
+    "kotor-mountain-road": {
+      "title": "The Lovćen mountain road",
+      "days": {
+        "1": "Up into the mountains",
+        "2": "Walls and water"
+      },
+      "notes": {
+        "d1-s1": "The road up from Kotor has tight hairpin bends; take your time."
+      }
+    },
+    "kotor-adriatic-coast": {
+      "title": "Budva and the Adriatic coast",
+      "days": {
+        "1": "Budva and Sveti Stefan",
+        "2": "The bay and the old town"
+      },
+      "notes": {
+        "d1-s1": "About 45 minutes from Kotor by bus.",
+        "d1-s2": "The islet belongs to a hotel; enjoy it from the shore and the beach beside it."
+      }
+    },
+    "sarajevo-trebevic-views": {
+      "title": "Trebević and the Bosna spring",
+      "days": {
+        "1": "Up by cable car",
+        "2": "The spring and the tunnel"
+      },
+      "notes": {
+        "d1-s2": "The bobsleigh track of the 1984 Winter Olympics, now covered in murals."
+      }
+    },
+    "sarajevo-east-meets-west": {
+      "title": "Where East meets West",
+      "days": {
+        "1": "Along the river",
+        "2": "From the bazaar to the new city"
+      },
+      "notes": {
+        "d1-s2": "The corner where Franz Ferdinand was shot in 1914 is right by the bridge."
+      }
+    },
+    "lisbon-sintra-and-coast": {
+      "title": "Sintra's palaces and the ocean",
+      "days": {
+        "1": "Sintra and Cabo da Roca",
+        "2": "Belém and LX Factory"
+      },
+      "notes": {
+        "d1-s1": "Tickets are for a set time, so book ahead. Trains run to Sintra from Lisbon."
+      }
+    },
+    "lisbon-food-and-nights": {
+      "title": "Lisbon flavours and nights",
+      "days": {
+        "1": "Market, viewpoint, fado",
+        "2": "From the tram to Bairro Alto"
+      },
+      "notes": {
+        "d2-s3": "The streets come alive late; plan a taxi back."
+      }
+    },
+    "tbilisi-mtskheta-and-views": {
+      "title": "Mtskheta and city views",
+      "days": {
+        "1": "Mtskheta, the old capital",
+        "2": "Bridge, fortress, hilltop"
+      },
+      "notes": {
+        "d1-s1": "About half an hour from Tbilisi by car."
+      }
+    },
+    "tbilisi-kakheti-wine": {
+      "title": "Kakheti vineyards and Tbilisi",
+      "days": {
+        "1": "Sighnaghi, the city of love",
+        "2": "The baths and Fabrika"
+      },
+      "notes": {
+        "d1-s2": "About two hours from Tbilisi by car; hire a driver if you plan to taste wine."
+      }
     }
   }
 }

@@ -14,15 +14,38 @@ describe('mock dataset', () => {
     expect(result.error?.issues ?? []).toEqual([]);
   });
 
-  it('has at least 12 cities, each with 4+ experiences and 1-2 routes', () => {
+  it('has at least 12 cities, each with 4+ experiences and 3+ routes', () => {
     expect(dataset.cities.length).toBeGreaterThanOrEqual(12);
     for (const city of dataset.cities) {
       const experiences = dataset.experiences.filter((item) => item.cityId === city.id);
       expect([city.id, experiences.length >= 4]).toEqual([city.id, true]);
-      expect([city.id, city.routeIds.length >= 1 && city.routeIds.length <= 2]).toEqual([
-        city.id,
-        true,
-      ]);
+      expect([city.id, city.routeIds.length >= 3]).toEqual([city.id, true]);
+    }
+  });
+
+  it('offers a different mood with every route of a city', () => {
+    for (const city of dataset.cities) {
+      const vibes = dataset.routes
+        .filter((route) => route.cityId === city.id)
+        .map((route) => route.primaryVibe);
+      expect([city.id, new Set(vibes).size]).toEqual([city.id, vibes.length]);
+    }
+  });
+
+  it('keeps every stop within a day trip of its city', () => {
+    const KM_PER_DEGREE = 111;
+    const DAY_TRIP_KM = 100;
+    for (const route of dataset.routes) {
+      const city = dataset.cities.find((item) => item.id === route.cityId);
+      const home = city?.coordinates ?? { latitude: 0, longitude: 0 };
+      const far = route.days
+        .flatMap((day) => day.stops)
+        .filter(({ coordinates: { latitude, longitude } }) => {
+          const east = (longitude - home.longitude) * Math.cos((home.latitude * Math.PI) / 180);
+          return Math.hypot(latitude - home.latitude, east) * KM_PER_DEGREE > DAY_TRIP_KM;
+        })
+        .map((stop) => stop.name);
+      expect([route.id, far]).toEqual([route.id, []]);
     }
   });
 

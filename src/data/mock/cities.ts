@@ -94,7 +94,7 @@ export const cities: CityInput[] = [
     travelStyles: ['relaxed', 'active'],
     transportModes: ['flight', 'car', 'bus'],
     highlightExperienceIds: ['kas-kekova-kayak', 'kas-kaputas', 'kas-diving'],
-    routeIds: ['kas-slow-coast'],
+    routeIds: ['kas-slow-coast', 'kas-lycian-cities', 'kas-active-days'],
   }),
   city({
     id: 'bozcaada',
@@ -125,7 +125,7 @@ export const cities: CityInput[] = [
     travelStyles: ['relaxed'],
     transportModes: ['car', 'bus'],
     highlightExperienceIds: ['bozcaada-vineyards', 'bozcaada-sunset-polente', 'bozcaada-ayazma'],
-    routeIds: ['bozcaada-island-weekend'],
+    routeIds: ['bozcaada-island-weekend', 'bozcaada-sea-days', 'bozcaada-vineyards-and-hills'],
   }),
   city({
     id: 'ayvalik',
@@ -160,7 +160,7 @@ export const cities: CityInput[] = [
       'ayvalik-olive-oil',
       'ayvalik-seytan-sofrasi',
     ],
-    routeIds: ['ayvalik-cunda-days'],
+    routeIds: ['ayvalik-cunda-days', 'ayvalik-old-town', 'ayvalik-beach-days'],
   }),
   city({
     id: 'mardin',
@@ -191,7 +191,7 @@ export const cities: CityInput[] = [
     travelStyles: ['balanced'],
     transportModes: ['flight', 'bus'],
     highlightExperienceIds: ['mardin-old-town', 'mardin-deyrulzafaran', 'mardin-kitchen'],
-    routeIds: ['mardin-stone-city'],
+    routeIds: ['mardin-stone-city', 'mardin-midyat-stones', 'mardin-faiths-and-flavours'],
   }),
   city({
     id: 'safranbolu',
@@ -226,7 +226,7 @@ export const cities: CityInput[] = [
       'safranbolu-crystal-terrace',
       'safranbolu-bazaar',
     ],
-    routeIds: ['safranbolu-weekend'],
+    routeIds: ['safranbolu-weekend', 'safranbolu-canyon-days', 'safranbolu-old-trades'],
   }),
   city({
     id: 'istanbul',
@@ -257,7 +257,12 @@ export const cities: CityInput[] = [
     travelStyles: ['balanced', 'active'],
     transportModes: ['flight', 'train', 'bus', 'car'],
     highlightExperienceIds: ['istanbul-kadikoy-market', 'istanbul-ferry', 'istanbul-beyoglu-night'],
-    routeIds: ['istanbul-flavours', 'istanbul-night-out'],
+    routeIds: [
+      'istanbul-flavours',
+      'istanbul-night-out',
+      'istanbul-historic-peninsula',
+      'istanbul-bosphorus',
+    ],
   }),
   city({
     id: 'bodrum',
@@ -288,7 +293,7 @@ export const cities: CityInput[] = [
     travelStyles: ['relaxed', 'active'],
     transportModes: ['flight', 'car', 'bus'],
     highlightExperienceIds: ['bodrum-bar-street', 'bodrum-boat-trip', 'bodrum-gumusluk-sunset'],
-    routeIds: ['bodrum-sea-and-night'],
+    routeIds: ['bodrum-sea-and-night', 'bodrum-peninsula-bays', 'bodrum-ancient-city'],
   }),
   city({
     id: 'ayder',
@@ -319,7 +324,7 @@ export const cities: CityInput[] = [
     travelStyles: ['active', 'balanced'],
     transportModes: ['flight', 'car'],
     highlightExperienceIds: ['ayder-plateau-walk', 'ayder-hot-spring', 'ayder-kackar-trek'],
-    routeIds: ['ayder-plateau-trail'],
+    routeIds: ['ayder-plateau-trail', 'ayder-storm-valley', 'ayder-cloud-plateaus'],
   }),
   city({
     id: 'kapadokya',
@@ -354,7 +359,7 @@ export const cities: CityInput[] = [
       'kapadokya-valley-hike',
       'kapadokya-goreme-museum',
     ],
-    routeIds: ['kapadokya-sunrise', 'kapadokya-valleys'],
+    routeIds: ['kapadokya-sunrise', 'kapadokya-valleys', 'kapadokya-villages'],
   }),
   city({
     id: 'fethiye',
@@ -389,7 +394,7 @@ export const cities: CityInput[] = [
       'fethiye-butterfly-valley',
       'fethiye-lycian-way',
     ],
-    routeIds: ['fethiye-lycian-blue'],
+    routeIds: ['fethiye-lycian-blue', 'fethiye-ancient-lycia', 'fethiye-easy-beaches'],
   }),
   city({
     id: 'gokceada',
@@ -420,7 +425,7 @@ export const cities: CityInput[] = [
     travelStyles: ['relaxed'],
     transportModes: ['car', 'bus'],
     highlightExperienceIds: ['gokceada-zeytinli', 'gokceada-aydincik', 'gokceada-kalekoy'],
-    routeIds: ['gokceada-slow-island'],
+    routeIds: ['gokceada-slow-island', 'gokceada-west-coast', 'gokceada-villages'],
   }),
   city({
     id: 'izmir',
@@ -451,7 +456,7 @@ export const cities: CityInput[] = [
     travelStyles: ['balanced'],
     transportModes: ['flight', 'train', 'bus', 'car'],
     highlightExperienceIds: ['izmir-kemeralti', 'izmir-kordon-sunset', 'izmir-urla-wine'],
-    routeIds: ['izmir-kordon-and-bazaar'],
+    routeIds: ['izmir-kordon-and-bazaar', 'izmir-ephesus-sirince', 'izmir-cesme-alacati'],
   }),
   city({
     id: 'kotor',
@@ -482,7 +487,7 @@ export const cities: CityInput[] = [
     travelStyles: ['balanced', 'active'],
     transportModes: ['flight'],
     highlightExperienceIds: ['kotor-old-town', 'kotor-fortress-climb', 'kotor-perast'],
-    routeIds: ['kotor-bay-days'],
+    routeIds: ['kotor-bay-days', 'kotor-mountain-road', 'kotor-adriatic-coast'],
   }),
   city({
     id: 'sarajevo',
@@ -513,7 +518,7 @@ export const cities: CityInput[] = [
     travelStyles: ['balanced', 'active'],
     transportModes: ['flight', 'bus'],
     highlightExperienceIds: ['sarajevo-bascarsija', 'sarajevo-yellow-fortress', 'sarajevo-tunnel'],
-    routeIds: ['sarajevo-old-town-days'],
+    routeIds: ['sarajevo-old-town-days', 'sarajevo-trebevic-views', 'sarajevo-east-meets-west'],
   }),
   city({
     id: 'lisbon',
@@ -544,7 +549,7 @@ export const cities: CityInput[] = [
     travelStyles: ['balanced', 'active'],
     transportModes: ['flight'],
     highlightExperienceIds: ['lisbon-alfama', 'lisbon-belem', 'lisbon-fado'],
-    routeIds: ['lisbon-hills-days'],
+    routeIds: ['lisbon-hills-days', 'lisbon-sintra-and-coast', 'lisbon-food-and-nights'],
   }),
   city({
     id: 'tbilisi',
@@ -575,6 +580,6 @@ export const cities: CityInput[] = [
     travelStyles: ['balanced', 'active'],
     transportModes: ['flight', 'bus'],
     highlightExperienceIds: ['tbilisi-old-town', 'tbilisi-sulphur-baths', 'tbilisi-supra'],
-    routeIds: ['tbilisi-old-quarter-days'],
+    routeIds: ['tbilisi-old-quarter-days', 'tbilisi-mtskheta-and-views', 'tbilisi-kakheti-wine'],
   }),
 ];

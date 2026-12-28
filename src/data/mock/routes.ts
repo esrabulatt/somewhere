@@ -1,29 +1,8 @@
 import { at } from './helpers';
+import { route } from './routeBuilder';
+import { themedRoutes } from './themedRoutes';
 
-import type { RouteInput, RouteStopInput } from '@/data/schemas';
-
-/** Stop ids (`d<day>-s<n>`) and content keys are derived, so drafts only hold the facts. */
-type StopDraft = Omit<RouteStopInput, 'id' | 'noteKey'> & { hasNote?: true };
-
-function route(id: string, cityId: string, primaryVibe: string, days: StopDraft[][]): RouteInput {
-  return {
-    id,
-    cityId,
-    titleKey: `routes.${id}.title`,
-    primaryVibe,
-    durationDays: days.length,
-    days: days.map((stops, dayIndex) => ({
-      dayNumber: dayIndex + 1,
-      titleKey: `routes.${id}.days.${dayIndex + 1}`,
-      stops: stops.map(({ hasNote, ...stop }, stopIndex) => {
-        const stopId = `d${dayIndex + 1}-s${stopIndex + 1}`;
-        return hasNote
-          ? { ...stop, id: stopId, noteKey: `routes.${id}.notes.${stopId}` }
-          : { ...stop, id: stopId };
-      }),
-    })),
-  };
-}
+import type { RouteInput } from '@/data/schemas';
 
 export const routes: RouteInput[] = [
   route('kas-slow-coast', 'kas', 'sea', [
@@ -36,7 +15,7 @@ export const routes: RouteInput[] = [
         experienceId: 'kas-kaputas',
         hasNote: true,
       },
-      { name: 'Limanağzı', time: '14:00', durationMinutes: 150, coordinates: at(36.1925, 29.646) },
+      { name: 'Limanağzı', time: '14:00', durationMinutes: 150, coordinates: at(36.1725, 29.6503) },
       {
         name: 'Uzun Çarşı',
         time: '19:00',
@@ -104,7 +83,7 @@ export const routes: RouteInput[] = [
         name: 'Polente Feneri',
         time: '19:00',
         durationMinutes: 90,
-        coordinates: at(39.817, 25.981),
+        coordinates: at(39.8365, 25.9636),
         experienceId: 'bozcaada-sunset-polente',
         hasNote: true,
       },
@@ -114,14 +93,14 @@ export const routes: RouteInput[] = [
         name: 'Ayazma Plajı',
         time: '10:00',
         durationMinutes: 240,
-        coordinates: at(39.798, 26.035),
+        coordinates: at(39.8121, 26.0097),
         experienceId: 'bozcaada-ayazma',
       },
       {
         name: 'Ayazma Manastırı',
         time: '15:00',
         durationMinutes: 45,
-        coordinates: at(39.799, 26.038),
+        coordinates: at(39.8138, 26.0146),
       },
       {
         name: 'Bozcaada Çarşısı',
@@ -137,20 +116,20 @@ export const routes: RouteInput[] = [
         name: 'Cunda Rum evleri',
         time: '10:00',
         durationMinutes: 150,
-        coordinates: at(39.326, 26.655),
+        coordinates: at(39.3329, 26.6588),
         experienceId: 'ayvalik-cunda-streets',
       },
       {
         name: 'Taksiyarhis Anıt Müzesi',
         time: '13:00',
         durationMinutes: 60,
-        coordinates: at(39.3266, 26.653),
+        coordinates: at(39.3336, 26.6583),
       },
       {
         name: 'Cunda sahili',
         time: '19:30',
         durationMinutes: 150,
-        coordinates: at(39.3245, 26.658),
+        coordinates: at(39.3317, 26.658),
       },
     ],
     [
@@ -172,7 +151,7 @@ export const routes: RouteInput[] = [
         name: 'Şeytan Sofrası',
         time: '18:30',
         durationMinutes: 90,
-        coordinates: at(39.256, 26.649),
+        coordinates: at(39.2891, 26.6432),
         experienceId: 'ayvalik-seytan-sofrasi',
         hasNote: true,
       },
@@ -213,7 +192,7 @@ export const routes: RouteInput[] = [
         name: 'Deyrulzafaran Manastırı',
         time: '10:00',
         durationMinutes: 120,
-        coordinates: at(37.298, 40.774),
+        coordinates: at(37.2994, 40.7928),
         experienceId: 'mardin-deyrulzafaran',
         hasNote: true,
       },
@@ -401,7 +380,7 @@ export const routes: RouteInput[] = [
         name: 'Huser Yaylası',
         time: '11:00',
         durationMinutes: 240,
-        coordinates: at(40.938, 41.079),
+        coordinates: at(40.9724, 41.1173),
         experienceId: 'ayder-plateau-walk',
       },
     ],
@@ -507,7 +486,7 @@ export const routes: RouteInput[] = [
         name: 'Kelebekler Vadisi',
         time: '10:00',
         durationMinutes: 360,
-        coordinates: at(36.525, 29.096),
+        coordinates: at(36.4974, 29.1271),
         experienceId: 'fethiye-butterfly-valley',
         hasNote: true,
       },
@@ -517,7 +496,7 @@ export const routes: RouteInput[] = [
         name: 'Faralya',
         time: '08:30',
         durationMinutes: 300,
-        coordinates: at(36.507, 29.13),
+        coordinates: at(36.4819, 29.1187),
         experienceId: 'fethiye-lycian-way',
       },
       {
@@ -752,4 +731,5 @@ export const routes: RouteInput[] = [
       },
     ],
   ]),
+  ...themedRoutes,
 ];

@@ -30,6 +30,8 @@ describe('useCityRoutes', () => {
     expect(result.current.data?.map((route) => route.id)).toEqual([
       'istanbul-flavours',
       'istanbul-night-out',
+      'istanbul-historic-peninsula',
+      'istanbul-bosphorus',
     ]);
   });
 });

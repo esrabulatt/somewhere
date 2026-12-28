@@ -1213,6 +1213,325 @@
         "d1-s2": "Teleferik Rike Parkı'ndan kalkar.",
         "d2-s1": "Hafta sonları özel odalar çabuk dolar."
       }
+    },
+    "kas-lycian-cities": {
+      "title": "Likya'nın antik kentleri",
+      "days": {
+        "1": "Ksanthos'tan Patara'ya",
+        "2": "Kalkan ve Kaş"
+      },
+      "notes": {
+        "d1-s1": "Kaş'tan araçla yaklaşık bir saat; gölge az, su ve şapka al.",
+        "d1-s4": "Caretta caretta yuvalama döneminde plaj gece kapalıdır."
+      }
+    },
+    "kas-active-days": {
+      "title": "Kanyon, dalış ve kano",
+      "days": {
+        "1": "Kanyonda yürüyüş",
+        "2": "Denizin altı",
+        "3": "Kekova'da kano"
+      },
+      "notes": {
+        "d1-s1": "Su yazın bile soğuk; kaymayan su ayakkabısı giy."
+      }
+    },
+    "bozcaada-sea-days": {
+      "title": "Ada koylarında iki gün",
+      "days": {
+        "1": "Ayazma'dan Polente'ye",
+        "2": "Liman ve kale"
+      },
+      "notes": {
+        "d1-s1": "Adanın suyu serindir; rüzgârlı günlerde güney koyları daha sakindir."
+      }
+    },
+    "bozcaada-vineyards-and-hills": {
+      "title": "Bağlar, tepeler, eski mahalle",
+      "days": {
+        "1": "Müze ve bağ yolu",
+        "2": "Adaya tepeden bak"
+      },
+      "notes": {
+        "d1-s3": "Tadım yapacaksan araba yerine taksi ya da servis kullan."
+      }
+    },
+    "ayvalik-old-town": {
+      "title": "Ayvalık'ın eski yüzü",
+      "days": {
+        "1": "Sokaklar ve zeytin",
+        "2": "Cunda'nın müzeleri"
+      },
+      "notes": {
+        "d1-s1": "Eski bir Rum kilisesi; namaz saatleri dışında gez.",
+        "d2-s2": "Tepedeki değirmenin yanında; körfez manzarasında çay molası için iyi."
+      }
+    },
+    "ayvalik-beach-days": {
+      "title": "Ayvalık'ta deniz günleri",
+      "days": {
+        "1": "Sarımsaklı'da uzun gün",
+        "2": "Cunda'nın sakin koyu"
+      },
+      "notes": {
+        "d2-s1": "Son bölümü dar bir yol; araçla ya da bisikletle gidilir."
+      }
+    },
+    "mardin-midyat-stones": {
+      "title": "Midyat'ın taş işçiliği",
+      "days": {
+        "1": "Midyat ve Mor Gabriel",
+        "2": "Mardin'in terasları"
+      },
+      "notes": {
+        "d1-s1": "Mardin'den araçla yaklaşık bir saat; terasında güzel fotoğraf çıkar.",
+        "d1-s3": "Gezi görevli eşliğinde yapılır; omuz ve dizleri örten kıyafet seç."
+      }
+    },
+    "mardin-faiths-and-flavours": {
+      "title": "İnançlar ve lezzetler",
+      "days": {
+        "1": "Camiden kiliseye",
+        "2": "Manastır ve Savur"
+      },
+      "notes": {
+        "d2-s2": "Mardin'den araçla yaklaşık bir saat; dönüşü hava kararmadan planla."
+      }
+    },
+    "safranbolu-canyon-days": {
+      "title": "Kanyon, kemer ve mağara",
+      "days": {
+        "1": "Tokatlı Kanyonu",
+        "2": "Yerin altı ve hamam"
+      },
+      "notes": {
+        "d1-s1": "Kanyona merdivenle inilir; rahat ayakkabı giy.",
+        "d2-s1": "İçerisi yazın da serin; yanına ince bir üst al."
+      }
+    },
+    "safranbolu-old-trades": {
+      "title": "Hanlar, ustalar, köy evleri",
+      "days": {
+        "1": "Eski çarşı",
+        "2": "Yörük Köyü"
+      },
+      "notes": {
+        "d2-s1": "Safranbolu'dan araçla yaklaşık 20 dakika."
+      }
+    },
+    "istanbul-historic-peninsula": {
+      "title": "Tarihi Yarımada",
+      "days": {
+        "1": "Sultanahmet",
+        "2": "Çarşılar ve Süleymaniye"
+      },
+      "notes": {
+        "d1-s3": "Saray salı günleri kapalıdır.",
+        "d1-s4": "Namaz saatlerinde ziyarete kısa süre kapanır.",
+        "d2-s1": "Çarşı pazar günleri kapalıdır."
+      }
+    },
+    "istanbul-bosphorus": {
+      "title": "Boğaz kıyısında iki gün",
+      "days": {
+        "1": "Avrupa kıyısı",
+        "2": "Anadolu kıyısı"
+      },
+      "notes": {
+        "d1-s1": "Saray pazartesi günleri kapalıdır.",
+        "d2-s3": "Gün batımı için Salacak kıyısında yer bul."
+      }
+    },
+    "bodrum-peninsula-bays": {
+      "title": "Yarımadanın koyları",
+      "days": {
+        "1": "Bitez'den Turgutreis'e",
+        "2": "Tekne ve gün batımı"
+      },
+      "notes": {
+        "d1-s2": "Bodrum merkezden araçla yaklaşık yarım saat; dolmuş da var."
+      }
+    },
+    "bodrum-ancient-city": {
+      "title": "Halikarnassos'tan bugüne",
+      "days": {
+        "1": "Antik Halikarnassos",
+        "2": "Sanat ve değirmenler"
+      },
+      "notes": {
+        "d1-s1": "Dünyanın yedi harikasından birinin kalıntıları."
+      }
+    },
+    "ayder-storm-valley": {
+      "title": "Fırtına Vadisi",
+      "days": {
+        "1": "Köprüler, kale, şelale",
+        "2": "Bulutların üstü"
+      },
+      "notes": {
+        "d1-s4": "Yolun son kısmı dar ve virajlı; yağışta dikkatli ol."
+      }
+    },
+    "ayder-cloud-plateaus": {
+      "title": "Sal ve Pokut yaylaları",
+      "days": {
+        "1": "Ahşap yayla evleri",
+        "2": "Ayder'de yavaş gün"
+      },
+      "notes": {
+        "d1-s1": "Yaylalara yol bozuktur; buradan arazi aracıyla çıkmak en rahatı."
+      }
+    },
+    "kapadokya-villages": {
+      "title": "Kaya köyler ve kaleler",
+      "days": {
+        "1": "Zelve'den Avanos'a",
+        "2": "Ortahisar ve Mustafapaşa"
+      },
+      "notes": {
+        "d2-s3": "Geçitler alçak ve dar; kapalı alandan rahatsızsan girişte kal."
+      }
+    },
+    "fethiye-ancient-lycia": {
+      "title": "Kaya mezarları ve hayalet köy",
+      "days": {
+        "1": "Tlos ve kanyon",
+        "2": "Kayaköy ve Gemiler"
+      },
+      "notes": {
+        "d1-s2": "Fethiye'den araçla yaklaşık 45 dakika."
+      }
+    },
+    "fethiye-easy-beaches": {
+      "title": "Yormayan deniz günleri",
+      "days": {
+        "1": "Ölüdeniz",
+        "2": "Tekneyle vadiye"
+      },
+      "notes": {
+        "d1-s1": "Yazın öğleden sonra kalabalıklaşır; sabah erken git."
+      }
+    },
+    "gokceada-west-coast": {
+      "title": "Adanın saklı koyları",
+      "days": {
+        "1": "Batı kıyısı",
+        "2": "Yıldız Koyu ve Aydıncık"
+      },
+      "notes": {
+        "d1-s2": "Koylarda tesis az; su ve yiyecek getir."
+      }
+    },
+    "gokceada-villages": {
+      "title": "Taş köylerin izinde",
+      "days": {
+        "1": "Zeytinli ve Dereköy",
+        "2": "Köy sofrası ve kıyı"
+      },
+      "notes": {
+        "d1-s2": "Evlerin çoğu boş; yıkıntıların içine girme."
+      }
+    },
+    "izmir-ephesus-sirince": {
+      "title": "Efes ve Şirince",
+      "days": {
+        "1": "Antik kent ve dağ köyü",
+        "2": "İzmir'in kalbi"
+      },
+      "notes": {
+        "d1-s1": "İzmir'den araçla yaklaşık bir saat; öğle sıcağından önce gez."
+      }
+    },
+    "izmir-cesme-alacati": {
+      "title": "Çeşme, Alaçatı ve Urla",
+      "days": {
+        "1": "Çeşme yarımadası",
+        "2": "Urla"
+      },
+      "notes": {
+        "d1-s1": "İzmir'den araçla yaklaşık bir saat."
+      }
+    },
+    "kotor-mountain-road": {
+      "title": "Lovćen dağ yolu",
+      "days": {
+        "1": "Dağlara çıkış",
+        "2": "Surlar ve deniz"
+      },
+      "notes": {
+        "d1-s1": "Kotor'dan keskin virajlı bir yolla çıkılır; acele etme."
+      }
+    },
+    "kotor-adriatic-coast": {
+      "title": "Budva ve Adriyatik kıyısı",
+      "days": {
+        "1": "Budva ve Sveti Stefan",
+        "2": "Körfez ve eski şehir"
+      },
+      "notes": {
+        "d1-s1": "Kotor'dan otobüsle yaklaşık 45 dakika.",
+        "d1-s2": "Ada otele aittir; kıyıdan ve yandaki plajdan izlenir."
+      }
+    },
+    "sarajevo-trebevic-views": {
+      "title": "Trebević ve Bosna pınarı",
+      "days": {
+        "1": "Teleferikle dağa",
+        "2": "Pınar ve tünel"
+      },
+      "notes": {
+        "d1-s2": "1984 Kış Olimpiyatları'ndan kalan, duvar resimleriyle kaplı kızak pisti."
+      }
+    },
+    "sarajevo-east-meets-west": {
+      "title": "Doğu ile Batı'nın buluştuğu şehir",
+      "days": {
+        "1": "Nehir boyunca",
+        "2": "Çarşıdan yeni şehre"
+      },
+      "notes": {
+        "d1-s2": "1914'te Franz Ferdinand'ın vurulduğu köşe köprünün hemen başında."
+      }
+    },
+    "lisbon-sintra-and-coast": {
+      "title": "Sintra sarayları ve okyanus",
+      "days": {
+        "1": "Sintra ve Cabo da Roca",
+        "2": "Belém ve LX Factory"
+      },
+      "notes": {
+        "d1-s1": "Biletler saatlidir; önceden al. Sintra'ya Lizbon'dan trenle gidilir."
+      }
+    },
+    "lisbon-food-and-nights": {
+      "title": "Lizbon'da lezzet ve gece",
+      "days": {
+        "1": "Pazar, manzara, fado",
+        "2": "Tramvaydan Bairro Alto'ya"
+      },
+      "notes": {
+        "d2-s3": "Sokaklar geç saatte canlanır; dönüş için taksi planla."
+      }
+    },
+    "tbilisi-mtskheta-and-views": {
+      "title": "Mtsheta ve şehir manzaraları",
+      "days": {
+        "1": "Eski başkent Mtsheta",
+        "2": "Köprü, kale, tepe"
+      },
+      "notes": {
+        "d1-s1": "Tiflis'ten araçla yaklaşık yarım saat."
+      }
+    },
+    "tbilisi-kakheti-wine": {
+      "title": "Kaheti bağları ve Tiflis",
+      "days": {
+        "1": "Aşk şehri Sighnaghi",
+        "2": "Hamam ve Fabrika"
+      },
+      "notes": {
+        "d1-s2": "Tiflis'ten araçla yaklaşık iki saat; şarap tadacaksan şoförlü araç tut."
+      }
     }
   }
 }

@@ -76,13 +76,13 @@ export const experiences: ExperienceInput[] = [
   experience('bozcaada-ayazma', 'bozcaada', ['sea'], {
     minutes: 240,
     price: 0,
-    at: at(39.798, 26.035),
+    at: at(39.8121, 26.0097),
     palette: 'turquoise',
   }),
   experience('bozcaada-sunset-polente', 'bozcaada', ['romantic', 'photography'], {
     minutes: 90,
     price: 0,
-    at: at(39.817, 25.981),
+    at: at(39.8365, 25.9636),
     palette: 'sunset',
   }),
   experience(
@@ -104,14 +104,14 @@ export const experiences: ExperienceInput[] = [
     {
       minutes: 150,
       price: 0,
-      at: at(39.326, 26.655),
+      at: at(39.3329, 26.6588),
       palette: 'stone',
     },
   ),
   experience('ayvalik-seytan-sofrasi', 'ayvalik', ['romantic', 'photography'], {
     minutes: 90,
     price: 0,
-    at: at(39.256, 26.649),
+    at: at(39.2891, 26.6432),
     palette: 'sunset',
   }),
   experience('ayvalik-olive-oil', 'ayvalik', ['food', 'local-life'], {
@@ -136,7 +136,7 @@ export const experiences: ExperienceInput[] = [
   experience('mardin-deyrulzafaran', 'mardin', ['culture'], {
     minutes: 120,
     price: 1,
-    at: at(37.298, 40.774),
+    at: at(37.2994, 40.7928),
     palette: 'stone',
   }),
   experience('mardin-bazaar', 'mardin', ['shopping', 'local-life', 'food', 'city-discovery'], {
@@ -236,7 +236,7 @@ export const experiences: ExperienceInput[] = [
   experience('ayder-plateau-walk', 'ayder', ['nature', 'photography', 'adventure'], {
     minutes: 240,
     price: 0,
-    at: at(40.938, 41.079),
+    at: at(40.9724, 41.1173),
     palette: 'forest',
   }),
   experience('ayder-hot-spring', 'ayder', ['wellness'], {
@@ -298,13 +298,13 @@ export const experiences: ExperienceInput[] = [
   experience('fethiye-butterfly-valley', 'fethiye', ['sea', 'nature', 'adventure'], {
     minutes: 360,
     price: 1,
-    at: at(36.525, 29.096),
+    at: at(36.4974, 29.1271),
     palette: 'sea',
   }),
   experience('fethiye-lycian-way', 'fethiye', ['nature', 'adventure'], {
     minutes: 300,
     price: 0,
-    at: at(36.507, 29.13),
+    at: at(36.4819, 29.1187),
     palette: 'forest',
   }),
   experience('fethiye-fish-market', 'fethiye', ['food', 'local-life'], {
