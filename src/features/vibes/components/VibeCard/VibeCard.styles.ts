@@ -2,35 +2,33 @@ import { StyleSheet } from 'react-native';
 
 import type { Theme } from '@/theme';
 
+const PHOTO_ASPECT_RATIO = 4 / 3;
+
 export function makeStyles(theme: Theme) {
-  const { colors, spacing, sizes, radius, shadows, motion } = theme;
-  const chip = sizes.badge + spacing.sm;
+  const { colors, spacing, sizes, radius, motion } = theme;
   return StyleSheet.create({
     card: {
       flex: 1,
       // A column never grows past its share of the row, whatever the text inside.
       minWidth: 0,
-      height: sizes.vibeCardHeight,
       borderRadius: radius.xl,
       overflow: 'hidden',
-      backgroundColor: colors.surfaceMuted,
-      ...shadows.sm,
+      backgroundColor: colors.surface,
     },
     pressable: { flex: 1 },
     pressed: { opacity: motion.pressedOpacity },
-    image: { ...StyleSheet.absoluteFill },
-    content: { flex: 1, padding: spacing.md, justifyContent: 'space-between' },
-    topRow: { flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center' },
-    iconChip: {
-      width: chip,
-      height: chip,
-      borderRadius: radius.pill,
-      alignItems: 'center',
-      justifyContent: 'center',
-      backgroundColor: colors.scrimSoft,
+    photo: {
+      aspectRatio: PHOTO_ASPECT_RATIO,
+      borderRadius: radius.xl,
+      overflow: 'hidden',
+      backgroundColor: colors.surfaceMuted,
     },
+    image: StyleSheet.absoluteFill,
     badge: {
-      height: chip,
+      position: 'absolute',
+      top: spacing.sm,
+      right: spacing.sm,
+      height: sizes.badge + spacing.xs,
       paddingHorizontal: spacing.sm,
       borderRadius: radius.pill,
       flexDirection: 'row',
@@ -38,7 +36,7 @@ export function makeStyles(theme: Theme) {
       gap: spacing.xxs,
       backgroundColor: colors.accent,
     },
-    text: { gap: spacing.xxs },
+    text: { padding: spacing.md, paddingBottom: spacing.lg, gap: spacing.xxs },
     ring: {
       ...StyleSheet.absoluteFill,
       borderRadius: radius.xl,

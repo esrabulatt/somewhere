@@ -1,3 +1,5 @@
+import { DESTINATION_AREAS } from '@/data/schemas';
+
 import { areasForScope, scopeOf } from '../components/tripOptions';
 
 describe('trip scope', () => {
@@ -8,12 +10,14 @@ describe('trip scope', () => {
     expect(scopeOf(['europe'])).toBe('abroad');
     expect(scopeOf(['balkans', 'asia'])).toBe('abroad');
     expect(scopeOf(['domestic', 'europe'])).toBe('all');
-    expect(scopeOf(['domestic', 'balkans', 'europe', 'asia'])).toBe('all');
+    expect(scopeOf(DESTINATION_AREAS)).toBe('all');
   });
 
   it('turns a scope back into an area filter', () => {
     expect(areasForScope('all')).toBeUndefined();
     expect(areasForScope('domestic')).toEqual(['domestic']);
-    expect(areasForScope('abroad')).toEqual(['balkans', 'europe', 'asia']);
+    expect(areasForScope('abroad')).toEqual(
+      DESTINATION_AREAS.filter((area) => area !== 'domestic'),
+    );
   });
 });

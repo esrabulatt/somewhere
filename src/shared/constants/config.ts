@@ -6,3 +6,18 @@ export const IS_MOCK_LATENCY_ENABLED = process.env.NODE_ENV !== 'test';
 
 /** How many vibes a user may pick; the order of picking is their priority. */
 export const MAX_SELECTED_VIBES = 3;
+
+/**
+ * The experiences the home screen offers, in display order. The catalogue may hold more:
+ * those still describe cities, but cannot be picked.
+ */
+export const HOME_VIBE_IDS: readonly string[] = [
+  'sea',
+  'nightlife',
+  'culture',
+  'nature',
+  'food',
+  'adventure',
+  'romantic',
+  'city-discovery',
+];

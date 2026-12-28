@@ -10,3 +10,4 @@ export { renderWithProviders } from './renderWithProviders';
 export { renderApp } from './renderApp';
 export type { RenderAppOptions } from './renderApp';
 export { firstOf } from './firstOf';
+export { scrollToExperiences } from './scrollToExperiences';

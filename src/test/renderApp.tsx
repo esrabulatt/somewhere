@@ -3,7 +3,6 @@ import { renderRouter } from 'expo-router/testing-library';
 import { GestureHandlerRootView } from 'react-native-gesture-handler';
 import { SafeAreaProvider } from 'react-native-safe-area-context';
 
-import { LaunchGate } from '@/features/onboarding';
 import { RootStack, ROOT_ANCHOR } from '@/lib';
 import { ThemeProvider } from '@/theme';
 
@@ -14,8 +13,6 @@ import type { RenderRouterResult } from 'expo-router/testing-library';
 
 export type RenderAppOptions = {
   theme?: Exclude<ThemePreference, 'system'>;
-  /** Mount the launch cover like the real root layout does (off by default to keep tests short). */
-  withLaunchCover?: boolean;
 };
 
 const SAFE_AREA_METRICS = {
@@ -27,7 +24,7 @@ const SAFE_AREA_METRICS = {
  * The real root layout minus splash/font/i18n bootstrap (tests start with i18n ready),
  * with a fresh query client so cached data never leaks between tests.
  */
-function createTestRootLayout({ theme = 'light', withLaunchCover = false }: RenderAppOptions) {
+function createTestRootLayout({ theme = 'light' }: RenderAppOptions) {
   return function TestRootLayout() {
     const client = createTestQueryClient();
     return (
@@ -35,13 +32,7 @@ function createTestRootLayout({ theme = 'light', withLaunchCover = false }: Rend
         <SafeAreaProvider initialMetrics={SAFE_AREA_METRICS}>
           <QueryClientProvider client={client}>
             <ThemeProvider preference={theme}>
-              {withLaunchCover ? (
-                <LaunchGate>
-                  <RootStack />
-                </LaunchGate>
-              ) : (
-                <RootStack />
-              )}
+              <RootStack />
             </ThemeProvider>
           </QueryClientProvider>
         </SafeAreaProvider>

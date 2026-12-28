@@ -14,8 +14,8 @@ afterEach(async () => {
 
 describe('translateContent', () => {
   it('reads catalogue text in the requested language', () => {
-    expect(translateContent('vibes.sea.title', 'tr')).toBe('Deniz ve plaj');
-    expect(translateContent('vibes.sea.title', 'en')).toBe('Sea & beaches');
+    expect(translateContent('vibes.sea.title', 'tr')).toBe('Deniz ve huzur');
+    expect(translateContent('vibes.sea.title', 'en')).toBe('Sea & calm');
   });
 
   it('defaults to the active language', async () => {

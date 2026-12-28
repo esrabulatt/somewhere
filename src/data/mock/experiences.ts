@@ -37,7 +37,7 @@ function experience(
 
 export const experiences: ExperienceInput[] = [
   // Kaş
-  experience('kas-kekova-kayak', 'kas', ['sea', 'nature', 'photography'], {
+  experience('kas-kekova-kayak', 'kas', ['sea', 'nature', 'photography', 'adventure'], {
     minutes: 300,
     price: 2,
     at: at(36.195, 29.844),
@@ -49,7 +49,7 @@ export const experiences: ExperienceInput[] = [
     at: at(36.229, 29.4497),
     palette: 'turquoise',
   }),
-  experience('kas-diving', 'kas', ['sea', 'nature'], {
+  experience('kas-diving', 'kas', ['sea', 'nature', 'adventure'], {
     minutes: 240,
     price: 3,
     at: at(36.199, 29.64),
@@ -80,19 +80,29 @@ export const experiences: ExperienceInput[] = [
     at: at(39.817, 25.981),
     palette: 'sunset',
   }),
-  experience('bozcaada-castle-streets', 'bozcaada', ['culture', 'local-life', 'photography'], {
-    minutes: 120,
-    price: 1,
-    at: at(39.835, 26.071),
-    palette: 'stone',
-  }),
+  experience(
+    'bozcaada-castle-streets',
+    'bozcaada',
+    ['culture', 'local-life', 'photography', 'city-discovery'],
+    {
+      minutes: 120,
+      price: 1,
+      at: at(39.835, 26.071),
+      palette: 'stone',
+    },
+  ),
   // Ayvalık
-  experience('ayvalik-cunda-streets', 'ayvalik', ['culture', 'local-life', 'photography'], {
-    minutes: 150,
-    price: 0,
-    at: at(39.326, 26.655),
-    palette: 'stone',
-  }),
+  experience(
+    'ayvalik-cunda-streets',
+    'ayvalik',
+    ['culture', 'local-life', 'photography', 'city-discovery'],
+    {
+      minutes: 150,
+      price: 0,
+      at: at(39.326, 26.655),
+      palette: 'stone',
+    },
+  ),
   experience('ayvalik-seytan-sofrasi', 'ayvalik', ['romantic', 'photography'], {
     minutes: 90,
     price: 0,
@@ -112,7 +122,7 @@ export const experiences: ExperienceInput[] = [
     palette: 'sea',
   }),
   // Mardin
-  experience('mardin-old-town', 'mardin', ['culture', 'photography'], {
+  experience('mardin-old-town', 'mardin', ['culture', 'photography', 'city-discovery'], {
     minutes: 180,
     price: 0,
     at: at(37.3125, 40.733),
@@ -124,7 +134,7 @@ export const experiences: ExperienceInput[] = [
     at: at(37.298, 40.774),
     palette: 'stone',
   }),
-  experience('mardin-bazaar', 'mardin', ['shopping', 'local-life', 'food'], {
+  experience('mardin-bazaar', 'mardin', ['shopping', 'local-life', 'food', 'city-discovery'], {
     minutes: 150,
     price: 1,
     at: at(37.313, 40.736),
@@ -137,13 +147,13 @@ export const experiences: ExperienceInput[] = [
     palette: 'market',
   }),
   // Safranbolu
-  experience('safranbolu-mansions', 'safranbolu', ['culture', 'photography'], {
+  experience('safranbolu-mansions', 'safranbolu', ['culture', 'photography', 'city-discovery'], {
     minutes: 120,
     price: 1,
     at: at(41.2425, 32.693),
     palette: 'valley',
   }),
-  experience('safranbolu-crystal-terrace', 'safranbolu', ['nature', 'photography'], {
+  experience('safranbolu-crystal-terrace', 'safranbolu', ['nature', 'photography', 'adventure'], {
     minutes: 90,
     price: 1,
     at: at(41.266, 32.7),
@@ -162,13 +172,13 @@ export const experiences: ExperienceInput[] = [
     palette: 'stone',
   }),
   // İstanbul
-  experience('istanbul-kadikoy-market', 'istanbul', ['food', 'local-life'], {
+  experience('istanbul-kadikoy-market', 'istanbul', ['food', 'local-life', 'city-discovery'], {
     minutes: 180,
     price: 1,
     at: at(40.9905, 29.0255),
     palette: 'market',
   }),
-  experience('istanbul-ferry', 'istanbul', ['sea', 'photography', 'romantic'], {
+  experience('istanbul-ferry', 'istanbul', ['sea', 'photography', 'romantic', 'city-discovery'], {
     minutes: 30,
     price: 0,
     at: at(41.0, 28.99),
@@ -186,7 +196,7 @@ export const experiences: ExperienceInput[] = [
     at: at(41.027, 28.979),
     palette: 'stone',
   }),
-  experience('istanbul-galata', 'istanbul', ['culture', 'photography'], {
+  experience('istanbul-galata', 'istanbul', ['culture', 'photography', 'city-discovery'], {
     minutes: 90,
     price: 2,
     at: at(41.0256, 28.9744),
@@ -218,7 +228,7 @@ export const experiences: ExperienceInput[] = [
     palette: 'sunset',
   }),
   // Ayder
-  experience('ayder-plateau-walk', 'ayder', ['nature', 'photography'], {
+  experience('ayder-plateau-walk', 'ayder', ['nature', 'photography', 'adventure'], {
     minutes: 240,
     price: 0,
     at: at(40.938, 41.079),
@@ -230,7 +240,7 @@ export const experiences: ExperienceInput[] = [
     at: at(40.953, 41.102),
     palette: 'turquoise',
   }),
-  experience('ayder-kackar-trek', 'ayder', ['nature'], {
+  experience('ayder-kackar-trek', 'ayder', ['nature', 'adventure'], {
     minutes: 360,
     price: 0,
     at: at(40.92, 41.15),
@@ -243,7 +253,7 @@ export const experiences: ExperienceInput[] = [
     palette: 'market',
   }),
   // Kapadokya
-  experience('kapadokya-balloon', 'kapadokya', ['romantic', 'photography'], {
+  experience('kapadokya-balloon', 'kapadokya', ['romantic', 'photography', 'adventure'], {
     minutes: 180,
     price: 3,
     at: at(38.651, 34.853),
@@ -255,7 +265,7 @@ export const experiences: ExperienceInput[] = [
     at: at(38.64, 34.845),
     palette: 'valley',
   }),
-  experience('kapadokya-valley-hike', 'kapadokya', ['nature', 'photography'], {
+  experience('kapadokya-valley-hike', 'kapadokya', ['nature', 'photography', 'adventure'], {
     minutes: 180,
     price: 0,
     at: at(38.655, 34.867),
@@ -274,19 +284,19 @@ export const experiences: ExperienceInput[] = [
     palette: 'stone',
   }),
   // Fethiye
-  experience('fethiye-oludeniz-paragliding', 'fethiye', ['nature', 'photography'], {
+  experience('fethiye-oludeniz-paragliding', 'fethiye', ['nature', 'photography', 'adventure'], {
     minutes: 90,
     price: 3,
     at: at(36.534, 29.188),
     palette: 'turquoise',
   }),
-  experience('fethiye-butterfly-valley', 'fethiye', ['sea', 'nature'], {
+  experience('fethiye-butterfly-valley', 'fethiye', ['sea', 'nature', 'adventure'], {
     minutes: 360,
     price: 1,
     at: at(36.525, 29.096),
     palette: 'sea',
   }),
-  experience('fethiye-lycian-way', 'fethiye', ['nature'], {
+  experience('fethiye-lycian-way', 'fethiye', ['nature', 'adventure'], {
     minutes: 300,
     price: 0,
     at: at(36.507, 29.13),
@@ -324,7 +334,7 @@ export const experiences: ExperienceInput[] = [
     palette: 'olive',
   }),
   // İzmir
-  experience('izmir-kemeralti', 'izmir', ['shopping', 'local-life', 'food'], {
+  experience('izmir-kemeralti', 'izmir', ['shopping', 'local-life', 'food', 'city-discovery'], {
     minutes: 180,
     price: 1,
     at: at(38.419, 27.132),
@@ -349,13 +359,13 @@ export const experiences: ExperienceInput[] = [
     palette: 'olive',
   }),
   // Kotor
-  experience('kotor-old-town', 'kotor', ['culture', 'photography'], {
+  experience('kotor-old-town', 'kotor', ['culture', 'photography', 'city-discovery'], {
     minutes: 180,
     price: 0,
     at: at(42.4247, 18.7712),
     palette: 'stone',
   }),
-  experience('kotor-fortress-climb', 'kotor', ['nature', 'photography'], {
+  experience('kotor-fortress-climb', 'kotor', ['nature', 'photography', 'adventure'], {
     minutes: 150,
     price: 1,
     at: at(42.426, 18.774),
@@ -374,13 +384,18 @@ export const experiences: ExperienceInput[] = [
     palette: 'stone',
   }),
   // Saraybosna
-  experience('sarajevo-bascarsija', 'sarajevo', ['culture', 'local-life', 'shopping'], {
-    minutes: 150,
-    price: 0,
-    at: at(43.8597, 18.4313),
-    palette: 'stone',
-  }),
-  experience('sarajevo-coffee', 'sarajevo', ['food', 'local-life'], {
+  experience(
+    'sarajevo-bascarsija',
+    'sarajevo',
+    ['culture', 'local-life', 'shopping', 'city-discovery'],
+    {
+      minutes: 150,
+      price: 0,
+      at: at(43.8597, 18.4313),
+      palette: 'stone',
+    },
+  ),
+  experience('sarajevo-coffee', 'sarajevo', ['food', 'local-life', 'city-discovery'], {
     minutes: 60,
     price: 1,
     at: at(43.859, 18.43),
@@ -399,19 +414,24 @@ export const experiences: ExperienceInput[] = [
     palette: 'stone',
   }),
   // Lizbon
-  experience('lisbon-alfama', 'lisbon', ['culture', 'photography', 'local-life'], {
-    minutes: 180,
-    price: 0,
-    at: at(38.7114, -9.13),
-    palette: 'stone',
-  }),
-  experience('lisbon-tram-28', 'lisbon', ['photography', 'local-life'], {
+  experience(
+    'lisbon-alfama',
+    'lisbon',
+    ['culture', 'photography', 'local-life', 'city-discovery'],
+    {
+      minutes: 180,
+      price: 0,
+      at: at(38.7114, -9.13),
+      palette: 'stone',
+    },
+  ),
+  experience('lisbon-tram-28', 'lisbon', ['photography', 'local-life', 'city-discovery'], {
     minutes: 60,
     price: 1,
     at: at(38.7139, -9.1334),
     palette: 'city',
   }),
-  experience('lisbon-belem', 'lisbon', ['culture', 'food'], {
+  experience('lisbon-belem', 'lisbon', ['culture', 'food', 'city-discovery'], {
     minutes: 180,
     price: 1,
     at: at(38.697, -9.2063),
@@ -424,7 +444,7 @@ export const experiences: ExperienceInput[] = [
     palette: 'night',
   }),
   // Tiflis
-  experience('tbilisi-old-town', 'tbilisi', ['culture', 'photography'], {
+  experience('tbilisi-old-town', 'tbilisi', ['culture', 'photography', 'city-discovery'], {
     minutes: 180,
     price: 0,
     at: at(41.69, 44.807),
@@ -442,7 +462,7 @@ export const experiences: ExperienceInput[] = [
     at: at(41.6941, 44.8015),
     palette: 'market',
   }),
-  experience('tbilisi-narikala', 'tbilisi', ['photography', 'nature'], {
+  experience('tbilisi-narikala', 'tbilisi', ['photography', 'nature', 'adventure'], {
     minutes: 120,
     price: 1,
     at: at(41.688, 44.8086),

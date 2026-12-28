@@ -62,10 +62,15 @@
       "bus": "Bus"
     },
     "area": {
-      "domestic": "Domestic",
+      "domestic": "Türkiye",
       "balkans": "Balkans",
       "europe": "Europe",
-      "asia": "Asia"
+      "middle-east": "Middle East",
+      "asia": "Asia",
+      "africa": "Africa",
+      "north-america": "North America",
+      "south-america": "South America",
+      "oceania": "Oceania"
     }
   },
   "recommendations": {
@@ -140,11 +145,10 @@
   },
   "vibes": {
     "selection": {
-      "eyebrow": "Discover",
-      "title": "How do you want to feel on your next trip?",
-      "subtitle": "Pick up to {{max}} experiences. Your first pick matters most.",
+      "title": "What are you looking for on this trip?",
+      "subtitle": "You can pick more than one experience, up to {{max}}.",
       "count": "Selected: {{count}}/{{max}}",
-      "continue": "Continue",
+      "continue": "Explore by my mood",
       "continueHint": "Pick at least one experience to continue",
       "clear": "Clear",
       "limitReached": "You can pick up to {{max}} experiences. Remove one to change.",
@@ -451,6 +455,56 @@
       "budget": "Budget: {{total}} ({{people}} people, {{perPerson}} each)",
       "options": "{{stay}} stay · {{transport}}",
       "footer": "Planned with Somewhere"
+    }
+  },
+  "home": {
+    "brand": "SOMEWHERE.",
+    "menu": "Profile and settings",
+    "eyebrow": "Your next chapter starts here",
+    "title": "Where is your next story?",
+    "subtitle": "Don't pick a city. Discover how you want to feel first.",
+    "scrollCue": "Go to the experiences"
+  },
+  "globe": {
+    "a11y": "Globe you turn by dragging sideways; the regions are also listed below",
+    "regionsA11y": "Regions",
+    "callout": {
+      "routes_one": "{{count}} route",
+      "routes_other": "{{count}} routes",
+      "cities_one": "{{count}} city",
+      "cities_other": "{{count}} cities",
+      "from": "From {{amount}} per person",
+      "soon": "No routes yet; coming soon.",
+      "soonAction": "Coming soon",
+      "explore": "Explore"
+    },
+    "anywhere": "Anywhere",
+    "whole": "All of {{region}}",
+    "soonA11y": "{{region}}, coming soon",
+    "subregionsA11y": "Parts of {{region}}"
+  },
+  "region": {
+    "eyebrow": "Region",
+    "budget": "Up to {{amount}} per person",
+    "anyBudget": "Any budget",
+    "count_one": "{{count}} city",
+    "count_other": "{{count}} cities",
+    "cost_one": "≈ {{amount}} per person · {{count}} day",
+    "cost_other": "≈ {{amount}} per person · {{count}} days",
+    "routes_one": "{{count}} ready-made route",
+    "routes_other": "{{count}} ready-made routes",
+    "empty": {
+      "title": "No city fits this budget",
+      "message": "Drop the budget to see every city in the region.",
+      "action": "Show any budget"
+    },
+    "soon": {
+      "title": "This region is coming soon",
+      "message": "We are working on routes for {{region}}."
+    },
+    "notFound": {
+      "title": "We could not find this region",
+      "message": "The link may be out of date."
     }
   }
 }

@@ -24,7 +24,7 @@ describe('vibe cards', () => {
 
     await fireEvent.press(screen.getByTestId('vibe-culture'));
     expect(warning).toHaveBeenCalledTimes(1);
-    expect(screen.getByRole('button', { name: 'Deniz ve plaj, 1. öncelik' })).toBeSelected();
+    expect(screen.getByRole('button', { name: 'Deniz ve huzur, 1. öncelik' })).toBeSelected();
   });
 });
 

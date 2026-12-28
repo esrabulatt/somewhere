@@ -19,8 +19,8 @@ describe('ThemeProvider', () => {
     expect(screen.getByText('dark')).toBeOnTheScreen();
   });
 
-  it('defaults to the light theme outside a provider', async () => {
+  it('defaults to the dark theme outside a provider', async () => {
     await render(<SchemeProbe />);
-    expect(screen.getByText('light')).toBeOnTheScreen();
+    expect(screen.getByText('dark')).toBeOnTheScreen();
   });
 });

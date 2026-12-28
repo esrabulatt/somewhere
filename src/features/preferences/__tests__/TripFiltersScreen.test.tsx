@@ -1,5 +1,6 @@
 import { fireEvent, screen } from '@testing-library/react-native';
 
+import { DESTINATION_AREAS } from '@/data/schemas';
 import { useSelectionStore, useSettingsStore } from '@/store';
 import { renderApp } from '@/test';
 
@@ -18,9 +19,12 @@ describe('budget and route step', () => {
     expect(screen.queryByTestId('filters-area-europe')).toBeNull();
 
     await fireEvent.press(screen.getByRole('button', { name: 'Yurt dışı' }));
-    expect(filters().areas).toEqual(['balkans', 'europe', 'asia']);
-    await fireEvent.press(screen.getByRole('button', { name: 'Balkanlar' }));
-    await fireEvent.press(screen.getByRole('button', { name: 'Asya' }));
+    expect(filters().areas).toEqual(DESTINATION_AREAS.filter((area) => area !== 'domestic'));
+    for (const area of filters().areas ?? []) {
+      if (area !== 'europe') {
+        await fireEvent.press(screen.getByTestId(`filters-area-${area}`));
+      }
+    }
     expect(filters().areas).toEqual(['europe']);
     await fireEvent.press(screen.getByRole('button', { name: 'Avrupa' }));
     expect(filters().areas).toEqual(['europe']);

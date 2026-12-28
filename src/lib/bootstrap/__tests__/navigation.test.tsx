@@ -1,7 +1,7 @@
 import { fireEvent, screen, within } from '@testing-library/react-native';
 
 import { useJourneyStore, useSelectionStore, useSettingsStore } from '@/store';
-import { firstOf, renderApp } from '@/test';
+import { firstOf, renderApp, scrollToExperiences } from '@/test';
 
 function resetStores({ hasSeenOnboarding }: { hasSeenOnboarding: boolean }) {
   useSettingsStore.setState({ hasSeenOnboarding, language: null, themePreference: 'system' });
@@ -23,9 +23,7 @@ describe('first launch', () => {
     await fireEvent.press(screen.getByRole('button', { name: 'Atla' }));
     expect(useSettingsStore.getState().hasSeenOnboarding).toBe(true);
     expect(screen).toHavePathname('/');
-    expect(
-      await screen.findByText('Bir sonraki seyahatinde nasıl hissetmek istersin?'),
-    ).toBeOnTheScreen();
+    expect(await screen.findByText('Bu yolculukta ne arıyorsun?')).toBeOnTheScreen();
   });
 });
 
@@ -46,6 +44,7 @@ describe('after onboarding', () => {
       }),
     ).toBeTruthy();
     expect(screen.getByTestId('vibe-sea')).toBeSelected();
+    await scrollToExperiences();
     await fireEvent.press(screen.getByTestId('vibes-continue'));
     expect(screen).toHavePathname('/trip');
 

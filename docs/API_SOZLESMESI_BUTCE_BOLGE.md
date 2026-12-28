@@ -10,7 +10,7 @@ This document describes what the frontend expects from the backend for budget an
 
 | Field | Type | Required | Description |
 |---|---|---|---|
-| `destinationArea` | `"domestic" \| "balkans" \| "europe" \| "asia"` | yes | The group the city belongs to for the region filter. `domestic` = Türkiye. |
+| `destinationArea` | `"domestic" \| "balkans" \| "europe" \| "middle-east" \| "asia" \| "africa" \| "north-america" \| "south-america" \| "oceania"` | yes | The one group the city belongs to for the region filter. `domestic` = Türkiye, `europe` = Europe without the Balkans, `asia` = Asia without the Middle East. The mock catalogue has no city yet in `middle-east`, `africa`, the Americas or `oceania`; the globe shows those regions as "coming soon" until one arrives. |
 | `tripCost` | object | no | Estimated **whole trip cost per person**. If missing, the price is treated as unknown. |
 | `tripCost.currency` | `"TRY"` | yes | Only Turkish lira for now. |
 | `tripCost.travelPerPerson` | integer ≥ 0 | yes | Return journey (from the departure city, or a typical one). |
@@ -66,7 +66,7 @@ A new optional `filters` field is added. Unlike `preferences`, it does not affec
 
 If the city has no `tripCost`, send `"estimate": null`.
 
-In the frontend, "Domestic / Abroad" are not separate fields: "Domestic" sends `areas: ["domestic"]`; "Abroad" sends `["balkans", "europe", "asia"]` or a subset of them.
+In the frontend, "Domestic / Abroad" are not separate fields: "Domestic" sends `areas: ["domestic"]`; "Abroad" sends every other area or a subset of them. The regions on the home screen are whole continents: "Europe" sends `["europe", "balkans"]`, "Asia" sends `["asia", "middle-east"]`, and their subregions send only their own area.
 
 ## 4. Removed fields
 
@@ -123,3 +123,12 @@ Example:
 The `tripCost` values in `src/data/mock/cities.ts` and the nightly prices in `src/data/mock/cityGuides.ts` are **illustrative placeholders, not researched prices**. They are there only so the feature can be tried before the backend exists. Once the API is ready, only `recommendationService` and the repository change.
 
 The reference implementation of these rules, with tests, is in `src/features/recommendations/engine/tripFilters.ts`.
+
+## 7. Experiences on the home screen
+
+The home screen offers eight experiences, in this order: `sea`, `nightlife`, `culture`, `nature`, `food`, `adventure`, `romantic`, `city-discovery` (`HOME_VIBE_IDS` in `src/shared/constants/config.ts`). `adventure` and `city-discovery` are new:
+
+- `GET /vibes` should return both, with the same fields as the others.
+- Every city needs a score (0-100) for both in `vibeScores`. A missing score counts as 0.
+
+`wellness`, `shopping`, `local-life` and `photography` stay in the catalogue. They still describe cities, but users can no longer pick them, so requests never contain them.

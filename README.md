@@ -64,7 +64,7 @@ Git hooks (Husky):
 - **Maps** use `react-native-maps` through the shared `PlaceMap` component. It is bundled in Expo Go and needs no key there. iOS uses Apple Maps and needs no key. Android development and store builds need a Google Maps key: set `GOOGLE_MAPS_API_KEY` in the environment (for example in `.env`, which git ignores) and `app.config.js` adds it to the `react-native-maps` config plugin as `androidGoogleMapsApiKey`.
 - **Motion and haptics:** animations run on the UI thread with Reanimated and respect the system "reduce motion" setting. Haptics go through `haptics` in `src/shared/utils` and fail silently on devices without them.
 - **Performance:** the React Compiler is on (`experiments.reactCompiler` in `app.json`), and ESLint enforces its rules. List rows that receive callbacks are memoised and get stable props.
-- **Design tokens** for colours, spacing, typography, radius and shadows live in `src/theme`. Components never contain magic values. A test checks that every text colour meets WCAG AA (4.5:1) and that outlines and indicators reach 3:1, in both themes.
+- **Design tokens** for colours, spacing, typography, radius and shadows live in `src/theme`. Components never contain magic values. The app is dark by default (navy with a coral accent); users can switch to light or follow the system, except on the home screen, which is always dark. A test checks that every text colour meets WCAG AA (4.5:1) and that outlines and indicators reach 3:1, in both themes.
 - **Accessibility:** every touch target is at least 44pt, text scales with the system setting up to 1.6×, and an audit test (`src/lib/bootstrap/__tests__/a11yAudit.test.tsx`) renders every main screen in Turkish/light and English/dark, then checks that each control has an accessible name and that no untranslated key reaches the screen.
 - **i18n**: every user-facing string comes from `src/i18n/locales/{tr,en}.json`. Turkish is the default.
 - **Path alias:** `@/` points to `src/`. Relative imports may go up at most one level.
@@ -73,11 +73,13 @@ Git hooks (Husky):
 
 - Name **Somewhere**, slug `somewhere`, scheme `somewhere://`.
 - Bundle identifier and Android package: `com.somewhere.app`. Change them before the first store build; they cannot change after release.
-- The icon, Android adaptive icon layers, favicon and splash images in `assets/` are a map pin drawn in the theme colours. The splash has its own image for dark mode.
+- The icon, Android adaptive icon layers, favicon and splash images in `assets/` are a map pin drawn in the theme colours. The splash uses `splash-icon-dark.png` on the app's dark background.
 
 ## Photo credits
 
 - `assets/images/landing-cover.jpg`: aerial photo of a palm-lined beach by [Saud Edum](https://unsplash.com/photos/green-palm-tree-beside-blue-body-of-water-Mk-iBDS4CS0) on Unsplash, used under the [Unsplash License](https://unsplash.com/license). Resized to 1290 px wide.
+- `assets/images/globe/earth-day.jpg` and `earth-night.jpg`: the globe's surface, from NASA's Blue Marble and Earth at Night (NASA Earth Observatory, public domain). Resized to 1920 × 960 px.
+- `assets/images/globe/planets/`: the small planets of the region picker, drawn from the same `earth-day.jpg`.
 
 Experience cards (Discover) use these Unsplash photos, loaded from Unsplash's image CDN under the [Unsplash License](https://unsplash.com/license):
 
@@ -93,6 +95,8 @@ Experience cards (Discover) use these Unsplash photos, loaded from Unsplash's im
 | Shopping             | [Hanging lamps](https://unsplash.com/photos/red-and-blue-hanging-lamps-MGECz5HyK2Y)                                                                        |
 | Local life           | [A glass of tea on a saucer](https://unsplash.com/photos/a-glass-of-tea-on-a-saucer-zaqre_FfxZQ)                                                           |
 | Photography          | [Hot air balloons over a valley](https://unsplash.com/photos/a-group-of-hot-air-balloons-flying-over-a-valley-ygtKS8lyjb4)                                 |
+| Adventure            | [Hot air balloons over a valley](https://unsplash.com/photos/a-group-of-hot-air-balloons-flying-over-a-valley-ygtKS8lyjb4)                                 |
+| City discovery       | [Yellow tram](https://unsplash.com/photos/yellow-tram-on-street-in-lisbon-WXN9I67zIcc)                                                                     |
 
 City covers use these Unsplash photos, under the same licence:
 

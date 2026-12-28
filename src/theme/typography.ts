@@ -1,13 +1,10 @@
 import type { TextStyle } from 'react-native';
 
 /**
- * Font families. Fraunces (a soft serif) carries the "travel magazine" feel in headings;
- * Inter keeps body text plain and readable, as the guide asks for simple typography.
+ * Font families. Inter throughout: large, semi-bold titles over plain, readable body text.
  * The keys match the names registered with `useFonts` in the root layout.
  */
 export const fontFamilies = {
-  displaySemiBold: 'Fraunces_600SemiBold',
-  displayBold: 'Fraunces_700Bold',
   bodyRegular: 'Inter_400Regular',
   bodyMedium: 'Inter_500Medium',
   bodySemiBold: 'Inter_600SemiBold',
@@ -41,7 +38,7 @@ export const uppercaseVariants: ReadonlySet<TypographyVariant> = new Set(['hero'
 export const typography: Record<TypographyVariant, TypographyStyle> = {
   /** Editorial cover title: wide-spaced capitals over a photo. Write the text in normal case. */
   hero: {
-    fontFamily: fontFamilies.displaySemiBold,
+    fontFamily: fontFamilies.bodySemiBold,
     fontSize: 34,
     lineHeight: 44,
     fontWeight: '600',
@@ -53,24 +50,24 @@ export const typography: Record<TypographyVariant, TypographyStyle> = {
     fontSize: 12,
     lineHeight: 16,
     fontWeight: '600',
-    letterSpacing: 2.4,
+    letterSpacing: 1.2,
   },
   display: {
-    fontFamily: fontFamilies.displayBold,
-    fontSize: 36,
-    lineHeight: 44,
-    fontWeight: '700',
+    fontFamily: fontFamilies.bodySemiBold,
+    fontSize: 34,
+    lineHeight: 42,
+    fontWeight: '600',
     letterSpacing: -0.5,
   },
   h1: {
-    fontFamily: fontFamilies.displaySemiBold,
-    fontSize: 28,
-    lineHeight: 36,
+    fontFamily: fontFamilies.bodySemiBold,
+    fontSize: 26,
+    lineHeight: 34,
     fontWeight: '600',
     letterSpacing: -0.3,
   },
   h2: {
-    fontFamily: fontFamilies.displaySemiBold,
+    fontFamily: fontFamilies.bodySemiBold,
     fontSize: 22,
     lineHeight: 30,
     fontWeight: '600',

@@ -22,6 +22,8 @@ export const vibeColors = {
   shopping: { gradient: ['#7B5CA8', '#4E3C7A'], tint: '#7B5CA8', onGradient: '#FFFFFF' },
   localLife: { gradient: ['#8A6A2F', '#5E4A22'], tint: '#8A6A2F', onGradient: '#FFFFFF' },
   photography: { gradient: ['#3D5A80', '#283C57'], tint: '#3D5A80', onGradient: '#FFFFFF' },
+  adventure: { gradient: ['#A34A1F', '#6E2F14'], tint: '#A34A1F', onGradient: '#FFFFFF' },
+  cityDiscovery: { gradient: ['#4A5A78', '#2C3850'], tint: '#4A5A78', onGradient: '#FFFFFF' },
 } as const satisfies Record<string, VibeColor>;
 
 export type VibeColorToken = keyof typeof vibeColors;

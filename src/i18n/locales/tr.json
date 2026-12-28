@@ -62,10 +62,15 @@
       "bus": "Otobüs"
     },
     "area": {
-      "domestic": "Yurt içi",
+      "domestic": "Türkiye",
       "balkans": "Balkanlar",
       "europe": "Avrupa",
-      "asia": "Asya"
+      "middle-east": "Orta Doğu",
+      "asia": "Asya",
+      "africa": "Afrika",
+      "north-america": "Kuzey Amerika",
+      "south-america": "Güney Amerika",
+      "oceania": "Okyanusya"
     }
   },
   "recommendations": {
@@ -140,11 +145,10 @@
   },
   "vibes": {
     "selection": {
-      "eyebrow": "Keşfet",
-      "title": "Bir sonraki seyahatinde nasıl hissetmek istersin?",
-      "subtitle": "En fazla {{max}} deneyim seç. İlk seçtiğin en önemlisi.",
+      "title": "Bu yolculukta ne arıyorsun?",
+      "subtitle": "Birden fazla deneyim seçebilirsin, en fazla {{max}}.",
       "count": "Seçilen: {{count}}/{{max}}",
-      "continue": "Devam",
+      "continue": "Ruh halime göre keşfet",
       "continueHint": "Devam etmek için en az bir deneyim seç",
       "clear": "Temizle",
       "limitReached": "En fazla {{max}} deneyim seçebilirsin. Değiştirmek için birini kaldır.",
@@ -451,6 +455,56 @@
       "budget": "Bütçe: {{total}} ({{people}} kişi, kişi başı {{perPerson}})",
       "options": "{{stay}} konaklama · {{transport}}",
       "footer": "Somewhere ile planlandı"
+    }
+  },
+  "home": {
+    "brand": "SOMEWHERE.",
+    "menu": "Profil ve ayarlar",
+    "eyebrow": "Your next chapter starts here",
+    "title": "Bir sonraki hikâyen nerede?",
+    "subtitle": "Şehir seçme. Önce nasıl hissetmek istediğini keşfet.",
+    "scrollCue": "Deneyimlere in"
+  },
+  "globe": {
+    "a11y": "Yatay sürükleyerek döndürülen dünya küresi; bölgeler aşağıda da listeleniyor",
+    "regionsA11y": "Bölgeler",
+    "callout": {
+      "routes_one": "{{count}} rota",
+      "routes_other": "{{count}} rota",
+      "cities_one": "{{count}} şehir",
+      "cities_other": "{{count}} şehir",
+      "from": "Kişi başı {{amount}}'den başlayan",
+      "soon": "Henüz rota yok; yakında burada.",
+      "soonAction": "Yakında",
+      "explore": "Keşfet"
+    },
+    "anywhere": "Her yer",
+    "whole": "Tüm {{region}}",
+    "soonA11y": "{{region}}, yakında",
+    "subregionsA11y": "{{region}} alt bölgeleri"
+  },
+  "region": {
+    "eyebrow": "Bölge",
+    "budget": "Kişi başı {{amount}}'e kadar",
+    "anyBudget": "Tüm bütçeler",
+    "count_one": "{{count}} şehir",
+    "count_other": "{{count}} şehir",
+    "cost_one": "Kişi başı ≈ {{amount}} · {{count}} gün",
+    "cost_other": "Kişi başı ≈ {{amount}} · {{count}} gün",
+    "routes_one": "{{count}} hazır rota",
+    "routes_other": "{{count}} hazır rota",
+    "empty": {
+      "title": "Bu bütçeye uyan şehir yok",
+      "message": "Bütçeyi kaldırıp bölgenin bütün şehirlerine bakabilirsin.",
+      "action": "Tüm bütçeleri göster"
+    },
+    "soon": {
+      "title": "Bu bölge yakında",
+      "message": "{{region}} için rotalar üzerinde çalışıyoruz."
+    },
+    "notFound": {
+      "title": "Bu bölgeyi bulamadık",
+      "message": "Bağlantı eski olabilir."
     }
   }
 }

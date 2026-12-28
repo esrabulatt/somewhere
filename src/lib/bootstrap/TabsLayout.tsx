@@ -4,9 +4,10 @@ import { useTranslation } from 'react-i18next';
 
 import { ROUTES } from '@/shared/constants';
 import { useSettingsStore } from '@/store';
-import { useAppTheme } from '@/theme';
+import { darkTheme, useAppTheme } from '@/theme';
 
 import type { IconName } from '@/shared/types';
+import type { ColorPalette } from '@/theme';
 
 type TabConfig = {
   name: string;
@@ -44,6 +45,20 @@ const TABS: readonly TabConfig[] = [
   },
 ];
 
+const TAB_LABEL_LINE_HEIGHT = 14;
+
+/** The tab bar takes the colours of the screen in front: the home screen is always dark. */
+function barColors(colors: ColorPalette) {
+  return {
+    tabBarActiveTintColor: colors.primary,
+    tabBarInactiveTintColor: colors.textMuted,
+    tabBarStyle: { backgroundColor: colors.background, borderTopColor: colors.border },
+    sceneStyle: { backgroundColor: colors.background },
+  };
+}
+
+const HOME_BAR = barColors(darkTheme.colors);
+
 /**
  * The tabs are the root anchor, so they stay reachable on first render; until onboarding
  * is done they hand over to it instead of showing.
@@ -59,11 +74,13 @@ export function TabsLayout() {
     <Tabs
       screenOptions={{
         headerShown: false,
-        tabBarActiveTintColor: colors.primary,
-        tabBarInactiveTintColor: colors.textMuted,
-        tabBarStyle: { backgroundColor: colors.surface, borderTopColor: colors.border },
-        tabBarLabelStyle: { fontFamily: typography.caption.fontFamily },
-        sceneStyle: { backgroundColor: colors.background },
+        ...barColors(colors),
+        tabBarLabelStyle: {
+          fontFamily: typography.caption.fontFamily,
+          // Room for the tails of ş, ğ and y, which the bar's own label box cuts off.
+          lineHeight: TAB_LABEL_LINE_HEIGHT,
+          flexShrink: 0,
+        },
       }}
     >
       {TABS.map((tab) => (
@@ -71,13 +88,14 @@ export function TabsLayout() {
           key={tab.name}
           name={tab.name}
           options={{
+            ...(tab.name === 'index' && HOME_BAR),
             title: t(tab.titleKey),
             tabBarButtonTestID: `tab-${tab.name}`,
-            tabBarIcon: ({ focused }) => (
+            tabBarIcon: ({ focused, color }) => (
               <Ionicons
                 name={focused ? tab.activeIcon : tab.icon}
                 size={sizes.iconLg}
-                color={focused ? colors.primary : colors.textMuted}
+                color={typeof color === 'string' ? color : colors.textMuted}
               />
             ),
           }}

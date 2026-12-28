@@ -12,9 +12,9 @@ beforeEach(async () => {
 });
 
 describe('useSettingsStore', () => {
-  it('starts with system theme, device language and onboarding not seen', () => {
+  it('starts dark, with the device language and onboarding not seen', () => {
     const state = useSettingsStore.getState();
-    expect(state.themePreference).toBe('system');
+    expect(state.themePreference).toBe('dark');
     expect(state.language).toBeNull();
     expect(state.hasSeenOnboarding).toBe(false);
   });
@@ -38,8 +38,8 @@ describe('useSettingsStore', () => {
     const raw = await AsyncStorage.getItem(STORAGE_KEYS.settings);
     expect(raw).not.toBeNull();
     expect(JSON.parse(raw ?? '{}')).toEqual({
-      state: { themePreference: 'system', language: 'en', hasSeenOnboarding: false },
-      version: 0,
+      state: { themePreference: 'dark', language: 'en', hasSeenOnboarding: false },
+      version: 1,
     });
   });
 
@@ -54,6 +54,27 @@ describe('useSettingsStore', () => {
     await useSettingsStore.persist.rehydrate();
     expect(useSettingsStore.getState().themePreference).toBe('light');
     expect(useSettingsStore.getState().hasSeenOnboarding).toBe(true);
+  });
+});
+
+describe('settings saved before the app was dark by default', () => {
+  it.each([
+    ['system', 'dark'],
+    ['light', 'light'],
+  ])('turns a saved "%s" theme into "%s" and keeps the rest', async (saved, expected) => {
+    await AsyncStorage.setItem(
+      STORAGE_KEYS.settings,
+      JSON.stringify({
+        state: { themePreference: saved, language: 'en', hasSeenOnboarding: true },
+        version: 0,
+      }),
+    );
+    await useSettingsStore.persist.rehydrate();
+    expect(useSettingsStore.getState()).toMatchObject({
+      themePreference: expected,
+      language: 'en',
+      hasSeenOnboarding: true,
+    });
   });
 });
 

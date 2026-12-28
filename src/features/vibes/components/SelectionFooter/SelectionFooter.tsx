@@ -31,18 +31,14 @@ export function SelectionFooter({
           {t('vibes.selection.limitReached', { max: MAX_SELECTED_VIBES })}
         </Text>
       )}
-      <View style={styles.row}>
-        <Text variant="label" color="secondary" style={styles.count}>
-          {t('vibes.selection.count', { count, max: MAX_SELECTED_VIBES })}
-        </Text>
-        <Button
-          variant="ghost"
-          isCompact
-          label={t('vibes.selection.clear')}
-          onPress={onClear}
-          isDisabled={!hasSelection}
-        />
-      </View>
+      {hasSelection && (
+        <View style={styles.row}>
+          <Text variant="label" color="secondary" style={styles.count}>
+            {t('vibes.selection.count', { count, max: MAX_SELECTED_VIBES })}
+          </Text>
+          <Button variant="ghost" isCompact label={t('vibes.selection.clear')} onPress={onClear} />
+        </View>
+      )}
       <Button
         label={t('vibes.selection.continue')}
         icon="arrow-forward"

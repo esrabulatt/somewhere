@@ -21,10 +21,14 @@ type SettingsState = {
   resetOnboarding: () => void;
 };
 
+function isRecord(value: unknown): value is Record<string, unknown> {
+  return typeof value === 'object' && value !== null;
+}
+
 export const useSettingsStore = create<SettingsState>()(
   persist(
     (set) => ({
-      themePreference: 'system',
+      themePreference: 'dark',
       language: null,
       hasSeenOnboarding: false,
       setThemePreference: (themePreference) => set({ themePreference }),
@@ -35,6 +39,12 @@ export const useSettingsStore = create<SettingsState>()(
     {
       name: STORAGE_KEYS.settings,
       storage: zustandStorage,
+      version: 1,
+      // Version 0 followed the system by default; the app is dark unless the user says otherwise.
+      migrate: (persisted, version) =>
+        version === 0 && isRecord(persisted) && persisted.themePreference === 'system'
+          ? { ...persisted, themePreference: 'dark' }
+          : persisted,
       partialize: ({ themePreference, language, hasSeenOnboarding }) => ({
         themePreference,
         language,

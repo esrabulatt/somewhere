@@ -8,28 +8,28 @@
   },
   "vibes": {
     "sea": {
-      "title": "Deniz ve plaj",
-      "description": "Koylar, berrak su ve tuzlu bir esinti."
+      "title": "Deniz ve huzur",
+      "description": "Biraz uzaklaşmak istiyorum."
     },
     "nightlife": {
-      "title": "Gece hayatı",
-      "description": "Barlar, canlı müzik ve sabaha kadar süren enerji."
+      "title": "Gece ve hareket",
+      "description": "Enerjimi yükseltmek istiyorum."
     },
     "culture": {
       "title": "Tarih ve kültür",
-      "description": "Eski sokaklar, müzeler ve katman katman geçmiş."
+      "description": "Yeni hikâyeler keşfetmek istiyorum."
     },
     "nature": {
-      "title": "Doğa ve macera",
-      "description": "Orman, dağ, vadi ve biraz adrenalin."
+      "title": "Doğa ve kaçış",
+      "description": "Kalabalıktan uzaklaşmak istiyorum."
     },
     "food": {
       "title": "Gastronomi",
-      "description": "Yerel mutfak, pazarlar ve sokak lezzetleri."
+      "description": "Yerel lezzetler ve yemek kültürü."
     },
     "romantic": {
-      "title": "Romantik kaçamak",
-      "description": "Gün batımları, sakin köşeler ve iki kişilik anlar."
+      "title": "Romantizm",
+      "description": "İki kişilik, romantik kaçamaklar."
     },
     "wellness": {
       "title": "Wellness",
@@ -46,6 +46,14 @@
     "photography": {
       "title": "Fotoğraf ve keşif",
       "description": "Işığın güzel, manzaranın unutulmaz olduğu yerler."
+    },
+    "adventure": {
+      "title": "Macera",
+      "description": "Açık havada hareketli deneyimler."
+    },
+    "city-discovery": {
+      "title": "Şehir keşfi",
+      "description": "Mahalleler, mimari ve şehir yaşamı."
     }
   },
   "cities": {

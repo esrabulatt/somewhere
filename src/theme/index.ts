@@ -16,7 +16,7 @@ export {
   themePreferences,
 } from './theme';
 export type { ColorScheme, Theme, ThemePreference } from './theme';
-export { ThemeProvider, useAppTheme, useThemedStyles } from './ThemeProvider';
+export { NightTheme, ThemeProvider, useAppTheme, useThemedStyles } from './ThemeProvider';
 export type { ThemeProviderProps } from './ThemeProvider';
 export {
   fontFamilies,
@@ -27,4 +27,6 @@ export {
 } from './typography';
 export type { TypographyVariant } from './typography';
 export { getVibeColor, vibeColors } from './vibeColors';
+export { globeColors } from './globe';
+export type { GlobeColor } from './globe';
 export type { VibeColor, VibeColorToken } from './vibeColors';

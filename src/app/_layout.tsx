@@ -1,6 +1,5 @@
 import * as SplashScreen from 'expo-splash-screen';
 
-import { LaunchGate } from '@/features/onboarding';
 import { AppProviders, RootErrorBoundary, ROOT_ANCHOR, RootStack, useAppBootstrap } from '@/lib';
 
 void SplashScreen.preventAutoHideAsync();
@@ -16,9 +15,7 @@ export default function RootLayout() {
   }
   return (
     <AppProviders>
-      <LaunchGate>
-        <RootStack />
-      </LaunchGate>
+      <RootStack />
     </AppProviders>
   );
 }

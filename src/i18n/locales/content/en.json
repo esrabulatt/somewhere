@@ -8,28 +8,28 @@
   },
   "vibes": {
     "sea": {
-      "title": "Sea & beaches",
-      "description": "Coves, clear water and a salty breeze."
+      "title": "Sea & calm",
+      "description": "I want to get away for a while."
     },
     "nightlife": {
-      "title": "Nightlife",
-      "description": "Bars, live music and energy that lasts until morning."
+      "title": "Night & energy",
+      "description": "I want to lift my energy."
     },
     "culture": {
       "title": "History & culture",
-      "description": "Old streets, museums and layer upon layer of the past."
+      "description": "I want to discover new stories."
     },
     "nature": {
-      "title": "Nature & adventure",
-      "description": "Forests, mountains, valleys and a little adrenaline."
+      "title": "Nature & escape",
+      "description": "I want to leave the crowds behind."
     },
     "food": {
       "title": "Food & drink",
-      "description": "Local cooking, markets and street food."
+      "description": "Local flavours and food culture."
     },
     "romantic": {
-      "title": "Romantic getaway",
-      "description": "Sunsets, quiet corners and moments for two."
+      "title": "Romance",
+      "description": "Romantic getaways for two."
     },
     "wellness": {
       "title": "Wellness",
@@ -46,6 +46,14 @@
     "photography": {
       "title": "Photography & discovery",
       "description": "Places with beautiful light and unforgettable views."
+    },
+    "adventure": {
+      "title": "Adventure",
+      "description": "Active days in the open air."
+    },
+    "city-discovery": {
+      "title": "City discovery",
+      "description": "Neighbourhoods, architecture and city life."
     }
   },
   "cities": {

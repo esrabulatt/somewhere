@@ -17,6 +17,8 @@ export type ButtonProps = {
   onPress: () => void;
   variant?: ButtonVariant;
   icon?: IconName;
+  /** Where the icon sits: before the label (default), or after it, as for a forward arrow. */
+  iconPosition?: 'start' | 'end';
   isDisabled?: boolean;
   isLoading?: boolean;
   isFullWidth?: boolean;
@@ -36,6 +38,7 @@ export function Button({
   onPress,
   variant = 'primary',
   icon,
+  iconPosition = 'start',
   isDisabled = false,
   isLoading = false,
   isFullWidth = false,
@@ -70,11 +73,17 @@ export function Button({
       {isLoading ? (
         <ActivityIndicator color={theme.colors.onDisabled} />
       ) : (
-        icon && <Ionicons name={icon} size={theme.sizes.iconMd} color={iconColor} />
+        icon &&
+        iconPosition === 'start' && (
+          <Ionicons name={icon} size={theme.sizes.iconMd} color={iconColor} />
+        )
       )}
       <Text variant="label" color={labelColor}>
         {label}
       </Text>
+      {!isLoading && icon && iconPosition === 'end' && (
+        <Ionicons name={icon} size={theme.sizes.iconMd} color={iconColor} />
+      )}
     </Pressable>
   );
 }

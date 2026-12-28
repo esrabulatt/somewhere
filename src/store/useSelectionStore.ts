@@ -2,7 +2,7 @@ import { create } from 'zustand';
 import { persist } from 'zustand/middleware';
 
 import { recommendationRequestSchema } from '@/data/schemas';
-import { MAX_SELECTED_VIBES, STORAGE_KEYS } from '@/shared/constants';
+import { HOME_VIBE_IDS, MAX_SELECTED_VIBES, STORAGE_KEYS } from '@/shared/constants';
 
 import { zustandStorage } from './storage';
 
@@ -88,7 +88,10 @@ export const useSelectionStore = create<SelectionState>()(
         const { selectedVibes, preferences, filters = {} } = parsed.data;
         return {
           ...current,
-          selectedVibes: [...new Set(selectedVibes)].slice(0, MAX_SELECTED_VIBES),
+          // A pick the home screen no longer offers could never be seen or removed there.
+          selectedVibes: [...new Set(selectedVibes)]
+            .filter((id) => HOME_VIBE_IDS.includes(id))
+            .slice(0, MAX_SELECTED_VIBES),
           preferences,
           filters,
         };

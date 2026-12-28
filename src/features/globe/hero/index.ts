@@ -1,0 +1,1 @@
+export { GlobeHero } from './GlobeHero';

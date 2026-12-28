@@ -1,5 +1,5 @@
-import { VibeSelectionScreen } from '@/features/vibes';
+import { HomeScreen } from '@/features/home';
 
 export default function DiscoverRoute() {
-  return <VibeSelectionScreen />;
+  return <HomeScreen />;
 }

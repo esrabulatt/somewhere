@@ -32,6 +32,7 @@ export function RootStack() {
         <Stack.Screen name="city/[cityId]" />
         <Stack.Screen name="route/[routeId]" />
         <Stack.Screen name="experience/[experienceId]" />
+        <Stack.Screen name="region/[area]" />
       </Stack.Protected>
     </Stack>
   );

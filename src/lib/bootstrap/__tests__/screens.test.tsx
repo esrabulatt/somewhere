@@ -2,7 +2,7 @@ import { act, fireEvent, screen } from '@testing-library/react-native';
 
 import { MAX_SELECTED_VIBES } from '@/shared/constants';
 import { useFavoritesStore, useJourneyStore, useSelectionStore, useSettingsStore } from '@/store';
-import { renderApp } from '@/test';
+import { renderApp, scrollToExperiences } from '@/test';
 
 beforeEach(() => {
   useSettingsStore.setState({ hasSeenOnboarding: true, language: null, themePreference: 'system' });
@@ -19,9 +19,7 @@ describe('onboarding', () => {
     await fireEvent.press(screen.getByRole('button', { name: 'Başlayalım' }));
     expect(useSettingsStore.getState().hasSeenOnboarding).toBe(true);
     expect(screen).toHavePathname('/');
-    expect(
-      await screen.findByText('Bir sonraki seyahatinde nasıl hissetmek istersin?'),
-    ).toBeOnTheScreen();
+    expect(await screen.findByText('Bu yolculukta ne arıyorsun?')).toBeOnTheScreen();
   });
 });
 
@@ -32,6 +30,7 @@ describe('vibe selection', () => {
       await fireEvent.press(await screen.findByTestId(`vibe-${id}`));
     }
     expect(useSelectionStore.getState().selectedVibes).toEqual(['sea', 'food', 'nature']);
+    await scrollToExperiences();
     expect(screen.getByText(`Seçilen: 3/${MAX_SELECTED_VIBES}`)).toBeOnTheScreen();
     expect(screen.getByText(/En fazla 3 deneyim seçebilirsin/)).toBeOnTheScreen();
 

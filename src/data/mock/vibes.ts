@@ -21,7 +21,7 @@ function vibe(
   };
 }
 
-/** Display order of the selection grid. */
+/** Every experience a city is scored on. The home screen offers the ones in `HOME_VIBE_IDS`. */
 export const vibes: VibeInput[] = [
   vibe('sea', 'water-outline', 'sea', 'sea', 'photo-1524946274118-e7680e33ccc5'),
   vibe('nightlife', 'musical-notes-outline', 'nightlife', 'night', 'photo-1563138216-8ff2e182ccbd'),
@@ -38,5 +38,19 @@ export const vibes: VibeInput[] = [
     'photography',
     'valley',
     'photo-1699519324068-8cade0601b53',
+  ),
+  vibe(
+    'adventure',
+    'trail-sign-outline',
+    'adventure',
+    'valley',
+    'photo-1699519324068-8cade0601b53',
+  ),
+  vibe(
+    'city-discovery',
+    'business-outline',
+    'cityDiscovery',
+    'city',
+    'photo-1792537610075-947c25f7d970',
   ),
 ];

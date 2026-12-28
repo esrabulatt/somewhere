@@ -12,4 +12,9 @@ export const ROUTES = {
   city: (cityId: string) => `/city/${encodeURIComponent(cityId)}`,
   route: (routeId: string) => `/route/${encodeURIComponent(routeId)}`,
   experience: (experienceId: string) => `/experience/${encodeURIComponent(experienceId)}`,
+  /** A region's cities, optionally within a per-person budget. */
+  region: (area: string, budget?: number) =>
+    budget === undefined
+      ? `/region/${encodeURIComponent(area)}`
+      : `/region/${encodeURIComponent(area)}?budget=${budget}`,
 } as const;

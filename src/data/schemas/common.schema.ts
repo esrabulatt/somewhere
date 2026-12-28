@@ -29,8 +29,22 @@ export const travelerTypeSchema = z.enum(TRAVELER_TYPES);
 export const TRAVEL_STYLES = ['relaxed', 'balanced', 'active'] as const;
 export const travelStyleSchema = z.enum(TRAVEL_STYLES);
 
-/** Destination groups the user can limit a search to. `domestic` means Türkiye. */
-export const DESTINATION_AREAS = ['domestic', 'balkans', 'europe', 'asia'] as const;
+/**
+ * Destination groups the user can limit a search to; every city is in exactly one. `domestic`
+ * means Türkiye, `europe` is Europe without the Balkans and `asia` is Asia without the
+ * Middle East. The home screen offers whole continents (see `regionAreas` in the globe).
+ */
+export const DESTINATION_AREAS = [
+  'domestic',
+  'balkans',
+  'europe',
+  'middle-east',
+  'asia',
+  'africa',
+  'north-america',
+  'south-america',
+  'oceania',
+] as const;
 export const destinationAreaSchema = z.enum(DESTINATION_AREAS);
 
 /** Prices are in Turkish lira for now; the field is explicit so the backend can add more. */

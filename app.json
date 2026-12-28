@@ -31,21 +31,17 @@
       [
         "expo-splash-screen",
         {
-          "image": "./assets/splash-icon.png",
+          "image": "./assets/splash-icon-dark.png",
           "imageWidth": 200,
           "resizeMode": "contain",
-          "backgroundColor": "#F7F5F0",
-          "dark": {
-            "image": "./assets/splash-icon-dark.png",
-            "backgroundColor": "#0E1A1F"
-          }
+          "backgroundColor": "#080D17"
         }
       ],
       "expo-image",
       "expo-asset"
     ],
     "scheme": "somewhere",
-    "backgroundColor": "#F7F5F0",
+    "backgroundColor": "#080D17",
     "experiments": {
       "reactCompiler": true
     }

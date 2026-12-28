@@ -5,7 +5,7 @@ import type { Theme } from '@/theme';
 export function makeStyles(theme: Theme) {
   const { colors, spacing, sizes } = theme;
   return StyleSheet.create({
-    root: { overflow: 'hidden', backgroundColor: colors.primary },
+    root: { overflow: 'hidden', backgroundColor: colors.background },
     photo: { ...StyleSheet.absoluteFill },
     overlay: { flex: 1, paddingHorizontal: spacing.xl },
     topBar: { flexDirection: 'row', justifyContent: 'flex-end' },

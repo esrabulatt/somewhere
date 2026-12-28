@@ -4,6 +4,8 @@ export const motion = {
   durationBase: 250,
   durationSlow: 600,
   durationPulse: 900,
+  /** One flight of the moon around the chosen region's planet. */
+  durationOrbit: 1100,
   pressedScale: 0.97,
   pressedOpacity: 0.85,
   shakeDistance: 8,

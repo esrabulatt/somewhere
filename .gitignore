@@ -45,3 +45,6 @@ coverage/
 
 # env
 .env*
+
+# Skia for web: copied from node_modules on install
+/public/canvaskit.wasm
