@@ -10,6 +10,7 @@ import { AccountField } from '../components/AccountField';
 import { AccountLayout } from '../components/AccountLayout';
 import { FormError } from '../components/FormError';
 import { useSignUp } from '../hooks/useAccountActions';
+import { useAppLanguage } from '../hooks/useAppLanguage';
 import { useField, validateAll } from '../hooks/useField';
 import { checkEmail, checkName, checkNewPassword } from '../services/fieldRules';
 
@@ -19,6 +20,7 @@ import type { TextInputInstance } from 'react-native';
 export function SignUpScreen() {
   const { t } = useTranslation();
   const router = useRouter();
+  const language = useAppLanguage();
   const name = useField(checkName);
   const email = useField(checkEmail);
   const password = useField(checkNewPassword);
@@ -28,7 +30,12 @@ export function SignUpScreen() {
 
   const submit = () => {
     if (!signUp.isPending && validateAll([name, email, password])) {
-      signUp.mutate({ name: name.value, email: email.value, password: password.value });
+      signUp.mutate({
+        name: name.value,
+        email: email.value,
+        password: password.value,
+        language,
+      });
     }
   };
 

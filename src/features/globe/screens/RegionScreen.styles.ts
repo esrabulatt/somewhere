@@ -11,6 +11,7 @@ export function makeStyles(theme: Theme) {
     intro: { gap: spacing.xs },
     filters: { flexDirection: 'row', flexWrap: 'wrap', gap: spacing.sm, marginTop: spacing.sm },
     image: { height: sizes.bannerHeight },
+    save: { position: 'absolute', top: spacing.sm, right: spacing.sm },
     body: { padding: spacing.lg, gap: spacing.xs },
   });
 }

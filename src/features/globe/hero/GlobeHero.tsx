@@ -19,6 +19,7 @@ import { useRegionSummaries } from './useRegionSummaries';
 
 import { makeStyles, placeGlobe } from './GlobeHero.styles';
 
+import type { RegionChoice } from '../engine';
 import type { DestinationArea } from '@/data';
 
 type GlobeHeroProps = {
@@ -30,9 +31,9 @@ type GlobeHeroProps = {
 };
 
 /**
- * A card of night sky with the Earth on its right, and the region filter under it. A pin and
- * its chip are the same choice, kept in the search filters for the steps that follow;
- * choosing one turns the globe there and opens a callout about the region.
+ * A card of night sky with the Earth on its right, and the regions under it. A pin and its
+ * planet are the same choice, kept in the search filters for the steps that follow: a pin
+ * turns the globe there and opens a callout about the region, a planet opens its cities.
  */
 export function GlobeHero({ width, height, onScrollCue }: GlobeHeroProps) {
   const { t } = useTranslation();
@@ -46,9 +47,18 @@ export function GlobeHero({ width, height, onScrollCue }: GlobeHeroProps) {
   const selected = regionForAreas(filters.areas);
   const { diameter, centre } = placeGlobe(width, height);
 
-  const select = (region: DestinationArea | 'all') => {
+  const select = (region: RegionChoice) => {
     setAreas(region === 'all' ? undefined : regionAreas(region));
     setOpenRegion(region === 'all' ? null : region);
+  };
+
+  const explore = (region: RegionChoice) =>
+    router.push(ROUTES.region(region, filters.budgetAmount));
+
+  const open = (region: RegionChoice) => {
+    select(region);
+    setOpenRegion(null);
+    explore(region);
   };
 
   return (
@@ -71,7 +81,7 @@ export function GlobeHero({ width, height, onScrollCue }: GlobeHeroProps) {
           openRegion={openRegion}
           onSelect={select}
           onDismiss={() => setOpenRegion(null)}
-          onExplore={(region) => router.push(ROUTES.region(region, filters.budgetAmount))}
+          onExplore={explore}
         />
         <Pressable
           accessibilityRole="button"
@@ -83,7 +93,7 @@ export function GlobeHero({ width, height, onScrollCue }: GlobeHeroProps) {
           <Ionicons name="arrow-down" size={sizes.iconLg} color={globeColors.onCue} />
         </Pressable>
       </View>
-      <RegionPicker selected={selected} summaries={summaries} onSelect={select} />
+      <RegionPicker selected={selected} summaries={summaries} onOpen={open} onSelect={select} />
     </View>
   );
 }

@@ -380,7 +380,6 @@
   },
   "account": {
     "eyebrow": "Membership",
-    "trial": "Trial mode: no real account is made, no email is sent and your details are not kept. Please do not use a real password.",
     "guest": {
       "title": "Put your name on the journey",
       "message": "Joining is optional. You can use the whole app without an account."
@@ -422,6 +421,9 @@
     "errors": {
       "email-taken": "This email already has an account. Try signing in.",
       "invalid-credentials": "The email or password is wrong.",
+      "invalid-input": "Your details were not accepted. Check them and try again.",
+      "session-expired": "Your session has ended. Sign out and sign in again.",
+      "too-many-requests": "Too many tries. Wait a little and try again.",
       "unknown": "We could not connect. Please try again shortly."
     },
     "signOut": "Sign out",
@@ -474,6 +476,14 @@
       "packing": "Packing list"
     },
     "itinerary": {
+      "edit": "Edit the plan",
+      "editDone": "Finish editing",
+      "add": "Add a stop",
+      "addClose": "Close the list",
+      "addHint": "Adds it to the end of day {{day}}",
+      "addedStop": "Added by you · {{duration}}",
+      "moveUp": "Move {{name}} up",
+      "moveDown": "Move {{name}} down",
       "day": "Day {{day}} · {{title}}",
       "parts": {
         "morning": "Morning",

@@ -2,6 +2,7 @@ import { FlatList, View } from 'react-native';
 
 import { useRouter } from 'expo-router';
 import { useTranslation } from 'react-i18next';
+import { z } from 'zod';
 
 import { destinationAreaSchema } from '@/data/schemas';
 import { useCities } from '@/features/cities';
@@ -16,17 +17,21 @@ import { RegionCityCard } from './RegionCityCard';
 
 import { makeStyles, REGION_SKELETON_HEIGHT } from './RegionScreen.styles';
 
-import type { City, DestinationArea } from '@/data';
+import type { RegionChoice } from '../engine';
+import type { City } from '@/data';
 
 const SKELETON_COUNT = 3;
 
-type RegionListProps = { area: DestinationArea; budget: number | undefined; cities: City[] };
+/** `/region/all` lists every city; any other address has to be a known region. */
+const regionChoiceSchema = destinationAreaSchema.or(z.literal('all'));
+
+type RegionListProps = { area: RegionChoice; budget: number | undefined; cities: City[] };
 
 function RegionList({ area, budget, cities }: RegionListProps) {
   const { t, i18n } = useTranslation();
   const router = useRouter();
   const styles = useThemedStyles(makeStyles);
-  const region = t(`travel.area.${area}`);
+  const region = area === 'all' ? t('globe.anywhere') : t(`travel.area.${area}`);
   const { cities: shown, instead } = searchRegion(cities, area, budget);
   const clearBudget = () => router.replace(ROUTES.region(area));
   const intro = (
@@ -69,14 +74,14 @@ function RegionList({ area, budget, cities }: RegionListProps) {
 }
 
 /**
- * A region's cities within the budget picked on the globe, cheapest first; when there are
+ * The cities of a region (or of every region) within the budget picked on the globe, cheapest first; when there are
  * none, the closest alternatives and why.
  */
 export function RegionScreen({ area, budget }: { area: string; budget: string }) {
   const { t } = useTranslation();
   const goBack = useGoBack(ROUTES.discover);
   const query = useCities();
-  const parsed = destinationAreaSchema.safeParse(area);
+  const parsed = regionChoiceSchema.safeParse(area);
   return (
     <Screen edges={['top', 'left', 'right']}>
       <Header onBackPress={goBack} />

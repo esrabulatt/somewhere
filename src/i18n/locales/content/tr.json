@@ -4,7 +4,34 @@
     "me": "Karadağ",
     "ba": "Bosna-Hersek",
     "pt": "Portekiz",
-    "ge": "Gürcistan"
+    "ge": "Gürcistan",
+    "it": "İtalya",
+    "es": "İspanya",
+    "fr": "Fransa",
+    "cz": "Çekya",
+    "mk": "Kuzey Makedonya",
+    "ae": "Birleşik Arap Emirlikleri",
+    "jo": "Ürdün",
+    "ma": "Fas",
+    "eg": "Mısır",
+    "za": "Güney Afrika",
+    "jp": "Japonya",
+    "th": "Tayland",
+    "id": "Endonezya",
+    "us": "ABD",
+    "mx": "Meksika",
+    "br": "Brezilya",
+    "pe": "Peru",
+    "au": "Avustralya",
+    "nz": "Yeni Zelanda",
+    "at": "Avusturya",
+    "gr": "Yunanistan",
+    "nl": "Hollanda",
+    "gb": "Birleşik Krallık",
+    "ch": "İsviçre",
+    "hu": "Macaristan",
+    "kr": "Güney Kore",
+    "in": "Hindistan"
   },
   "vibes": {
     "sea": {
@@ -482,6 +509,1113 @@
         "churchkhela": {
           "name": "Çurçhela",
           "description": "Üzüm şırasına batırılmış ceviz dizisi."
+        }
+      }
+    },
+    "rome": {
+      "summary": "İki bin yıllık taşların arasında dondurma, espresso ve uzun akşam yürüyüşleri.",
+      "stays": {
+        "monti": {
+          "name": "Monti",
+          "concept": "Kolezyum’a yürüme mesafesinde, küçük dükkânlı ve şarap barlı sokaklar."
+        },
+        "trastevere": {
+          "name": "Trastevere",
+          "concept": "Akşamları canlı, sarmaşıklı ve bohem bir mahalle."
+        }
+      },
+      "dishes": {
+        "carbonara": {
+          "name": "Carbonara",
+          "description": "Guanciale, yumurta ve pecorino ile yapılır; krema konmaz."
+        },
+        "suppli": {
+          "name": "Supplì",
+          "description": "İçinden mozzarella uzayan kızarmış pirinç köftesi."
+        },
+        "maritozzo": {
+          "name": "Maritozzo",
+          "description": "Kahvaltıda yenen, krema dolgulu yumuşak çörek."
+        }
+      }
+    },
+    "barcelona": {
+      "summary": "Gaudí’nin renkli mimarisi, tapas barları ve şehrin tam ucunda kumsal.",
+      "stays": {
+        "el-born": {
+          "name": "El Born",
+          "concept": "Dar sokaklar, tasarım dükkânları ve akşamları tapas."
+        },
+        "gracia": {
+          "name": "Gràcia",
+          "concept": "Meydanlarında komşuların buluştuğu, köy havasında bir semt."
+        }
+      },
+      "dishes": {
+        "pa-amb-tomaquet": {
+          "name": "Pa amb tomàquet",
+          "description": "Domates ve zeytinyağı sürülmüş kızarmış ekmek."
+        },
+        "fideua": {
+          "name": "Fideuà",
+          "description": "Pirinç yerine kısa erişteyle yapılan deniz ürünlü tava."
+        },
+        "crema-catalana": {
+          "name": "Crema catalana",
+          "description": "Üstü çıtır karamelli, limon ve tarçın kokulu tatlı."
+        }
+      }
+    },
+    "paris": {
+      "summary": "Nehir kıyısında kitapçılar, dünyanın en büyük müzeleri ve kruvasanla başlayan sabahlar.",
+      "stays": {
+        "marais": {
+          "name": "Le Marais",
+          "concept": "Galeriler, butikler ve merkeze yürüyüş mesafesi."
+        },
+        "montmartre": {
+          "name": "Montmartre",
+          "concept": "Merdivenli sokaklar ve tepeden şehir manzarası."
+        }
+      },
+      "dishes": {
+        "croissant": {
+          "name": "Kruvasan",
+          "description": "Mahalle fırınından sabah sıcağıyla."
+        },
+        "onion-soup": {
+          "name": "Soğan çorbası",
+          "description": "Üstü erimiş peynirli ekmekle kaplı."
+        },
+        "macaron": {
+          "name": "Makaron",
+          "description": "İnce kabuklu, kremalı badem kurabiyesi."
+        }
+      }
+    },
+    "prague": {
+      "summary": "Kuleler, köprüler ve sisli sabahlarıyla masaldan çıkmış bir Orta Avrupa şehri.",
+      "stays": {
+        "mala-strana": {
+          "name": "Malá Strana",
+          "concept": "Kalenin eteğinde barok evler, sessiz geceler."
+        },
+        "vinohrady": {
+          "name": "Vinohrady",
+          "concept": "Kafeleri ve parklarıyla yerellerin semti; merkeze tramvayla kısa yol."
+        }
+      },
+      "dishes": {
+        "svickova": {
+          "name": "Svíčková",
+          "description": "Kremalı sebze sosunda dana eti ve ekmek köftesi."
+        },
+        "goulash": {
+          "name": "Çek gulaşı",
+          "description": "Koyu soslu et yahnisi, yanında dilim dilim knedlík."
+        },
+        "chlebicky": {
+          "name": "Chlebíčky",
+          "description": "Üstü bol malzemeli, açık küçük sandviçler."
+        }
+      }
+    },
+    "ohrid": {
+      "summary": "Avrupa’nın en eski göllerinden birinin kıyısında kiliseler, Osmanlı çarşısı ve berrak su.",
+      "stays": {
+        "old-town": {
+          "name": "Eski Şehir",
+          "concept": "Göl manzaralı küçük pansiyonlar; her yere yürünür."
+        },
+        "sveti-stefan": {
+          "name": "Sveti Stefan",
+          "concept": "Şehrin güneyinde, plaja yakın sakin oteller."
+        }
+      },
+      "dishes": {
+        "tavce-gravce": {
+          "name": "Tavče gravče",
+          "description": "Toprak kapta fırınlanmış baharatlı kuru fasulye."
+        },
+        "ajvar": {
+          "name": "Ayvar",
+          "description": "Közlenmiş kırmızı biberden sürmelik ezme."
+        },
+        "gjomleze": {
+          "name": "Gyomleze",
+          "description": "Kat kat pişirilen, Ohri’ye özgü ince börek."
+        }
+      }
+    },
+    "dubai": {
+      "summary": "Çölün kıyısında gökdelenler, baharat çarşıları ve ılık kış denizi.",
+      "stays": {
+        "marina": {
+          "name": "Dubai Marina",
+          "concept": "Plaja ve sahil yürüyüşüne yakın yüksek oteller."
+        },
+        "deira": {
+          "name": "Deira",
+          "concept": "Eski çarşıların yanında daha uygun fiyatlı bir semt."
+        }
+      },
+      "dishes": {
+        "machboos": {
+          "name": "Machboos",
+          "description": "Baharatlı pirinç üzerinde et ya da balık."
+        },
+        "luqaimat": {
+          "name": "Luqaimat",
+          "description": "Hurma şurubuna bulanan küçük lokmalar."
+        },
+        "karak": {
+          "name": "Karak çayı",
+          "description": "Kakuleli, sütlü, koyu çay."
+        }
+      }
+    },
+    "petra": {
+      "summary": "Kayaya oyulmuş gül rengi bir şehir ve hemen güneyinde Mars’a benzeyen bir çöl.",
+      "stays": {
+        "wadi-musa": {
+          "name": "Vadi Musa",
+          "concept": "Petra’nın girişine en yakın kasaba; her bütçeye otel var."
+        },
+        "wadi-rum": {
+          "name": "Vadi Rum",
+          "concept": "Yıldızların altında bedevi kampları."
+        }
+      },
+      "dishes": {
+        "mansaf": {
+          "name": "Mansaf",
+          "description": "Yoğurt sosunda kuzu, pilav ve yufka."
+        },
+        "zarb": {
+          "name": "Zarb",
+          "description": "Kuma gömülü ocakta pişen bedevi yemeği."
+        },
+        "maqluba": {
+          "name": "Maklube",
+          "description": "Tencereden ters çevrilen sebzeli etli pilav."
+        }
+      }
+    },
+    "marrakech": {
+      "summary": "Kızıl surların içinde baharat kokulu çarşılar, avlulu evler ve ufukta Atlas Dağları.",
+      "stays": {
+        "medina": {
+          "name": "Medine",
+          "concept": "Avlulu geleneksel riadlar; dışarısı kalabalık, içerisi sessiz."
+        },
+        "gueliz": {
+          "name": "Gueliz",
+          "concept": "Geniş caddeli, kafeli modern mahalle."
+        }
+      },
+      "dishes": {
+        "tagine": {
+          "name": "Tajin",
+          "description": "Konik kapaklı toprak kapta ağır ağır pişen yahni."
+        },
+        "tanjia": {
+          "name": "Tanjia",
+          "description": "Küpte, hamam külünde saatlerce pişen Marakeş’e özgü et."
+        },
+        "mint-tea": {
+          "name": "Nane çayı",
+          "description": "Yüksekten dökülen, bol şekerli yeşil çay."
+        }
+      }
+    },
+    "cairo": {
+      "summary": "Piramitlerin gölgesinden bin minareli çarşılara, hiç uyumayan bir şehir.",
+      "stays": {
+        "zamalek": {
+          "name": "Zamalek",
+          "concept": "Nil’in ortasındaki adada ağaçlı, daha sakin sokaklar."
+        },
+        "giza": {
+          "name": "Gize",
+          "concept": "Piramit manzaralı teraslar; merkeze uzak."
+        }
+      },
+      "dishes": {
+        "koshari": {
+          "name": "Koşari",
+          "description": "Pirinç, makarna, mercimek ve domates sosu; Mısır’ın sokak klasiği."
+        },
+        "ful": {
+          "name": "Ful medames",
+          "description": "Zeytinyağı ve kimyonlu bakla ezmesi, kahvaltının vazgeçilmezi."
+        },
+        "molokhia": {
+          "name": "Mülukhiye",
+          "description": "Sarımsaklı yeşil yaprak çorbası, pilavla."
+        }
+      }
+    },
+    "cape-town": {
+      "summary": "Düz tepeli dev bir dağın altında iki okyanus rüzgârı, penguenler ve bağlar.",
+      "stays": {
+        "sea-point": {
+          "name": "Sea Point",
+          "concept": "Deniz kıyısı yürüyüş yolu ve restoranlar."
+        },
+        "gardens": {
+          "name": "Gardens",
+          "concept": "Dağın eteğinde, merkeze yakın butik oteller."
+        }
+      },
+      "dishes": {
+        "bobotie": {
+          "name": "Bobotie",
+          "description": "Yumurtalı üstüyle fırınlanan baharatlı kıyma."
+        },
+        "bunny-chow": {
+          "name": "Bunny chow",
+          "description": "İçi köriyle doldurulmuş ekmek; Durban kökenli."
+        },
+        "malva": {
+          "name": "Malva pudding",
+          "description": "Sıcak kremalı sosa doymuş kayısılı kek."
+        }
+      }
+    },
+    "tokyo": {
+      "summary": "Neon kavşaklar, sessiz tapınaklar ve dünyanın en iddialı mutfaklarından biri.",
+      "stays": {
+        "asakusa": {
+          "name": "Asakusa",
+          "concept": "Tapınağa yakın, eski Tokyo havası ve daha uygun oteller."
+        },
+        "shinjuku": {
+          "name": "Shinjuku",
+          "concept": "Her yöne tren ve geceleri ışıl ışıl sokaklar."
+        }
+      },
+      "dishes": {
+        "ramen": {
+          "name": "Ramen",
+          "description": "Uzun kaynayan et suyunda erişte; her dükkânın kendi tarifi var."
+        },
+        "sushi": {
+          "name": "Edomae suşi",
+          "description": "Tokyo usulü, tek lokmalık suşi."
+        },
+        "monjayaki": {
+          "name": "Monjayaki",
+          "description": "Masadaki sacda pişen, akışkan Tokyo krepi."
+        }
+      }
+    },
+    "bangkok": {
+      "summary": "Altın tapınaklar, nehir tekneleri ve gece yarısı bile yanan sokak ocakları.",
+      "stays": {
+        "riverside": {
+          "name": "Nehir Kıyısı",
+          "concept": "Tekneyle tapınaklara kolay ulaşım, akşam manzarası."
+        },
+        "ari": {
+          "name": "Ari",
+          "concept": "Kafeleriyle bilinen, yerel ve sakin bir semt."
+        }
+      },
+      "dishes": {
+        "pad-thai": {
+          "name": "Pad thai",
+          "description": "Demirhindi soslu, fıstıklı kavrulmuş erişte."
+        },
+        "boat-noodles": {
+          "name": "Tekne eriştesi",
+          "description": "Küçük kâselerde, yoğun baharatlı et suyu."
+        },
+        "mango-sticky-rice": {
+          "name": "Mangolu pirinç tatlısı",
+          "description": "Hindistan cevizi sütlü yapışkan pirinç ve olgun mango."
+        }
+      }
+    },
+    "bali": {
+      "summary": "Pirinç terasları, tapınak kokuları ve okyanusa batan bir güneş.",
+      "stays": {
+        "ubud": {
+          "name": "Ubud",
+          "concept": "Orman ve pirinç tarlaları arasında, yoga ve sanat merkezi."
+        },
+        "sanur": {
+          "name": "Sanur",
+          "concept": "Sakin denizli, aileler için uygun kıyı kasabası."
+        }
+      },
+      "dishes": {
+        "nasi-campur": {
+          "name": "Nasi campur",
+          "description": "Pirincin çevresinde küçük porsiyonlarla karışık tabak."
+        },
+        "babi-guling": {
+          "name": "Babi guling",
+          "description": "Baharatla doldurulup çevrilen domuz; ada klasiği."
+        },
+        "sate-lilit": {
+          "name": "Sate lilit",
+          "description": "Limon otuna sarılan baharatlı balık köftesi."
+        }
+      }
+    },
+    "new-york": {
+      "summary": "Her sokağı film sahnesi gibi; müzeler, müzikaller ve gece üçte bile sıcak pizza.",
+      "stays": {
+        "lower-east": {
+          "name": "Lower East Side",
+          "concept": "Barlar, galeriler ve metroya yakın küçük oteller."
+        },
+        "long-island-city": {
+          "name": "Long Island City",
+          "concept": "Silüet manzaralı; Manhattan’a metroyla birkaç durak."
+        }
+      },
+      "dishes": {
+        "pizza-slice": {
+          "name": "Dilim pizza",
+          "description": "İnce hamurlu, ikiye katlanıp ayakta yenen dilim."
+        },
+        "bagel": {
+          "name": "Bagel ve somon",
+          "description": "Krem peynir, füme somon ve kapari ile."
+        },
+        "pastrami": {
+          "name": "Pastırmalı sandviç",
+          "description": "Çavdar ekmeğinde kat kat sıcak pastrami."
+        }
+      }
+    },
+    "mexico-city": {
+      "summary": "Aztek kalıntıları, dev duvar resimleri ve köşe başında dünyanın en iyi takosu.",
+      "stays": {
+        "roma-norte": {
+          "name": "Roma Norte",
+          "concept": "Ağaçlı sokaklar, kafeler ve art deco binalar."
+        },
+        "coyoacan": {
+          "name": "Coyoacán",
+          "concept": "Kolonyal meydanlı, renkli ve sakin eski köy."
+        }
+      },
+      "dishes": {
+        "tacos-al-pastor": {
+          "name": "Tacos al pastor",
+          "description": "Dikey şişte pişen et, ananas ve soğanla."
+        },
+        "chilaquiles": {
+          "name": "Chilaquiles",
+          "description": "Salsada yumuşayan tortilla cipsleri; klasik kahvaltı."
+        },
+        "churros": {
+          "name": "Churros",
+          "description": "Sıcak çikolataya batırılan kızarmış hamur."
+        }
+      }
+    },
+    "rio": {
+      "summary": "Ormanlı tepelerin arasında kilometrelerce kumsal, samba ve yukarıdan izleyen dev bir heykel.",
+      "stays": {
+        "ipanema": {
+          "name": "Ipanema",
+          "concept": "Plaja bir iki sokak, restoranı bol bir semt."
+        },
+        "santa-teresa": {
+          "name": "Santa Teresa",
+          "concept": "Tepede eski köşkler, atölyeler ve sarı tramvay."
+        }
+      },
+      "dishes": {
+        "feijoada": {
+          "name": "Feijoada",
+          "description": "Siyah fasulye ve et yahnisi; geleneksel cumartesi yemeği."
+        },
+        "acai": {
+          "name": "Açaí kâsesi",
+          "description": "Buz gibi mor meyve ezmesi, muz ve granolayla."
+        },
+        "pao-de-queijo": {
+          "name": "Pão de queijo",
+          "description": "Manyok unundan sıcak peynirli toplar."
+        }
+      }
+    },
+    "cusco": {
+      "summary": "And Dağları’nda İnka taşlarının üstüne kurulmuş şehir ve Machu Picchu’ya açılan kapı.",
+      "stays": {
+        "san-blas": {
+          "name": "San Blas",
+          "concept": "Yokuşlu, atölyeli ve manzaralı eski mahalle."
+        },
+        "ollantaytambo": {
+          "name": "Ollantaytambo",
+          "concept": "Kutsal Vadi’de, daha alçak ve Machu Picchu trenine yakın."
+        }
+      },
+      "dishes": {
+        "lomo-saltado": {
+          "name": "Lomo saltado",
+          "description": "Soya soslu et, soğan ve patates kızartması; Çin etkili klasik."
+        },
+        "quinoa-soup": {
+          "name": "Kinoa çorbası",
+          "description": "Sebzeli, hafif ve yüksekliğe iyi gelen bir öğün."
+        },
+        "chicha-morada": {
+          "name": "Chicha morada",
+          "description": "Mor mısırdan yapılan alkolsüz baharatlı içecek."
+        }
+      }
+    },
+    "sydney": {
+      "summary": "Yelkenli bir opera binası, okyanus havuzları ve liman boyunca uzayan yürüyüşler.",
+      "stays": {
+        "surry-hills": {
+          "name": "Surry Hills",
+          "concept": "Kafeleri ve restoranlarıyla bilinen, merkeze yakın semt."
+        },
+        "manly": {
+          "name": "Manly",
+          "concept": "Okyanus kıyısında; merkeze feribotla gidilir."
+        }
+      },
+      "dishes": {
+        "flat-white": {
+          "name": "Flat white ve avokado tost",
+          "description": "Sidney kahvaltısının değişmez ikilisi."
+        },
+        "meat-pie": {
+          "name": "Etli pay",
+          "description": "Elde yenen, ketçaplı sıcak pay."
+        },
+        "barramundi": {
+          "name": "Barramundi",
+          "description": "Derisi çıtır ızgara yerel balık."
+        }
+      }
+    },
+    "queenstown": {
+      "summary": "Karlı dağlarla çevrili bir göl kıyısında dünyanın macera başkenti.",
+      "stays": {
+        "lakefront": {
+          "name": "Göl Kıyısı",
+          "concept": "Her yere yürüme mesafesinde, göl manzaralı oteller."
+        },
+        "arrowtown": {
+          "name": "Arrowtown",
+          "concept": "Yirmi dakika uzakta, sakin eski altın kasabası."
+        }
+      },
+      "dishes": {
+        "fergburger": {
+          "name": "Queenstown burgeri",
+          "description": "Kasabanın kuyruğu eksik olmayan ünlü burgeri."
+        },
+        "lamb": {
+          "name": "Otago kuzusu",
+          "description": "Ağır pişmiş, yerel pinot noir eşliğinde."
+        },
+        "pavlova": {
+          "name": "Pavlova",
+          "description": "Çıtır beze, krema ve kivi."
+        }
+      }
+    },
+    "positano": {
+      "summary": "Uçurumdan denize dökülen pastel evler, limon kokusu ve tekneyle gezilen koylar.",
+      "stays": {
+        "center": {
+          "name": "Positano merkez",
+          "concept": "Merdivenli sokaklar ve deniz manzarası; valizini hafif tut."
+        },
+        "praiano": {
+          "name": "Praiano",
+          "concept": "Komşu köy; daha sakin ve daha uygun, otobüsle kısa yol."
+        }
+      },
+      "dishes": {
+        "delizia-limone": {
+          "name": "Delizia al limone",
+          "description": "Amalfi limonuyla yapılan kremalı kek."
+        },
+        "scialatielli": {
+          "name": "Scialatielli",
+          "description": "Deniz ürünlü, kısa ve kalın taze makarna."
+        },
+        "limoncello": {
+          "name": "Limoncello",
+          "description": "Yemekten sonra buz gibi içilen limon likörü."
+        }
+      }
+    },
+    "hallstatt": {
+      "summary": "Dağların göle aynalandığı, kartpostaldan çıkmış bir Alp köyü.",
+      "stays": {
+        "village": {
+          "name": "Köy merkezi",
+          "concept": "Göl kıyısında az sayıda ahşap otel; aylar önce ayırt."
+        },
+        "obertraun": {
+          "name": "Obertraun",
+          "concept": "Gölün karşısında, daha sakin ve daha uygun."
+        }
+      },
+      "dishes": {
+        "reinanke": {
+          "name": "Göl balığı",
+          "description": "Hallstatt Gölü’nden tereyağında kızarmış balık."
+        },
+        "kaiserschmarrn": {
+          "name": "Kaiserschmarrn",
+          "description": "Parçalanmış kabarık pankek, erik kompostosuyla."
+        },
+        "kasnocken": {
+          "name": "Kasnocken",
+          "description": "Tavada peynirli küçük hamur parçaları."
+        }
+      }
+    },
+    "vienna": {
+      "summary": "İmparatorluk sarayları, valsler ve saatlerce oturulan kahvehaneler.",
+      "stays": {
+        "neubau": {
+          "name": "Neubau",
+          "concept": "Müzeler semtinin yanında tasarım dükkânları ve kafeler."
+        },
+        "leopoldstadt": {
+          "name": "Leopoldstadt",
+          "concept": "Prater’e yakın, merkeze birkaç metro durağı."
+        }
+      },
+      "dishes": {
+        "schnitzel": {
+          "name": "Wiener schnitzel",
+          "description": "İnce dövülmüş, çıtır kızarmış dana eti."
+        },
+        "sachertorte": {
+          "name": "Sachertorte",
+          "description": "Kayısı reçelli yoğun çikolatalı pasta."
+        },
+        "melange": {
+          "name": "Wiener Melange",
+          "description": "Süt köpüklü Viyana kahvesi, yanında bir bardak suyla."
+        }
+      }
+    },
+    "venice": {
+      "summary": "Arabasız, sokakları su olan bir şehir; kaybolmak planın kendisi.",
+      "stays": {
+        "cannaregio": {
+          "name": "Cannaregio",
+          "concept": "Yerellerin yaşadığı, akşamları canlı kanal kıyıları."
+        },
+        "dorsoduro": {
+          "name": "Dorsoduro",
+          "concept": "Galeriler ve öğrenci meydanları, daha sakin geceler."
+        }
+      },
+      "dishes": {
+        "cicchetti": {
+          "name": "Cicchetti",
+          "description": "Şarap barlarında ayakta yenen küçük lokmalar."
+        },
+        "sarde-in-saor": {
+          "name": "Sarde in saor",
+          "description": "Soğan, üzüm ve çam fıstıklı mayhoş sardalya."
+        },
+        "risotto-nero": {
+          "name": "Mürekkepli risotto",
+          "description": "Lagünün klasiği, simsiyah ve deniz kokulu."
+        }
+      }
+    },
+    "santorini": {
+      "summary": "Volkanik uçurumun kenarında bembeyaz evler, mavi kubbeler ve unutulmaz gün batımı.",
+      "stays": {
+        "oia": {
+          "name": "Oia",
+          "concept": "Kaldera manzaralı mağara oteller; en romantik ve en pahalı köşe."
+        },
+        "perissa": {
+          "name": "Perissa",
+          "concept": "Siyah kumlu plajın yanında uygun fiyatlı pansiyonlar."
+        }
+      },
+      "dishes": {
+        "fava": {
+          "name": "Santorini favası",
+          "description": "Adanın sarı bezelyesinden ipeksi ezme."
+        },
+        "tomatokeftedes": {
+          "name": "Domates köftesi",
+          "description": "Kiraz domatesle yapılan çıtır mücver."
+        },
+        "assyrtiko": {
+          "name": "Assyrtiko",
+          "description": "Volkanik toprakta yetişen, mineralli beyaz şarap."
+        }
+      }
+    },
+    "amsterdam": {
+      "summary": "Kanallar, bisikletler ve eğri duran dar evlerin arasında dünya çapında müzeler.",
+      "stays": {
+        "jordaan": {
+          "name": "Jordaan",
+          "concept": "Kanal kenarında küçük oteller, galeriler ve kahveciler."
+        },
+        "noord": {
+          "name": "Noord",
+          "concept": "Ücretsiz feribotla karşı kıyı; eski tersanede yeni mekânlar."
+        }
+      },
+      "dishes": {
+        "stroopwafel": {
+          "name": "Stroopwafel",
+          "description": "Arası karamelli, sıcak ince gofret."
+        },
+        "haring": {
+          "name": "Hollanda ringası",
+          "description": "Soğan ve turşuyla tezgâhta yenen balık."
+        },
+        "rijsttafel": {
+          "name": "Rijsttafel",
+          "description": "Onlarca küçük tabaktan oluşan Endonezya sofrası."
+        }
+      }
+    },
+    "london": {
+      "summary": "Ücretsiz dev müzeler, pazar tezgâhları ve her köşesinde başka bir dünya.",
+      "stays": {
+        "south-bank": {
+          "name": "South Bank",
+          "concept": "Thames kıyısında, çoğu yere yürüme mesafesinde."
+        },
+        "shoreditch": {
+          "name": "Shoreditch",
+          "concept": "Sokak sanatı, barlar ve pazarlar."
+        }
+      },
+      "dishes": {
+        "sunday-roast": {
+          "name": "Pazar rostosu",
+          "description": "Fırın patates ve Yorkshire puding ile pub klasiği."
+        },
+        "afternoon-tea": {
+          "name": "Beş çayı",
+          "description": "Katlı tabakta sandviç, scone ve pasta."
+        },
+        "salt-beef-bagel": {
+          "name": "Salt beef bagel",
+          "description": "Brick Lane’in gece gündüz açık bagel klasiği."
+        }
+      }
+    },
+    "interlaken": {
+      "summary": "İki turkuaz gölün arasında, karlı devlerin eteğinde İsviçre Alpleri.",
+      "stays": {
+        "center": {
+          "name": "Interlaken merkez",
+          "concept": "Trenlerin kesiştiği yer; her zirveye kolay ulaşım."
+        },
+        "lauterbrunnen": {
+          "name": "Lauterbrunnen",
+          "concept": "Şelaleler vadisinde ahşap dağ evleri."
+        }
+      },
+      "dishes": {
+        "fondue": {
+          "name": "Peynir fondüsü",
+          "description": "Erimiş dağ peynirine ekmek batırılır."
+        },
+        "rosti": {
+          "name": "Rösti",
+          "description": "Çıtır rendelenmiş patates, üstü yumurtalı ya da peynirli."
+        },
+        "alplermagronen": {
+          "name": "Älplermagronen",
+          "description": "Makarna, patates, krema ve elma püresi."
+        }
+      }
+    },
+    "budapest": {
+      "summary": "Tuna’nın iki yakasında ışıklı köprüler, termal hamamlar ve harabe barlar.",
+      "stays": {
+        "jewish-quarter": {
+          "name": "Yahudi Mahallesi",
+          "concept": "Harabe barların ortasında; gece hareketli."
+        },
+        "buda": {
+          "name": "Buda yakası",
+          "concept": "Kalenin eteğinde sakin sokaklar."
+        }
+      },
+      "dishes": {
+        "gulyas": {
+          "name": "Gulaş çorbası",
+          "description": "Kırmızı biberli etli köylü çorbası."
+        },
+        "langos": {
+          "name": "Lángos",
+          "description": "Kızarmış hamur üstüne ekşi krema ve peynir."
+        },
+        "kurtos": {
+          "name": "Kürtőskalács",
+          "description": "Közde pişen, şekerli tarçınlı baca kek."
+        }
+      }
+    },
+    "kyoto": {
+      "summary": "Bin kırmızı kapı, bambu ormanı ve çay kokan ahşap sokaklar.",
+      "stays": {
+        "gion": {
+          "name": "Gion",
+          "concept": "Geleneksel evler arasında ryokan deneyimi."
+        },
+        "kyoto-station": {
+          "name": "Kyoto İstasyonu",
+          "concept": "Trenlere ve otobüslere yakın, daha uygun oteller."
+        }
+      },
+      "dishes": {
+        "kaiseki": {
+          "name": "Kaiseki",
+          "description": "Mevsime göre değişen çok tabaklı sofra."
+        },
+        "yudofu": {
+          "name": "Yudofu",
+          "description": "Tapınak mutfağından sıcak tofu."
+        },
+        "matcha": {
+          "name": "Matcha tatlıları",
+          "description": "Uji çayıyla dondurma ve parfe."
+        }
+      }
+    },
+    "seoul": {
+      "summary": "Saraylar, sokak lezzetleri, K-pop ve hiç kapanmayan semtler.",
+      "stays": {
+        "hongdae": {
+          "name": "Hongdae",
+          "concept": "Üniversite semti; müzik, kafeler ve gece hayatı."
+        },
+        "bukchon": {
+          "name": "Bukchon",
+          "concept": "Geleneksel hanok evinde kalmak için."
+        }
+      },
+      "dishes": {
+        "korean-bbq": {
+          "name": "Kore barbeküsü",
+          "description": "Masada pişen et, marul ve ezmelerle sarılır."
+        },
+        "bibimbap": {
+          "name": "Bibimbap",
+          "description": "Pirinç, sebze, yumurta ve acı biber ezmesi."
+        },
+        "tteokbokki": {
+          "name": "Tteokbokki",
+          "description": "Acı soslu yumuşak pirinç kekleri."
+        }
+      }
+    },
+    "jaipur": {
+      "summary": "Pembe cepheler, aynalı saraylar ve göz kamaştıran kumaş çarşıları.",
+      "stays": {
+        "old-city": {
+          "name": "Pembe Şehir",
+          "concept": "Çarşıların içinde, haveli denen eski konaklarda kal."
+        },
+        "civil-lines": {
+          "name": "Civil Lines",
+          "concept": "Daha geniş ve sakin sokaklar; bahçeli oteller."
+        }
+      },
+      "dishes": {
+        "dal-baati": {
+          "name": "Dal baati churma",
+          "description": "Mercimek, közde ekmek ve tatlı kırıntı; Rajasthan klasiği."
+        },
+        "laal-maas": {
+          "name": "Laal maas",
+          "description": "Kızıl biberle pişen acılı kuzu."
+        },
+        "lassi": {
+          "name": "Lassi",
+          "description": "Toprak bardakta koyu yoğurt içeceği."
+        }
+      }
+    },
+    "antalya": {
+      "summary": "Falezlerin üstünde eski bir liman, antik kentler ve denize dökülen şelaleler.",
+      "stays": {
+        "kaleici": {
+          "name": "Kaleiçi",
+          "concept": "Avlulu eski evlerde butik oteller, her yer yürüme mesafesinde."
+        },
+        "konyaalti": {
+          "name": "Konyaaltı",
+          "concept": "Uzun plajın karşısında, ailelere uygun."
+        }
+      },
+      "dishes": {
+        "piyaz-antalya": {
+          "name": "Tahinli piyaz",
+          "description": "Antalya usulü, tahin soslu kuru fasulye."
+        },
+        "sis-kofte": {
+          "name": "Şiş köfte",
+          "description": "Piyazın yanından ayrılmayan ızgara köfte."
+        },
+        "bergamot": {
+          "name": "Bergamot reçeli",
+          "description": "Kahvaltının kokulu Antalya klasiği."
+        }
+      }
+    },
+    "trabzon": {
+      "summary": "Kayalara tutunan bir manastır, sisli göller ve Karadeniz sofrası.",
+      "stays": {
+        "ortahisar": {
+          "name": "Ortahisar",
+          "concept": "Şehir merkezinde, çarşıya ve sahile yakın."
+        },
+        "uzungol": {
+          "name": "Uzungöl",
+          "concept": "Göl kenarında ahşap bungalovlar."
+        }
+      },
+      "dishes": {
+        "akcaabat-kofte": {
+          "name": "Akçaabat köftesi",
+          "description": "Sarımsaklı ızgara köfte, piyaz ve ayranla."
+        },
+        "kuymak": {
+          "name": "Kuymak",
+          "description": "Mısır unu, tereyağı ve uzayan peynir."
+        },
+        "laz-boregi": {
+          "name": "Laz böreği",
+          "description": "İçi muhallebili, çıtır şerbetli tatlı."
+        }
+      }
+    },
+    "pamukkale": {
+      "summary": "Bembeyaz travertenler, antik havuz ve üstünde uçan balonlar.",
+      "stays": {
+        "village": {
+          "name": "Pamukkale köyü",
+          "concept": "Travertenlerin eteğinde aile pansiyonları."
+        },
+        "karahayit": {
+          "name": "Karahayıt",
+          "concept": "Kırmızı su kaynaklarının yanında termal oteller."
+        }
+      },
+      "dishes": {
+        "denizli-kebabi": {
+          "name": "Denizli kebabı",
+          "description": "Çatalsız, elle yenen fırın kuzu."
+        },
+        "zafer-gazozu": {
+          "name": "Zafer gazozu",
+          "description": "Denizli’nin yerel gazozu."
+        },
+        "keskek-denizli": {
+          "name": "Keşkek",
+          "description": "Dövülmüş buğday ve etle düğün yemeği."
+        }
+      }
+    },
+    "gaziantep": {
+      "summary": "UNESCO’nun gastronomi şehri: baklava, bakırcılar ve dünyanın en ünlü mozaikleri.",
+      "stays": {
+        "bey": {
+          "name": "Bey Mahallesi",
+          "concept": "Avlulu taş evlerde butik oteller."
+        },
+        "kale": {
+          "name": "Kale çevresi",
+          "concept": "Çarşıların ve hanların tam içinde."
+        }
+      },
+      "dishes": {
+        "baklava": {
+          "name": "Antep baklavası",
+          "description": "Kırk kat hamur, Antep fıstığı ve sade yağ."
+        },
+        "beyran": {
+          "name": "Beyran",
+          "description": "Sabah içilen acılı kuzu çorbası."
+        },
+        "katmer": {
+          "name": "Katmer",
+          "description": "Kaymaklı, fıstıklı incecik kahvaltı tatlısı."
+        }
+      }
+    },
+    "sanliurfa": {
+      "summary": "Göbeklitepe’nin on iki bin yılı, balıklı göl ve sıra gecelerinin müziği.",
+      "stays": {
+        "old-town": {
+          "name": "Eski Şehir",
+          "concept": "Taş konaklarda avluya açılan odalar."
+        },
+        "halfeti": {
+          "name": "Halfeti",
+          "concept": "Fırat kıyısında sakin taş evler."
+        }
+      },
+      "dishes": {
+        "cig-kofte": {
+          "name": "Çiğ köfte",
+          "description": "İsotla yoğrulan bulgur; sıra gecesinin yıldızı."
+        },
+        "urfa-kebabi": {
+          "name": "Urfa kebabı",
+          "description": "Acısız, zırhla çekilmiş kuzu eti."
+        },
+        "sillik": {
+          "name": "Şıllık tatlısı",
+          "description": "Cevizli krep üzerine şerbet."
+        }
+      }
+    },
+    "eskisehir": {
+      "summary": "Porsuk’ta gondol, renkli Odunpazarı evleri ve öğrenci şehri enerjisi.",
+      "stays": {
+        "odunpazari": {
+          "name": "Odunpazarı",
+          "concept": "Restore edilmiş ahşap konaklarda kal."
+        },
+        "adalar": {
+          "name": "Adalar",
+          "concept": "Porsuk kıyısında, kafelerin ve barların arasında."
+        }
+      },
+      "dishes": {
+        "ci-borek": {
+          "name": "Çibörek",
+          "description": "Kırım Tatarlarından gelen, sulu içli çıtır börek."
+        },
+        "balaban": {
+          "name": "Balaban kebabı",
+          "description": "Pide üzerinde köfte, yoğurt ve domates sosu."
+        },
+        "met-helvasi": {
+          "name": "Met helvası",
+          "description": "Eskişehir’e özgü, tel tel ayrılan helva."
+        }
+      }
+    },
+    "amasra": {
+      "summary": "Karadeniz’e uzanan yarımadada kale, balık sofrası ve küçük koylar.",
+      "stays": {
+        "kaleici": {
+          "name": "Kaleiçi",
+          "concept": "Surların içinde deniz manzaralı pansiyonlar."
+        },
+        "cakraz": {
+          "name": "Çakraz",
+          "concept": "Kumsalın yanında sakin bir köy."
+        }
+      },
+      "dishes": {
+        "amasra-salatasi": {
+          "name": "Amasra salatası",
+          "description": "Yirmiyi aşkın malzemeyle hazırlanan dev salata."
+        },
+        "hamsi": {
+          "name": "Hamsi ve istavrit",
+          "description": "Mısır ununa bulanıp tavada kızartılır."
+        },
+        "pumpum": {
+          "name": "Pumpum çorbası",
+          "description": "Bartın’ın mısır unlu yöresel çorbası."
+        }
+      }
+    },
+    "van": {
+      "summary": "Türkiye’nin en büyük gölünde ada kilisesi, Urartu kalesi ve efsane kahvaltı.",
+      "stays": {
+        "center": {
+          "name": "Van merkez",
+          "concept": "Kahvaltı sokağına ve çarşıya yakın."
+        },
+        "edremit": {
+          "name": "Edremit",
+          "concept": "Göl kıyısında, gün batımı manzaralı."
+        }
+      },
+      "dishes": {
+        "van-kahvaltisi": {
+          "name": "Van kahvaltısı",
+          "description": "Otlu peynir, murtuğa, kavut ve bal kaymak."
+        },
+        "inci-kefali": {
+          "name": "İnci kefali",
+          "description": "Yalnızca Van Gölü havzasında yaşayan balık."
+        },
+        "keledos": {
+          "name": "Keledoş",
+          "description": "Buğday, nohut, yaban otları ve kurutla."
+        }
+      }
+    },
+    "datca": {
+      "summary": "Badem ağaçları, bük bük koylar ve iki denizin buluştuğu antik kent.",
+      "stays": {
+        "eski-datca": {
+          "name": "Eski Datça",
+          "concept": "Taş evlerde küçük oteller, begonvilli sokaklar."
+        },
+        "palamutbuku": {
+          "name": "Palamutbükü",
+          "concept": "Uzun çakıl plajın hemen kenarında."
+        }
+      },
+      "dishes": {
+        "badem": {
+          "name": "Datça bademi",
+          "description": "Buzda sunulan çağla ya da bademli kurabiye."
+        },
+        "ot-kavurma": {
+          "name": "Ege otları",
+          "description": "Zeytinyağıyla kavrulan yaban otları."
+        },
+        "ahtapot": {
+          "name": "Izgara ahtapot",
+          "description": "Koy lokantalarının klasiği."
+        }
+      }
+    },
+    "bursa": {
+      "summary": "Osmanlı’nın ilk başkenti: ipek hanları, kaplıcalar ve karlı Uludağ.",
+      "stays": {
+        "cekirge": {
+          "name": "Çekirge",
+          "concept": "Termal suyu olan tarihi oteller."
+        },
+        "uludag": {
+          "name": "Uludağ",
+          "concept": "Kışın kayak pistlerinin dibinde."
+        }
+      },
+      "dishes": {
+        "iskender": {
+          "name": "İskender kebap",
+          "description": "Pide üstünde döner, domates sosu ve kızgın tereyağı."
+        },
+        "kestane-sekeri": {
+          "name": "Kestane şekeri",
+          "description": "Uludağ kestanesinden, çikolatalısı da var."
+        },
+        "inegol": {
+          "name": "İnegöl köfte",
+          "description": "Baharatsız, yumuşacık ızgara köfte."
         }
       }
     }
@@ -1014,6 +2148,1318 @@
         "1": "Teleferik için şehir kartı kullanılabilir.",
         "2": "Gün batımında kalabalık artar."
       }
+    },
+    "rome-colosseum": {
+      "title": "Kolezyum ve Roma Forumu",
+      "description": "Gladyatörlerin arenasından imparatorların yürüdüğü yola uzanan bir sabah.",
+      "tips": {
+        "1": "Saatli bileti önceden al; kapıda uzun kuyruk olur.",
+        "2": "Forum’da gölge az; su ve şapka al."
+      }
+    },
+    "rome-vatican": {
+      "title": "Vatikan Müzeleri ve Sistina Şapeli",
+      "description": "Haritalar galerisinden geçip Michelangelo’nun tavanının altında dur.",
+      "tips": {
+        "1": "Omuz ve dizleri örten kıyafet gerekir.",
+        "2": "Sistina Şapeli’nde fotoğraf çekmek yasak."
+      }
+    },
+    "rome-trastevere-evening": {
+      "title": "Trastevere’de akşam",
+      "description": "Arnavut kaldırımlı sokaklarda trattoria seçip meydanda geceyi uzat.",
+      "tips": {
+        "1": "Akşam yemeği genelde 20.00’den sonra başlar.",
+        "2": "Ana meydandan iki sokak uzaklaşınca fiyatlar düşer."
+      }
+    },
+    "rome-trevi-walk": {
+      "title": "Çeşmeler ve meydanlar yürüyüşü",
+      "description": "Trevi’den Pantheon’a ve Navona’ya, hepsi yürüyerek.",
+      "tips": {
+        "1": "Trevi için sabah 7 civarı en sakin saat.",
+        "2": "Sokak çeşmelerinin suyu içilir; şişeni doldur."
+      }
+    },
+    "barcelona-sagrada-familia": {
+      "title": "Sagrada Família",
+      "description": "Gaudí’nin yüz yılı aşkın süredir yükselen, ışıkla dolu bazilikası.",
+      "tips": {
+        "1": "Bilet kapıda satılmayabilir; internetten saat seç.",
+        "2": "Vitrayların en güzel ışığı sabah ve gün batımına yakın."
+      }
+    },
+    "barcelona-park-guell": {
+      "title": "Park Güell",
+      "description": "Mozaik banklardan bütün şehre ve denize bak.",
+      "tips": {
+        "1": "Anıt bölümüne giriş saatli ve ücretli.",
+        "2": "Yokuş dik; otobüsle çıkıp yürüyerek in."
+      }
+    },
+    "barcelona-tapas-night": {
+      "title": "El Born’da tapas gecesi",
+      "description": "Bardan bara küçük tabaklar, vermut ve kalabalık tezgâhlar.",
+      "tips": {
+        "1": "Her barda bir iki tabak söyle, sonra devam et.",
+        "2": "Yankesicilere karşı çantanı önünde tut."
+      }
+    },
+    "barcelona-barceloneta": {
+      "title": "Barceloneta’da deniz",
+      "description": "Metrodan inip birkaç dakikada kuma bas, sahil boyunca yürü.",
+      "tips": {
+        "1": "Yazın sabah erken saatler çok daha sakin.",
+        "2": "Değerli eşyanı kumda yalnız bırakma."
+      }
+    },
+    "paris-louvre": {
+      "title": "Louvre’da bir sabah",
+      "description": "Mona Lisa’dan Mısır salonlarına, dünyanın en çok gezilen müzesi.",
+      "tips": {
+        "1": "Saatli bilet al ve en fazla üç bölüm seç.",
+        "2": "Müze salı günleri kapalı."
+      }
+    },
+    "paris-eiffel-sunset": {
+      "title": "Eyfel’de gün batımı",
+      "description": "Karanlık çökünce saat başlarında ışıldayan kuleyi çimlerden izle.",
+      "tips": {
+        "1": "Tepeye çıkmak için bileti haftalar önce al.",
+        "2": "En iyi fotoğraf Trocadéro tarafından çekilir."
+      }
+    },
+    "paris-montmartre": {
+      "title": "Montmartre’ın merdivenleri",
+      "description": "Ressamlar meydanı, bağ ve beyaz bazilikanın önünden bütün Paris.",
+      "tips": {
+        "1": "Sabah 9’dan önce sokaklar neredeyse boş.",
+        "2": "Yorulursan füniküler metro biletiyle çalışır."
+      }
+    },
+    "paris-marais-food": {
+      "title": "Marais’de pazar ve pastaneler",
+      "description": "Paris’in en eski kapalı pazarında öğle yemeği, sonra pastane turu.",
+      "tips": {
+        "1": "Pazar pazartesi günleri kapalı.",
+        "2": "Popüler tezgâhlar için öğleden önce git."
+      }
+    },
+    "prague-charles-bridge": {
+      "title": "Şafakta Karl Köprüsü",
+      "description": "Otuz heykelin arasından sisli Vltava’ya ve kaleye bak.",
+      "tips": {
+        "1": "Gün doğarken köprü neredeyse boş olur.",
+        "2": "Köprü kulesine çıkıp yukarıdan da bak."
+      }
+    },
+    "prague-castle": {
+      "title": "Prag Kalesi ve Altın Sokak",
+      "description": "Aziz Vitus Katedrali, saray avluları ve küçücük renkli evler.",
+      "tips": {
+        "1": "Girişte güvenlik kontrolü var; erken git.",
+        "2": "Bilet iki gün geçerlidir."
+      }
+    },
+    "prague-riverside-night": {
+      "title": "Náplavka’da nehir kenarı gecesi",
+      "description": "Vltava kıyısında tekne barlar, müzik ve güneşi batıran kalabalık.",
+      "tips": {
+        "1": "Havalar ısınınca canlanır; kışın çok sakindir.",
+        "2": "Cumartesi sabahları aynı yerde çiftçi pazarı kurulur."
+      }
+    },
+    "prague-old-town": {
+      "title": "Eski Şehir ve Astronomik Saat",
+      "description": "1410’dan beri çalışan saatin önünde saat başını bekle.",
+      "tips": {
+        "1": "Gösteri kısa sürer; birkaç dakika önce yerini al.",
+        "2": "Meydandaki restoranlar pahalı; ara sokaklara gir."
+      }
+    },
+    "ohrid-kaneo": {
+      "title": "Kaneo’da gün batımı",
+      "description": "Gölün üstündeki kayalıkta duran küçük kilise ve ardında turuncu ufuk.",
+      "tips": {
+        "1": "Kıyıdaki ahşap yoldan yürüyerek gelinir.",
+        "2": "En güzel fotoğraf kilisenin üstündeki patikadan çekilir."
+      }
+    },
+    "ohrid-saint-naum": {
+      "title": "Tekneyle Sveti Naum",
+      "description": "Göl boyunca tekne, tavus kuşlu manastır ve kaynakların doğduğu yeşil su.",
+      "tips": {
+        "1": "Dönüş teknesinin saatini inerken sor.",
+        "2": "Kaynaklarda kürekli tekne turu ayrıca ücretli."
+      }
+    },
+    "ohrid-old-town": {
+      "title": "Eski şehir ve kiliseler",
+      "description": "Orta Çağ freskleri, antik tiyatro ve yokuşlu taş sokaklar.",
+      "tips": {
+        "1": "Bazı kiliseler yalnızca nakit kabul eder.",
+        "2": "Kaymayan ayakkabı giy; taşlar cilalı gibi."
+      }
+    },
+    "ohrid-galicica-hike": {
+      "title": "Galičica’da iki göl manzarası",
+      "description": "Sırttan bir yanda Ohri, öbür yanda Prespa Gölü.",
+      "tips": {
+        "1": "Toplu taşıma yok; araç ya da tur ayarla.",
+        "2": "Tepede rüzgâr serttir, yazın bile ceket al."
+      }
+    },
+    "dubai-burj-khalifa": {
+      "title": "Burj Khalifa’nın tepesi",
+      "description": "Dünyanın en yüksek binasından çöle, denize ve ışıklara bak.",
+      "tips": {
+        "1": "Gün batımı saatleri daha pahalı ve erken tükenir.",
+        "2": "Aşağıdaki çeşme gösterisi akşamları ücretsiz."
+      }
+    },
+    "dubai-desert-safari": {
+      "title": "Çöl safarisi",
+      "description": "Kumulların arasında gün batımı, ardından yıldızların altında yemek.",
+      "tips": {
+        "1": "Araç tutuyorsa kumul sürüşü olmayan turu seç.",
+        "2": "Akşam çöl serinler; ince bir ceket al."
+      }
+    },
+    "dubai-old-souks": {
+      "title": "Dere kıyısında eski çarşılar",
+      "description": "Abra teknesiyle karşıya geç, safran ve altın vitrinleri arasında dolaş.",
+      "tips": {
+        "1": "Pazarlık olağandır; ilk fiyat son fiyat değildir.",
+        "2": "Abra için küçük bozuk para bulundur."
+      }
+    },
+    "dubai-beach-day": {
+      "title": "Kite Plajı’nda bir gün",
+      "description": "Açık renk kum, yürüyüş yolu ve uzakta yelken biçimli otel.",
+      "tips": {
+        "1": "Yazın öğle sıcağı tehlikeli olabilir; sabah git.",
+        "2": "Halk plajlarında mayo olur, plaj dışında üstünü ört."
+      }
+    },
+    "petra-treasury": {
+      "title": "Siq’ten Hazine’ye",
+      "description": "Dar kaya geçidinin sonunda birden açılan kırk metrelik cephe.",
+      "tips": {
+        "1": "Kapı açılırken gir; bir saat sonra kalabalık başlar.",
+        "2": "Bir geceden uzun kalacaksan Jordan Pass’i hesapla."
+      }
+    },
+    "petra-monastery": {
+      "title": "Manastır’a 800 basamak",
+      "description": "Kayaya oyulmuş merdivenlerle Petra’nın en büyük cephelerinden birine tırman.",
+      "tips": {
+        "1": "Öğleden sonra cephe güneş alır, yol gölgelenir.",
+        "2": "Yanına en az bir litre su al."
+      }
+    },
+    "petra-wadi-rum": {
+      "title": "Vadi Rum’da çöl ve yıldızlar",
+      "description": "Kırmızı kumda cip turu, kaya köprüler ve kampta gece.",
+      "tips": {
+        "1": "Petra’dan araçla yaklaşık iki saat sürer.",
+        "2": "Kışın geceler çok soğuk olur; kalın giyin."
+      }
+    },
+    "petra-little-petra": {
+      "title": "Küçük Petra",
+      "description": "Kalabalıktan uzak, kısa bir geçidin içindeki kaya odaları.",
+      "tips": {
+        "1": "Vadi Musa’dan taksiyle kısa bir yol.",
+        "2": "Merdivenin sonundaki manzaraya kadar çık."
+      }
+    },
+    "marrakech-jemaa": {
+      "title": "Cemaa el-Fna’da akşam",
+      "description": "Gün batınca dumanlar yükselir; tezgâhlar, müzisyenler ve hikâyeciler meydanı doldurur.",
+      "tips": {
+        "1": "Kalabalığı önce bir teras kafeden izle.",
+        "2": "Fotoğraf çekersen gösteriyi yapanlar bahşiş bekler."
+      }
+    },
+    "marrakech-souks": {
+      "title": "Çarşı labirenti",
+      "description": "Deri, bakır, halı ve baharat; her sokak başka bir zanaat.",
+      "tips": {
+        "1": "Pazarlık alışverişin parçasıdır; acele etme.",
+        "2": "Çevrimdışı harita indir, kaybolmak kolay."
+      }
+    },
+    "marrakech-majorelle": {
+      "title": "Majorelle Bahçesi",
+      "description": "Kobalt mavisi duvarlar, dev kaktüsler ve gölgeli havuzlar.",
+      "tips": {
+        "1": "Bilet yalnızca saat seçilerek internetten alınır.",
+        "2": "Açılış saatinde gidersen fotoğraflar kalabalıksız olur."
+      }
+    },
+    "marrakech-atlas-day": {
+      "title": "Atlas Dağları’nda bir gün",
+      "description": "Ceviz ağaçlı patikalardan Berberi köylerine, Toubkal’ın eteğinde yürüyüş.",
+      "tips": {
+        "1": "Marakeş’ten araçla yaklaşık bir buçuk saat.",
+        "2": "Kışın kar olabilir; kapalı ayakkabı giy."
+      }
+    },
+    "cairo-pyramids": {
+      "title": "Gize Piramitleri ve Sfenks",
+      "description": "Dünyanın yedi harikasından ayakta kalan son yapıya yaklaş.",
+      "tips": {
+        "1": "Açılış saatinde git; öğlen gölge yok.",
+        "2": "Deve ya da at teklif edenlerle fiyatı baştan netleştir."
+      }
+    },
+    "cairo-khan-el-khalili": {
+      "title": "Han el-Halili’de akşam",
+      "description": "Bakır lambalar, gümüş ve yüzyıllardır açık kahvehaneler.",
+      "tips": {
+        "1": "Ana yoldan ara sokaklara girince fiyatlar düşer.",
+        "2": "Cuma sabahı çoğu dükkân kapalıdır."
+      }
+    },
+    "cairo-grand-museum": {
+      "title": "Büyük Mısır Müzesi",
+      "description": "Piramitlerin yanı başında dev heykeller ve Tutankhamun’un hazineleri.",
+      "tips": {
+        "1": "Bileti internetten, giriş saati seçerek al.",
+        "2": "Piramitlerle aynı güne koyarsan yorucu olur; en az üç saat ayır."
+      }
+    },
+    "cairo-nile-felucca": {
+      "title": "Nil’de felukayla gün batımı",
+      "description": "Motorsuz yelkenliyle şehrin gürültüsünden uzaklaş.",
+      "tips": {
+        "1": "Fiyat tekne başına ve saatliktir; binmeden konuş.",
+        "2": "Rüzgâr yoksa tekne yavaş gider, acele planın olmasın."
+      }
+    },
+    "cape-town-table-mountain": {
+      "title": "Masa Dağı",
+      "description": "Teleferikle ya da yürüyerek, şehrin ve okyanusun üzerindeki düzlüğe çık.",
+      "tips": {
+        "1": "Rüzgârlı günlerde teleferik çalışmaz; ilk açık günde çık.",
+        "2": "Yürüyeceksen yalnız gitme ve bol su al."
+      }
+    },
+    "cape-town-penguins": {
+      "title": "Boulders’ta penguenler",
+      "description": "Granit kayaların arasında yuva yapan Afrika penguenlerini yakından izle.",
+      "tips": {
+        "1": "Ahşap yoldan ayrılma ve penguenlere dokunma.",
+        "2": "Sabah erken hem ışık güzel hem kalabalık az."
+      }
+    },
+    "cape-town-winelands": {
+      "title": "Cape bağ yolu",
+      "description": "Stellenbosch ve Franschhoek’te dağların arasında bağ evleri, tadım ve uzun öğle yemeği.",
+      "tips": {
+        "1": "Araç kullanacaksan tadım yapma; bağ otobüsü ya da şoför ayarla.",
+        "2": "Popüler bağ evlerinde öğle yemeği için yer ayırt."
+      }
+    },
+    "cape-town-bo-kaap": {
+      "title": "Bo-Kaap’ın renkli evleri",
+      "description": "Pastel cepheler, Cape Malay mutfağı ve şehrin en eski camisi.",
+      "tips": {
+        "1": "Evler özel mülk; kapı önlerinde fotoğraf için izin iste.",
+        "2": "Bir Cape Malay yemek atölyesine katılabilirsin."
+      }
+    },
+    "tokyo-sensoji": {
+      "title": "Asakusa ve Sensō-ji",
+      "description": "Dev kırmızı fenerin altından geçip Tokyo’nun en eski tapınağına yürü.",
+      "tips": {
+        "1": "Gece aydınlatması güzel ve ortalık sakindir.",
+        "2": "Nakamise’de atıştırmalığını yürümeden, dükkânın önünde ye."
+      }
+    },
+    "tokyo-shibuya-night": {
+      "title": "Shibuya’nın ışıkları",
+      "description": "Dünyanın en kalabalık yaya geçitlerinden biri, sonra ara sokaklarda izakaya.",
+      "tips": {
+        "1": "Kavşağı yukarıdan görmek için çevredeki teraslara çık.",
+        "2": "Son metro gece yarısı civarında; saatini kontrol et."
+      }
+    },
+    "tokyo-tsukiji-breakfast": {
+      "title": "Tsukiji’de kahvaltı",
+      "description": "Izgara deniz tarağı, omlet şişi ve taptaze suşi tezgâhları.",
+      "tips": {
+        "1": "Sabah 8–10 arası en iyi zaman; öğleden sonra kapanır.",
+        "2": "Pazar ve bazı çarşamba günleri çoğu tezgâh kapalı."
+      }
+    },
+    "tokyo-meiji-shrine": {
+      "title": "Meiji Tapınağı ormanı",
+      "description": "Şehrin ortasında, dev ahşap kapıların ardında sessiz bir orman.",
+      "tips": {
+        "1": "Kapıdan geçerken hafifçe eğilmek gelenektir.",
+        "2": "Harajuku istasyonuna çok yakın; ikisini birleştir."
+      }
+    },
+    "bangkok-grand-palace": {
+      "title": "Büyük Saray ve Zümrüt Buda",
+      "description": "Altın çatılar, cam mozaikler ve ülkenin en kutsal heykeli.",
+      "tips": {
+        "1": "Omuz ve dizleri örten kıyafet zorunlu.",
+        "2": "“Saray bugün kapalı” diyenlere inanma; bilinen bir dolandırıcılık."
+      }
+    },
+    "bangkok-street-food": {
+      "title": "Yaowarat’ta sokak lezzetleri",
+      "description": "Neon tabelaların altında wok alevleri ve kaldırım masaları.",
+      "tips": {
+        "1": "Kalabalık ve hızlı dönen tezgâhları seç.",
+        "2": "Acıyı azaltmak için “mai phet” de."
+      }
+    },
+    "bangkok-wat-arun": {
+      "title": "Nehirden Wat Arun",
+      "description": "Porselen kaplı kuleleri gün batımında karşı kıyıdan ya da tekneden izle.",
+      "tips": {
+        "1": "Karşıya geçen feribot çok ucuz ve sık.",
+        "2": "Basamaklar dik; inerken tutun."
+      }
+    },
+    "bangkok-massage": {
+      "title": "Wat Pho’da Tay masajı",
+      "description": "46 metrelik yatan Buda’nın ardından, masaj okulunun kendi salonunda mola.",
+      "tips": {
+        "1": "Sıra olabilir; önce adını yazdır, sonra tapınağı gez.",
+        "2": "Geleneksel masaj güçlüdür; baskıyı söylemekten çekinme."
+      }
+    },
+    "bali-rice-terraces": {
+      "title": "Jatiluwih pirinç terasları",
+      "description": "Yeşilin her tonunda basamak basamak tarlalar ve yüzyıllık sulama düzeni.",
+      "tips": {
+        "1": "Sabah 9’dan önce hem serin hem sakin.",
+        "2": "Patikalar çamurlu olabilir; kaymayan ayakkabı giy."
+      }
+    },
+    "bali-uluwatu-sunset": {
+      "title": "Uluwatu’da gün batımı ve kecak",
+      "description": "Okyanusun üstündeki uçurum tapınağında ateş dansı.",
+      "tips": {
+        "1": "Maymunlar gözlük ve telefon kapar; çantana koy.",
+        "2": "Tapınağa girerken sarong gerekir, girişte verilir."
+      }
+    },
+    "bali-batur-sunrise": {
+      "title": "Batur Dağı’nda gün doğumu",
+      "description": "Gece yarısından sonra yola çık, yanardağın tepesinde güneşi karşıla.",
+      "tips": {
+        "1": "Yerel rehberle çık ve hareketlilik uyarılarını kontrol et.",
+        "2": "Tepesi soğuktur; ince bir mont al."
+      }
+    },
+    "bali-tirta-empul": {
+      "title": "Tirta Empul’da arınma",
+      "description": "Balililerin bin yıldır girdiği kutsal kaynak havuzları.",
+      "tips": {
+        "1": "Suya özel sarongla girilir; sırayı ve kuralları izle.",
+        "2": "Yedek kıyafet ve havlu getir."
+      }
+    },
+    "new-york-central-park": {
+      "title": "Central Park’ta bir sabah",
+      "description": "Göller, köprüler ve gökdelenlerin çevrelediği uçsuz bucaksız çimenler.",
+      "tips": {
+        "1": "Park çok büyük; tek bir bölge seç ya da bisiklet kirala.",
+        "2": "Resmî bisiklet kiralama noktalarını kullan."
+      }
+    },
+    "new-york-brooklyn-bridge": {
+      "title": "Brooklyn Köprüsü’nü yürü",
+      "description": "Çelik halatların arasından Manhattan silüetine doğru yürüyüş.",
+      "tips": {
+        "1": "Brooklyn tarafından başla; manzara önünde kalır.",
+        "2": "Gün doğumu en sakin saat."
+      }
+    },
+    "new-york-met-museum": {
+      "title": "Metropolitan Müzesi",
+      "description": "Mısır tapınağından Van Gogh’a beş bin yıllık sanat.",
+      "tips": {
+        "1": "Çarşamba günleri kapalı; cuma ve cumartesi geç saate kadar açık.",
+        "2": "Önce en çok istediğin iki bölüme git."
+      }
+    },
+    "new-york-broadway-night": {
+      "title": "Broadway gecesi",
+      "description": "Times Meydanı’nın ışıkları ve ardından bir müzikal.",
+      "tips": {
+        "1": "Aynı günün indirimli biletleri için TKTS gişesine bak.",
+        "2": "Yemeği birkaç sokak batıda ye; meydandaki yerler pahalı."
+      }
+    },
+    "mexico-city-teotihuacan": {
+      "title": "Teotihuacan piramitleri",
+      "description": "Güneş ve Ay piramitlerinin arasındaki Ölüler Yolu’nda yürü.",
+      "tips": {
+        "1": "Şehirden araçla yaklaşık bir saat; açılışta orada ol.",
+        "2": "Yükseklik 2.300 metre; yavaş yürü, su iç."
+      }
+    },
+    "mexico-city-taco-crawl": {
+      "title": "Roma Norte’de tako turu",
+      "description": "Tezgâhtan tezgâha pastor, suadero ve acılı salsalar.",
+      "tips": {
+        "1": "Salsaları önce azıcık tat; bazıları çok acı.",
+        "2": "Tezgâhlarda nakit geçer."
+      }
+    },
+    "mexico-city-frida": {
+      "title": "Frida’nın Mavi Evi",
+      "description": "Frida Kahlo’nun doğduğu ve çalıştığı kobalt mavisi evde bir saat.",
+      "tips": {
+        "1": "Biletler kapıda satılmaz; haftalar önce al.",
+        "2": "Pazartesi kapalı."
+      }
+    },
+    "mexico-city-xochimilco": {
+      "title": "Xochimilco kanalları",
+      "description": "Renkli trajinera tekneleri, mariachi ve yüzen bahçeler.",
+      "tips": {
+        "1": "Fiyat kişi değil tekne başınadır; resmî tarifeye bak.",
+        "2": "Hafta içi sakin, hafta sonu şenliklidir."
+      }
+    },
+    "rio-christ": {
+      "title": "Corcovado ve Kurtarıcı İsa",
+      "description": "Ormanın içinden trenle çık; ayaklarının altında bütün Rio.",
+      "tips": {
+        "1": "Tepede bulut olup olmadığını kameradan kontrol et.",
+        "2": "İlk tren en sakin olanıdır."
+      }
+    },
+    "rio-sugarloaf": {
+      "title": "Şeker Dağı’nda gün batımı",
+      "description": "İki teleferikle koyun üzerine çık, şehrin ışıklarını bekle.",
+      "tips": {
+        "1": "Gün batımından en az bir buçuk saat önce çık.",
+        "2": "İlk tepeye yürüyerek de çıkılır."
+      }
+    },
+    "rio-ipanema-beach": {
+      "title": "Ipanema’da plaj günü",
+      "description": "Voleybol fileleri, mate satıcıları ve alkışlanan gün batımı.",
+      "tips": {
+        "1": "Plaja yalnızca ihtiyacın kadar para ve eski bir telefon götür.",
+        "2": "Akıntı güçlü olabilir; bayraklara uy."
+      }
+    },
+    "rio-lapa-samba": {
+      "title": "Lapa’da samba gecesi",
+      "description": "Beyaz kemerlerin altında canlı müzik ve sokağa taşan dans.",
+      "tips": {
+        "1": "Hareket gece ondan sonra başlar.",
+        "2": "Gidiş dönüşte taksi uygulaması kullan."
+      }
+    },
+    "cusco-machu-picchu": {
+      "title": "Machu Picchu",
+      "description": "Sisin açıldığı anda karşına çıkan İnka şehri.",
+      "tips": {
+        "1": "Giriş saatli ve kontenjanlı; aylar önce bilet al.",
+        "2": "Pasaportunu yanına al; girişte sorulur."
+      }
+    },
+    "cusco-san-blas": {
+      "title": "San Blas atölyeleri",
+      "description": "Dar İnka sokakları, dokumacılar ve şehre bakan teraslar.",
+      "tips": {
+        "1": "İlk gün yavaş yürü; şehir 3.400 metrede.",
+        "2": "On iki köşeli taş yolun üzerinde."
+      }
+    },
+    "cusco-sacred-valley": {
+      "title": "Kutsal Vadi",
+      "description": "Ollantaytambo’nun dev basamakları, Pisac çarşısı ve tuz terasları.",
+      "tips": {
+        "1": "Birçok kalıntı için ortak turist bileti (Boleto Turístico) gerekir.",
+        "2": "Vadi daha alçak; yüksekliğe alışmak için iyi başlangıç."
+      }
+    },
+    "cusco-rainbow-mountain": {
+      "title": "Gökkuşağı Dağı",
+      "description": "5.000 metrede minerallerin çizdiği renk şeritleri.",
+      "tips": {
+        "1": "Önce en az iki üç gün yüksekliğe alış.",
+        "2": "Hava dakikalar içinde değişir; kat kat giyin."
+      }
+    },
+    "sydney-opera-house": {
+      "title": "Opera Binası ve liman",
+      "description": "Beyaz yelkenlerin altına gir, sonra Circular Quay boyunca yürü.",
+      "tips": {
+        "1": "Tur için bileti önceden al; akşam gösterisi de güzel bir seçenek.",
+        "2": "En iyi fotoğraf Mrs Macquarie’s Chair’den çekilir."
+      }
+    },
+    "sydney-bondi-coogee": {
+      "title": "Bondi’den Coogee’ye kıyı yürüyüşü",
+      "description": "Altı kilometrelik uçurum yolu, koylar ve okyanus havuzları.",
+      "tips": {
+        "1": "Yalnızca kırmızı-sarı bayrakların arasında yüz.",
+        "2": "Güneş çok güçlü; bulutluyken bile krem sür."
+      }
+    },
+    "sydney-manly-ferry": {
+      "title": "Feribotla Manly",
+      "description": "Otuz dakikalık liman yolculuğu ve sonunda sörf plajı.",
+      "tips": {
+        "1": "Opera Binası manzarası için açık güvertede otur.",
+        "2": "Shelly Plajı şnorkel için sakin bir koy."
+      }
+    },
+    "sydney-blue-mountains": {
+      "title": "Mavi Dağlar",
+      "description": "Okaliptüs ormanının üzerinde kumtaşı uçurumlar ve şelaleler.",
+      "tips": {
+        "1": "Merkezden trenle yaklaşık iki saat.",
+        "2": "Dağda hava şehirden belirgin serin olur."
+      }
+    },
+    "queenstown-gondola": {
+      "title": "Teleferik ve luge",
+      "description": "Tepeden göle ve Remarkables sıradağlarına bak, tekerlekli kızakla in.",
+      "tips": {
+        "1": "Tiki Trail patikasıyla yürüyerek de çıkılır.",
+        "2": "Hava açıkken çık; bulut manzarayı tamamen kapatır."
+      }
+    },
+    "queenstown-bungy": {
+      "title": "Kawarau’da bungee",
+      "description": "Ticari bungee atlayışının doğduğu köprüden 43 metre.",
+      "tips": {
+        "1": "Yaş ve kilo sınırı var; rezervasyonda sor.",
+        "2": "Atlamayacaksan izleme terası ücretsiz."
+      }
+    },
+    "queenstown-glenorchy": {
+      "title": "Glenorchy yolu",
+      "description": "Göl boyunca Yeni Zelanda’nın en güzel yollarından biri ve patikaların başı.",
+      "tips": {
+        "1": "Trafik soldan akar; manzara için güvenli ceplerde dur.",
+        "2": "Hava hızla değişir; su geçirmez ceket al."
+      }
+    },
+    "queenstown-wine-valley": {
+      "title": "Gibbston bağları",
+      "description": "Kaya duvarların arasındaki vadide pinot noir tadımı.",
+      "tips": {
+        "1": "Bağlar arasında bisiklet yolu var.",
+        "2": "Araç kullanacaksan tur ya da servis seç."
+      }
+    },
+    "positano-spiaggia-grande": {
+      "title": "Spiaggia Grande",
+      "description": "Renkli evlerin tam önünde, şemsiyelerle dolu ünlü kumsal.",
+      "tips": {
+        "1": "Şezlonglar ücretli; kenarda küçük bir ücretsiz bölüm var.",
+        "2": "Zemin çakıllı, deniz ayakkabısı işe yarar."
+      }
+    },
+    "positano-path-of-gods": {
+      "title": "Tanrıların Yolu",
+      "description": "Denizin yüzlerce metre üzerinde, köyden köye uzanan patika.",
+      "tips": {
+        "1": "Bomerano’dan başla; yol Positano’ya doğru iner.",
+        "2": "Öğle sıcağında yürüme, gölge az."
+      }
+    },
+    "positano-boat-day": {
+      "title": "Tekneyle Capri",
+      "description": "Kıyı boyunca mağaralar, yüzme molaları ve Faraglioni kayaları.",
+      "tips": {
+        "1": "Rüzgârlı günde seferler iptal olabilir; esnek plan yap.",
+        "2": "Küçük tekneyle grup turu özel tekneden çok daha ucuz."
+      }
+    },
+    "positano-ravello": {
+      "title": "Ravello’nun bahçeleri",
+      "description": "Villa Rufolo’nun terasından bütün Amalfi kıyısı ayaklarının altında.",
+      "tips": {
+        "1": "Amalfi’den otobüsle çıkılır.",
+        "2": "Yazın bahçede açık hava konserleri olur."
+      }
+    },
+    "hallstatt-village-walk": {
+      "title": "Köyde sabah yürüyüşü",
+      "description": "Göl, kilise kulesi ve ahşap evler; meşhur kartpostal karesi burada.",
+      "tips": {
+        "1": "Sabah 8’den önce gel; günübirlik gelenler sonra dolar.",
+        "2": "Burada insanlar yaşıyor; sessiz ol, bahçelere girme."
+      }
+    },
+    "hallstatt-salt-mine": {
+      "title": "Yedi bin yıllık tuz madeni",
+      "description": "Fünikülerle dağa çık, ahşap kaydıraklarla yeraltına in.",
+      "tips": {
+        "1": "İçerisi yıl boyu yaklaşık 8 derece; ceket al.",
+        "2": "Kışın bir dönem kapalı olabilir, tarihe bak."
+      }
+    },
+    "hallstatt-five-fingers": {
+      "title": "5fingers seyir terası",
+      "description": "Uçurumun üzerine uzanan beş parmak ve altında bütün göl.",
+      "tips": {
+        "1": "Obertraun’dan teleferikle çıkılır, sonra 20–30 dakika yürünür.",
+        "2": "Bulutluysa bileti almadan web kamerasına bak."
+      }
+    },
+    "hallstatt-lake-boat": {
+      "title": "Gölde tekne",
+      "description": "Elektrikli tekne kirala, köyü sudan izle.",
+      "tips": {
+        "1": "En durgun su sabah saatlerinde.",
+        "2": "Yazın gölde yüzülür, ama su serindir."
+      }
+    },
+    "vienna-schonbrunn": {
+      "title": "Schönbrunn Sarayı",
+      "description": "Habsburgların yazlık sarayı ve tepesinde Gloriette olan bahçeler.",
+      "tips": {
+        "1": "Saatli bileti internetten al; bahçeler ücretsiz.",
+        "2": "Gloriette’e çıkınca şehir de saray da görünür."
+      }
+    },
+    "vienna-coffeehouse": {
+      "title": "Kahvehane geleneği",
+      "description": "Mermer masalar, gazeteler ve acele ettirmeyen garsonlar.",
+      "tips": {
+        "1": "Café Central’de kuyruk varsa daha az bilinen birini dene.",
+        "2": "Tek kahveyle saatlerce oturmak burada normaldir."
+      }
+    },
+    "vienna-opera-night": {
+      "title": "Operada bir gece",
+      "description": "Dünyanın en ünlü sahnelerinden birinde opera ya da bale.",
+      "tips": {
+        "1": "Gösteri günü satılan ayakta biletler çok ucuzdur.",
+        "2": "Temmuz ve ağustosta sahne kapalıdır."
+      }
+    },
+    "vienna-klimt": {
+      "title": "Belvedere’de Klimt’in Öpücük’ü",
+      "description": "Altın yapraklı tablonun önünde dur, sonra barok bahçelerde yürü.",
+      "tips": {
+        "1": "Tablo Yukarı Belvedere’de; bileti ona göre al.",
+        "2": "Açılış saatinde salon en sakin hâlinde."
+      }
+    },
+    "venice-san-marco": {
+      "title": "San Marco ve Dükler Sarayı",
+      "description": "Altın mozaikler, saray salonları ve Ahlar Köprüsü.",
+      "tips": {
+        "1": "Bazilikaya omuz ve dizler kapalı girilir.",
+        "2": "Sabah erken ya da akşamüstü geç saat en sakin."
+      }
+    },
+    "venice-gondola": {
+      "title": "Kanallarda gondol",
+      "description": "Büyük Kanal’dan ayrılıp sessiz ara kanallara süzül.",
+      "tips": {
+        "1": "Resmî tarife tekne başınadır; binmeden sor.",
+        "2": "Daha ucuzu için “traghetto” ile karşıya geç."
+      }
+    },
+    "venice-burano": {
+      "title": "Burano’nun renkleri",
+      "description": "Her biri başka renkte balıkçı evleri ve el işi dantel.",
+      "tips": {
+        "1": "Fondamente Nove’den vapur yaklaşık 45 dakika.",
+        "2": "Aynı gün Murano’da cam ustalarını da izle."
+      }
+    },
+    "venice-bacari": {
+      "title": "Bacaro turu",
+      "description": "Cannaregio’da bardan bara cicchetti ve spritz.",
+      "tips": {
+        "1": "Yerliler ayakta yer; masada fiyat artabilir.",
+        "2": "Akşam 6–8 arası tezgâhlar en dolu hâlinde."
+      }
+    },
+    "santorini-oia-sunset": {
+      "title": "Oia’da gün batımı",
+      "description": "Beyaz evler pembeye döner, güneş denize inerken herkes alkışlar.",
+      "tips": {
+        "1": "Kalede yer bulmak için iki saat önce git ya da Imerovigli’yi seç.",
+        "2": "Kilise kubbelerinin ve çatıların üzerine çıkma."
+      }
+    },
+    "santorini-caldera-hike": {
+      "title": "Fira’dan Oia’ya yürüyüş",
+      "description": "Kaldera kenarında on kilometrelik patika, her dönüşte yeni manzara.",
+      "tips": {
+        "1": "Yarısı toprak yol; sağlam ayakkabı giy.",
+        "2": "Yazın gün doğumunda başla."
+      }
+    },
+    "santorini-volcano-boat": {
+      "title": "Tekneyle volkan",
+      "description": "Kraterin üstünde yürü, ılık kükürtlü suda yüz.",
+      "tips": {
+        "1": "Kükürt açık renk mayoyu lekeler.",
+        "2": "Kraterde gölge yok; su götür."
+      }
+    },
+    "santorini-akrotiri": {
+      "title": "Akrotiri’nin gömülü şehri",
+      "description": "Volkan külünün 3.600 yıl sakladığı sokaklar ve çok katlı evler.",
+      "tips": {
+        "1": "Üstü kapalı bir alan; öğle sıcağı için ideal.",
+        "2": "Freskler Fira’daki müzede; ikisini birleştir."
+      }
+    },
+    "amsterdam-rijksmuseum": {
+      "title": "Rijksmuseum",
+      "description": "Rembrandt’ın Gece Devriyesi ve Vermeer’in sessiz odaları.",
+      "tips": {
+        "1": "Bileti saat seçerek internetten al.",
+        "2": "Açılışta doğrudan ikinci kata çık."
+      }
+    },
+    "amsterdam-canal-cruise": {
+      "title": "Kanallarda tekne",
+      "description": "UNESCO listesindeki kanal kuşağını sudan gör.",
+      "tips": {
+        "1": "Küçük açık tekneler büyük cam teknelerden daha keyifli.",
+        "2": "Köprü ışıkları için gün batımından sonra bin."
+      }
+    },
+    "amsterdam-jordaan": {
+      "title": "Jordaan sokakları",
+      "description": "Dar kanallar, avlular, elmalı tart ve küçük dükkânlar.",
+      "tips": {
+        "1": "Bisiklet yolunda yürüme; zil duyarsan kenara çekil.",
+        "2": "Cumartesi Noordermarkt’ta pazar kurulur."
+      }
+    },
+    "amsterdam-windmills": {
+      "title": "Zaanse Schans değirmenleri",
+      "description": "Nehir kıyısında çalışan yel değirmenleri ve ahşap evler.",
+      "tips": {
+        "1": "Merkezden trenle 20 dakikadan kısa sürer.",
+        "2": "Sabah 10’dan önce tur otobüsleri gelmeden git."
+      }
+    },
+    "london-british-museum": {
+      "title": "British Museum",
+      "description": "Rosetta Taşı’ndan Mısır mumyalarına, giriş ücretsiz.",
+      "tips": {
+        "1": "Ücretsiz bilet için internetten saat ayırt.",
+        "2": "Cuma akşamları geç saate kadar açık."
+      }
+    },
+    "london-tower-bridge": {
+      "title": "Tower Bridge ve Londra Kulesi",
+      "description": "Kraliyet mücevherleri, kuzgunlar ve nehrin üstünde cam zemin.",
+      "tips": {
+        "1": "Mücevherleri görmek için açılışta git.",
+        "2": "En iyi köprü fotoğrafı güney kıyısından."
+      }
+    },
+    "london-borough-market": {
+      "title": "Borough Market",
+      "description": "Demir kemerlerin altında peynir, istiridye ve sıcak sandviçler.",
+      "tips": {
+        "1": "Pazartesi kapalı; hafta içi öğle öncesi en sakin.",
+        "2": "Aç git ve paylaşarak ye."
+      }
+    },
+    "london-west-end": {
+      "title": "West End gecesi",
+      "description": "Müzikal, ardından Soho’nun barları ve gece açık mutfaklar.",
+      "tips": {
+        "1": "Aynı gün indirimli bilet için Leicester Meydanı’ndaki TKTS’e bak.",
+        "2": "Hafta sonu bazı metro hatları gece boyu çalışır."
+      }
+    },
+    "interlaken-jungfraujoch": {
+      "title": "Jungfraujoch, Avrupa’nın Zirvesi",
+      "description": "Trenle 3.454 metreye çık; Aletsch Buzulu ayaklarının altında.",
+      "tips": {
+        "1": "Bilet pahalı; yalnızca açık havada çık.",
+        "2": "Sabahın ilk trenleri indirimli olabilir."
+      }
+    },
+    "interlaken-paragliding": {
+      "title": "Göllerin üstünde yamaç paraşütü",
+      "description": "Beatenberg’den havalan, şehrin ortasındaki çimene in.",
+      "tips": {
+        "1": "Rüzgâra bağlı; ilk gününe rezervasyon yap.",
+        "2": "Güneş gözlüğü ve kapalı ayakkabı şart."
+      }
+    },
+    "interlaken-lauterbrunnen": {
+      "title": "Lauterbrunnen vadisi",
+      "description": "Dik kayalardan dökülen onlarca şelale ve çiçekli evler.",
+      "tips": {
+        "1": "Vadi tabanındaki yol düz; herkes yürüyebilir.",
+        "2": "Şelaleler en çok baharda gürler."
+      }
+    },
+    "interlaken-lake-brienz": {
+      "title": "Brienz Gölü’nde vapur",
+      "description": "Süt mavisi suda yavaş bir yolculuk, Iseltwald ve Giessbach molaları.",
+      "tips": {
+        "1": "Swiss Travel Pass vapurda da geçer.",
+        "2": "Kışın sefer sayısı azalır."
+      }
+    },
+    "budapest-szechenyi": {
+      "title": "Széchenyi Hamamı",
+      "description": "Sarı sarayın avlusunda dumanı tüten açık hava havuzları.",
+      "tips": {
+        "1": "Terlik ve havlu getir; kiralamak pahalı.",
+        "2": "Kışın, hava soğukken en güzel hâlinde."
+      }
+    },
+    "budapest-danube-night": {
+      "title": "Tuna’da gece turu",
+      "description": "Altın ışıklı Parlamento ve köprülerin altından geçen tekne.",
+      "tips": {
+        "1": "Bütçen kısıtlıysa 2 numaralı tramvay aynı kıyıyı gezer.",
+        "2": "Teknede üst güverteyi seç, ceket al."
+      }
+    },
+    "budapest-ruin-bars": {
+      "title": "Harabe barlar",
+      "description": "Terk edilmiş avlularda uyumsuz koltuklar, bitkiler ve müzik.",
+      "tips": {
+        "1": "Szimpla’da pazar sabahları çiftçi pazarı kurulur.",
+        "2": "Kalabalıktan kaçmak için akşam 9’dan önce git."
+      }
+    },
+    "budapest-castle-hill": {
+      "title": "Balıkçı Tabyası ve kale",
+      "description": "Masal kulelerinin arasından Tuna’nın karşısındaki Parlamento.",
+      "tips": {
+        "1": "Gün doğumunda hem ücretsiz hem bomboş.",
+        "2": "Fünikülere binmek yerine parktan yürü."
+      }
+    },
+    "kyoto-fushimi-inari": {
+      "title": "Fushimi Inari’nin kapıları",
+      "description": "Dağa doğru uzanan binlerce turuncu torii.",
+      "tips": {
+        "1": "Gün doğarken ya da gece git; hep açık ve ücretsiz.",
+        "2": "Yarım saat çıkınca kalabalık yok olur."
+      }
+    },
+    "kyoto-bamboo-grove": {
+      "title": "Arashiyama bambu ormanı",
+      "description": "Rüzgârda uğuldayan dev bambuların arasında yürü.",
+      "tips": {
+        "1": "Sabah 7’de neredeyse yalnız olursun.",
+        "2": "Ardından Tenryū-ji’nin bahçesine geç."
+      }
+    },
+    "kyoto-gion-evening": {
+      "title": "Gion’da akşam",
+      "description": "Fenerler yanarken ahşap çay evlerinin arasında yürüyüş.",
+      "tips": {
+        "1": "Geyşaların yolunu kesme; özel sokaklarda fotoğraf yasak.",
+        "2": "Küçük tiyatrolarda kısa dans gösterileri izlenebilir."
+      }
+    },
+    "kyoto-nishiki-market": {
+      "title": "Nishiki Pazarı",
+      "description": "“Kyoto’nun mutfağı”: turşular, tofu, bıçaklar ve tatlılar.",
+      "tips": {
+        "1": "Yürürken değil, tezgâhın önünde ye.",
+        "2": "Çoğu dükkân akşam 5–6’da kapanır."
+      }
+    },
+    "seoul-gyeongbokgung": {
+      "title": "Gyeongbokgung Sarayı",
+      "description": "Joseon hanedanının ana sarayı ve renkli nöbet değişimi.",
+      "tips": {
+        "1": "Hanbok kiralarsan giriş ücretsiz olur.",
+        "2": "Salı günleri kapalıdır."
+      }
+    },
+    "seoul-gwangjang-market": {
+      "title": "Gwangjang Pazarı",
+      "description": "Maş fasulyeli gözleme, mini gimbap ve dumanı tüten tezgâhlar.",
+      "tips": {
+        "1": "Fiyatı sipariş vermeden önce gör.",
+        "2": "Tezgâhta oturup yanındakinin yediğini işaret et."
+      }
+    },
+    "seoul-hongdae-night": {
+      "title": "Hongdae gecesi",
+      "description": "Sokak dansçıları, karaoke odaları ve sabaha kadar açık mekânlar.",
+      "tips": {
+        "1": "Metro gece yarısı civarı biter; gece otobüsleri var.",
+        "2": "Karaoke odaları saatlik kiralanır."
+      }
+    },
+    "seoul-bukhansan": {
+      "title": "Bukhansan yürüyüşü",
+      "description": "Şehrin kenarında granit zirveler ve orman içinde tapınaklar.",
+      "tips": {
+        "1": "Son bölümde halatlı kayalar var; eldiven işe yarar.",
+        "2": "Hafta sonu çok kalabalık; hafta içini seç."
+      }
+    },
+    "jaipur-amber-fort": {
+      "title": "Amber Kalesi",
+      "description": "Bal rengi surların ardında binlerce aynayla kaplı salon.",
+      "tips": {
+        "1": "Sabah 8’de git; öğlene doğru sıcak ve kalabalık.",
+        "2": "Yukarı yürüyerek ya da ciple çık; fillere binme."
+      }
+    },
+    "jaipur-hawa-mahal": {
+      "title": "Hawa Mahal, Rüzgâr Sarayı",
+      "description": "953 pencereli pembe bal peteği.",
+      "tips": {
+        "1": "Cephe sabah güneşinde parlar; karşıdaki kafelerden izle.",
+        "2": "Giriş arka taraftandır."
+      }
+    },
+    "jaipur-bazaars": {
+      "title": "Pembe Şehir çarşıları",
+      "description": "Blok baskı kumaşlar, gümüş takı ve işlemeli terlikler.",
+      "tips": {
+        "1": "Pazarlığa istenen fiyatın yarısından başla.",
+        "2": "Değerli taşta sertifika iste."
+      }
+    },
+    "jaipur-nahargarh-sunset": {
+      "title": "Nahargarh’da gün batımı",
+      "description": "Kale surlarından ışıkları yanan şehre bakış.",
+      "tips": {
+        "1": "Dönüş için aracını beklet; yukarıda taksi zor bulunur.",
+        "2": "Maymunlara yiyecek gösterme."
+      }
+    },
+    "antalya-kaleici": {
+      "title": "Kaleiçi sokakları",
+      "description": "Hadrianus Kapısı’ndan yat limanına inen begonvilli sokaklar.",
+      "tips": {
+        "1": "Gün batımında Hıdırlık Kulesi’nin yanındaki parka çık.",
+        "2": "Taşlar kaygan; düz ayakkabı giy."
+      }
+    },
+    "antalya-duden": {
+      "title": "Düden Şelalesi",
+      "description": "Kırk metrelik falezden doğrudan Akdeniz’e dökülen su.",
+      "tips": {
+        "1": "Denizden görmek için tekne turuna katıl.",
+        "2": "Bahar aylarında su en güçlü hâlinde."
+      }
+    },
+    "antalya-aspendos": {
+      "title": "Aspendos Tiyatrosu",
+      "description": "Neredeyse hiç bozulmadan kalmış, 15 bin kişilik Roma tiyatrosu.",
+      "tips": {
+        "1": "En üst basamağa çık ve akustiği dene.",
+        "2": "Müzekart geçerli."
+      }
+    },
+    "antalya-rafting": {
+      "title": "Köprülü Kanyon’da rafting",
+      "description": "Roma köprüsünün altından geçen buz gibi turkuaz nehir.",
+      "tips": {
+        "1": "Yeni başlayanlara uygun; yüzme bilmek gerekir.",
+        "2": "Yedek kıyafet ve su geçirmez kılıf getir."
+      }
+    },
+    "trabzon-sumela": {
+      "title": "Sümela Manastırı",
+      "description": "Sarp kayaya oyulmuş manastır ve altında uğuldayan orman.",
+      "tips": {
+        "1": "Gitmeden önce açık bölümleri kontrol et; kaya ıslahı sürebiliyor.",
+        "2": "Otoparktan sonra servis ve kısa bir yokuş var."
+      }
+    },
+    "trabzon-uzungol": {
+      "title": "Uzungöl",
+      "description": "Ladin ormanının ortasında, sisle örtülen göl ve iki minareli cami.",
+      "tips": {
+        "1": "Seyir terasına çıkınca o meşhur manzara görünür.",
+        "2": "Sabah erken sis aralanırken git."
+      }
+    },
+    "trabzon-hagia-sophia": {
+      "title": "Trabzon Ayasofyası",
+      "description": "Denize bakan 13. yüzyıl yapısı ve solmamış freskleri.",
+      "tips": {
+        "1": "Cami olarak kullanılıyor; namaz saatlerine dikkat et.",
+        "2": "Bahçesindeki çay bahçesinde mola ver."
+      }
+    },
+    "trabzon-boztepe-tea": {
+      "title": "Boztepe’de semaver",
+      "description": "Şehrin ve denizin üzerinde, semaverle gelen çay.",
+      "tips": {
+        "1": "Gün batımında yer bulmak için erken çık.",
+        "2": "Yanında kuymak söyle."
+      }
+    },
+    "pamukkale-travertines": {
+      "title": "Travertenlerde yalınayak",
+      "description": "Ilık suyun aktığı bembeyaz teraslarda yürü.",
+      "tips": {
+        "1": "Ayakkabıyla girilmez; çantana poşet koy.",
+        "2": "Gün batımında taşlar pembeye döner."
+      }
+    },
+    "pamukkale-hierapolis": {
+      "title": "Hierapolis",
+      "description": "Dağ yamacında antik tiyatro ve uçsuz bucaksız nekropol.",
+      "tips": {
+        "1": "Travertenle aynı bilet; kuzey kapısından gir, aşağı yürü.",
+        "2": "Yazın şapka ve su şart."
+      }
+    },
+    "pamukkale-antique-pool": {
+      "title": "Antik havuzda yüz",
+      "description": "Suyun içinde yatan Roma sütunlarının arasında 36 derecelik su.",
+      "tips": {
+        "1": "Ayrı bilet gerekir; mayonu ve havluyu getir.",
+        "2": "Açık olup olmadığını girişte sor."
+      }
+    },
+    "pamukkale-balloon": {
+      "title": "Balonla gün doğumu",
+      "description": "Beyaz teraslar ve antik kentin üzerinden sessiz uçuş.",
+      "tips": {
+        "1": "Hava uygun değilse iptal olur; ilk gününe koy.",
+        "2": "Tepede serin olur; kat kat giyin."
+      }
+    },
+    "gaziantep-zeugma": {
+      "title": "Zeugma ve Çingene Kızı",
+      "description": "Karanlık odada gözleriyle seni izleyen iki bin yıllık mozaik.",
+      "tips": {
+        "1": "Pazartesi açık olup olmadığını kontrol et.",
+        "2": "En az iki saat ayır; salonlar çok büyük."
+      }
+    },
+    "gaziantep-baklava": {
+      "title": "Baklava ve katmer turu",
+      "description": "Sabah katmer, öğlen ciğer, ikindide fıstıklı baklava.",
+      "tips": {
+        "1": "Baklavayı ters çevirip damağa değdirerek ye.",
+        "2": "Almacı Pazarı’ndan kuru biber ve fıstık al."
+      }
+    },
+    "gaziantep-coppersmiths": {
+      "title": "Bakırcılar Çarşısı",
+      "description": "Çekiç seslerinin arasında cezve, tepsi ve yemeni.",
+      "tips": {
+        "1": "Pazar günleri çoğu dükkân kapalı.",
+        "2": "Ustalar isim işleyebilir; sormaktan çekinme."
+      }
+    },
+    "gaziantep-halfeti-boat": {
+      "title": "Halfeti’de tekne",
+      "description": "Suyun altında kalan köyün minaresi ve kaya üstünde Rumkale.",
+      "tips": {
+        "1": "Araçla yaklaşık bir buçuk saat; öğleden sonra ışık daha güzel.",
+        "2": "Siyah güller en çok bahar ve sonbaharda açar."
+      }
+    },
+    "sanliurfa-gobeklitepe": {
+      "title": "Göbeklitepe",
+      "description": "Piramitlerden yaklaşık yedi bin yıl önce yapılmış, bilinen en eski tapınaklardan.",
+      "tips": {
+        "1": "Önce şehirdeki müzeyi gez; gördüğün taşlar anlam kazanır.",
+        "2": "Gölge az; sabah ya da akşamüstü git."
+      }
+    },
+    "sanliurfa-balikligol": {
+      "title": "Balıklıgöl",
+      "description": "Hazreti İbrahim efsanesinin geçtiği havuz ve kutsal sazanlar.",
+      "tips": {
+        "1": "Balıklara yalnızca satılan yemi ver.",
+        "2": "Akşam ışıkları yanınca çok daha güzel."
+      }
+    },
+    "sanliurfa-sira-gecesi": {
+      "title": "Sıra gecesi",
+      "description": "Yer sofrasında çiğ köfte yoğrulurken canlı Urfa türküleri.",
+      "tips": {
+        "1": "Konaklar için önceden yer ayırt.",
+        "2": "İsota alışık değilsen az acılı iste."
+      }
+    },
+    "sanliurfa-harran": {
+      "title": "Harran’ın kubbe evleri",
+      "description": "Toprak kubbeli evler ve antik üniversitenin kalıntıları.",
+      "tips": {
+        "1": "Şehirden araçla yaklaşık 45 dakika.",
+        "2": "Yazın kavurucu olur; ilkbaharı seç."
+      }
+    },
+    "eskisehir-odunpazari": {
+      "title": "Odunpazarı",
+      "description": "Pembe, sarı ve mavi cumbalı evlerin arasında zanaat atölyeleri.",
+      "tips": {
+        "1": "Lületaşı ustalarını Atlıhan’da izle.",
+        "2": "Hafta içi sabah sokaklar çok sakin."
+      }
+    },
+    "eskisehir-porsuk": {
+      "title": "Porsuk’ta gondol",
+      "description": "Köprülerin altından geçen gondol ya da nehir botu.",
+      "tips": {
+        "1": "Botlar kışın çalışmayabilir.",
+        "2": "Ardından Adalar’da kahve molası ver."
+      }
+    },
+    "eskisehir-omm": {
+      "title": "OMM – Odunpazarı Modern Müze",
+      "description": "Kengo Kuma’nın üst üste ahşap kirişlerle tasarladığı bina.",
+      "tips": {
+        "1": "Pazartesi günleri kapalıdır.",
+        "2": "Terasından eski mahalle görünür."
+      }
+    },
+    "eskisehir-bar-street": {
+      "title": "Öğrenci şehrinin gecesi",
+      "description": "Canlı müzik, uygun fiyatlar ve kalabalık sokak masaları.",
+      "tips": {
+        "1": "Hafta sonu masa için erken git.",
+        "2": "Gece açlığına çibörek birebir."
+      }
+    },
+    "amasra-castle-walk": {
+      "title": "Kale ve Kemere Köprüsü",
+      "description": "Roma köprüsünden geçip Boztepe’ye uzanan surlar arası yürüyüş.",
+      "tips": {
+        "1": "Gün batımını Boztepe tarafından izle.",
+        "2": "Surların içinde yaşam sürüyor; evlere saygı göster."
+      }
+    },
+    "amasra-fish-supper": {
+      "title": "Küçük Liman’da balık",
+      "description": "Denize sıfır masada Amasra salatası ve günün balığı.",
+      "tips": {
+        "1": "Balığın kilo fiyatını önceden sor.",
+        "2": "Hafta sonu yer ayırt."
+      }
+    },
+    "amasra-boat-tour": {
+      "title": "Tekneyle Tavşan Adası",
+      "description": "Yarımadayı ve kayalıkları denizden gör.",
+      "tips": {
+        "1": "Dalgalı günlerde tur yapılmaz.",
+        "2": "Akşamüstü ışığı daha yumuşak."
+      }
+    },
+    "amasra-lava-columns": {
+      "title": "Güzelcehisar lav sütunları",
+      "description": "Seksen milyon yıllık altıgen kaya sütunları, denizin hemen kıyısında.",
+      "tips": {
+        "1": "Ahşap yürüyüş yolunu takip et.",
+        "2": "Araçla yaklaşık 40 dakika."
+      }
+    },
+    "van-akdamar": {
+      "title": "Akdamar Adası",
+      "description": "Badem ağaçları arasında, duvarları kabartmalarla kaplı 10. yüzyıl kilisesi.",
+      "tips": {
+        "1": "Bademler nisan başında çiçek açar.",
+        "2": "Tekneler Gevaş iskelesinden doldukça kalkar."
+      }
+    },
+    "van-breakfast": {
+      "title": "Van kahvaltısı",
+      "description": "Onlarca küçük tabak, tandır ekmeği ve bitmeyen çay.",
+      "tips": {
+        "1": "Aç git; iki kişilik tabak dört kişiye yeter.",
+        "2": "Otlu peyniri dönüşte vakumlu paketle."
+      }
+    },
+    "van-fortress-sunset": {
+      "title": "Van Kalesi’nde gün batımı",
+      "description": "Üç bin yıllık Urartu kayalığından gölün üstünde batan güneş.",
+      "tips": {
+        "1": "Patika taşlı; inişe hava kararmadan başla.",
+        "2": "Yanındaki müzeyi önce gez."
+      }
+    },
+    "van-muradiye": {
+      "title": "Muradiye Şelalesi",
+      "description": "Asma köprüden izlenen geniş ve gür şelale; kışın buz tutar.",
+      "tips": {
+        "1": "İlkbaharda su en coşkun hâlinde.",
+        "2": "Mayıs–haziranda Erciş’te balıkların zıplayışını da izle."
+      }
+    },
+    "datca-coves": {
+      "title": "Palamutbükü ve bükler",
+      "description": "Cam gibi suyun kıyısında uzanan çakıl plajlar.",
+      "tips": {
+        "1": "Deniz ayakkabısı al, taşlar iri.",
+        "2": "Hafta içi ve haziran–eylül çok daha sakin."
+      }
+    },
+    "datca-knidos": {
+      "title": "Knidos’ta gün batımı",
+      "description": "Ege ile Akdeniz’in buluştuğu burunda antik tiyatro ve liman.",
+      "tips": {
+        "1": "Yol virajlı; karanlık çökmeden dönüşü planla.",
+        "2": "İçeride su ve gölge az."
+      }
+    },
+    "datca-old-town": {
+      "title": "Eski Datça",
+      "description": "Can Yücel’in sokakları, taş evler ve bademli kahve.",
+      "tips": {
+        "1": "Akşam serinliğinde gez.",
+        "2": "El emeği takı ve badem ezmesi al."
+      }
+    },
+    "datca-boat-day": {
+      "title": "Tekneyle bükler turu",
+      "description": "Karadan ulaşılmayan koylarda yüzme molaları.",
+      "tips": {
+        "1": "Öğleden sonra rüzgâr çıkar; büyük tekne daha rahat.",
+        "2": "Güneş kremini mercan dostu seç."
+      }
+    },
+    "bursa-silk-bazaar": {
+      "title": "Koza Han ve ipek",
+      "description": "Asırlık hanın avlusunda çay, üst katta ipek eşarplar.",
+      "tips": {
+        "1": "Gerçek ipeği dokusundan anlamak için ustaya sor.",
+        "2": "Pazar günleri birçok dükkân kapalı."
+      }
+    },
+    "bursa-cumalikizik": {
+      "title": "Cumalıkızık",
+      "description": "Yedi yüz yıllık köyde renkli evler ve köy kahvaltısı.",
+      "tips": {
+        "1": "Hafta içi sabah git; hafta sonu çok dolu.",
+        "2": "Ahududu reçeli almadan dönme."
+      }
+    },
+    "bursa-uludag": {
+      "title": "Teleferikle Uludağ",
+      "description": "Kışın kayak, yazın serin çam ormanında yürüyüş.",
+      "tips": {
+        "1": "Rüzgârda teleferik durabilir; sabah kontrol et.",
+        "2": "Tepede hava şehirden çok daha soğuk."
+      }
+    },
+    "bursa-thermal-bath": {
+      "title": "Çekirge’de kaplıca",
+      "description": "Bizans’tan beri kullanılan sıcak suyun üzerinde kubbeli hamam.",
+      "tips": {
+        "1": "Peştamal verilir; terliğini getir.",
+        "2": "Kalp ya da tansiyon sorunun varsa kısa kal."
+      }
     }
   },
   "routes": {
@@ -1531,6 +3977,1104 @@
       },
       "notes": {
         "d1-s2": "Tiflis'ten araçla yaklaşık iki saat; şarap tadacaksan şoförlü araç tut."
+      }
+    },
+    "rome-eternal-city": {
+      "title": "Ebedi Şehir’de iki gün",
+      "days": {
+        "1": "Antik Roma",
+        "2": "Vatikan ve nehir kıyısı"
+      },
+      "notes": {
+        "d1-s1": "Forum bileti Kolezyum biletine dahildir."
+      }
+    },
+    "rome-trattoria-days": {
+      "title": "Trattoria ve pazar rotası",
+      "days": {
+        "1": "Pazar ve meydanlar",
+        "2": "Testaccio’da yemek"
+      },
+      "notes": {
+        "d2-s1": "Mahalle pazarı öğleden sonra kapanır."
+      }
+    },
+    "rome-slow-romance": {
+      "title": "Roma’da yavaş ve romantik",
+      "days": {
+        "1": "Bahçe ve gün batımı",
+        "2": "Çeşmelerin arasında"
+      },
+      "notes": {
+        "d1-s1": "Galeriye yalnızca rezervasyonla girilir."
+      }
+    },
+    "barcelona-gaudi-days": {
+      "title": "Gaudí’nin izinde",
+      "days": {
+        "1": "Bazilika ve bulvar",
+        "2": "Park ve müze"
+      }
+    },
+    "barcelona-beach-and-bay": {
+      "title": "Deniz kıyısında Barselona",
+      "days": {
+        "1": "Barceloneta",
+        "2": "Poblenou ve tepe"
+      },
+      "notes": {
+        "d2-s1": "Poblenou plajları Barceloneta’dan daha sakin."
+      }
+    },
+    "barcelona-tapas-and-nights": {
+      "title": "Tapas, meydan ve gece",
+      "days": {
+        "1": "Pazardan bara",
+        "2": "Tepeden Gràcia’ya"
+      },
+      "notes": {
+        "d2-s3": "Kulüpler gece yarısından sonra dolar."
+      }
+    },
+    "paris-romantic-weekend": {
+      "title": "Paris’te romantik iki gün",
+      "days": {
+        "1": "Tepeler ve ışıklar",
+        "2": "Nehir boyunca"
+      }
+    },
+    "paris-museum-days": {
+      "title": "Müzeler ve saraylar",
+      "days": {
+        "1": "Louvre ve adalar",
+        "2": "Versay"
+      },
+      "notes": {
+        "d2-s1": "Paris’ten banliyö treniyle yaklaşık bir saat; saray pazartesi kapalı.",
+        "d2-s2": "Müze perşembe akşamları geç saate kadar açık."
+      }
+    },
+    "paris-bakeries-and-markets": {
+      "title": "Fırınlar, pazarlar, kanallar",
+      "days": {
+        "1": "Marais lezzetleri",
+        "2": "Sol yaka"
+      }
+    },
+    "prague-storybook-days": {
+      "title": "Masal şehrinde iki gün",
+      "days": {
+        "1": "Köprü ve ada",
+        "2": "Nehirden manzaralar"
+      }
+    },
+    "prague-castle-and-kings": {
+      "title": "Krallar ve kaleler",
+      "days": {
+        "1": "Kale tepesi",
+        "2": "Karlštejn"
+      },
+      "notes": {
+        "d2-s1": "Ana istasyondan trenle yaklaşık 40 dakika, sonra yokuş yukarı yürüyüş."
+      }
+    },
+    "prague-nights-out": {
+      "title": "Prag’da nehir ve gece",
+      "days": {
+        "1": "Merkezden nehre",
+        "2": "Žižkov barları"
+      },
+      "notes": {
+        "d2-s2": "Çevredeki sokaklar şehrin en yoğun bar bölgelerinden biri."
+      }
+    },
+    "ohrid-lake-days": {
+      "title": "Ohri Gölü’nde yavaş günler",
+      "days": {
+        "1": "Güney kıyısı",
+        "2": "Kıyı yürüyüşü"
+      },
+      "notes": {
+        "d1-s1": "Yazın Ohri limanından tekneler kalkar."
+      }
+    },
+    "ohrid-churches-and-bazaar": {
+      "title": "Kiliseler, kale, çarşı",
+      "days": {
+        "1": "Eski şehir",
+        "2": "Plaošnik’ten çarşıya"
+      }
+    },
+    "ohrid-mountain-and-springs": {
+      "title": "Dağ, pınar ve nehir",
+      "days": {
+        "1": "Galičica",
+        "2": "Vevčani ve Struga"
+      }
+    },
+    "dubai-skyline-days": {
+      "title": "Gökdelenler ve ışıklar",
+      "days": {
+        "1": "Şehrin merkezi",
+        "2": "Çerçeve ve marina"
+      },
+      "notes": {
+        "d1-s1": "Bilet günler önceden tükenebilir."
+      }
+    },
+    "dubai-sun-and-sea": {
+      "title": "Güneş ve deniz",
+      "days": {
+        "1": "Jumeirah kıyısı",
+        "2": "Palmiye adası"
+      }
+    },
+    "dubai-desert-and-souks": {
+      "title": "Çöl ve eski Dubai",
+      "days": {
+        "1": "Dere kıyısı",
+        "2": "Kuşlar ve kumullar"
+      },
+      "notes": {
+        "d2-s1": "Flamingolar en çok kış aylarında görülür."
+      }
+    },
+    "petra-rose-city": {
+      "title": "Gül rengi şehir",
+      "days": {
+        "1": "Siq ve Hazine",
+        "2": "Küçük Petra ve kale"
+      },
+      "notes": {
+        "d2-s2": "Vadi Musa’dan araçla yaklaşık 40 dakika."
+      }
+    },
+    "petra-high-trails": {
+      "title": "Yüksek patikalar",
+      "days": {
+        "1": "Manastır tırmanışı",
+        "2": "Kurban Yüksekliği"
+      },
+      "notes": {
+        "d2-s1": "Basamaklar dik; dizlerin için baston işe yarar."
+      }
+    },
+    "petra-desert-nights": {
+      "title": "Çöl ve vadi",
+      "days": {
+        "1": "Vadi Rum",
+        "2": "Dana vadileri"
+      },
+      "notes": {
+        "d2-s1": "Yürüyüşler için köydeki ziyaretçi merkezine uğra."
+      }
+    },
+    "marrakech-red-city": {
+      "title": "Kızıl şehrin sarayları",
+      "days": {
+        "1": "Saraylar",
+        "2": "Medrese ve bahçe"
+      },
+      "notes": {
+        "d1-s1": "Açılış saatinde avlular çok daha sakin."
+      }
+    },
+    "marrakech-souks-and-spice": {
+      "title": "Çarşı ve baharat rotası",
+      "days": {
+        "1": "Çarşı günü",
+        "2": "Mavi bahçe ve Gueliz"
+      }
+    },
+    "marrakech-atlas-and-desert": {
+      "title": "Atlas ve taş çöl",
+      "days": {
+        "1": "Dağ köyleri",
+        "2": "Vadi ve çöl"
+      },
+      "notes": {
+        "d2-s1": "Şelale yolu taşlı; su ayakkabısı işe yarar."
+      }
+    },
+    "cairo-pharaohs": {
+      "title": "Firavunların izinde",
+      "days": {
+        "1": "Gize",
+        "2": "Sakkara ve Dahşur"
+      },
+      "notes": {
+        "d2-s1": "Merkezden araçla yaklaşık bir saat; günlük araç tutmak kolaylık sağlar."
+      }
+    },
+    "cairo-old-bazaars": {
+      "title": "Eski Kahire ve çarşılar",
+      "days": {
+        "1": "Orta Çağ Kahire’si",
+        "2": "Kıpti mahallesi ve park"
+      }
+    },
+    "cairo-skyline": {
+      "title": "Nil’den şehre bakış",
+      "days": {
+        "1": "Kale ve müze",
+        "2": "Ada ve nehir"
+      },
+      "notes": {
+        "d2-s2": "Gün batımında sıra uzar."
+      }
+    },
+    "cape-town-mountain-and-city": {
+      "title": "Dağın eteğinde şehir",
+      "days": {
+        "1": "Masa Dağı",
+        "2": "Zirve ve liman"
+      },
+      "notes": {
+        "d2-s1": "Son bölümde merdiven ve zincirler var; yağmurda çıkma.",
+        "d2-s2": "Turlar rıhtımdan kalkar; önceden yer ayırt."
+      }
+    },
+    "cape-town-cape-peninsula": {
+      "title": "Yarımada ve penguenler",
+      "days": {
+        "1": "Ümit Burnu",
+        "2": "Bahçe ve sörf"
+      }
+    },
+    "cape-town-flavours": {
+      "title": "Bağlar ve Cape mutfağı",
+      "days": {
+        "1": "Bağ yolu",
+        "2": "Bo-Kaap ve Constantia"
+      },
+      "notes": {
+        "d2-s3": "Gece kısa mesafede bile taksi uygulaması kullan."
+      }
+    },
+    "tokyo-old-and-new": {
+      "title": "Eski ve yeni Tokyo",
+      "days": {
+        "1": "Asakusa’dan göğe",
+        "2": "Orman ve kavşak"
+      }
+    },
+    "tokyo-eats": {
+      "title": "Tokyo’yu yiyerek gez",
+      "days": {
+        "1": "Pazar ve vitrinler",
+        "2": "Mahalle lezzetleri"
+      },
+      "notes": {
+        "d1-s3": "Barlar çok küçük; bazıları oturma ücreti alır."
+      }
+    },
+    "tokyo-green-escapes": {
+      "title": "Tokyo’dan yeşil kaçış",
+      "days": {
+        "1": "Kamakura kıyısı",
+        "2": "Takao Dağı"
+      },
+      "notes": {
+        "d1-s1": "Tokyo istasyonundan trenle yaklaşık bir saat, sonra yerel hat.",
+        "d2-s1": "Shinjuku’dan doğrudan tren var; sonbaharda hafta sonları kalabalık."
+      }
+    },
+    "bangkok-golden-temples": {
+      "title": "Altın tapınaklar",
+      "days": {
+        "1": "Nehir kıyısı",
+        "2": "Ayutthaya"
+      },
+      "notes": {
+        "d2-s1": "Trenle yaklaşık bir buçuk saat; içeride bisiklet kiralanır."
+      }
+    },
+    "bangkok-street-kitchen": {
+      "title": "Sokak mutfağı rotası",
+      "days": {
+        "1": "Pazar ve Çin Mahallesi",
+        "2": "Kanallar ve sofralar"
+      },
+      "notes": {
+        "d1-s1": "Asıl pazar yalnızca hafta sonu kurulur.",
+        "d2-s1": "Merkezden araçla iki saate yakın sürer; erken çık."
+      }
+    },
+    "bangkok-after-dark": {
+      "title": "Karanlıktan sonra Bangkok",
+      "days": {
+        "1": "Tepe ve Khao San",
+        "2": "Park ve Thonglor"
+      }
+    },
+    "bali-ubud-retreat": {
+      "title": "Ubud’da dinlenme",
+      "days": {
+        "1": "Teras ve kutsal su",
+        "2": "Orman ve saray"
+      },
+      "notes": {
+        "d2-s3": "Akşamları avluda geleneksel dans gösterisi olur."
+      }
+    },
+    "bali-ocean-days": {
+      "title": "Okyanus günleri",
+      "days": {
+        "1": "Uçurumlar ve dalgalar",
+        "2": "Sanur’dan Tanah Lot’a"
+      },
+      "notes": {
+        "d2-s3": "Suların çekildiği saatte tapınağın dibine yürünür."
+      }
+    },
+    "bali-volcano-and-temples": {
+      "title": "Yanardağ ve tapınaklar",
+      "days": {
+        "1": "Batur’da gün doğumu",
+        "2": "Dağ tapınakları"
+      }
+    },
+    "new-york-icons": {
+      "title": "New York’un simgeleri",
+      "days": {
+        "1": "Aşağı Manhattan",
+        "2": "Parktan ışıklara"
+      },
+      "notes": {
+        "d1-s1": "Resmî feribot Battery Park’tan kalkar; ilk seferi seç."
+      }
+    },
+    "new-york-art-days": {
+      "title": "Müzeler ve mahalleler",
+      "days": {
+        "1": "Met ve Harlem",
+        "2": "MoMA’dan High Line’a"
+      }
+    },
+    "new-york-food-crawl": {
+      "title": "Şehrin mutfakları",
+      "days": {
+        "1": "Doğudan batıya",
+        "2": "Brooklyn’de yemek"
+      },
+      "notes": {
+        "d2-s2": "Manhattan’dan metroyla yaklaşık bir saat."
+      }
+    },
+    "mexico-city-aztec-roots": {
+      "title": "Azteklerden bugüne",
+      "days": {
+        "1": "Tarihi merkez",
+        "2": "Teotihuacan ve bazilika"
+      }
+    },
+    "mexico-city-taco-trail": {
+      "title": "Tako peşinde",
+      "days": {
+        "1": "Pazardan Roma’ya",
+        "2": "Park ve müzik"
+      },
+      "notes": {
+        "d2-s3": "Dönüşte çağırdığın taksiyi kullan; çevre sokaklar tenha."
+      }
+    },
+    "mexico-city-coyoacan-canals": {
+      "title": "Coyoacán ve kanallar",
+      "days": {
+        "1": "Frida’nın mahallesi",
+        "2": "Kanallar ve müze"
+      }
+    },
+    "rio-beach-life": {
+      "title": "Rio’nun kumsalları",
+      "days": {
+        "1": "Ipanema",
+        "2": "Copacabana ve koy"
+      }
+    },
+    "rio-peaks-and-forest": {
+      "title": "Tepeler ve orman",
+      "days": {
+        "1": "Corcovado",
+        "2": "Tijuca yürüyüşü"
+      },
+      "notes": {
+        "d2-s1": "Patikalara rehberle ya da grupla git."
+      }
+    },
+    "rio-samba-and-steps": {
+      "title": "Merdivenler, samba, stadyum",
+      "days": {
+        "1": "Santa Teresa’dan Lapa’ya",
+        "2": "Merkez ve Maracanã"
+      },
+      "notes": {
+        "d2-s3": "Maç günlerinde stadyum turu yapılmaz."
+      }
+    },
+    "cusco-inca-heart": {
+      "title": "İnkaların kalbi",
+      "days": {
+        "1": "Eski şehir",
+        "2": "Machu Picchu"
+      },
+      "notes": {
+        "d2-s1": "Ollantaytambo’dan tren, Aguas Calientes’ten otobüs; bir gece orada kalmak rahatlatır."
+      }
+    },
+    "cusco-valley-days": {
+      "title": "Kutsal Vadi günleri",
+      "days": {
+        "1": "Pisac ve Ollantaytambo",
+        "2": "Teraslar ve tuz"
+      }
+    },
+    "cusco-high-andes": {
+      "title": "Yüksek And Dağları",
+      "days": {
+        "1": "Alışma günü",
+        "2": "Gökkuşağı Dağı",
+        "3": "Buzul gölü"
+      },
+      "notes": {
+        "d2-s1": "Turlar Cusco’dan gün doğmadan kalkar."
+      }
+    },
+    "sydney-harbour-days": {
+      "title": "Liman çevresinde Sidney",
+      "days": {
+        "1": "Opera ve köprü",
+        "2": "Eski mahalleler"
+      },
+      "notes": {
+        "d1-s3": "Köprünün yaya yolu ücretsiz."
+      }
+    },
+    "sydney-ocean-days": {
+      "title": "Okyanus kıyısında",
+      "days": {
+        "1": "Bondi yürüyüşü",
+        "2": "Manly ve koy"
+      }
+    },
+    "sydney-wild-side": {
+      "title": "Sidney’in vahşi yanı",
+      "days": {
+        "1": "Mavi Dağlar",
+        "2": "Koalalar ve semtler"
+      },
+      "notes": {
+        "d2-s1": "Circular Quay’den feribotla gidilir."
+      }
+    },
+    "queenstown-adrenaline": {
+      "title": "Adrenalin günleri",
+      "days": {
+        "1": "Köprü ve nehir",
+        "2": "Zirve yürüyüşü"
+      },
+      "notes": {
+        "d1-s2": "Jet tekneler için önceden yer ayırt.",
+        "d2-s1": "Haziran–eylül arası kar ve buz olur; yalnızca donanımla çık."
+      }
+    },
+    "queenstown-lakes-and-peaks": {
+      "title": "Göller ve zirveler",
+      "days": {
+        "1": "Glenorchy",
+        "2": "Wanaka yolu"
+      },
+      "notes": {
+        "d2-s2": "Crown Range yolu haziran–eylül arası zincir isteyebilir."
+      }
+    },
+    "queenstown-slow-and-sweet": {
+      "title": "Yavaş ve romantik",
+      "days": {
+        "1": "Bağlar ve Arrowtown",
+        "2": "Göl kıyısı"
+      }
+    },
+    "positano-cliffs-and-romance": {
+      "title": "Uçurum kıyısında romantizm",
+      "days": {
+        "1": "Positano",
+        "2": "Ravello ve Amalfi"
+      },
+      "notes": {
+        "d2-s1": "Yazın yollar tıkanır; feribotla Amalfi’ye geçip otobüse binmek daha rahat."
+      }
+    },
+    "positano-boats-and-beaches": {
+      "title": "Tekne ve koylar",
+      "days": {
+        "1": "Capri",
+        "2": "Küçük koylar"
+      }
+    },
+    "positano-trails-and-ruins": {
+      "title": "Patikalar ve Pompeii",
+      "days": {
+        "1": "Tanrıların Yolu",
+        "2": "Pompeii ve Sorrento"
+      },
+      "notes": {
+        "d2-s1": "Sorrento’dan trenle ulaşılır; bileti önceden al."
+      }
+    },
+    "hallstatt-postcard-days": {
+      "title": "Kartpostal köyünde iki gün",
+      "days": {
+        "1": "Köy ve göl",
+        "2": "St. Wolfgang ve Ischl"
+      },
+      "notes": {
+        "d2-s2": "İmparator Franz Joseph’in yazlık kasabası; pastanesi meşhur."
+      }
+    },
+    "hallstatt-peaks-and-caves": {
+      "title": "Zirveler ve buz mağarası",
+      "days": {
+        "1": "Dachstein",
+        "2": "Gosau Gölü"
+      },
+      "notes": {
+        "d1-s1": "Mağara kışın kapalıdır; birleşik teleferik bileti al."
+      }
+    },
+    "hallstatt-salt-and-salzburg": {
+      "title": "Tuz ve Salzburg",
+      "days": {
+        "1": "Tuz madeni",
+        "2": "Mozart’ın şehri"
+      },
+      "notes": {
+        "d2-s1": "Araçla yaklaşık bir saat on beş dakika."
+      }
+    },
+    "vienna-imperial-days": {
+      "title": "İmparatorluk Viyana’sı",
+      "days": {
+        "1": "Saraylar",
+        "2": "Müze ve katedral"
+      },
+      "notes": {
+        "d2-s1": "Pazartesi günleri sezon dışında kapalı olabilir."
+      }
+    },
+    "vienna-cafes-and-markets": {
+      "title": "Kahve, pazar, şarap",
+      "days": {
+        "1": "Naschmarkt’tan kafelere",
+        "2": "Bağ köyü"
+      },
+      "notes": {
+        "d1-s1": "Pazar günleri kapalıdır."
+      }
+    },
+    "vienna-waltz-for-two": {
+      "title": "İki kişilik vals",
+      "days": {
+        "1": "Klimt ve bahçeler",
+        "2": "Renkler ve dönme dolap"
+      }
+    },
+    "venice-canals-for-two": {
+      "title": "İki kişilik kanallar",
+      "days": {
+        "1": "Köprüler ve gondol",
+        "2": "Lagün manzarası"
+      },
+      "notes": {
+        "d2-s1": "Çan kulesinden San Marco’nun tam karşısını görürsün."
+      }
+    },
+    "venice-doges-and-art": {
+      "title": "Dükler ve sanat",
+      "days": {
+        "1": "San Marco",
+        "2": "Modern sanat ve kitaplar"
+      },
+      "notes": {
+        "d2-s1": "Salı günleri kapalıdır."
+      }
+    },
+    "venice-islands-and-bacari": {
+      "title": "Adalar ve bacaro’lar",
+      "days": {
+        "1": "Murano ve Burano",
+        "2": "Pazardan bara"
+      }
+    },
+    "santorini-caldera-romance": {
+      "title": "Kaldera kenarında",
+      "days": {
+        "1": "Oia",
+        "2": "Köyler ve şarap"
+      },
+      "notes": {
+        "d2-s2": "Gün batımı masaları için önceden yer ayırt."
+      }
+    },
+    "santorini-beaches-and-boats": {
+      "title": "Volkan ve siyah kum",
+      "days": {
+        "1": "Volkana tekne",
+        "2": "Güney plajları"
+      },
+      "notes": {
+        "d2-s1": "Kaya düşmesi riski var; uyarı levhalarına uy."
+      }
+    },
+    "santorini-ancient-island": {
+      "title": "Antik ada",
+      "days": {
+        "1": "Akrotiri ve Thera",
+        "2": "Kaldera yürüyüşü"
+      },
+      "notes": {
+        "d1-s2": "Öğleden sonra erken kapanır."
+      }
+    },
+    "amsterdam-canals-and-masters": {
+      "title": "Kanallar ve ustalar",
+      "days": {
+        "1": "Müze meydanı",
+        "2": "Eski şehir"
+      },
+      "notes": {
+        "d2-s1": "Biletler haftalar öncesinden internette satılır."
+      }
+    },
+    "amsterdam-local-days": {
+      "title": "Mahalleler ve pazarlar",
+      "days": {
+        "1": "De Pijp ve Jordaan",
+        "2": "Değirmenler ve Haarlem"
+      }
+    },
+    "amsterdam-north-by-night": {
+      "title": "Karşı kıyıda gece",
+      "days": {
+        "1": "Noord",
+        "2": "Merkezin geceleri"
+      }
+    },
+    "london-royal-classics": {
+      "title": "Kraliyet klasikleri",
+      "days": {
+        "1": "Westminster",
+        "2": "Kule ve nehir"
+      },
+      "notes": {
+        "d1-s3": "Nöbet değişimi her gün yapılmaz; takvime bak."
+      }
+    },
+    "london-markets-and-soho": {
+      "title": "Pazarlar ve Soho geceleri",
+      "days": {
+        "1": "Doğu Londra",
+        "2": "Pazardan sahneye"
+      }
+    },
+    "london-parks-and-hills": {
+      "title": "Parklar ve tepeler",
+      "days": {
+        "1": "Batı parkları",
+        "2": "Tepeden şehir"
+      },
+      "notes": {
+        "d2-s1": "Nehir otobüsüyle gitmek yolu geziye çevirir."
+      }
+    },
+    "interlaken-high-alps": {
+      "title": "Yüksek Alpler",
+      "days": {
+        "1": "Avrupa’nın Zirvesi",
+        "2": "Schilthorn ve Mürren"
+      }
+    },
+    "interlaken-valleys-and-falls": {
+      "title": "Vadiler ve şelaleler",
+      "days": {
+        "1": "Lauterbrunnen",
+        "2": "First ve Bachalpsee"
+      },
+      "notes": {
+        "d1-s2": "Kışın kapalıdır; kayanın içi ıslak ve serin."
+      }
+    },
+    "interlaken-two-lakes": {
+      "title": "İki göl arasında",
+      "days": {
+        "1": "Brienz Gölü",
+        "2": "Thun kıyıları"
+      }
+    },
+    "budapest-baths-and-calm": {
+      "title": "Hamam ve huzur",
+      "days": {
+        "1": "Széchenyi",
+        "2": "Osmanlı izleri"
+      },
+      "notes": {
+        "d2-s1": "Osmanlı dervişi Gül Baba’nın türbesi, gül bahçeleri içinde."
+      }
+    },
+    "budapest-two-banks": {
+      "title": "Buda ve Peşte",
+      "days": {
+        "1": "Kale tepesi",
+        "2": "Peşte"
+      },
+      "notes": {
+        "d2-s1": "Cumartesi günleri kapalıdır."
+      }
+    },
+    "budapest-ruin-bar-nights": {
+      "title": "Harabe bar geceleri",
+      "days": {
+        "1": "Opera ve barlar",
+        "2": "Szentendre ve tepe"
+      },
+      "notes": {
+        "d2-s1": "Banliyö treniyle yaklaşık 40 dakika."
+      }
+    },
+    "kyoto-temples-and-gates": {
+      "title": "Tapınaklar ve kapılar",
+      "days": {
+        "1": "Doğu tepeleri",
+        "2": "Altın ve kale"
+      }
+    },
+    "kyoto-bamboo-and-river": {
+      "title": "Bambu, dağ ve nehir",
+      "days": {
+        "1": "Arashiyama",
+        "2": "Kurama’dan Kibune’ye"
+      },
+      "notes": {
+        "d2-s1": "İki köy arasında orman içinden yaklaşık iki saatlik yürüyüş var."
+      }
+    },
+    "kyoto-tea-and-taste": {
+      "title": "Çay ve lezzet",
+      "days": {
+        "1": "Pazar ve nehir kıyısı",
+        "2": "Uji ve Nara"
+      },
+      "notes": {
+        "d2-s3": "Geyikler acıkınca ısırabilir; yalnızca satılan krakerleri ver."
+      }
+    },
+    "seoul-palaces-and-hanoks": {
+      "title": "Saraylar ve hanok evleri",
+      "days": {
+        "1": "Kuzey köyü",
+        "2": "Gizli bahçe"
+      },
+      "notes": {
+        "d1-s2": "İnsanlar yaşıyor; ziyaret saatlerine ve sessizliğe uy."
+      }
+    },
+    "seoul-street-food-days": {
+      "title": "Seul’ü yiyerek gez",
+      "days": {
+        "1": "Pazar ve kule",
+        "2": "Seongsu kafeleri"
+      }
+    },
+    "seoul-neon-and-river": {
+      "title": "Neon ve nehir",
+      "days": {
+        "1": "Alışveriş ve Hongdae",
+        "2": "Zirveden Han Nehri’ne"
+      }
+    },
+    "jaipur-forts-and-palaces": {
+      "title": "Kaleler ve saraylar",
+      "days": {
+        "1": "Amber",
+        "2": "Pembe Şehir"
+      }
+    },
+    "jaipur-colour-and-craft": {
+      "title": "Renk ve zanaat",
+      "days": {
+        "1": "Çarşılar",
+        "2": "Kapı ve tapınak"
+      }
+    },
+    "jaipur-sunset-ramparts": {
+      "title": "Surlarda gün batımı",
+      "days": {
+        "1": "Basamaklı kuyu",
+        "2": "Tepe kaleleri"
+      },
+      "notes": {
+        "d1-s1": "Abhaneri köyünde; araçla iki saate yakın."
+      }
+    },
+    "antalya-old-harbour-days": {
+      "title": "Eski liman ve plajlar",
+      "days": {
+        "1": "Kaleiçi ve deniz",
+        "2": "Lara ve şelale"
+      }
+    },
+    "antalya-ancient-pamphylia": {
+      "title": "Antik Pamfilya",
+      "days": {
+        "1": "Perge ve Aspendos",
+        "2": "Müze ve Phaselis"
+      },
+      "notes": {
+        "d2-s1": "Çarşamba günleri kapalı olabilir; saatlere önceden bak."
+      }
+    },
+    "antalya-canyons-and-peaks": {
+      "title": "Kanyon ve dağ",
+      "days": {
+        "1": "Köprülü Kanyon",
+        "2": "Termessos"
+      },
+      "notes": {
+        "d2-s1": "Dağdaki antik kente yürüyüş dik; su götür."
+      }
+    },
+    "trabzon-monastery-and-lake": {
+      "title": "Manastır ve göl",
+      "days": {
+        "1": "Sümela",
+        "2": "Uzungöl"
+      },
+      "notes": {
+        "d1-s2": "Sütlacıyla ünlü köy; Zigana yolunun üzerinde."
+      }
+    },
+    "trabzon-city-and-coast": {
+      "title": "Şehir ve sahil",
+      "days": {
+        "1": "Tarihi Trabzon",
+        "2": "Mağara ve sahil"
+      }
+    },
+    "trabzon-table-and-tea": {
+      "title": "Sofra ve çay",
+      "days": {
+        "1": "Çarşı ve semaver",
+        "2": "Çay bahçeleri"
+      },
+      "notes": {
+        "d2-s1": "Trabzon’dan sahil yoluyla yaklaşık bir saat."
+      }
+    },
+    "pamukkale-white-terraces": {
+      "title": "Beyaz teraslar ve sıcak su",
+      "days": {
+        "1": "Teraslar",
+        "2": "Kırmızı kaynaklar"
+      }
+    },
+    "pamukkale-ancient-cities": {
+      "title": "Antik kentler",
+      "days": {
+        "1": "Hierapolis",
+        "2": "Aphrodisias ve Laodikeia"
+      },
+      "notes": {
+        "d2-s1": "Araçla yaklaşık bir buçuk saat; müzesini atlama."
+      }
+    },
+    "pamukkale-sky-and-lake": {
+      "title": "Gökyüzü ve Salda",
+      "days": {
+        "1": "Balon ve yayla",
+        "2": "Salda Gölü"
+      },
+      "notes": {
+        "d2-s1": "Koruma alanındaki beyaz kumu alma, işaretli yerde yüz."
+      }
+    },
+    "gaziantep-flavour-days": {
+      "title": "Antep sofrası",
+      "days": {
+        "1": "Pazardan tatlıya",
+        "2": "Beyran ve Bey Mahallesi"
+      },
+      "notes": {
+        "d2-s2": "Beyran sabah erken içilir; öğlene kalmaz."
+      }
+    },
+    "gaziantep-mosaics-and-castle": {
+      "title": "Mozaikler ve kale",
+      "days": {
+        "1": "Zeugma",
+        "2": "Fırat kıyısı"
+      }
+    },
+    "gaziantep-craft-bazaars": {
+      "title": "Zanaat ve çarşı",
+      "days": {
+        "1": "Hanlar",
+        "2": "Dülük ve şehir"
+      }
+    },
+    "sanliurfa-dawn-of-history": {
+      "title": "Tarihin sıfır noktası",
+      "days": {
+        "1": "Müze ve Göbeklitepe",
+        "2": "Taş Tepeler ve Harran"
+      },
+      "notes": {
+        "d2-s1": "Araçla yaklaşık bir saat; ziyarete açık saatleri sor."
+      }
+    },
+    "sanliurfa-bazaar-and-songs": {
+      "title": "Çarşı, göl ve türkü",
+      "days": {
+        "1": "Balıklıgöl çevresi",
+        "2": "Ulu Cami ve sıra gecesi"
+      }
+    },
+    "sanliurfa-euphrates-escape": {
+      "title": "Fırat kaçamağı",
+      "days": {
+        "1": "Halfeti",
+        "2": "Kaleden şehre bakış"
+      },
+      "notes": {
+        "d1-s2": "Rumkale’ye Halfeti’den tekneyle gidilir."
+      }
+    },
+    "eskisehir-colourful-weekend": {
+      "title": "Renkli hafta sonu",
+      "days": {
+        "1": "Odunpazarı",
+        "2": "Parklar"
+      },
+      "notes": {
+        "d2-s1": "Masal Şatosu ve bilim merkezi çocuklar için de güzel."
+      }
+    },
+    "eskisehir-phrygian-traces": {
+      "title": "Frig izleri",
+      "days": {
+        "1": "Müzeler",
+        "2": "Midas Anıtı"
+      },
+      "notes": {
+        "d2-s1": "Araçla yaklaşık bir saat on beş dakika; yanına su al."
+      }
+    },
+    "eskisehir-student-nights": {
+      "title": "Porsuk’tan Barlar Sokağı’na",
+      "days": {
+        "1": "Gündüzden geceye",
+        "2": "Hamam ve manzara"
+      }
+    },
+    "amasra-castle-and-harbours": {
+      "title": "Kale ve iki liman",
+      "days": {
+        "1": "Yarımada",
+        "2": "Müze ve çarşı"
+      }
+    },
+    "amasra-coves-and-sand": {
+      "title": "Koylar ve kum",
+      "days": {
+        "1": "Çakraz",
+        "2": "İnkumu"
+      },
+      "notes": {
+        "d2-s1": "Dalgalı günlerde çeken akıntıya dikkat et."
+      }
+    },
+    "amasra-wild-coast": {
+      "title": "Vahşi kıyı",
+      "days": {
+        "1": "Lav sütunları",
+        "2": "Şelale ve sahil yolu"
+      },
+      "notes": {
+        "d2-s2": "Ahşap tekne ustalarıyla bilinen küçük bir liman."
+      }
+    },
+    "van-lake-and-island": {
+      "title": "Göl ve ada",
+      "days": {
+        "1": "Akdamar",
+        "2": "Şelale ve bent"
+      }
+    },
+    "van-urartu-kingdom": {
+      "title": "Urartu krallığı",
+      "days": {
+        "1": "Kale ve müze",
+        "2": "Doğudaki kaleler"
+      },
+      "notes": {
+        "d2-s2": "Aynı yol üzerinde; araçla yaklaşık bir saat."
+      }
+    },
+    "van-breakfast-and-cats": {
+      "title": "Kahvaltı, kediler, sahil",
+      "days": {
+        "1": "Şehir",
+        "2": "Edremit kıyısı"
+      }
+    },
+    "datca-cove-to-cove": {
+      "title": "Bükten büke",
+      "days": {
+        "1": "Batı bükleri",
+        "2": "Tekne günü"
+      }
+    },
+    "datca-knidos-and-stone": {
+      "title": "Knidos ve taş evler",
+      "days": {
+        "1": "Yarımadanın ucu",
+        "2": "Eski Datça"
+      }
+    },
+    "datca-slow-nature": {
+      "title": "Yavaş doğa",
+      "days": {
+        "1": "Değirmenler ve köyler",
+        "2": "Kıstak ve göl"
+      },
+      "notes": {
+        "d2-s1": "Yarımadanın en dar yeri; iki denizi birden görürsün."
+      }
+    },
+    "bursa-first-capital": {
+      "title": "İlk başkent",
+      "days": {
+        "1": "Ulu Cami ve hanlar",
+        "2": "Yeşil ve Muradiye"
+      }
+    },
+    "bursa-mountain-and-springs": {
+      "title": "Dağ ve kaplıca",
+      "days": {
+        "1": "Uludağ",
+        "2": "Çınar ve şelale"
+      },
+      "notes": {
+        "d2-s1": "Yaklaşık 600 yaşındaki çınarın altında çay."
+      }
+    },
+    "bursa-villages-and-lake": {
+      "title": "Köyler ve göl",
+      "days": {
+        "1": "Cumalıkızık",
+        "2": "Gölyazı ve Tirilye"
+      },
+      "notes": {
+        "d2-s2": "Eski Rum evleri ve zeytiniyle bilinen sahil kasabası."
       }
     }
   }

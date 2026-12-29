@@ -7,7 +7,6 @@ import { confirmDestructive } from '@/shared/utils';
 import { useThemedStyles } from '@/theme';
 
 import { FormError } from './FormError';
-import { TrialNotice } from './TrialNotice';
 import { useDeleteAccount, useSignOut } from '../hooks/useAccountActions';
 
 import { makeStyles } from './AccountCard.styles';
@@ -29,7 +28,7 @@ export function MemberCard({ account }: { account: Account }) {
       message: t('account.delete.message'),
       confirmLabel: t('account.delete.confirm'),
       cancelLabel: t('common.actions.cancel'),
-      onConfirm: () => deleteAccount.mutate(account.id),
+      onConfirm: () => deleteAccount.mutate(),
     });
 
   return (
@@ -47,7 +46,6 @@ export function MemberCard({ account }: { account: Account }) {
           </Text>
         </View>
       </View>
-      <TrialNotice />
       <FormError error={deleteAccount.error} />
       <View style={styles.actions}>
         <Button

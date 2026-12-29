@@ -5,6 +5,7 @@ export { PlanActionBar, planShareText } from './components/PlanActionBar';
 export { TripCalculator } from './components/TripCalculator';
 export { TripPlanTabs } from './components/TripPlanTabs';
 export { plannedStops } from './engine';
-export type { BudgetFit, DayPart, PlannedDay, TripCostBreakdown } from './engine';
+export type { BudgetFit, DayPart, PlannedDay, PlannedStop, TripCostBreakdown } from './engine';
+export type { DayEditor } from './hooks/usePlanEditor';
 export { useTripPlan } from './hooks/useTripPlan';
 export type { TripPlan } from './hooks/useTripPlan';

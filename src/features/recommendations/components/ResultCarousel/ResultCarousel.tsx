@@ -21,12 +21,15 @@ import type { RecommendationResult } from '@/features/recommendations';
 import type { ListRenderItem, NativeScrollEvent, NativeSyntheticEvent } from 'react-native';
 
 const keyExtractor = (result: RecommendationResult) => result.city.id;
-const NO_REASONS: readonly string[] = [];
+const NO_COPY: ResultCopy = { reasons: [], matches: [] };
+
+/** Translated lines for one card. */
+export type ResultCopy = { reasons: readonly string[]; matches: readonly string[] };
 
 export type ResultCarouselProps = {
   results: readonly RecommendationResult[];
-  /** Translated reasons per city id. */
-  reasonsByCity: ReadonlyMap<string, readonly string[]>;
+  /** Per city id; the same objects on every render, so the memoised cards stay put. */
+  copyByCity: ReadonlyMap<string, ResultCopy>;
   onOpenCity: (cityId: string) => void;
 };
 
@@ -34,7 +37,7 @@ export type ResultCarouselProps = {
  * Recommended cities as a horizontal showcase: wide cards that snap to the centre, the
  * centred one shown full size, with "2 / 8" underneath.
  */
-export function ResultCarousel({ results, reasonsByCity, onOpenCity }: ResultCarouselProps) {
+export function ResultCarousel({ results, copyByCity, onOpenCity }: ResultCarouselProps) {
   const { t } = useTranslation();
   const theme = useAppTheme();
   const { width } = useWindowDimensions();
@@ -68,12 +71,12 @@ export function ResultCarousel({ results, reasonsByCity, onOpenCity }: ResultCar
       <CarouselItem index={index} interval={layout.interval} scrollX={scrollX} style={styles.item}>
         <CityResultCard
           result={item}
-          reasons={reasonsByCity.get(item.city.id) ?? NO_REASONS}
+          {...(copyByCity.get(item.city.id) ?? NO_COPY)}
           onPress={onOpenCity}
         />
       </CarouselItem>
     ),
-    [layout.interval, scrollX, styles.item, reasonsByCity, onOpenCity],
+    [layout.interval, scrollX, styles.item, copyByCity, onOpenCity],
   );
 
   return (

@@ -1,3 +1,5 @@
+import { useState } from 'react';
+
 import { View } from 'react-native';
 
 import { useRouter } from 'expo-router';
@@ -17,7 +19,7 @@ import type { TripPlan } from '@/features/planner';
 
 const SKELETON_HEIGHT = 240;
 
-/** The editable two-day plan: pick a route, take stops out and put them back. */
+/** The day plan: pick a route, then add, reorder or take out stops and put them back. */
 export function Itinerary({ cityId, plan }: { cityId: string; plan: TripPlan }) {
   const { t } = useTranslation();
   const tc = useContentTranslation();
@@ -25,7 +27,8 @@ export function Itinerary({ cityId, plan }: { cityId: string; plan: TripPlan }) 
   const styles = useThemedStyles(makeStyles);
   const setRoute = useJourneyStore((state) => state.setRoute);
   const toggleStop = useJourneyStore((state) => state.toggleStop);
-  const { route, routes, itinerary, removed } = plan;
+  const [isEditing, setIsEditing] = useState(false);
+  const { route, routes, itinerary, removed, editorFor } = plan;
   if (plan.isRouteLoading) {
     return <Skeleton height={SKELETON_HEIGHT} />;
   }
@@ -36,7 +39,6 @@ export function Itinerary({ cityId, plan }: { cityId: string; plan: TripPlan }) 
       </Text>
     );
   }
-  const removeStop = (stopId: string) => toggleStop(cityId, route.id, stopId);
   return (
     <View style={styles.root}>
       {routes.length > 1 && (
@@ -56,22 +58,29 @@ export function Itinerary({ cityId, plan }: { cityId: string; plan: TripPlan }) 
           ))}
         </View>
       )}
+      <Button
+        variant="secondary"
+        icon={isEditing ? 'checkmark' : 'create-outline'}
+        label={t(isEditing ? 'planner.itinerary.editDone' : 'planner.itinerary.edit')}
+        onPress={() => setIsEditing(!isEditing)}
+        testID="plan-edit"
+      />
       {itinerary.map((day) => (
-        <DayPlan key={day.dayNumber} day={day} onRemove={removeStop} />
+        <DayPlan key={day.dayNumber} day={day} {...(isEditing && { editor: editorFor(day) })} />
       ))}
       {removed.length > 0 && (
         <View style={styles.removed}>
           <Text variant="label" color="secondary">
             {t('planner.itinerary.removedTitle')}
           </Text>
-          <View style={styles.removedChips}>
+          <View style={styles.chips}>
             {removed.map((stop) => (
               <Chip
                 key={stop.id}
                 icon="add"
                 label={stop.name}
                 accessibilityHint={t('planner.itinerary.restore', { name: stop.name })}
-                onPress={() => removeStop(stop.id)}
+                onPress={() => toggleStop(cityId, route.id, stop.id)}
                 testID={`plan-restore-${stop.id}`}
               />
             ))}

@@ -17,7 +17,7 @@ import type { TripPlan } from '@/features/planner';
 const TABS = ['itinerary', 'packing'] as const;
 type PlanTab = (typeof TABS)[number];
 
-/** "Your plan": the two-day plan and the packing list, one tab at a time. */
+/** "Your plan": the day plan and the packing list, one tab at a time. */
 export function TripPlanTabs({ cityId, plan }: { cityId: string; plan: TripPlan }) {
   const { t } = useTranslation();
   const styles = useThemedStyles(makeStyles);

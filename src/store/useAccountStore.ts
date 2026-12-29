@@ -9,7 +9,7 @@ type AccountState = {
   setAccount: (account: Account | null) => void;
 };
 
-/** Who is signed in. Memory only until there is a server to keep a session with. */
+/** Who is signed in. The membership client fills it and keeps the session itself. */
 export const useAccountStore = create<AccountState>()((set) => ({
   account: null,
   setAccount: (account) => set({ account }),

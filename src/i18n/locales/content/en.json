@@ -4,7 +4,34 @@
     "me": "Montenegro",
     "ba": "Bosnia and Herzegovina",
     "pt": "Portugal",
-    "ge": "Georgia"
+    "ge": "Georgia",
+    "it": "Italy",
+    "es": "Spain",
+    "fr": "France",
+    "cz": "Czechia",
+    "mk": "North Macedonia",
+    "ae": "United Arab Emirates",
+    "jo": "Jordan",
+    "ma": "Morocco",
+    "eg": "Egypt",
+    "za": "South Africa",
+    "jp": "Japan",
+    "th": "Thailand",
+    "id": "Indonesia",
+    "us": "United States",
+    "mx": "Mexico",
+    "br": "Brazil",
+    "pe": "Peru",
+    "au": "Australia",
+    "nz": "New Zealand",
+    "at": "Austria",
+    "gr": "Greece",
+    "nl": "Netherlands",
+    "gb": "United Kingdom",
+    "ch": "Switzerland",
+    "hu": "Hungary",
+    "kr": "South Korea",
+    "in": "India"
   },
   "vibes": {
     "sea": {
@@ -482,6 +509,1113 @@
         "churchkhela": {
           "name": "Churchkhela",
           "description": "Strings of walnuts dipped in grape must."
+        }
+      }
+    },
+    "rome": {
+      "summary": "Gelato, espresso and long evening walks among two-thousand-year-old stones.",
+      "stays": {
+        "monti": {
+          "name": "Monti",
+          "concept": "Streets of small shops and wine bars, a walk from the Colosseum."
+        },
+        "trastevere": {
+          "name": "Trastevere",
+          "concept": "A bohemian, ivy-covered quarter that comes alive at night."
+        }
+      },
+      "dishes": {
+        "carbonara": {
+          "name": "Carbonara",
+          "description": "Made with guanciale, egg and pecorino; never cream."
+        },
+        "suppli": {
+          "name": "Supplì",
+          "description": "Fried rice balls with melting mozzarella inside."
+        },
+        "maritozzo": {
+          "name": "Maritozzo",
+          "description": "A soft breakfast bun filled with whipped cream."
+        }
+      }
+    },
+    "barcelona": {
+      "summary": "Gaudí’s colourful architecture, tapas bars and a beach at the end of the street.",
+      "stays": {
+        "el-born": {
+          "name": "El Born",
+          "concept": "Narrow lanes, design shops and tapas at night."
+        },
+        "gracia": {
+          "name": "Gràcia",
+          "concept": "A village-like quarter where neighbours meet in the squares."
+        }
+      },
+      "dishes": {
+        "pa-amb-tomaquet": {
+          "name": "Pa amb tomàquet",
+          "description": "Toasted bread rubbed with tomato and olive oil."
+        },
+        "fideua": {
+          "name": "Fideuà",
+          "description": "A seafood pan made with short noodles instead of rice."
+        },
+        "crema-catalana": {
+          "name": "Crema catalana",
+          "description": "A custard scented with lemon and cinnamon under crisp caramel."
+        }
+      }
+    },
+    "paris": {
+      "summary": "Riverside booksellers, the world’s great museums and mornings that start with a croissant.",
+      "stays": {
+        "marais": {
+          "name": "Le Marais",
+          "concept": "Galleries, boutiques and an easy walk to the centre."
+        },
+        "montmartre": {
+          "name": "Montmartre",
+          "concept": "Stepped streets and views over the city."
+        }
+      },
+      "dishes": {
+        "croissant": {
+          "name": "Croissant",
+          "description": "Warm in the morning from a neighbourhood bakery."
+        },
+        "onion-soup": {
+          "name": "French onion soup",
+          "description": "Topped with bread and melted cheese."
+        },
+        "macaron": {
+          "name": "Macaron",
+          "description": "Almond biscuits with a thin shell and a creamy middle."
+        }
+      }
+    },
+    "prague": {
+      "summary": "Towers, bridges and misty mornings in a storybook Central European city.",
+      "stays": {
+        "mala-strana": {
+          "name": "Malá Strana",
+          "concept": "Baroque houses below the castle and quiet nights."
+        },
+        "vinohrady": {
+          "name": "Vinohrady",
+          "concept": "A local quarter of cafés and parks, a short tram ride from the centre."
+        }
+      },
+      "dishes": {
+        "svickova": {
+          "name": "Svíčková",
+          "description": "Beef in a creamy vegetable sauce with bread dumplings."
+        },
+        "goulash": {
+          "name": "Czech goulash",
+          "description": "A thick beef stew with slices of knedlík."
+        },
+        "chlebicky": {
+          "name": "Chlebíčky",
+          "description": "Small open sandwiches piled with toppings."
+        }
+      }
+    },
+    "ohrid": {
+      "summary": "Churches, an Ottoman bazaar and clear water on one of Europe’s oldest lakes.",
+      "stays": {
+        "old-town": {
+          "name": "Old Town",
+          "concept": "Small guesthouses with lake views; everything is on foot."
+        },
+        "sveti-stefan": {
+          "name": "Sveti Stefan",
+          "concept": "Quiet hotels near the beach, south of town."
+        }
+      },
+      "dishes": {
+        "tavce-gravce": {
+          "name": "Tavče gravče",
+          "description": "Spiced beans baked in an earthenware dish."
+        },
+        "ajvar": {
+          "name": "Ajvar",
+          "description": "A spread of roasted red peppers."
+        },
+        "gjomleze": {
+          "name": "Gjomleze",
+          "description": "A layered pie slowly baked in Ohrid style."
+        }
+      }
+    },
+    "dubai": {
+      "summary": "Skyscrapers, spice souks and a warm winter sea at the edge of the desert.",
+      "stays": {
+        "marina": {
+          "name": "Dubai Marina",
+          "concept": "High-rise hotels close to the beach and promenade."
+        },
+        "deira": {
+          "name": "Deira",
+          "concept": "A better-value district beside the old souks."
+        }
+      },
+      "dishes": {
+        "machboos": {
+          "name": "Machboos",
+          "description": "Meat or fish over spiced rice."
+        },
+        "luqaimat": {
+          "name": "Luqaimat",
+          "description": "Little dumplings in date syrup."
+        },
+        "karak": {
+          "name": "Karak tea",
+          "description": "Strong milky tea with cardamom."
+        }
+      }
+    },
+    "petra": {
+      "summary": "A rose-red city carved into rock, with a Mars-like desert just to the south.",
+      "stays": {
+        "wadi-musa": {
+          "name": "Wadi Musa",
+          "concept": "The town nearest the gate, with hotels for every budget."
+        },
+        "wadi-rum": {
+          "name": "Wadi Rum",
+          "concept": "Bedouin camps beneath the stars."
+        }
+      },
+      "dishes": {
+        "mansaf": {
+          "name": "Mansaf",
+          "description": "Lamb in yoghurt sauce over rice and flatbread."
+        },
+        "zarb": {
+          "name": "Zarb",
+          "description": "A Bedouin meal cooked in an oven under the sand."
+        },
+        "maqluba": {
+          "name": "Maqluba",
+          "description": "Rice with meat and vegetables, flipped out of the pot."
+        }
+      }
+    },
+    "marrakech": {
+      "summary": "Spice-scented souks and courtyard houses inside red walls, with the Atlas on the horizon.",
+      "stays": {
+        "medina": {
+          "name": "Medina",
+          "concept": "Traditional courtyard riads: busy outside, silent within."
+        },
+        "gueliz": {
+          "name": "Gueliz",
+          "concept": "The modern quarter of wide avenues and cafés."
+        }
+      },
+      "dishes": {
+        "tagine": {
+          "name": "Tagine",
+          "description": "A stew cooked slowly in a cone-lidded clay pot."
+        },
+        "tanjia": {
+          "name": "Tanjia",
+          "description": "Marrakesh’s own meat dish, cooked for hours in an urn in hammam embers."
+        },
+        "mint-tea": {
+          "name": "Mint tea",
+          "description": "Sweet green tea poured from a height."
+        }
+      }
+    },
+    "cairo": {
+      "summary": "From the shadow of the pyramids to bazaars of a thousand minarets, a city that never sleeps.",
+      "stays": {
+        "zamalek": {
+          "name": "Zamalek",
+          "concept": "Leafier, calmer streets on an island in the Nile."
+        },
+        "giza": {
+          "name": "Giza",
+          "concept": "Terraces facing the pyramids, far from the centre."
+        }
+      },
+      "dishes": {
+        "koshari": {
+          "name": "Koshari",
+          "description": "Rice, pasta, lentils and tomato sauce, Egypt’s street classic."
+        },
+        "ful": {
+          "name": "Ful medames",
+          "description": "Stewed fava beans with oil and cumin, a breakfast staple."
+        },
+        "molokhia": {
+          "name": "Molokhia",
+          "description": "A garlicky green-leaf soup served with rice."
+        }
+      }
+    },
+    "cape-town": {
+      "summary": "Ocean winds, penguins and vineyards beneath a giant flat-topped mountain.",
+      "stays": {
+        "sea-point": {
+          "name": "Sea Point",
+          "concept": "A seafront promenade and restaurants."
+        },
+        "gardens": {
+          "name": "Gardens",
+          "concept": "Boutique hotels at the foot of the mountain, near the centre."
+        }
+      },
+      "dishes": {
+        "bobotie": {
+          "name": "Bobotie",
+          "description": "Spiced mince baked with an egg topping."
+        },
+        "bunny-chow": {
+          "name": "Bunny chow",
+          "description": "A hollowed loaf filled with curry, originally from Durban."
+        },
+        "malva": {
+          "name": "Malva pudding",
+          "description": "An apricot sponge soaked in warm cream sauce."
+        }
+      }
+    },
+    "tokyo": {
+      "summary": "Neon crossings, quiet temples and one of the most ambitious food scenes on Earth.",
+      "stays": {
+        "asakusa": {
+          "name": "Asakusa",
+          "concept": "Old Tokyo atmosphere near the temple, with better-value hotels."
+        },
+        "shinjuku": {
+          "name": "Shinjuku",
+          "concept": "Trains in every direction and streets that glow at night."
+        }
+      },
+      "dishes": {
+        "ramen": {
+          "name": "Ramen",
+          "description": "Noodles in long-simmered broth, a different recipe in every shop."
+        },
+        "sushi": {
+          "name": "Edomae sushi",
+          "description": "Bite-sized sushi in the Tokyo style."
+        },
+        "monjayaki": {
+          "name": "Monjayaki",
+          "description": "A runny Tokyo pancake cooked on the table griddle."
+        }
+      }
+    },
+    "bangkok": {
+      "summary": "Golden temples, river boats and street kitchens still burning at midnight.",
+      "stays": {
+        "riverside": {
+          "name": "Riverside",
+          "concept": "Easy boat access to the temples and evening views."
+        },
+        "ari": {
+          "name": "Ari",
+          "concept": "A calm local neighbourhood known for its cafés."
+        }
+      },
+      "dishes": {
+        "pad-thai": {
+          "name": "Pad thai",
+          "description": "Stir-fried noodles with tamarind and peanuts."
+        },
+        "boat-noodles": {
+          "name": "Boat noodles",
+          "description": "Small bowls of dark, spiced broth."
+        },
+        "mango-sticky-rice": {
+          "name": "Mango sticky rice",
+          "description": "Coconut sticky rice with ripe mango."
+        }
+      }
+    },
+    "bali": {
+      "summary": "Rice terraces, temple incense and a sun that sets into the ocean.",
+      "stays": {
+        "ubud": {
+          "name": "Ubud",
+          "concept": "A centre of yoga and art among forest and rice fields."
+        },
+        "sanur": {
+          "name": "Sanur",
+          "concept": "A coastal town with calm water, good for families."
+        }
+      },
+      "dishes": {
+        "nasi-campur": {
+          "name": "Nasi campur",
+          "description": "Rice surrounded by small portions of many dishes."
+        },
+        "babi-guling": {
+          "name": "Babi guling",
+          "description": "Spit-roasted pork filled with spices, an island classic."
+        },
+        "sate-lilit": {
+          "name": "Sate lilit",
+          "description": "Spiced minced fish wrapped around lemongrass."
+        }
+      }
+    },
+    "new-york": {
+      "summary": "Every street feels like a film set: museums, musicals and hot pizza at 3 am.",
+      "stays": {
+        "lower-east": {
+          "name": "Lower East Side",
+          "concept": "Bars, galleries and small hotels near the subway."
+        },
+        "long-island-city": {
+          "name": "Long Island City",
+          "concept": "Skyline views, a few subway stops from Manhattan."
+        }
+      },
+      "dishes": {
+        "pizza-slice": {
+          "name": "A slice of pizza",
+          "description": "A thin slice, folded in half and eaten standing up."
+        },
+        "bagel": {
+          "name": "Bagel and lox",
+          "description": "With cream cheese, smoked salmon and capers."
+        },
+        "pastrami": {
+          "name": "Pastrami on rye",
+          "description": "Hot pastrami stacked high on rye."
+        }
+      }
+    },
+    "mexico-city": {
+      "summary": "Aztec ruins, giant murals and the best taco of your life on a street corner.",
+      "stays": {
+        "roma-norte": {
+          "name": "Roma Norte",
+          "concept": "Tree-lined streets, cafés and art deco buildings."
+        },
+        "coyoacan": {
+          "name": "Coyoacán",
+          "concept": "A calm, colourful former village around a colonial square."
+        }
+      },
+      "dishes": {
+        "tacos-al-pastor": {
+          "name": "Tacos al pastor",
+          "description": "Spit-roasted pork with pineapple and onion."
+        },
+        "chilaquiles": {
+          "name": "Chilaquiles",
+          "description": "Tortilla chips softened in salsa, a classic breakfast."
+        },
+        "churros": {
+          "name": "Churros",
+          "description": "Fried dough dipped in hot chocolate."
+        }
+      }
+    },
+    "rio": {
+      "summary": "Miles of beach between forested peaks, samba and a giant statue watching from above.",
+      "stays": {
+        "ipanema": {
+          "name": "Ipanema",
+          "concept": "A block or two from the beach, with plenty of restaurants."
+        },
+        "santa-teresa": {
+          "name": "Santa Teresa",
+          "concept": "Old mansions, studios and a yellow tram on the hill."
+        }
+      },
+      "dishes": {
+        "feijoada": {
+          "name": "Feijoada",
+          "description": "Black bean and pork stew, traditionally eaten on Saturdays."
+        },
+        "acai": {
+          "name": "Açaí bowl",
+          "description": "Icy purple berry purée with banana and granola."
+        },
+        "pao-de-queijo": {
+          "name": "Pão de queijo",
+          "description": "Warm cheese puffs made with cassava flour."
+        }
+      }
+    },
+    "cusco": {
+      "summary": "An Andean city built on Inca stones, and the gateway to Machu Picchu.",
+      "stays": {
+        "san-blas": {
+          "name": "San Blas",
+          "concept": "A steep old quarter of workshops and views."
+        },
+        "ollantaytambo": {
+          "name": "Ollantaytambo",
+          "concept": "Lower down in the Sacred Valley, by the Machu Picchu train."
+        }
+      },
+      "dishes": {
+        "lomo-saltado": {
+          "name": "Lomo saltado",
+          "description": "Beef stir-fried with soy, onions and chips, a Chinese-Peruvian classic."
+        },
+        "quinoa-soup": {
+          "name": "Quinoa soup",
+          "description": "Light and full of vegetables, good at altitude."
+        },
+        "chicha-morada": {
+          "name": "Chicha morada",
+          "description": "A spiced, alcohol-free drink made from purple corn."
+        }
+      }
+    },
+    "sydney": {
+      "summary": "A sail-roofed opera house, ocean pools and long walks around the harbour.",
+      "stays": {
+        "surry-hills": {
+          "name": "Surry Hills",
+          "concept": "A central quarter known for cafés and restaurants."
+        },
+        "manly": {
+          "name": "Manly",
+          "concept": "On the ocean, with a ferry ride to the centre."
+        }
+      },
+      "dishes": {
+        "flat-white": {
+          "name": "Flat white and avocado toast",
+          "description": "The fixed pair of a Sydney breakfast."
+        },
+        "meat-pie": {
+          "name": "Meat pie",
+          "description": "A hot hand-held pie with tomato sauce."
+        },
+        "barramundi": {
+          "name": "Barramundi",
+          "description": "A local fish grilled with crisp skin."
+        }
+      }
+    },
+    "queenstown": {
+      "summary": "The adventure capital of the world, on a lake ringed by snowy mountains.",
+      "stays": {
+        "lakefront": {
+          "name": "Lakefront",
+          "concept": "Lake-view hotels within walking distance of everything."
+        },
+        "arrowtown": {
+          "name": "Arrowtown",
+          "concept": "A quiet old gold town twenty minutes away."
+        }
+      },
+      "dishes": {
+        "fergburger": {
+          "name": "Queenstown burger",
+          "description": "The town’s famous burger, always with a queue."
+        },
+        "lamb": {
+          "name": "Otago lamb",
+          "description": "Slow-cooked, with a local pinot noir."
+        },
+        "pavlova": {
+          "name": "Pavlova",
+          "description": "Crisp meringue with cream and kiwi fruit."
+        }
+      }
+    },
+    "positano": {
+      "summary": "Pastel houses tumbling down a cliff to the sea, the scent of lemons and coves reached by boat.",
+      "stays": {
+        "center": {
+          "name": "Central Positano",
+          "concept": "Stepped lanes and sea views; pack light."
+        },
+        "praiano": {
+          "name": "Praiano",
+          "concept": "The next village: calmer, better value, a short bus ride away."
+        }
+      },
+      "dishes": {
+        "delizia-limone": {
+          "name": "Delizia al limone",
+          "description": "A cream-filled sponge made with Amalfi lemons."
+        },
+        "scialatielli": {
+          "name": "Scialatielli",
+          "description": "Short, thick fresh pasta with seafood."
+        },
+        "limoncello": {
+          "name": "Limoncello",
+          "description": "Lemon liqueur served ice-cold after a meal."
+        }
+      }
+    },
+    "hallstatt": {
+      "summary": "An Alpine village straight from a postcard, with mountains mirrored in the lake.",
+      "stays": {
+        "village": {
+          "name": "The village",
+          "concept": "A handful of wooden hotels on the lake; book months ahead."
+        },
+        "obertraun": {
+          "name": "Obertraun",
+          "concept": "Across the lake, quieter and better value."
+        }
+      },
+      "dishes": {
+        "reinanke": {
+          "name": "Lake whitefish",
+          "description": "Fish from Lake Hallstatt fried in butter."
+        },
+        "kaiserschmarrn": {
+          "name": "Kaiserschmarrn",
+          "description": "Fluffy shredded pancake with plum compote."
+        },
+        "kasnocken": {
+          "name": "Kasnocken",
+          "description": "Little cheese dumplings served in the pan."
+        }
+      }
+    },
+    "vienna": {
+      "summary": "Imperial palaces, waltzes and coffeehouses made for sitting for hours.",
+      "stays": {
+        "neubau": {
+          "name": "Neubau",
+          "concept": "Design shops and cafés beside the museum quarter."
+        },
+        "leopoldstadt": {
+          "name": "Leopoldstadt",
+          "concept": "Near the Prater, a few metro stops from the centre."
+        }
+      },
+      "dishes": {
+        "schnitzel": {
+          "name": "Wiener schnitzel",
+          "description": "Thinly pounded veal, fried crisp."
+        },
+        "sachertorte": {
+          "name": "Sachertorte",
+          "description": "Dense chocolate cake with apricot jam."
+        },
+        "melange": {
+          "name": "Wiener Melange",
+          "description": "Viennese coffee with milk foam, served with a glass of water."
+        }
+      }
+    },
+    "venice": {
+      "summary": "A city without cars whose streets are water; getting lost is the plan.",
+      "stays": {
+        "cannaregio": {
+          "name": "Cannaregio",
+          "concept": "Lived-in canalsides that are lively in the evening."
+        },
+        "dorsoduro": {
+          "name": "Dorsoduro",
+          "concept": "Galleries and student squares with calmer nights."
+        }
+      },
+      "dishes": {
+        "cicchetti": {
+          "name": "Cicchetti",
+          "description": "Small bites eaten standing in wine bars."
+        },
+        "sarde-in-saor": {
+          "name": "Sarde in saor",
+          "description": "Sweet-and-sour sardines with onion, raisins and pine nuts."
+        },
+        "risotto-nero": {
+          "name": "Squid-ink risotto",
+          "description": "A lagoon classic, jet black and full of the sea."
+        }
+      }
+    },
+    "santorini": {
+      "summary": "White houses and blue domes on the rim of a volcano, with sunsets to remember.",
+      "stays": {
+        "oia": {
+          "name": "Oia",
+          "concept": "Cave hotels over the caldera, the most romantic and most expensive corner."
+        },
+        "perissa": {
+          "name": "Perissa",
+          "concept": "Better-value guesthouses by the black-sand beach."
+        }
+      },
+      "dishes": {
+        "fava": {
+          "name": "Santorini fava",
+          "description": "A silky purée of the island’s yellow split peas."
+        },
+        "tomatokeftedes": {
+          "name": "Tomato fritters",
+          "description": "Crisp fritters made with cherry tomatoes."
+        },
+        "assyrtiko": {
+          "name": "Assyrtiko",
+          "description": "A mineral white wine grown in volcanic soil."
+        }
+      }
+    },
+    "amsterdam": {
+      "summary": "Canals, bicycles and leaning gabled houses around world-class museums.",
+      "stays": {
+        "jordaan": {
+          "name": "Jordaan",
+          "concept": "Small canalside hotels, galleries and cafés."
+        },
+        "noord": {
+          "name": "Noord",
+          "concept": "Across the water by free ferry, with new places in an old shipyard."
+        }
+      },
+      "dishes": {
+        "stroopwafel": {
+          "name": "Stroopwafel",
+          "description": "A warm thin waffle filled with caramel."
+        },
+        "haring": {
+          "name": "Dutch herring",
+          "description": "Herring with onion and pickles from a street stall."
+        },
+        "rijsttafel": {
+          "name": "Rijsttafel",
+          "description": "An Indonesian feast of many small dishes."
+        }
+      }
+    },
+    "london": {
+      "summary": "Vast free museums, market stalls and a different world on every corner.",
+      "stays": {
+        "south-bank": {
+          "name": "South Bank",
+          "concept": "On the Thames, within a walk of most sights."
+        },
+        "shoreditch": {
+          "name": "Shoreditch",
+          "concept": "Street art, bars and markets."
+        }
+      },
+      "dishes": {
+        "sunday-roast": {
+          "name": "Sunday roast",
+          "description": "A pub classic with roast potatoes and Yorkshire pudding."
+        },
+        "afternoon-tea": {
+          "name": "Afternoon tea",
+          "description": "Sandwiches, scones and cakes on a tiered stand."
+        },
+        "salt-beef-bagel": {
+          "name": "Salt beef bagel",
+          "description": "The Brick Lane bagel classic, day and night."
+        }
+      }
+    },
+    "interlaken": {
+      "summary": "The Swiss Alps between two turquoise lakes, beneath snow-capped giants.",
+      "stays": {
+        "center": {
+          "name": "Central Interlaken",
+          "concept": "Where the trains meet, with easy access to every peak."
+        },
+        "lauterbrunnen": {
+          "name": "Lauterbrunnen",
+          "concept": "Wooden chalets in the valley of waterfalls."
+        }
+      },
+      "dishes": {
+        "fondue": {
+          "name": "Cheese fondue",
+          "description": "Bread dipped in melted mountain cheese."
+        },
+        "rosti": {
+          "name": "Rösti",
+          "description": "Crisp grated potato topped with egg or cheese."
+        },
+        "alplermagronen": {
+          "name": "Älplermagronen",
+          "description": "Macaroni, potato and cream with apple sauce."
+        }
+      }
+    },
+    "budapest": {
+      "summary": "Lit-up bridges, thermal baths and ruin bars on both banks of the Danube.",
+      "stays": {
+        "jewish-quarter": {
+          "name": "Jewish Quarter",
+          "concept": "In the middle of the ruin bars; lively at night."
+        },
+        "buda": {
+          "name": "The Buda side",
+          "concept": "Quiet streets below the castle."
+        }
+      },
+      "dishes": {
+        "gulyas": {
+          "name": "Goulash soup",
+          "description": "A paprika-rich beef soup."
+        },
+        "langos": {
+          "name": "Lángos",
+          "description": "Fried dough with sour cream and cheese."
+        },
+        "kurtos": {
+          "name": "Chimney cake",
+          "description": "A sweet spiral cake baked over embers."
+        }
+      }
+    },
+    "kyoto": {
+      "summary": "A thousand red gates, a bamboo forest and wooden lanes that smell of tea.",
+      "stays": {
+        "gion": {
+          "name": "Gion",
+          "concept": "A ryokan stay among traditional houses."
+        },
+        "kyoto-station": {
+          "name": "Kyoto Station",
+          "concept": "Better-value hotels close to trains and buses."
+        }
+      },
+      "dishes": {
+        "kaiseki": {
+          "name": "Kaiseki",
+          "description": "A many-course meal that follows the season."
+        },
+        "yudofu": {
+          "name": "Yudofu",
+          "description": "Simmered tofu from the temple kitchen."
+        },
+        "matcha": {
+          "name": "Matcha sweets",
+          "description": "Ice cream and parfaits made with Uji tea."
+        }
+      }
+    },
+    "seoul": {
+      "summary": "Palaces, street food, K-pop and neighbourhoods that never close.",
+      "stays": {
+        "hongdae": {
+          "name": "Hongdae",
+          "concept": "A university quarter of music, cafés and nightlife."
+        },
+        "bukchon": {
+          "name": "Bukchon",
+          "concept": "The place to stay in a traditional hanok."
+        }
+      },
+      "dishes": {
+        "korean-bbq": {
+          "name": "Korean barbecue",
+          "description": "Meat grilled at the table and wrapped in lettuce."
+        },
+        "bibimbap": {
+          "name": "Bibimbap",
+          "description": "Rice, vegetables, egg and chilli paste."
+        },
+        "tteokbokki": {
+          "name": "Tteokbokki",
+          "description": "Chewy rice cakes in a spicy sauce."
+        }
+      }
+    },
+    "jaipur": {
+      "summary": "Pink façades, mirrored palaces and dazzling textile bazaars.",
+      "stays": {
+        "old-city": {
+          "name": "The Pink City",
+          "concept": "Stay in old mansions called havelis among the bazaars."
+        },
+        "civil-lines": {
+          "name": "Civil Lines",
+          "concept": "Wider, calmer streets and hotels with gardens."
+        }
+      },
+      "dishes": {
+        "dal-baati": {
+          "name": "Dal baati churma",
+          "description": "Lentils, baked bread balls and sweet crumble, a Rajasthani classic."
+        },
+        "laal-maas": {
+          "name": "Laal maas",
+          "description": "Fiery lamb cooked with red chillies."
+        },
+        "lassi": {
+          "name": "Lassi",
+          "description": "A thick yoghurt drink in a clay cup."
+        }
+      }
+    },
+    "antalya": {
+      "summary": "An old harbour on the cliffs, ancient cities and waterfalls that fall into the sea.",
+      "stays": {
+        "kaleici": {
+          "name": "Kaleiçi",
+          "concept": "Boutique hotels in old courtyard houses, everything on foot."
+        },
+        "konyaalti": {
+          "name": "Konyaaltı",
+          "concept": "Across from the long beach, good for families."
+        }
+      },
+      "dishes": {
+        "piyaz-antalya": {
+          "name": "Piyaz with tahini",
+          "description": "White beans in a tahini sauce, the Antalya way."
+        },
+        "sis-kofte": {
+          "name": "Şiş köfte",
+          "description": "Grilled meatballs, always served with piyaz."
+        },
+        "bergamot": {
+          "name": "Bergamot jam",
+          "description": "A fragrant breakfast classic of Antalya."
+        }
+      }
+    },
+    "trabzon": {
+      "summary": "A monastery clinging to the rock, misty lakes and a Black Sea table.",
+      "stays": {
+        "ortahisar": {
+          "name": "Ortahisar",
+          "concept": "In the city centre, near the bazaar and the shore."
+        },
+        "uzungol": {
+          "name": "Uzungöl",
+          "concept": "Wooden bungalows by the lake."
+        }
+      },
+      "dishes": {
+        "akcaabat-kofte": {
+          "name": "Akçaabat köfte",
+          "description": "Garlicky grilled meatballs with beans and ayran."
+        },
+        "kuymak": {
+          "name": "Kuymak",
+          "description": "Cornmeal, butter and stretchy cheese."
+        },
+        "laz-boregi": {
+          "name": "Laz böreği",
+          "description": "A crisp syrupy pastry filled with custard."
+        }
+      }
+    },
+    "pamukkale": {
+      "summary": "Pure white travertines, an ancient pool and balloons overhead.",
+      "stays": {
+        "village": {
+          "name": "Pamukkale village",
+          "concept": "Family guesthouses at the foot of the travertines."
+        },
+        "karahayit": {
+          "name": "Karahayıt",
+          "concept": "Thermal hotels beside the red springs."
+        }
+      },
+      "dishes": {
+        "denizli-kebabi": {
+          "name": "Denizli kebab",
+          "description": "Oven-roasted lamb eaten with the hands."
+        },
+        "zafer-gazozu": {
+          "name": "Zafer gazoz",
+          "description": "Denizli’s own local soda."
+        },
+        "keskek-denizli": {
+          "name": "Keşkek",
+          "description": "A wedding dish of pounded wheat and meat."
+        }
+      }
+    },
+    "gaziantep": {
+      "summary": "UNESCO’s city of gastronomy: baklava, coppersmiths and world-famous mosaics.",
+      "stays": {
+        "bey": {
+          "name": "Bey Mahallesi",
+          "concept": "Boutique hotels in stone courtyard houses."
+        },
+        "kale": {
+          "name": "Around the castle",
+          "concept": "Right among the bazaars and caravanserais."
+        }
+      },
+      "dishes": {
+        "baklava": {
+          "name": "Antep baklava",
+          "description": "Forty layers, Antep pistachio and clarified butter."
+        },
+        "beyran": {
+          "name": "Beyran",
+          "description": "A spicy lamb soup eaten for breakfast."
+        },
+        "katmer": {
+          "name": "Katmer",
+          "description": "A paper-thin breakfast pastry with cream and pistachio."
+        }
+      }
+    },
+    "sanliurfa": {
+      "summary": "Twelve thousand years at Göbeklitepe, a sacred pool and the music of sıra nights.",
+      "stays": {
+        "old-town": {
+          "name": "Old Town",
+          "concept": "Rooms around courtyards in old stone mansions."
+        },
+        "halfeti": {
+          "name": "Halfeti",
+          "concept": "Quiet stone houses on the Euphrates."
+        }
+      },
+      "dishes": {
+        "cig-kofte": {
+          "name": "Çiğ köfte",
+          "description": "Bulgur kneaded with isot pepper, the star of a sıra night."
+        },
+        "urfa-kebabi": {
+          "name": "Urfa kebab",
+          "description": "Mild hand-minced lamb on a skewer."
+        },
+        "sillik": {
+          "name": "Şıllık",
+          "description": "Walnut-filled crêpes in syrup."
+        }
+      }
+    },
+    "eskisehir": {
+      "summary": "Gondolas on the Porsuk, the painted houses of Odunpazarı and student-town energy.",
+      "stays": {
+        "odunpazari": {
+          "name": "Odunpazarı",
+          "concept": "Stay in restored wooden mansions."
+        },
+        "adalar": {
+          "name": "Adalar",
+          "concept": "By the Porsuk, among the cafés and bars."
+        }
+      },
+      "dishes": {
+        "ci-borek": {
+          "name": "Çibörek",
+          "description": "A juicy, crisp fried pastry from the Crimean Tatars."
+        },
+        "balaban": {
+          "name": "Balaban kebab",
+          "description": "Meatballs over bread with yoghurt and tomato sauce."
+        },
+        "met-helvasi": {
+          "name": "Met helva",
+          "description": "A flaky helva unique to Eskişehir."
+        }
+      }
+    },
+    "amasra": {
+      "summary": "A castle, fish suppers and small coves on a Black Sea peninsula.",
+      "stays": {
+        "kaleici": {
+          "name": "Inside the castle",
+          "concept": "Sea-view guesthouses inside the walls."
+        },
+        "cakraz": {
+          "name": "Çakraz",
+          "concept": "A quiet village beside a sandy beach."
+        }
+      },
+      "dishes": {
+        "amasra-salatasi": {
+          "name": "Amasra salad",
+          "description": "A giant salad of more than twenty ingredients."
+        },
+        "hamsi": {
+          "name": "Anchovies and horse mackerel",
+          "description": "Dusted in cornmeal and pan-fried."
+        },
+        "pumpum": {
+          "name": "Pumpum soup",
+          "description": "A local Bartın soup made with cornmeal."
+        }
+      }
+    },
+    "van": {
+      "summary": "An island church on Türkiye’s largest lake, a Urartian fortress and a legendary breakfast.",
+      "stays": {
+        "center": {
+          "name": "Central Van",
+          "concept": "Close to breakfast street and the bazaar."
+        },
+        "edremit": {
+          "name": "Edremit",
+          "concept": "On the lake with sunset views."
+        }
+      },
+      "dishes": {
+        "van-kahvaltisi": {
+          "name": "Van breakfast",
+          "description": "Herbed cheese, murtuğa, kavut, honey and cream."
+        },
+        "inci-kefali": {
+          "name": "Pearl mullet",
+          "description": "A fish found only in the Lake Van basin."
+        },
+        "keledos": {
+          "name": "Keledoş",
+          "description": "Wheat, chickpeas, wild herbs and dried yoghurt."
+        }
+      }
+    },
+    "datca": {
+      "summary": "Almond trees, cove after cove and an ancient city where two seas meet.",
+      "stays": {
+        "eski-datca": {
+          "name": "Eski Datça",
+          "concept": "Small hotels in stone houses and bougainvillea lanes."
+        },
+        "palamutbuku": {
+          "name": "Palamutbükü",
+          "concept": "Right beside the long pebble beach."
+        }
+      },
+      "dishes": {
+        "badem": {
+          "name": "Datça almonds",
+          "description": "Served fresh on ice or baked into cookies."
+        },
+        "ot-kavurma": {
+          "name": "Aegean greens",
+          "description": "Wild greens sautéed in olive oil."
+        },
+        "ahtapot": {
+          "name": "Grilled octopus",
+          "description": "A classic of the cove restaurants."
+        }
+      }
+    },
+    "bursa": {
+      "summary": "The first Ottoman capital: silk caravanserais, thermal baths and snowy Uludağ.",
+      "stays": {
+        "cekirge": {
+          "name": "Çekirge",
+          "concept": "Historic hotels with thermal water."
+        },
+        "uludag": {
+          "name": "Uludağ",
+          "concept": "At the foot of the ski runs in winter."
+        }
+      },
+      "dishes": {
+        "iskender": {
+          "name": "İskender kebab",
+          "description": "Döner over bread with tomato sauce and sizzling butter."
+        },
+        "kestane-sekeri": {
+          "name": "Candied chestnuts",
+          "description": "Made with Uludağ chestnuts, also dipped in chocolate."
+        },
+        "inegol": {
+          "name": "İnegöl köfte",
+          "description": "Tender grilled meatballs without spices."
         }
       }
     }
@@ -1014,6 +2148,1318 @@
         "1": "The city card works on the cable car.",
         "2": "It gets crowded at sunset."
       }
+    },
+    "rome-colosseum": {
+      "title": "The Colosseum and Roman Forum",
+      "description": "A morning from the gladiators’ arena to the road the emperors walked.",
+      "tips": {
+        "1": "Buy a timed ticket in advance; the queue at the gate is long.",
+        "2": "There is little shade in the Forum; bring water and a hat."
+      }
+    },
+    "rome-vatican": {
+      "title": "The Vatican Museums and Sistine Chapel",
+      "description": "Walk the gallery of maps, then stand beneath Michelangelo’s ceiling.",
+      "tips": {
+        "1": "Shoulders and knees must be covered.",
+        "2": "Photography is not allowed in the Sistine Chapel."
+      }
+    },
+    "rome-trastevere-evening": {
+      "title": "An evening in Trastevere",
+      "description": "Pick a trattoria on the cobbled lanes and linger in the square.",
+      "tips": {
+        "1": "Dinner usually starts after 8 pm.",
+        "2": "Two streets away from the main square, prices drop."
+      }
+    },
+    "rome-trevi-walk": {
+      "title": "A walk of fountains and squares",
+      "description": "From Trevi to the Pantheon and Navona, all on foot.",
+      "tips": {
+        "1": "Around 7 am is the calmest time at Trevi.",
+        "2": "The street fountains are drinkable; refill your bottle."
+      }
+    },
+    "barcelona-sagrada-familia": {
+      "title": "Sagrada Família",
+      "description": "Gaudí’s light-filled basilica, rising for more than a century.",
+      "tips": {
+        "1": "Tickets may not be sold at the door; pick a time online.",
+        "2": "The stained glass glows best in the morning and near sunset."
+      }
+    },
+    "barcelona-park-guell": {
+      "title": "Park Güell",
+      "description": "Look over the whole city and the sea from mosaic benches.",
+      "tips": {
+        "1": "The monumental area has timed, paid entry.",
+        "2": "The hill is steep; take a bus up and walk down."
+      }
+    },
+    "barcelona-tapas-night": {
+      "title": "A tapas night in El Born",
+      "description": "Small plates, vermouth and busy counters from bar to bar.",
+      "tips": {
+        "1": "Order a plate or two at each bar, then move on.",
+        "2": "Keep your bag in front of you; pickpockets are common."
+      }
+    },
+    "barcelona-barceloneta": {
+      "title": "The sea at Barceloneta",
+      "description": "Step off the metro, reach the sand in minutes and walk the shore.",
+      "tips": {
+        "1": "Early mornings are far calmer in summer.",
+        "2": "Do not leave valuables alone on the sand."
+      }
+    },
+    "paris-louvre": {
+      "title": "A morning at the Louvre",
+      "description": "From the Mona Lisa to the Egyptian halls, the world’s most visited museum.",
+      "tips": {
+        "1": "Book a timed ticket and pick three sections at most.",
+        "2": "The museum is closed on Tuesdays."
+      }
+    },
+    "paris-eiffel-sunset": {
+      "title": "Sunset at the Eiffel Tower",
+      "description": "Watch from the lawns as the tower sparkles on the hour after dark.",
+      "tips": {
+        "1": "To go up, book tickets weeks ahead.",
+        "2": "The best photos are from the Trocadéro side."
+      }
+    },
+    "paris-montmartre": {
+      "title": "The steps of Montmartre",
+      "description": "The painters’ square, a vineyard and all of Paris from the white basilica.",
+      "tips": {
+        "1": "The streets are nearly empty before 9 am.",
+        "2": "If you are tired, the funicular takes a transit ticket."
+      }
+    },
+    "paris-marais-food": {
+      "title": "Markets and patisseries in the Marais",
+      "description": "Lunch at the oldest covered market in Paris, then a patisserie crawl.",
+      "tips": {
+        "1": "The market is closed on Mondays.",
+        "2": "Go before noon for the popular stalls."
+      }
+    },
+    "prague-charles-bridge": {
+      "title": "Charles Bridge at dawn",
+      "description": "Look over the misty Vltava and the castle from among thirty statues.",
+      "tips": {
+        "1": "The bridge is almost empty at sunrise.",
+        "2": "Climb the bridge tower for the view from above."
+      }
+    },
+    "prague-castle": {
+      "title": "Prague Castle and Golden Lane",
+      "description": "St Vitus Cathedral, palace courtyards and tiny coloured houses.",
+      "tips": {
+        "1": "There is a security check at the gate; go early.",
+        "2": "The ticket is valid for two days."
+      }
+    },
+    "prague-riverside-night": {
+      "title": "A riverside night at Náplavka",
+      "description": "Boat bars, music and a sunset crowd on the bank of the Vltava.",
+      "tips": {
+        "1": "It comes alive in warm weather and is quiet in winter.",
+        "2": "On Saturday mornings a farmers’ market is held here."
+      }
+    },
+    "prague-old-town": {
+      "title": "The Old Town and Astronomical Clock",
+      "description": "Wait for the hour before a clock that has run since 1410.",
+      "tips": {
+        "1": "The show is short; take your place a few minutes early.",
+        "2": "Restaurants on the square are pricey; try the side streets."
+      }
+    },
+    "ohrid-kaneo": {
+      "title": "Sunset at Kaneo",
+      "description": "A small church on a cliff above the lake with an orange horizon behind.",
+      "tips": {
+        "1": "Reach it on foot along the lakeside boardwalk.",
+        "2": "The best photo is from the path above the church."
+      }
+    },
+    "ohrid-saint-naum": {
+      "title": "By boat to Saint Naum",
+      "description": "A boat down the lake, a monastery with peacocks and green spring water.",
+      "tips": {
+        "1": "Ask for the return boat’s time as you get off.",
+        "2": "Rowing boat tours on the springs cost extra."
+      }
+    },
+    "ohrid-old-town": {
+      "title": "The old town and its churches",
+      "description": "Medieval frescoes, an ancient theatre and steep stone streets.",
+      "tips": {
+        "1": "Some churches take cash only.",
+        "2": "Wear shoes with grip; the stones are polished smooth."
+      }
+    },
+    "ohrid-galicica-hike": {
+      "title": "Two lakes from Galičica",
+      "description": "From the ridge, Lake Ohrid on one side and Prespa on the other.",
+      "tips": {
+        "1": "There is no public transport; arrange a car or a tour.",
+        "2": "It is windy on top; bring a jacket even in summer."
+      }
+    },
+    "dubai-burj-khalifa": {
+      "title": "The top of Burj Khalifa",
+      "description": "See desert, sea and lights from the tallest building in the world.",
+      "tips": {
+        "1": "Sunset slots cost more and sell out early.",
+        "2": "The fountain show below is free in the evenings."
+      }
+    },
+    "dubai-desert-safari": {
+      "title": "A desert safari",
+      "description": "Sunset among the dunes, then dinner beneath the stars.",
+      "tips": {
+        "1": "If you get carsick, choose a tour without dune driving.",
+        "2": "The desert cools at night; bring a light jacket."
+      }
+    },
+    "dubai-old-souks": {
+      "title": "The old souks by the Creek",
+      "description": "Cross by abra boat and wander between saffron and gold windows.",
+      "tips": {
+        "1": "Haggling is normal; the first price is not the last.",
+        "2": "Carry small change for the abra."
+      }
+    },
+    "dubai-beach-day": {
+      "title": "A day at Kite Beach",
+      "description": "Pale sand, a long promenade and the sail-shaped hotel in the distance.",
+      "tips": {
+        "1": "Summer midday heat can be dangerous; go in the morning.",
+        "2": "Swimwear is fine on the beach; cover up elsewhere."
+      }
+    },
+    "petra-treasury": {
+      "title": "Through the Siq to the Treasury",
+      "description": "A forty-metre façade that opens suddenly at the end of a narrow gorge.",
+      "tips": {
+        "1": "Enter as the gate opens; crowds arrive an hour later.",
+        "2": "If you stay a few nights, check whether the Jordan Pass pays off."
+      }
+    },
+    "petra-monastery": {
+      "title": "800 steps to the Monastery",
+      "description": "Climb rock-cut stairs to one of the largest façades in Petra.",
+      "tips": {
+        "1": "In the afternoon the façade is sunlit and the path shaded.",
+        "2": "Carry at least a litre of water."
+      }
+    },
+    "petra-wadi-rum": {
+      "title": "Desert and stars in Wadi Rum",
+      "description": "A jeep ride over red sand, rock bridges and a night at camp.",
+      "tips": {
+        "1": "It is about two hours by car from Petra.",
+        "2": "Winter nights are very cold; dress warmly."
+      }
+    },
+    "petra-little-petra": {
+      "title": "Little Petra",
+      "description": "Rock-cut rooms in a short gorge, away from the crowds.",
+      "tips": {
+        "1": "It is a short taxi ride from Wadi Musa.",
+        "2": "Climb to the view at the end of the steps."
+      }
+    },
+    "marrakech-jemaa": {
+      "title": "An evening on Jemaa el-Fnaa",
+      "description": "Smoke rises at sunset as food stalls, musicians and storytellers fill the square.",
+      "tips": {
+        "1": "Watch the crowd from a café terrace first.",
+        "2": "Performers expect a tip if you take photos."
+      }
+    },
+    "marrakech-souks": {
+      "title": "The maze of souks",
+      "description": "Leather, copper, rugs and spices, with a different craft on every lane.",
+      "tips": {
+        "1": "Haggling is part of shopping; take your time.",
+        "2": "Download an offline map; it is easy to get lost."
+      }
+    },
+    "marrakech-majorelle": {
+      "title": "Majorelle Garden",
+      "description": "Cobalt-blue walls, giant cacti and shaded pools.",
+      "tips": {
+        "1": "Tickets are sold online for a chosen time.",
+        "2": "Go at opening time for photos without crowds."
+      }
+    },
+    "marrakech-atlas-day": {
+      "title": "A day in the Atlas Mountains",
+      "description": "Walk walnut-lined paths to Berber villages below Toubkal.",
+      "tips": {
+        "1": "It is about an hour and a half by car from Marrakesh.",
+        "2": "There can be snow in winter; wear closed shoes."
+      }
+    },
+    "cairo-pyramids": {
+      "title": "The Pyramids of Giza and the Sphinx",
+      "description": "Walk up to the last standing wonder of the ancient world.",
+      "tips": {
+        "1": "Go at opening time; there is no shade at noon.",
+        "2": "Agree on the price first if you accept a camel or horse ride."
+      }
+    },
+    "cairo-khan-el-khalili": {
+      "title": "An evening in Khan el-Khalili",
+      "description": "Copper lamps, silver and coffeehouses open for centuries.",
+      "tips": {
+        "1": "Prices drop once you leave the main lane.",
+        "2": "Most shops are closed on Friday mornings."
+      }
+    },
+    "cairo-grand-museum": {
+      "title": "The Grand Egyptian Museum",
+      "description": "Colossal statues and Tutankhamun’s treasures beside the pyramids.",
+      "tips": {
+        "1": "Buy the ticket online with an entry time.",
+        "2": "Allow at least three hours; it is tiring on the same day as the pyramids."
+      }
+    },
+    "cairo-nile-felucca": {
+      "title": "A sunset felucca on the Nile",
+      "description": "Leave the city noise behind on an engineless sailboat.",
+      "tips": {
+        "1": "The price is per boat and per hour; agree before boarding.",
+        "2": "Without wind the boat is slow, so keep the evening free."
+      }
+    },
+    "cape-town-table-mountain": {
+      "title": "Table Mountain",
+      "description": "Ride the cable car or hike to the plateau above city and ocean.",
+      "tips": {
+        "1": "The cable car stops in strong wind; go on your first clear day.",
+        "2": "If you hike, do not go alone and carry plenty of water."
+      }
+    },
+    "cape-town-penguins": {
+      "title": "The penguins of Boulders",
+      "description": "Watch African penguins nesting among granite boulders.",
+      "tips": {
+        "1": "Stay on the boardwalk and never touch the penguins.",
+        "2": "Early morning has better light and fewer people."
+      }
+    },
+    "cape-town-winelands": {
+      "title": "The Cape Winelands",
+      "description": "Wine estates between the mountains of Stellenbosch and Franschhoek, tastings and a long lunch.",
+      "tips": {
+        "1": "Do not taste and drive; book a wine tram, bus or driver.",
+        "2": "Reserve lunch at popular estates."
+      }
+    },
+    "cape-town-bo-kaap": {
+      "title": "The painted houses of Bo-Kaap",
+      "description": "Bright façades, Cape Malay cooking and the oldest mosque in the city.",
+      "tips": {
+        "1": "These are private homes; ask before posing on doorsteps.",
+        "2": "You can join a Cape Malay cooking class."
+      }
+    },
+    "tokyo-sensoji": {
+      "title": "Asakusa and Sensō-ji",
+      "description": "Pass beneath the giant red lantern to Tokyo’s oldest temple.",
+      "tips": {
+        "1": "It is beautifully lit and calm at night.",
+        "2": "Eat snacks in front of the stall rather than while walking."
+      }
+    },
+    "tokyo-shibuya-night": {
+      "title": "The lights of Shibuya",
+      "description": "One of the busiest crossings in the world, then an izakaya in the back lanes.",
+      "tips": {
+        "1": "See the crossing from above from a nearby terrace.",
+        "2": "The last trains run around midnight; check the time."
+      }
+    },
+    "tokyo-tsukiji-breakfast": {
+      "title": "Breakfast at Tsukiji",
+      "description": "Grilled scallops, omelette skewers and stalls of very fresh sushi.",
+      "tips": {
+        "1": "Come between 8 and 10 am; it winds down after lunch.",
+        "2": "Many stalls close on Sundays and some Wednesdays."
+      }
+    },
+    "tokyo-meiji-shrine": {
+      "title": "The forest of Meiji Shrine",
+      "description": "A silent forest behind huge wooden gates in the middle of the city.",
+      "tips": {
+        "1": "It is customary to bow slightly at the gate.",
+        "2": "It is right by Harajuku station, so combine the two."
+      }
+    },
+    "bangkok-grand-palace": {
+      "title": "The Grand Palace and Emerald Buddha",
+      "description": "Golden roofs, glass mosaics and the country’s most sacred statue.",
+      "tips": {
+        "1": "Shoulders and knees must be covered.",
+        "2": "Ignore anyone who says the palace is closed today; it is a known scam."
+      }
+    },
+    "bangkok-street-food": {
+      "title": "Street food on Yaowarat",
+      "description": "Wok flames and pavement tables beneath neon signs.",
+      "tips": {
+        "1": "Choose busy stalls with a quick turnover.",
+        "2": "Say “mai phet” for not spicy."
+      }
+    },
+    "bangkok-wat-arun": {
+      "title": "Wat Arun from the river",
+      "description": "See its porcelain-covered towers at sunset from the river or the far bank.",
+      "tips": {
+        "1": "The cross-river ferry is cheap and frequent.",
+        "2": "The steps are steep; hold on when going down."
+      }
+    },
+    "bangkok-massage": {
+      "title": "Thai massage at Wat Pho",
+      "description": "After the 46-metre reclining Buddha, a break at the temple’s massage school.",
+      "tips": {
+        "1": "There may be a wait; put your name down, then tour the temple.",
+        "2": "Traditional massage is firm; do say if you want less pressure."
+      }
+    },
+    "bali-rice-terraces": {
+      "title": "The Jatiluwih rice terraces",
+      "description": "Stepped fields in every shade of green, fed by a centuries-old irrigation system.",
+      "tips": {
+        "1": "Before 9 am it is both cool and calm.",
+        "2": "Paths can be muddy; wear shoes with grip."
+      }
+    },
+    "bali-uluwatu-sunset": {
+      "title": "Sunset and kecak at Uluwatu",
+      "description": "A fire dance at a clifftop temple above the ocean.",
+      "tips": {
+        "1": "Monkeys snatch glasses and phones; put them away.",
+        "2": "A sarong is required and lent at the entrance."
+      }
+    },
+    "bali-batur-sunrise": {
+      "title": "Sunrise on Mount Batur",
+      "description": "Set out in the small hours and greet the sun on top of a volcano.",
+      "tips": {
+        "1": "Go with a local guide and check for volcanic alerts.",
+        "2": "The summit is cold; bring a light jacket."
+      }
+    },
+    "bali-tirta-empul": {
+      "title": "Purification at Tirta Empul",
+      "description": "Holy spring pools where the Balinese have bathed for a thousand years.",
+      "tips": {
+        "1": "You enter in a special sarong; follow the order and the rules.",
+        "2": "Bring a towel and a change of clothes."
+      }
+    },
+    "new-york-central-park": {
+      "title": "A morning in Central Park",
+      "description": "Lakes, bridges and wide lawns ringed by skyscrapers.",
+      "tips": {
+        "1": "The park is huge; pick one area or rent a bike.",
+        "2": "Use the official bike rental points."
+      }
+    },
+    "new-york-brooklyn-bridge": {
+      "title": "Walk the Brooklyn Bridge",
+      "description": "A walk through steel cables toward the Manhattan skyline.",
+      "tips": {
+        "1": "Start on the Brooklyn side to keep the skyline ahead.",
+        "2": "Sunrise is the calmest time."
+      }
+    },
+    "new-york-met-museum": {
+      "title": "The Metropolitan Museum",
+      "description": "Five thousand years of art, from an Egyptian temple to Van Gogh.",
+      "tips": {
+        "1": "Closed on Wednesdays; open late on Fridays and Saturdays.",
+        "2": "Go first to the two sections you want most."
+      }
+    },
+    "new-york-broadway-night": {
+      "title": "A Broadway night",
+      "description": "The lights of Times Square, followed by a musical.",
+      "tips": {
+        "1": "Check the TKTS booth for same-day discounts.",
+        "2": "Eat a few blocks west; places on the square are pricey."
+      }
+    },
+    "mexico-city-teotihuacan": {
+      "title": "The pyramids of Teotihuacan",
+      "description": "Walk the Avenue of the Dead between the Sun and Moon pyramids.",
+      "tips": {
+        "1": "It is about an hour by car; be there at opening.",
+        "2": "You are at 2,300 metres; walk slowly and drink water."
+      }
+    },
+    "mexico-city-taco-crawl": {
+      "title": "A taco crawl in Roma Norte",
+      "description": "Pastor, suadero and fiery salsas from stand to stand.",
+      "tips": {
+        "1": "Taste a little of each salsa first; some are very hot.",
+        "2": "Stands take cash."
+      }
+    },
+    "mexico-city-frida": {
+      "title": "Frida’s Blue House",
+      "description": "An hour in the cobalt-blue house where Frida Kahlo was born and worked.",
+      "tips": {
+        "1": "Tickets are not sold at the door; buy them weeks ahead.",
+        "2": "Closed on Mondays."
+      }
+    },
+    "mexico-city-xochimilco": {
+      "title": "The canals of Xochimilco",
+      "description": "Colourful trajinera boats, mariachi and floating gardens.",
+      "tips": {
+        "1": "You pay per boat, not per person; check the official rate.",
+        "2": "Weekdays are calm, weekends are festive."
+      }
+    },
+    "rio-christ": {
+      "title": "Corcovado and Christ the Redeemer",
+      "description": "Ride a train through the forest to find all of Rio beneath you.",
+      "tips": {
+        "1": "Check the webcam for cloud before you go.",
+        "2": "The first train is the quietest."
+      }
+    },
+    "rio-sugarloaf": {
+      "title": "Sunset on Sugarloaf",
+      "description": "Take two cable cars above the bay and wait for the city lights.",
+      "tips": {
+        "1": "Go up at least an hour and a half before sunset.",
+        "2": "You can also hike to the first hill."
+      }
+    },
+    "rio-ipanema-beach": {
+      "title": "A beach day at Ipanema",
+      "description": "Volleyball nets, iced-mate sellers and a sunset that gets applause.",
+      "tips": {
+        "1": "Take only the cash you need and an old phone.",
+        "2": "Currents can be strong; follow the flags."
+      }
+    },
+    "rio-lapa-samba": {
+      "title": "A samba night in Lapa",
+      "description": "Live music beneath the white arches and dancing that spills into the street.",
+      "tips": {
+        "1": "Things get going after 10 pm.",
+        "2": "Use a ride app both ways."
+      }
+    },
+    "cusco-machu-picchu": {
+      "title": "Machu Picchu",
+      "description": "An Inca city that appears as the mist lifts.",
+      "tips": {
+        "1": "Entry is timed and limited; book months ahead.",
+        "2": "Bring your passport; it is checked at the gate."
+      }
+    },
+    "cusco-san-blas": {
+      "title": "The workshops of San Blas",
+      "description": "Narrow Inca lanes, weavers and terraces over the city.",
+      "tips": {
+        "1": "Walk slowly on day one; the city is at 3,400 metres.",
+        "2": "The twelve-angled stone is on the way."
+      }
+    },
+    "cusco-sacred-valley": {
+      "title": "The Sacred Valley",
+      "description": "The great steps of Ollantaytambo, the market at Pisac and salt terraces.",
+      "tips": {
+        "1": "Many ruins need the shared tourist ticket, the Boleto Turístico.",
+        "2": "The valley is lower, a good place to start acclimatising."
+      }
+    },
+    "cusco-rainbow-mountain": {
+      "title": "Rainbow Mountain",
+      "description": "Bands of mineral colour at 5,000 metres.",
+      "tips": {
+        "1": "Spend at least two or three days acclimatising first.",
+        "2": "The weather changes in minutes; dress in layers."
+      }
+    },
+    "sydney-opera-house": {
+      "title": "The Opera House and harbour",
+      "description": "Step beneath the white sails, then stroll Circular Quay.",
+      "tips": {
+        "1": "Book a tour ahead, or see an evening performance.",
+        "2": "The best photo is from Mrs Macquarie’s Chair."
+      }
+    },
+    "sydney-bondi-coogee": {
+      "title": "The Bondi to Coogee walk",
+      "description": "Six kilometres of clifftop path, coves and ocean pools.",
+      "tips": {
+        "1": "Swim only between the red and yellow flags.",
+        "2": "The sun is fierce; wear sunscreen even when cloudy."
+      }
+    },
+    "sydney-manly-ferry": {
+      "title": "The ferry to Manly",
+      "description": "Half an hour across the harbour with a surf beach at the end.",
+      "tips": {
+        "1": "Sit on the open deck for the Opera House view.",
+        "2": "Shelly Beach is a calm cove for snorkelling."
+      }
+    },
+    "sydney-blue-mountains": {
+      "title": "The Blue Mountains",
+      "description": "Sandstone cliffs and waterfalls above eucalyptus forest.",
+      "tips": {
+        "1": "About two hours by train from the centre.",
+        "2": "It is noticeably cooler than in the city."
+      }
+    },
+    "queenstown-gondola": {
+      "title": "The gondola and luge",
+      "description": "Look over the lake and the Remarkables, then ride a wheeled cart downhill.",
+      "tips": {
+        "1": "You can also walk up the Tiki Trail.",
+        "2": "Go on a clear day; cloud hides the view completely."
+      }
+    },
+    "queenstown-bungy": {
+      "title": "Bungy at Kawarau",
+      "description": "Forty-three metres from the bridge where commercial bungy began.",
+      "tips": {
+        "1": "There are age and weight limits; ask when booking.",
+        "2": "If you are not jumping, the viewing deck is free."
+      }
+    },
+    "queenstown-glenorchy": {
+      "title": "The road to Glenorchy",
+      "description": "One of New Zealand’s finest drives, along the lake to the trailheads.",
+      "tips": {
+        "1": "Traffic keeps left; stop only at the safe lay-bys.",
+        "2": "Weather changes fast; bring a waterproof jacket."
+      }
+    },
+    "queenstown-wine-valley": {
+      "title": "The Gibbston vineyards",
+      "description": "Pinot noir tastings in a valley between rock walls.",
+      "tips": {
+        "1": "A cycle trail links the wineries.",
+        "2": "Choose a tour or shuttle rather than driving."
+      }
+    },
+    "positano-spiaggia-grande": {
+      "title": "Spiaggia Grande",
+      "description": "The famous beach of parasols right beneath the painted houses.",
+      "tips": {
+        "1": "Sunbeds are paid for; there is a small free section at the edge.",
+        "2": "It is pebbly, so water shoes help."
+      }
+    },
+    "positano-path-of-gods": {
+      "title": "The Path of the Gods",
+      "description": "A trail from village to village, hundreds of metres above the sea.",
+      "tips": {
+        "1": "Start in Bomerano; the trail descends towards Positano.",
+        "2": "Avoid midday heat; there is little shade."
+      }
+    },
+    "positano-boat-day": {
+      "title": "Capri by boat",
+      "description": "Sea caves along the coast, swimming stops and the Faraglioni rocks.",
+      "tips": {
+        "1": "Trips can be cancelled in wind; stay flexible.",
+        "2": "A small-group tour is far cheaper than a private boat."
+      }
+    },
+    "positano-ravello": {
+      "title": "The gardens of Ravello",
+      "description": "The whole Amalfi coast lies beneath the terrace of Villa Rufolo.",
+      "tips": {
+        "1": "Take the bus up from Amalfi.",
+        "2": "Open-air concerts are held in the garden in summer."
+      }
+    },
+    "hallstatt-village-walk": {
+      "title": "A morning walk through the village",
+      "description": "The lake, the church spire and wooden houses: the famous postcard view.",
+      "tips": {
+        "1": "Come before 8 am, ahead of the day-trippers.",
+        "2": "People live here; keep quiet and out of the gardens."
+      }
+    },
+    "hallstatt-salt-mine": {
+      "title": "A salt mine seven thousand years old",
+      "description": "Ride the funicular up, then slide down wooden chutes underground.",
+      "tips": {
+        "1": "It is about 8 °C inside all year; bring a jacket.",
+        "2": "It may close for part of winter, so check the dates."
+      }
+    },
+    "hallstatt-five-fingers": {
+      "title": "The 5fingers viewing platform",
+      "description": "Five fingers reaching over the cliff with the whole lake below.",
+      "tips": {
+        "1": "Take the cable car from Obertraun, then walk 20–30 minutes.",
+        "2": "If it is cloudy, check the webcam before buying a ticket."
+      }
+    },
+    "hallstatt-lake-boat": {
+      "title": "A boat on the lake",
+      "description": "Rent an electric boat and see the village from the water.",
+      "tips": {
+        "1": "The water is calmest in the morning.",
+        "2": "You can swim in summer, though the water is cool."
+      }
+    },
+    "vienna-schonbrunn": {
+      "title": "Schönbrunn Palace",
+      "description": "The Habsburg summer palace and gardens crowned by the Gloriette.",
+      "tips": {
+        "1": "Book a timed ticket online; the gardens are free.",
+        "2": "From the Gloriette you see both palace and city."
+      }
+    },
+    "vienna-coffeehouse": {
+      "title": "The coffeehouse tradition",
+      "description": "Marble tables, newspapers and waiters who never rush you.",
+      "tips": {
+        "1": "If there is a queue at Café Central, try a lesser-known one.",
+        "2": "Sitting for hours over one coffee is normal here."
+      }
+    },
+    "vienna-opera-night": {
+      "title": "A night at the opera",
+      "description": "Opera or ballet on one of the most famous stages in the world.",
+      "tips": {
+        "1": "Standing tickets sold on the day are very cheap.",
+        "2": "The house is closed in July and August."
+      }
+    },
+    "vienna-klimt": {
+      "title": "Klimt’s Kiss at the Belvedere",
+      "description": "Stand before the gold-leaf painting, then walk the baroque gardens.",
+      "tips": {
+        "1": "The painting is in the Upper Belvedere, so pick that ticket.",
+        "2": "The room is calmest at opening time."
+      }
+    },
+    "venice-san-marco": {
+      "title": "San Marco and the Doge’s Palace",
+      "description": "Golden mosaics, palace halls and the Bridge of Sighs.",
+      "tips": {
+        "1": "Cover shoulders and knees for the basilica.",
+        "2": "Early morning or late afternoon is calmest."
+      }
+    },
+    "venice-gondola": {
+      "title": "A gondola on the canals",
+      "description": "Leave the Grand Canal and glide into the quiet back canals.",
+      "tips": {
+        "1": "The official fare is per boat; confirm before boarding.",
+        "2": "For a cheap taste, cross by traghetto."
+      }
+    },
+    "venice-burano": {
+      "title": "The colours of Burano",
+      "description": "Fishermen’s houses in every colour, and handmade lace.",
+      "tips": {
+        "1": "The boat from Fondamente Nove takes about 45 minutes.",
+        "2": "See the glassblowers of Murano on the same day."
+      }
+    },
+    "venice-bacari": {
+      "title": "A bacaro crawl",
+      "description": "Cicchetti and spritz from bar to bar in Cannaregio.",
+      "tips": {
+        "1": "Locals eat standing; prices can rise at a table.",
+        "2": "Counters are fullest between 6 and 8 pm."
+      }
+    },
+    "santorini-oia-sunset": {
+      "title": "Sunset in Oia",
+      "description": "White houses turn pink, and people clap as the sun meets the sea.",
+      "tips": {
+        "1": "Go two hours early for the castle, or choose Imerovigli.",
+        "2": "Do not climb on church domes or roofs."
+      }
+    },
+    "santorini-caldera-hike": {
+      "title": "The walk from Fira to Oia",
+      "description": "Ten kilometres along the caldera rim with a new view at every turn.",
+      "tips": {
+        "1": "Half of it is a dirt path; wear sturdy shoes.",
+        "2": "In summer, start at sunrise."
+      }
+    },
+    "santorini-volcano-boat": {
+      "title": "A boat to the volcano",
+      "description": "Walk on the crater, then swim in warm sulphur springs.",
+      "tips": {
+        "1": "The sulphur stains light swimwear.",
+        "2": "There is no shade on the crater; carry water."
+      }
+    },
+    "santorini-akrotiri": {
+      "title": "The buried city of Akrotiri",
+      "description": "Streets and multi-storey houses kept by volcanic ash for 3,600 years.",
+      "tips": {
+        "1": "It is under a roof, ideal in the midday heat.",
+        "2": "The frescoes are in the Fira museum; combine the two."
+      }
+    },
+    "amsterdam-rijksmuseum": {
+      "title": "The Rijksmuseum",
+      "description": "Rembrandt’s Night Watch and Vermeer’s quiet rooms.",
+      "tips": {
+        "1": "Buy a timed ticket online.",
+        "2": "At opening, go straight to the second floor."
+      }
+    },
+    "amsterdam-canal-cruise": {
+      "title": "A canal cruise",
+      "description": "See the UNESCO-listed canal ring from the water.",
+      "tips": {
+        "1": "Small open boats beat the big glass ones.",
+        "2": "Go after sunset for the lights on the bridges."
+      }
+    },
+    "amsterdam-jordaan": {
+      "title": "The streets of Jordaan",
+      "description": "Narrow canals, courtyards, apple pie and little shops.",
+      "tips": {
+        "1": "Do not walk in the bike lane; step aside for the bell.",
+        "2": "There is a market at Noordermarkt on Saturdays."
+      }
+    },
+    "amsterdam-windmills": {
+      "title": "The windmills of Zaanse Schans",
+      "description": "Working windmills and wooden houses on a river.",
+      "tips": {
+        "1": "It is under 20 minutes by train from the centre.",
+        "2": "Arrive before 10 am, ahead of the tour buses."
+      }
+    },
+    "london-british-museum": {
+      "title": "The British Museum",
+      "description": "From the Rosetta Stone to Egyptian mummies, free to enter.",
+      "tips": {
+        "1": "Book a free timed slot online.",
+        "2": "It stays open late on Fridays."
+      }
+    },
+    "london-tower-bridge": {
+      "title": "Tower Bridge and the Tower of London",
+      "description": "The Crown Jewels, the ravens and a glass floor above the river.",
+      "tips": {
+        "1": "Go at opening time to see the jewels.",
+        "2": "The best photo of the bridge is from the south bank."
+      }
+    },
+    "london-borough-market": {
+      "title": "Borough Market",
+      "description": "Cheese, oysters and hot sandwiches beneath iron arches.",
+      "tips": {
+        "1": "Closed on Mondays; calmest before noon on weekdays.",
+        "2": "Come hungry and share."
+      }
+    },
+    "london-west-end": {
+      "title": "A West End night",
+      "description": "A musical, then the bars and late kitchens of Soho.",
+      "tips": {
+        "1": "Try TKTS on Leicester Square for same-day discounts.",
+        "2": "Some Tube lines run all night at weekends."
+      }
+    },
+    "interlaken-jungfraujoch": {
+      "title": "Jungfraujoch, Top of Europe",
+      "description": "Take a train to 3,454 metres, with the Aletsch Glacier at your feet.",
+      "tips": {
+        "1": "The ticket is expensive, so go only on a clear day.",
+        "2": "The first morning trains can be cheaper."
+      }
+    },
+    "interlaken-paragliding": {
+      "title": "Paragliding over the lakes",
+      "description": "Take off from Beatenberg and land on the meadow in the middle of town.",
+      "tips": {
+        "1": "It depends on the wind; book for your first day.",
+        "2": "Sunglasses and closed shoes are a must."
+      }
+    },
+    "interlaken-lauterbrunnen": {
+      "title": "The Lauterbrunnen valley",
+      "description": "Dozens of waterfalls off sheer cliffs, and flowered houses.",
+      "tips": {
+        "1": "The path on the valley floor is flat and easy for all.",
+        "2": "The falls are strongest in spring."
+      }
+    },
+    "interlaken-lake-brienz": {
+      "title": "A steamer on Lake Brienz",
+      "description": "A slow trip on milky blue water, stopping at Iseltwald and Giessbach.",
+      "tips": {
+        "1": "The Swiss Travel Pass covers the boat.",
+        "2": "There are fewer sailings in winter."
+      }
+    },
+    "budapest-szechenyi": {
+      "title": "The Széchenyi Baths",
+      "description": "Steaming outdoor pools in the courtyard of a yellow palace.",
+      "tips": {
+        "1": "Bring flip-flops and a towel; renting costs more.",
+        "2": "It is at its best in winter, when the air is cold."
+      }
+    },
+    "budapest-danube-night": {
+      "title": "The Danube by night",
+      "description": "A boat beneath the bridges, past a golden Parliament.",
+      "tips": {
+        "1": "On a budget, tram 2 follows the same bank.",
+        "2": "Pick the upper deck and bring a jacket."
+      }
+    },
+    "budapest-ruin-bars": {
+      "title": "The ruin bars",
+      "description": "Mismatched sofas, plants and music in abandoned courtyards.",
+      "tips": {
+        "1": "Szimpla hosts a farmers’ market on Sunday mornings.",
+        "2": "Go before 9 pm to beat the crowd."
+      }
+    },
+    "budapest-castle-hill": {
+      "title": "Fisherman’s Bastion and the castle",
+      "description": "The Parliament across the Danube, framed by fairy-tale turrets.",
+      "tips": {
+        "1": "At sunrise it is both free and empty.",
+        "2": "Walk up through the park instead of queuing for the funicular."
+      }
+    },
+    "kyoto-fushimi-inari": {
+      "title": "The gates of Fushimi Inari",
+      "description": "Thousands of orange torii climbing the mountain.",
+      "tips": {
+        "1": "Go at sunrise or at night; it is always open and free.",
+        "2": "After half an hour uphill the crowds vanish."
+      }
+    },
+    "kyoto-bamboo-grove": {
+      "title": "The Arashiyama bamboo grove",
+      "description": "Walk among giant bamboo humming in the wind.",
+      "tips": {
+        "1": "At 7 am you will be almost alone.",
+        "2": "Continue to the garden of Tenryū-ji."
+      }
+    },
+    "kyoto-gion-evening": {
+      "title": "An evening in Gion",
+      "description": "A walk among wooden teahouses as the lanterns come on.",
+      "tips": {
+        "1": "Do not block geiko; photos are banned in the private lanes.",
+        "2": "Small theatres stage short dance shows."
+      }
+    },
+    "kyoto-nishiki-market": {
+      "title": "Nishiki Market",
+      "description": "“Kyoto’s kitchen”: pickles, tofu, knives and sweets.",
+      "tips": {
+        "1": "Eat at the stall, not while walking.",
+        "2": "Most shops close around 5 or 6 pm."
+      }
+    },
+    "seoul-gyeongbokgung": {
+      "title": "Gyeongbokgung Palace",
+      "description": "The main palace of the Joseon dynasty and its colourful guard ceremony.",
+      "tips": {
+        "1": "Entry is free if you wear a hanbok.",
+        "2": "It is closed on Tuesdays."
+      }
+    },
+    "seoul-gwangjang-market": {
+      "title": "Gwangjang Market",
+      "description": "Mung bean pancakes, mini gimbap and steaming counters.",
+      "tips": {
+        "1": "Check the price before ordering.",
+        "2": "Take a seat and point at what your neighbour is having."
+      }
+    },
+    "seoul-hongdae-night": {
+      "title": "A night in Hongdae",
+      "description": "Street dancers, karaoke rooms and places open until dawn.",
+      "tips": {
+        "1": "The metro ends around midnight; there are night buses.",
+        "2": "Karaoke rooms are rented by the hour."
+      }
+    },
+    "seoul-bukhansan": {
+      "title": "Hiking Bukhansan",
+      "description": "Granite peaks and forest temples at the edge of the city.",
+      "tips": {
+        "1": "The final stretch has roped rock; gloves help.",
+        "2": "Weekends are crowded; choose a weekday."
+      }
+    },
+    "jaipur-amber-fort": {
+      "title": "Amber Fort",
+      "description": "Behind honey-coloured walls, a hall covered in thousands of mirrors.",
+      "tips": {
+        "1": "Go at 8 am; it is hot and crowded by noon.",
+        "2": "Walk or take a jeep up rather than riding an elephant."
+      }
+    },
+    "jaipur-hawa-mahal": {
+      "title": "Hawa Mahal, the Palace of Winds",
+      "description": "A pink honeycomb of 953 windows.",
+      "tips": {
+        "1": "The façade glows in morning sun; watch from the cafés opposite.",
+        "2": "The entrance is at the back."
+      }
+    },
+    "jaipur-bazaars": {
+      "title": "The bazaars of the Pink City",
+      "description": "Block-printed textiles, silver and embroidered slippers.",
+      "tips": {
+        "1": "Start haggling at about half the asking price.",
+        "2": "Ask for a certificate when buying gemstones."
+      }
+    },
+    "jaipur-nahargarh-sunset": {
+      "title": "Sunset at Nahargarh",
+      "description": "The city lighting up beneath the fort’s ramparts.",
+      "tips": {
+        "1": "Keep your ride waiting; taxis are scarce at the top.",
+        "2": "Do not show food to the monkeys."
+      }
+    },
+    "antalya-kaleici": {
+      "title": "The lanes of Kaleiçi",
+      "description": "Bougainvillea lanes from Hadrian’s Gate down to the old harbour.",
+      "tips": {
+        "1": "At sunset, head for the park by Hıdırlık Tower.",
+        "2": "The stones are slippery; wear flat shoes."
+      }
+    },
+    "antalya-duden": {
+      "title": "Düden Falls",
+      "description": "Water dropping forty metres off a cliff into the Mediterranean.",
+      "tips": {
+        "1": "Take a boat trip to see it from the sea.",
+        "2": "The flow is strongest in spring."
+      }
+    },
+    "antalya-aspendos": {
+      "title": "The theatre of Aspendos",
+      "description": "A Roman theatre for 15,000, almost perfectly preserved.",
+      "tips": {
+        "1": "Climb to the top row and test the acoustics.",
+        "2": "The Müzekart museum pass is accepted."
+      }
+    },
+    "antalya-rafting": {
+      "title": "Rafting in Köprülü Canyon",
+      "description": "An ice-cold turquoise river beneath a Roman bridge.",
+      "tips": {
+        "1": "It suits beginners, but you need to be able to swim.",
+        "2": "Bring dry clothes and a waterproof pouch."
+      }
+    },
+    "trabzon-sumela": {
+      "title": "Sümela Monastery",
+      "description": "A monastery cut into a sheer cliff above a roaring forest.",
+      "tips": {
+        "1": "Check which parts are open; rock-stabilising works can close some.",
+        "2": "After the car park there is a shuttle and a short climb."
+      }
+    },
+    "trabzon-uzungol": {
+      "title": "Uzungöl",
+      "description": "A misty lake among spruce forest with a twin-minaret mosque.",
+      "tips": {
+        "1": "The famous view is from the terrace above.",
+        "2": "Go early, as the mist lifts."
+      }
+    },
+    "trabzon-hagia-sophia": {
+      "title": "Trabzon’s Hagia Sophia",
+      "description": "A 13th-century building facing the sea, with vivid frescoes.",
+      "tips": {
+        "1": "It is a working mosque; mind the prayer times.",
+        "2": "Take a break in the tea garden."
+      }
+    },
+    "trabzon-boztepe-tea": {
+      "title": "Tea from the samovar on Boztepe",
+      "description": "Tea served from a samovar above the city and the sea.",
+      "tips": {
+        "1": "Go up early for a sunset table.",
+        "2": "Order kuymak with it."
+      }
+    },
+    "pamukkale-travertines": {
+      "title": "Barefoot on the travertines",
+      "description": "Walk white terraces with warm water running over them.",
+      "tips": {
+        "1": "Shoes are not allowed; bring a bag for them.",
+        "2": "The stone turns pink at sunset."
+      }
+    },
+    "pamukkale-hierapolis": {
+      "title": "Hierapolis",
+      "description": "An ancient theatre on the hillside and a vast necropolis.",
+      "tips": {
+        "1": "Same ticket as the travertines; enter by the north gate and walk down.",
+        "2": "A hat and water are essential in summer."
+      }
+    },
+    "pamukkale-antique-pool": {
+      "title": "Swim in the antique pool",
+      "description": "36-degree water among fallen Roman columns.",
+      "tips": {
+        "1": "It needs a separate ticket; bring swimwear and a towel.",
+        "2": "Ask at the gate whether it is open."
+      }
+    },
+    "pamukkale-balloon": {
+      "title": "Sunrise by balloon",
+      "description": "A silent flight over the white terraces and the ancient city.",
+      "tips": {
+        "1": "Flights are cancelled in bad weather; plan it for your first day.",
+        "2": "It is cool up there; dress in layers."
+      }
+    },
+    "gaziantep-zeugma": {
+      "title": "Zeugma and the Gypsy Girl",
+      "description": "A two-thousand-year-old mosaic whose eyes follow you in a dark room.",
+      "tips": {
+        "1": "Check whether it opens on Mondays.",
+        "2": "Allow at least two hours; the halls are huge."
+      }
+    },
+    "gaziantep-baklava": {
+      "title": "A baklava and katmer tour",
+      "description": "Katmer in the morning, liver at noon, pistachio baklava in the afternoon.",
+      "tips": {
+        "1": "Turn the baklava upside down so the syrup side meets your palate.",
+        "2": "Buy dried peppers and pistachios at Almacı Pazarı."
+      }
+    },
+    "gaziantep-coppersmiths": {
+      "title": "The Coppersmiths’ Bazaar",
+      "description": "Coffee pots, trays and leather shoes to the sound of hammers.",
+      "tips": {
+        "1": "Most shops close on Sundays.",
+        "2": "Craftsmen can engrave a name if you ask."
+      }
+    },
+    "gaziantep-halfeti-boat": {
+      "title": "A boat at Halfeti",
+      "description": "The minaret of a drowned village, and Rumkale on its rock.",
+      "tips": {
+        "1": "About an hour and a half by car; the light is better in the afternoon.",
+        "2": "The black roses bloom mostly in spring and autumn."
+      }
+    },
+    "sanliurfa-gobeklitepe": {
+      "title": "Göbeklitepe",
+      "description": "Among the oldest known temples, some seven thousand years older than the pyramids.",
+      "tips": {
+        "1": "See the city museum first; the stones will make more sense.",
+        "2": "There is little shade; go in the morning or late afternoon."
+      }
+    },
+    "sanliurfa-balikligol": {
+      "title": "Balıklıgöl",
+      "description": "The pool of the Abraham legend and its sacred carp.",
+      "tips": {
+        "1": "Feed the fish only the food sold there.",
+        "2": "It is much lovelier when the evening lights come on."
+      }
+    },
+    "sanliurfa-sira-gecesi": {
+      "title": "A sıra night",
+      "description": "Live Urfa songs while çiğ köfte is kneaded at a floor table.",
+      "tips": {
+        "1": "Reserve ahead at the mansions.",
+        "2": "Ask for less spice if you are not used to isot."
+      }
+    },
+    "sanliurfa-harran": {
+      "title": "The beehive houses of Harran",
+      "description": "Domed mud-brick houses and the ruins of an ancient university.",
+      "tips": {
+        "1": "It is about 45 minutes by car from the city.",
+        "2": "It is scorching in summer; choose spring."
+      }
+    },
+    "eskisehir-odunpazari": {
+      "title": "Odunpazarı",
+      "description": "Craft workshops among pink, yellow and blue bay-windowed houses.",
+      "tips": {
+        "1": "Watch the meerschaum carvers at Atlıhan.",
+        "2": "Weekday mornings are very quiet."
+      }
+    },
+    "eskisehir-porsuk": {
+      "title": "A gondola on the Porsuk",
+      "description": "A gondola or river boat beneath the city’s bridges.",
+      "tips": {
+        "1": "Boats may not run in winter.",
+        "2": "Stop for coffee in Adalar afterwards."
+      }
+    },
+    "eskisehir-omm": {
+      "title": "OMM, the Odunpazarı Modern Museum",
+      "description": "Kengo Kuma’s building of stacked timber beams.",
+      "tips": {
+        "1": "It is closed on Mondays.",
+        "2": "The terrace overlooks the old quarter."
+      }
+    },
+    "eskisehir-bar-street": {
+      "title": "A student-town night",
+      "description": "Live music, fair prices and busy street tables.",
+      "tips": {
+        "1": "Go early for a table at weekends.",
+        "2": "Çibörek is the cure for late-night hunger."
+      }
+    },
+    "amasra-castle-walk": {
+      "title": "The castle and Kemere Bridge",
+      "description": "Cross a Roman bridge and walk between the walls to Boztepe.",
+      "tips": {
+        "1": "Watch the sunset from the Boztepe side.",
+        "2": "People live inside the walls; respect their homes."
+      }
+    },
+    "amasra-fish-supper": {
+      "title": "Fish at the Little Harbour",
+      "description": "Amasra salad and the catch of the day at a table by the water.",
+      "tips": {
+        "1": "Ask the price per kilo in advance.",
+        "2": "Book a table at weekends."
+      }
+    },
+    "amasra-boat-tour": {
+      "title": "By boat around Rabbit Island",
+      "description": "See the peninsula and its cliffs from the water.",
+      "tips": {
+        "1": "There are no tours in rough seas.",
+        "2": "The late-afternoon light is softer."
+      }
+    },
+    "amasra-lava-columns": {
+      "title": "The Güzelcehisar lava columns",
+      "description": "Eighty-million-year-old hexagonal columns at the edge of the sea.",
+      "tips": {
+        "1": "Follow the wooden walkway.",
+        "2": "It is about 40 minutes by car."
+      }
+    },
+    "van-akdamar": {
+      "title": "Akdamar Island",
+      "description": "A 10th-century church covered in reliefs, among almond trees.",
+      "tips": {
+        "1": "The almonds blossom in early April.",
+        "2": "Boats leave the Gevaş pier when they fill up."
+      }
+    },
+    "van-breakfast": {
+      "title": "A Van breakfast",
+      "description": "Dozens of small plates, tandoor bread and endless tea.",
+      "tips": {
+        "1": "Go hungry; a plate for two feeds four.",
+        "2": "Have some herbed cheese vacuum-packed for home."
+      }
+    },
+    "van-fortress-sunset": {
+      "title": "Sunset at Van Fortress",
+      "description": "The sun sinking over the lake from a 3,000-year-old Urartian rock.",
+      "tips": {
+        "1": "The path is rocky; start down before dark.",
+        "2": "Visit the museum next door first."
+      }
+    },
+    "van-muradiye": {
+      "title": "Muradiye Falls",
+      "description": "A broad, powerful waterfall seen from a rope bridge; it freezes in winter.",
+      "tips": {
+        "1": "The flow is strongest in spring.",
+        "2": "In May and June, also see the leaping fish at Erciş."
+      }
+    },
+    "datca-coves": {
+      "title": "Palamutbükü and the coves",
+      "description": "Pebble beaches along water as clear as glass.",
+      "tips": {
+        "1": "Bring water shoes; the stones are large.",
+        "2": "Weekdays, June and September are far calmer."
+      }
+    },
+    "datca-knidos": {
+      "title": "Sunset at Knidos",
+      "description": "An ancient theatre and harbour where the Aegean meets the Mediterranean.",
+      "tips": {
+        "1": "The road is winding; plan your return before dark.",
+        "2": "There is little water or shade inside."
+      }
+    },
+    "datca-old-town": {
+      "title": "Eski Datça",
+      "description": "The poet Can Yücel’s lanes, stone houses and almond coffee.",
+      "tips": {
+        "1": "Visit in the cool of the evening.",
+        "2": "Look for handmade jewellery and almond paste."
+      }
+    },
+    "datca-boat-day": {
+      "title": "A day of coves by boat",
+      "description": "Swimming stops in coves no road reaches.",
+      "tips": {
+        "1": "The wind picks up after noon; a larger boat is steadier.",
+        "2": "Choose a reef-safe sunscreen."
+      }
+    },
+    "bursa-silk-bazaar": {
+      "title": "Koza Han and silk",
+      "description": "Tea in the courtyard of a centuries-old caravanserai, silk scarves upstairs.",
+      "tips": {
+        "1": "Ask a shopkeeper how to tell real silk.",
+        "2": "Many shops close on Sundays."
+      }
+    },
+    "bursa-cumalikizik": {
+      "title": "Cumalıkızık",
+      "description": "Colourful houses and a village breakfast in a 700-year-old settlement.",
+      "tips": {
+        "1": "Go on a weekday morning; weekends are packed.",
+        "2": "Take home some raspberry jam."
+      }
+    },
+    "bursa-uludag": {
+      "title": "Uludağ by cable car",
+      "description": "Skiing in winter, cool pine-forest walks in summer.",
+      "tips": {
+        "1": "The cable car stops in wind; check in the morning.",
+        "2": "It is far colder than in the city."
+      }
+    },
+    "bursa-thermal-bath": {
+      "title": "A thermal bath in Çekirge",
+      "description": "A domed bath over hot springs used since Byzantine times.",
+      "tips": {
+        "1": "A wrap is provided; bring your own slippers.",
+        "2": "Keep it short if you have heart or blood-pressure problems."
+      }
     }
   },
   "routes": {
@@ -1531,6 +3977,1104 @@
       },
       "notes": {
         "d1-s2": "About two hours from Tbilisi by car; hire a driver if you plan to taste wine."
+      }
+    },
+    "rome-eternal-city": {
+      "title": "Two days in the Eternal City",
+      "days": {
+        "1": "Ancient Rome",
+        "2": "The Vatican and the river"
+      },
+      "notes": {
+        "d1-s1": "The Forum is included in the Colosseum ticket."
+      }
+    },
+    "rome-trattoria-days": {
+      "title": "Trattorias and markets",
+      "days": {
+        "1": "Markets and squares",
+        "2": "Eating in Testaccio"
+      },
+      "notes": {
+        "d2-s1": "The neighbourhood market closes in the afternoon."
+      }
+    },
+    "rome-slow-romance": {
+      "title": "Slow and romantic Rome",
+      "days": {
+        "1": "Gardens and sunset",
+        "2": "Among the fountains"
+      },
+      "notes": {
+        "d1-s1": "The gallery admits visitors by reservation only."
+      }
+    },
+    "barcelona-gaudi-days": {
+      "title": "In Gaudí’s footsteps",
+      "days": {
+        "1": "Basilica and boulevard",
+        "2": "Park and museum"
+      }
+    },
+    "barcelona-beach-and-bay": {
+      "title": "Barcelona by the sea",
+      "days": {
+        "1": "Barceloneta",
+        "2": "Poblenou and the hill"
+      },
+      "notes": {
+        "d2-s1": "The Poblenou beaches are calmer than Barceloneta."
+      }
+    },
+    "barcelona-tapas-and-nights": {
+      "title": "Tapas, squares and nights",
+      "days": {
+        "1": "From market to bar",
+        "2": "From the hilltop to Gràcia"
+      },
+      "notes": {
+        "d2-s3": "Clubs fill up after midnight."
+      }
+    },
+    "paris-romantic-weekend": {
+      "title": "Two romantic days in Paris",
+      "days": {
+        "1": "Hills and lights",
+        "2": "Along the river"
+      }
+    },
+    "paris-museum-days": {
+      "title": "Museums and palaces",
+      "days": {
+        "1": "The Louvre and the islands",
+        "2": "Versailles"
+      },
+      "notes": {
+        "d2-s1": "About an hour by suburban train from Paris; the palace is closed on Mondays.",
+        "d2-s2": "The museum stays open late on Thursdays."
+      }
+    },
+    "paris-bakeries-and-markets": {
+      "title": "Bakeries, markets and canals",
+      "days": {
+        "1": "Tastes of the Marais",
+        "2": "The Left Bank"
+      }
+    },
+    "prague-storybook-days": {
+      "title": "Two days in a storybook city",
+      "days": {
+        "1": "Bridge and island",
+        "2": "River views"
+      }
+    },
+    "prague-castle-and-kings": {
+      "title": "Kings and castles",
+      "days": {
+        "1": "Castle hill",
+        "2": "Karlštejn"
+      },
+      "notes": {
+        "d2-s1": "About 40 minutes by train from the main station, then an uphill walk."
+      }
+    },
+    "prague-nights-out": {
+      "title": "River and nights in Prague",
+      "days": {
+        "1": "From the centre to the river",
+        "2": "The bars of Žižkov"
+      },
+      "notes": {
+        "d2-s2": "The streets around it are among the city’s busiest for bars."
+      }
+    },
+    "ohrid-lake-days": {
+      "title": "Slow days on Lake Ohrid",
+      "days": {
+        "1": "The southern shore",
+        "2": "A lakeside walk"
+      },
+      "notes": {
+        "d1-s1": "In summer, boats leave from Ohrid harbour."
+      }
+    },
+    "ohrid-churches-and-bazaar": {
+      "title": "Churches, fortress and bazaar",
+      "days": {
+        "1": "The old town",
+        "2": "From Plaošnik to the bazaar"
+      }
+    },
+    "ohrid-mountain-and-springs": {
+      "title": "Mountain, springs and river",
+      "days": {
+        "1": "Galičica",
+        "2": "Vevčani and Struga"
+      }
+    },
+    "dubai-skyline-days": {
+      "title": "Skyscrapers and lights",
+      "days": {
+        "1": "Downtown",
+        "2": "The Frame and the Marina"
+      },
+      "notes": {
+        "d1-s1": "Tickets can sell out days ahead."
+      }
+    },
+    "dubai-sun-and-sea": {
+      "title": "Sun and sea",
+      "days": {
+        "1": "The Jumeirah shore",
+        "2": "The Palm"
+      }
+    },
+    "dubai-desert-and-souks": {
+      "title": "The desert and old Dubai",
+      "days": {
+        "1": "By the Creek",
+        "2": "Birds and dunes"
+      },
+      "notes": {
+        "d2-s1": "Flamingos are mostly seen in the winter months."
+      }
+    },
+    "petra-rose-city": {
+      "title": "The rose-red city",
+      "days": {
+        "1": "The Siq and the Treasury",
+        "2": "Little Petra and the castle"
+      },
+      "notes": {
+        "d2-s2": "About 40 minutes by car from Wadi Musa."
+      }
+    },
+    "petra-high-trails": {
+      "title": "The high trails",
+      "days": {
+        "1": "The Monastery climb",
+        "2": "The High Place"
+      },
+      "notes": {
+        "d2-s1": "The steps are steep; walking poles help the knees."
+      }
+    },
+    "petra-desert-nights": {
+      "title": "Desert and valley",
+      "days": {
+        "1": "Wadi Rum",
+        "2": "The valleys of Dana"
+      },
+      "notes": {
+        "d2-s1": "Stop at the village visitor centre before hiking."
+      }
+    },
+    "marrakech-red-city": {
+      "title": "Palaces of the red city",
+      "days": {
+        "1": "Palaces",
+        "2": "Madrasa and garden"
+      },
+      "notes": {
+        "d1-s1": "The courtyards are much calmer at opening time."
+      }
+    },
+    "marrakech-souks-and-spice": {
+      "title": "Souks and spices",
+      "days": {
+        "1": "Souk day",
+        "2": "The blue garden and Gueliz"
+      }
+    },
+    "marrakech-atlas-and-desert": {
+      "title": "The Atlas and the stone desert",
+      "days": {
+        "1": "Mountain villages",
+        "2": "Valley and desert"
+      },
+      "notes": {
+        "d2-s1": "The waterfall path is rocky; water shoes help."
+      }
+    },
+    "cairo-pharaohs": {
+      "title": "In the steps of the pharaohs",
+      "days": {
+        "1": "Giza",
+        "2": "Saqqara and Dahshur"
+      },
+      "notes": {
+        "d2-s1": "About an hour by car from the centre; hiring a car for the day helps."
+      }
+    },
+    "cairo-old-bazaars": {
+      "title": "Old Cairo and its bazaars",
+      "days": {
+        "1": "Medieval Cairo",
+        "2": "The Coptic quarter and the park"
+      }
+    },
+    "cairo-skyline": {
+      "title": "The city from the Nile",
+      "days": {
+        "1": "Citadel and museum",
+        "2": "Island and river"
+      },
+      "notes": {
+        "d2-s2": "The queue grows at sunset."
+      }
+    },
+    "cape-town-mountain-and-city": {
+      "title": "A city beneath the mountain",
+      "days": {
+        "1": "Table Mountain",
+        "2": "Summit and harbour"
+      },
+      "notes": {
+        "d2-s1": "The last section has ladders and chains; avoid it in rain.",
+        "d2-s2": "Tours leave from the waterfront; book ahead."
+      }
+    },
+    "cape-town-cape-peninsula": {
+      "title": "The peninsula and its penguins",
+      "days": {
+        "1": "The Cape of Good Hope",
+        "2": "Gardens and surf"
+      }
+    },
+    "cape-town-flavours": {
+      "title": "Vineyards and Cape cooking",
+      "days": {
+        "1": "The wine route",
+        "2": "Bo-Kaap and Constantia"
+      },
+      "notes": {
+        "d2-s3": "At night use a ride app, even for short distances."
+      }
+    },
+    "tokyo-old-and-new": {
+      "title": "Tokyo old and new",
+      "days": {
+        "1": "From Asakusa to the sky",
+        "2": "Forest and crossing"
+      }
+    },
+    "tokyo-eats": {
+      "title": "Eat your way through Tokyo",
+      "days": {
+        "1": "Market and windows",
+        "2": "Neighbourhood flavours"
+      },
+      "notes": {
+        "d1-s3": "The bars are tiny and some charge a cover."
+      }
+    },
+    "tokyo-green-escapes": {
+      "title": "Green escapes from Tokyo",
+      "days": {
+        "1": "The Kamakura coast",
+        "2": "Mount Takao"
+      },
+      "notes": {
+        "d1-s1": "About an hour by train from Tokyo station, then a local line.",
+        "d2-s1": "There is a direct train from Shinjuku; autumn weekends are crowded."
+      }
+    },
+    "bangkok-golden-temples": {
+      "title": "Golden temples",
+      "days": {
+        "1": "By the river",
+        "2": "Ayutthaya"
+      },
+      "notes": {
+        "d2-s1": "About an hour and a half by train; you can rent a bicycle there."
+      }
+    },
+    "bangkok-street-kitchen": {
+      "title": "The street-kitchen route",
+      "days": {
+        "1": "Market and Chinatown",
+        "2": "Canals and tables"
+      },
+      "notes": {
+        "d1-s1": "The main market runs only at weekends.",
+        "d2-s1": "It is nearly two hours by car from the centre; leave early."
+      }
+    },
+    "bangkok-after-dark": {
+      "title": "Bangkok after dark",
+      "days": {
+        "1": "The hill and Khao San",
+        "2": "Park and Thonglor"
+      }
+    },
+    "bali-ubud-retreat": {
+      "title": "A retreat in Ubud",
+      "days": {
+        "1": "Terraces and holy water",
+        "2": "Forest and palace"
+      },
+      "notes": {
+        "d2-s3": "Traditional dance is staged in the courtyard in the evenings."
+      }
+    },
+    "bali-ocean-days": {
+      "title": "Ocean days",
+      "days": {
+        "1": "Cliffs and waves",
+        "2": "From Sanur to Tanah Lot"
+      },
+      "notes": {
+        "d2-s3": "At low tide you can walk to the foot of the temple."
+      }
+    },
+    "bali-volcano-and-temples": {
+      "title": "Volcano and temples",
+      "days": {
+        "1": "Sunrise on Batur",
+        "2": "Mountain temples"
+      }
+    },
+    "new-york-icons": {
+      "title": "New York icons",
+      "days": {
+        "1": "Lower Manhattan",
+        "2": "From the park to the lights"
+      },
+      "notes": {
+        "d1-s1": "The official ferry leaves from Battery Park; take the first one."
+      }
+    },
+    "new-york-art-days": {
+      "title": "Museums and neighbourhoods",
+      "days": {
+        "1": "The Met and Harlem",
+        "2": "From MoMA to the High Line"
+      }
+    },
+    "new-york-food-crawl": {
+      "title": "The city’s kitchens",
+      "days": {
+        "1": "East to west",
+        "2": "Eating in Brooklyn"
+      },
+      "notes": {
+        "d2-s2": "About an hour by subway from Manhattan."
+      }
+    },
+    "mexico-city-aztec-roots": {
+      "title": "From the Aztecs to today",
+      "days": {
+        "1": "The historic centre",
+        "2": "Teotihuacan and the basilica"
+      }
+    },
+    "mexico-city-taco-trail": {
+      "title": "On the taco trail",
+      "days": {
+        "1": "From market to Roma",
+        "2": "Park and music"
+      },
+      "notes": {
+        "d2-s3": "Use a booked taxi to leave; nearby streets are empty."
+      }
+    },
+    "mexico-city-coyoacan-canals": {
+      "title": "Coyoacán and the canals",
+      "days": {
+        "1": "Frida’s neighbourhood",
+        "2": "Canals and museum"
+      }
+    },
+    "rio-beach-life": {
+      "title": "The beaches of Rio",
+      "days": {
+        "1": "Ipanema",
+        "2": "Copacabana and the bay"
+      }
+    },
+    "rio-peaks-and-forest": {
+      "title": "Peaks and forest",
+      "days": {
+        "1": "Corcovado",
+        "2": "Hiking Tijuca"
+      },
+      "notes": {
+        "d2-s1": "Walk the trails with a guide or a group."
+      }
+    },
+    "rio-samba-and-steps": {
+      "title": "Steps, samba and the stadium",
+      "days": {
+        "1": "From Santa Teresa to Lapa",
+        "2": "The centre and Maracanã"
+      },
+      "notes": {
+        "d2-s3": "There are no stadium tours on match days."
+      }
+    },
+    "cusco-inca-heart": {
+      "title": "The heart of the Incas",
+      "days": {
+        "1": "The old city",
+        "2": "Machu Picchu"
+      },
+      "notes": {
+        "d2-s1": "Train from Ollantaytambo, then a bus from Aguas Calientes; staying a night there helps."
+      }
+    },
+    "cusco-valley-days": {
+      "title": "Sacred Valley days",
+      "days": {
+        "1": "Pisac and Ollantaytambo",
+        "2": "Terraces and salt"
+      }
+    },
+    "cusco-high-andes": {
+      "title": "The high Andes",
+      "days": {
+        "1": "Acclimatisation day",
+        "2": "Rainbow Mountain",
+        "3": "A glacial lake"
+      },
+      "notes": {
+        "d2-s1": "Tours leave Cusco before dawn."
+      }
+    },
+    "sydney-harbour-days": {
+      "title": "Sydney around the harbour",
+      "days": {
+        "1": "Opera House and bridge",
+        "2": "Old quarters"
+      },
+      "notes": {
+        "d1-s3": "The footpath across the bridge is free."
+      }
+    },
+    "sydney-ocean-days": {
+      "title": "By the ocean",
+      "days": {
+        "1": "The Bondi walk",
+        "2": "Manly and the bay"
+      }
+    },
+    "sydney-wild-side": {
+      "title": "The wild side of Sydney",
+      "days": {
+        "1": "The Blue Mountains",
+        "2": "Koalas and quarters"
+      },
+      "notes": {
+        "d2-s1": "Reach it by ferry from Circular Quay."
+      }
+    },
+    "queenstown-adrenaline": {
+      "title": "Adrenaline days",
+      "days": {
+        "1": "Bridge and river",
+        "2": "A summit hike"
+      },
+      "notes": {
+        "d1-s2": "Book the jet boats ahead.",
+        "d2-s1": "There is snow and ice from June to September; go only with proper gear."
+      }
+    },
+    "queenstown-lakes-and-peaks": {
+      "title": "Lakes and peaks",
+      "days": {
+        "1": "Glenorchy",
+        "2": "The road to Wānaka"
+      },
+      "notes": {
+        "d2-s2": "The Crown Range road may need snow chains from June to September."
+      }
+    },
+    "queenstown-slow-and-sweet": {
+      "title": "Slow and romantic",
+      "days": {
+        "1": "Vineyards and Arrowtown",
+        "2": "On the lake"
+      }
+    },
+    "positano-cliffs-and-romance": {
+      "title": "Romance on the cliffs",
+      "days": {
+        "1": "Positano",
+        "2": "Ravello and Amalfi"
+      },
+      "notes": {
+        "d2-s1": "Roads jam in summer; a ferry to Amalfi and then a bus is easier."
+      }
+    },
+    "positano-boats-and-beaches": {
+      "title": "Boats and coves",
+      "days": {
+        "1": "Capri",
+        "2": "Little coves"
+      }
+    },
+    "positano-trails-and-ruins": {
+      "title": "Trails and Pompeii",
+      "days": {
+        "1": "The Path of the Gods",
+        "2": "Pompeii and Sorrento"
+      },
+      "notes": {
+        "d2-s1": "Reach it by train from Sorrento; book tickets ahead."
+      }
+    },
+    "hallstatt-postcard-days": {
+      "title": "Two days in a postcard village",
+      "days": {
+        "1": "Village and lake",
+        "2": "St. Wolfgang and Ischl"
+      },
+      "notes": {
+        "d2-s2": "Emperor Franz Joseph’s summer town, known for its patisserie."
+      }
+    },
+    "hallstatt-peaks-and-caves": {
+      "title": "Peaks and ice caves",
+      "days": {
+        "1": "Dachstein",
+        "2": "Lake Gosau"
+      },
+      "notes": {
+        "d1-s1": "The cave closes in winter; buy the combined cable car ticket."
+      }
+    },
+    "hallstatt-salt-and-salzburg": {
+      "title": "Salt and Salzburg",
+      "days": {
+        "1": "The salt mine",
+        "2": "Mozart’s city"
+      },
+      "notes": {
+        "d2-s1": "About an hour and a quarter by car."
+      }
+    },
+    "vienna-imperial-days": {
+      "title": "Imperial Vienna",
+      "days": {
+        "1": "Palaces",
+        "2": "Museum and cathedral"
+      },
+      "notes": {
+        "d2-s1": "It may close on Mondays out of season."
+      }
+    },
+    "vienna-cafes-and-markets": {
+      "title": "Coffee, markets and wine",
+      "days": {
+        "1": "From Naschmarkt to the cafés",
+        "2": "The wine village"
+      },
+      "notes": {
+        "d1-s1": "It is closed on Sundays."
+      }
+    },
+    "vienna-waltz-for-two": {
+      "title": "A waltz for two",
+      "days": {
+        "1": "Klimt and gardens",
+        "2": "Colours and the Ferris wheel"
+      }
+    },
+    "venice-canals-for-two": {
+      "title": "Canals for two",
+      "days": {
+        "1": "Bridges and a gondola",
+        "2": "Lagoon views"
+      },
+      "notes": {
+        "d2-s1": "The bell tower looks straight across to San Marco."
+      }
+    },
+    "venice-doges-and-art": {
+      "title": "Doges and art",
+      "days": {
+        "1": "San Marco",
+        "2": "Modern art and books"
+      },
+      "notes": {
+        "d2-s1": "It is closed on Tuesdays."
+      }
+    },
+    "venice-islands-and-bacari": {
+      "title": "Islands and bacari",
+      "days": {
+        "1": "Murano and Burano",
+        "2": "From market to bar"
+      }
+    },
+    "santorini-caldera-romance": {
+      "title": "On the caldera rim",
+      "days": {
+        "1": "Oia",
+        "2": "Villages and wine"
+      },
+      "notes": {
+        "d2-s2": "Book ahead for a sunset table."
+      }
+    },
+    "santorini-beaches-and-boats": {
+      "title": "Volcano and black sand",
+      "days": {
+        "1": "Boat to the volcano",
+        "2": "Southern beaches"
+      },
+      "notes": {
+        "d2-s1": "Rockfalls are a risk; follow the warning signs."
+      }
+    },
+    "santorini-ancient-island": {
+      "title": "The ancient island",
+      "days": {
+        "1": "Akrotiri and Thera",
+        "2": "The caldera walk"
+      },
+      "notes": {
+        "d1-s2": "It closes early in the afternoon."
+      }
+    },
+    "amsterdam-canals-and-masters": {
+      "title": "Canals and masters",
+      "days": {
+        "1": "The museum square",
+        "2": "The old town"
+      },
+      "notes": {
+        "d2-s1": "Tickets are sold online weeks in advance."
+      }
+    },
+    "amsterdam-local-days": {
+      "title": "Neighbourhoods and markets",
+      "days": {
+        "1": "De Pijp and Jordaan",
+        "2": "Windmills and Haarlem"
+      }
+    },
+    "amsterdam-north-by-night": {
+      "title": "Nights across the water",
+      "days": {
+        "1": "Noord",
+        "2": "Nights in the centre"
+      }
+    },
+    "london-royal-classics": {
+      "title": "Royal classics",
+      "days": {
+        "1": "Westminster",
+        "2": "Tower and river"
+      },
+      "notes": {
+        "d1-s3": "The changing of the guard is not daily; check the calendar."
+      }
+    },
+    "london-markets-and-soho": {
+      "title": "Markets and Soho nights",
+      "days": {
+        "1": "East London",
+        "2": "From market to stage"
+      }
+    },
+    "london-parks-and-hills": {
+      "title": "Parks and hills",
+      "days": {
+        "1": "Western parks",
+        "2": "The city from a hill"
+      },
+      "notes": {
+        "d2-s1": "Taking the river bus turns the trip into a tour."
+      }
+    },
+    "interlaken-high-alps": {
+      "title": "The high Alps",
+      "days": {
+        "1": "Top of Europe",
+        "2": "Schilthorn and Mürren"
+      }
+    },
+    "interlaken-valleys-and-falls": {
+      "title": "Valleys and waterfalls",
+      "days": {
+        "1": "Lauterbrunnen",
+        "2": "First and Bachalpsee"
+      },
+      "notes": {
+        "d1-s2": "Closed in winter; it is wet and cool inside the rock."
+      }
+    },
+    "interlaken-two-lakes": {
+      "title": "Between two lakes",
+      "days": {
+        "1": "Lake Brienz",
+        "2": "The shores of Thun"
+      }
+    },
+    "budapest-baths-and-calm": {
+      "title": "Baths and calm",
+      "days": {
+        "1": "Széchenyi",
+        "2": "Ottoman traces"
+      },
+      "notes": {
+        "d2-s1": "The tomb of the Ottoman dervish Gül Baba, set in rose gardens."
+      }
+    },
+    "budapest-two-banks": {
+      "title": "Buda and Pest",
+      "days": {
+        "1": "Castle hill",
+        "2": "Pest"
+      },
+      "notes": {
+        "d2-s1": "It is closed on Saturdays."
+      }
+    },
+    "budapest-ruin-bar-nights": {
+      "title": "Ruin bar nights",
+      "days": {
+        "1": "Opera and bars",
+        "2": "Szentendre and the hill"
+      },
+      "notes": {
+        "d2-s1": "About 40 minutes by suburban train."
+      }
+    },
+    "kyoto-temples-and-gates": {
+      "title": "Temples and gates",
+      "days": {
+        "1": "The eastern hills",
+        "2": "Gold and a castle"
+      }
+    },
+    "kyoto-bamboo-and-river": {
+      "title": "Bamboo, mountain and river",
+      "days": {
+        "1": "Arashiyama",
+        "2": "From Kurama to Kibune"
+      },
+      "notes": {
+        "d2-s1": "A forest trail of about two hours links the two villages."
+      }
+    },
+    "kyoto-tea-and-taste": {
+      "title": "Tea and taste",
+      "days": {
+        "1": "Market and riverside",
+        "2": "Uji and Nara"
+      },
+      "notes": {
+        "d2-s3": "Deer can nip when hungry; feed them only the crackers on sale."
+      }
+    },
+    "seoul-palaces-and-hanoks": {
+      "title": "Palaces and hanok houses",
+      "days": {
+        "1": "The northern village",
+        "2": "The secret garden"
+      },
+      "notes": {
+        "d1-s2": "People live here; respect the visiting hours and keep quiet."
+      }
+    },
+    "seoul-street-food-days": {
+      "title": "Eat your way through Seoul",
+      "days": {
+        "1": "Market and tower",
+        "2": "The cafés of Seongsu"
+      }
+    },
+    "seoul-neon-and-river": {
+      "title": "Neon and river",
+      "days": {
+        "1": "Shopping and Hongdae",
+        "2": "From summit to the Han River"
+      }
+    },
+    "jaipur-forts-and-palaces": {
+      "title": "Forts and palaces",
+      "days": {
+        "1": "Amber",
+        "2": "The Pink City"
+      }
+    },
+    "jaipur-colour-and-craft": {
+      "title": "Colour and craft",
+      "days": {
+        "1": "Bazaars",
+        "2": "A gate and a temple"
+      }
+    },
+    "jaipur-sunset-ramparts": {
+      "title": "Sunset on the ramparts",
+      "days": {
+        "1": "The stepwell",
+        "2": "Hill forts"
+      },
+      "notes": {
+        "d1-s1": "In the village of Abhaneri, nearly two hours by car."
+      }
+    },
+    "antalya-old-harbour-days": {
+      "title": "The old harbour and beaches",
+      "days": {
+        "1": "Kaleiçi and the sea",
+        "2": "Lara and the waterfall"
+      }
+    },
+    "antalya-ancient-pamphylia": {
+      "title": "Ancient Pamphylia",
+      "days": {
+        "1": "Perge and Aspendos",
+        "2": "The museum and Phaselis"
+      },
+      "notes": {
+        "d2-s1": "It may close on Wednesdays, so check the hours first."
+      }
+    },
+    "antalya-canyons-and-peaks": {
+      "title": "Canyon and mountain",
+      "days": {
+        "1": "Köprülü Canyon",
+        "2": "Termessos"
+      },
+      "notes": {
+        "d2-s1": "The climb to this mountain city is steep; carry water."
+      }
+    },
+    "trabzon-monastery-and-lake": {
+      "title": "Monastery and lake",
+      "days": {
+        "1": "Sümela",
+        "2": "Uzungöl"
+      },
+      "notes": {
+        "d1-s2": "A village known for its rice pudding, on the Zigana road."
+      }
+    },
+    "trabzon-city-and-coast": {
+      "title": "City and coast",
+      "days": {
+        "1": "Historic Trabzon",
+        "2": "Cave and coast"
+      }
+    },
+    "trabzon-table-and-tea": {
+      "title": "Table and tea",
+      "days": {
+        "1": "Bazaar and samovar",
+        "2": "Tea gardens"
+      },
+      "notes": {
+        "d2-s1": "About an hour along the coast from Trabzon."
+      }
+    },
+    "pamukkale-white-terraces": {
+      "title": "White terraces and warm water",
+      "days": {
+        "1": "The terraces",
+        "2": "The red springs"
+      }
+    },
+    "pamukkale-ancient-cities": {
+      "title": "Ancient cities",
+      "days": {
+        "1": "Hierapolis",
+        "2": "Aphrodisias and Laodikeia"
+      },
+      "notes": {
+        "d2-s1": "About an hour and a half by car; do not skip the museum."
+      }
+    },
+    "pamukkale-sky-and-lake": {
+      "title": "The sky and Lake Salda",
+      "days": {
+        "1": "Balloon and highland",
+        "2": "Lake Salda"
+      },
+      "notes": {
+        "d2-s1": "Swim only where marked and leave the protected white sand alone."
+      }
+    },
+    "gaziantep-flavour-days": {
+      "title": "The Antep table",
+      "days": {
+        "1": "From market to dessert",
+        "2": "Beyran and Bey Mahallesi"
+      },
+      "notes": {
+        "d2-s2": "Beyran is a breakfast soup and is gone by noon."
+      }
+    },
+    "gaziantep-mosaics-and-castle": {
+      "title": "Mosaics and castle",
+      "days": {
+        "1": "Zeugma",
+        "2": "The banks of the Euphrates"
+      }
+    },
+    "gaziantep-craft-bazaars": {
+      "title": "Crafts and bazaars",
+      "days": {
+        "1": "Caravanserais",
+        "2": "Dülük and the city"
+      }
+    },
+    "sanliurfa-dawn-of-history": {
+      "title": "The dawn of history",
+      "days": {
+        "1": "The museum and Göbeklitepe",
+        "2": "Taş Tepeler and Harran"
+      },
+      "notes": {
+        "d2-s1": "About an hour by car; ask about visiting hours."
+      }
+    },
+    "sanliurfa-bazaar-and-songs": {
+      "title": "Bazaar, pool and song",
+      "days": {
+        "1": "Around Balıklıgöl",
+        "2": "The Great Mosque and a sıra night"
+      }
+    },
+    "sanliurfa-euphrates-escape": {
+      "title": "An Euphrates escape",
+      "days": {
+        "1": "Halfeti",
+        "2": "The city from the castle"
+      },
+      "notes": {
+        "d1-s2": "Reach Rumkale by boat from Halfeti."
+      }
+    },
+    "eskisehir-colourful-weekend": {
+      "title": "A colourful weekend",
+      "days": {
+        "1": "Odunpazarı",
+        "2": "Parks"
+      },
+      "notes": {
+        "d2-s1": "The fairy-tale castle and science centre are good with children."
+      }
+    },
+    "eskisehir-phrygian-traces": {
+      "title": "Phrygian traces",
+      "days": {
+        "1": "Museums",
+        "2": "The Midas Monument"
+      },
+      "notes": {
+        "d2-s1": "About an hour and a quarter by car; bring water."
+      }
+    },
+    "eskisehir-student-nights": {
+      "title": "From the Porsuk to Bar Street",
+      "days": {
+        "1": "From day to night",
+        "2": "Hammam and a view"
+      }
+    },
+    "amasra-castle-and-harbours": {
+      "title": "A castle and two harbours",
+      "days": {
+        "1": "The peninsula",
+        "2": "Museum and bazaar"
+      }
+    },
+    "amasra-coves-and-sand": {
+      "title": "Coves and sand",
+      "days": {
+        "1": "Çakraz",
+        "2": "İnkumu"
+      },
+      "notes": {
+        "d2-s1": "Beware of rip currents on rough days."
+      }
+    },
+    "amasra-wild-coast": {
+      "title": "The wild coast",
+      "days": {
+        "1": "Lava columns",
+        "2": "A waterfall and the coast road"
+      },
+      "notes": {
+        "d2-s2": "A small harbour known for its wooden-boat builders."
+      }
+    },
+    "van-lake-and-island": {
+      "title": "Lake and island",
+      "days": {
+        "1": "Akdamar",
+        "2": "Waterfall and weir"
+      }
+    },
+    "van-urartu-kingdom": {
+      "title": "The kingdom of Urartu",
+      "days": {
+        "1": "Fortress and museum",
+        "2": "Castles to the east"
+      },
+      "notes": {
+        "d2-s2": "On the same road, about an hour by car."
+      }
+    },
+    "van-breakfast-and-cats": {
+      "title": "Breakfast, cats and the shore",
+      "days": {
+        "1": "The city",
+        "2": "The Edremit shore"
+      }
+    },
+    "datca-cove-to-cove": {
+      "title": "From cove to cove",
+      "days": {
+        "1": "The western coves",
+        "2": "A day by boat"
+      }
+    },
+    "datca-knidos-and-stone": {
+      "title": "Knidos and stone houses",
+      "days": {
+        "1": "The tip of the peninsula",
+        "2": "Eski Datça"
+      }
+    },
+    "datca-slow-nature": {
+      "title": "Slow nature",
+      "days": {
+        "1": "Windmills and villages",
+        "2": "The isthmus and the lagoon"
+      },
+      "notes": {
+        "d2-s1": "The narrowest point of the peninsula, with both seas in view."
+      }
+    },
+    "bursa-first-capital": {
+      "title": "The first capital",
+      "days": {
+        "1": "The Great Mosque and caravanserais",
+        "2": "Yeşil and Muradiye"
+      }
+    },
+    "bursa-mountain-and-springs": {
+      "title": "Mountain and springs",
+      "days": {
+        "1": "Uludağ",
+        "2": "A plane tree and a waterfall"
+      },
+      "notes": {
+        "d2-s1": "Tea beneath a plane tree about 600 years old."
+      }
+    },
+    "bursa-villages-and-lake": {
+      "title": "Villages and lake",
+      "days": {
+        "1": "Cumalıkızık",
+        "2": "Gölyazı and Tirilye"
+      },
+      "notes": {
+        "d2-s2": "A seaside town known for its old Greek houses and olives."
       }
     }
   }

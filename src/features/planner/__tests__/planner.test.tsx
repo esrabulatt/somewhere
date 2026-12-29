@@ -3,7 +3,7 @@ import { Linking, Share } from 'react-native';
 import { fireEvent, screen, within } from '@testing-library/react-native';
 
 import { selectDraft, useJourneyStore, useSelectionStore, useSettingsStore } from '@/store';
-import { renderApp } from '@/test';
+import { firstOf, renderApp } from '@/test';
 
 function totalAmount(): number {
   const [text] = screen.getByTestId('plan-total').children;
@@ -59,11 +59,13 @@ describe('trip calculator', () => {
 });
 
 describe('trip plan', () => {
-  it('splits two days into parts of the day, and takes a stop out and back', async () => {
+  it('splits the days into parts of the day, and takes a stop out and back', async () => {
     await renderApp('/city/kapadokya');
     expect(await screen.findByText('1. Gün · Balon ve Göreme')).toBeOnTheScreen();
     expect(screen.getAllByText('SABAH').length).toBeGreaterThan(0);
 
+    expect(screen.queryByTestId('plan-remove-d1-s1')).toBeNull();
+    await fireEvent.press(screen.getByTestId('plan-edit'));
     await fireEvent.press(screen.getByTestId('plan-remove-d1-s1'));
     expect(screen.queryByTestId('plan-stop-d1-s1')).toBeNull();
     expect(screen.getByText('Plandan çıkardıkların')).toBeOnTheScreen();
@@ -74,12 +76,45 @@ describe('trip plan', () => {
 
   it('switches route and starts it with every stop', async () => {
     await renderApp('/city/kapadokya');
-    await fireEvent.press(await screen.findByTestId('plan-remove-d1-s1'));
+    await fireEvent.press(await screen.findByTestId('plan-edit'));
+    await fireEvent.press(screen.getByTestId('plan-remove-d1-s1'));
     await fireEvent.press(screen.getByTestId('plan-route-kapadokya-valleys'));
     expect(selectDraft(useJourneyStore.getState(), 'kapadokya')).toMatchObject({
       routeId: 'kapadokya-valleys',
       removedStopIds: [],
     });
+  });
+
+  it('moves a stop, and the hours stay with the day', async () => {
+    await renderApp('/city/kapadokya');
+    await fireEvent.press(await screen.findByTestId('plan-edit'));
+    const times = () =>
+      screen
+        .getAllByTestId(/^plan-stop-d1-/)
+        .map((row) => within(row).getAllByText(/^\d\d:\d\d$/)[0]?.children[0]);
+    const before = times();
+    expect(screen.getByTestId('plan-up-d1-s1')).toBeDisabled();
+
+    await fireEvent.press(screen.getByTestId('plan-down-d1-s1'));
+    expect(screen.getAllByTestId(/^plan-stop-d1-/)[0]).toHaveProp('testID', 'plan-stop-d1-s2');
+    expect(times()).toEqual(before);
+  });
+
+  it('adds a place from another route of the city, then takes it out', async () => {
+    await renderApp('/city/kapadokya');
+    await fireEvent.press(await screen.findByTestId('plan-edit'));
+    await fireEvent.press(screen.getByTestId('plan-add-1'));
+    const chip = firstOf(screen.getAllByTestId(/^plan-add-1-/));
+    const name = String(chip.props['accessibilityLabel']);
+    await fireEvent.press(chip);
+    const added = screen.getByTestId(/^plan-stop-kapadokya-.+\//);
+    expect(within(added).getByText(name)).toBeOnTheScreen();
+    expect(within(added).getByText(/^Senin eklediğin · /)).toBeOnTheScreen();
+    expect(screen.queryByRole('button', { name })).toBeNull();
+
+    await fireEvent.press(screen.getByRole('button', { name: `${name} durağını plandan çıkar` }));
+    expect(screen.queryByTestId(/^plan-stop-kapadokya-.+\//)).toBeNull();
+    expect(screen.getByRole('button', { name })).toBeOnTheScreen();
   });
 
   it('ticks off the packing list', async () => {
@@ -97,7 +132,8 @@ describe('trip plan', () => {
 describe('plan action bar', () => {
   it('adds the plan as shaped to My Journey, then opens it', async () => {
     await renderApp('/city/kapadokya');
-    await fireEvent.press(await screen.findByTestId('plan-remove-d1-s1'));
+    await fireEvent.press(await screen.findByTestId('plan-edit'));
+    await fireEvent.press(screen.getByTestId('plan-remove-d1-s1'));
     await fireEvent.press(screen.getByRole('button', { name: 'Yolculuğuma ekle' }));
     expect(useJourneyStore.getState().activeCityId).toBe('kapadokya');
     expect(selectDraft(useJourneyStore.getState(), 'kapadokya')).toMatchObject({
@@ -122,7 +158,8 @@ describe('plan action bar', () => {
       .spyOn(Share, 'share')
       .mockResolvedValue({ action: Share.sharedAction, activityType: undefined });
     await renderApp('/city/kapadokya');
-    await fireEvent.press(await screen.findByTestId('plan-remove-d1-s1'));
+    await fireEvent.press(await screen.findByTestId('plan-edit'));
+    await fireEvent.press(screen.getByTestId('plan-remove-d1-s1'));
     await fireEvent.press(screen.getByTestId('plan-share'));
     const [content] = share.mock.calls[0] ?? [];
     const message = content !== undefined && 'message' in content ? content.message : '';
@@ -144,6 +181,7 @@ describe('My Journey tab', () => {
           options: { travelers: 2, stay: 'economy' },
           routeId: 'kapadokya-sunrise',
           removedStopIds: ['d1-s1'],
+          dayOrder: {},
           packedItemIds: ['charger', 'medicine'],
         },
       },

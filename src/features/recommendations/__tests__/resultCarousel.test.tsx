@@ -1,6 +1,6 @@
-import { fireEvent, screen } from '@testing-library/react-native';
+import { fireEvent, screen, within } from '@testing-library/react-native';
 
-import { useSelectionStore, useSettingsStore } from '@/store';
+import { useFavoritesStore, useSelectionStore, useSettingsStore } from '@/store';
 import { renderApp } from '@/test';
 import { lightTheme } from '@/theme';
 
@@ -22,6 +22,23 @@ describe('carousel layout', () => {
     expect(activeIndexAt(340, 327, 5)).toBe(1);
     expect(activeIndexAt(5000, 327, 5)).toBe(4);
     expect(activeIndexAt(-40, 327, 5)).toBe(0);
+  });
+});
+
+describe('result card', () => {
+  it('introduces the city, names the matching experiences and saves it in place', async () => {
+    useSettingsStore.setState({ hasSeenOnboarding: true, language: null });
+    useFavoritesStore.setState({ ids: { city: [], route: [], experience: [] } });
+    useSelectionStore.setState({ selectedVibes: ['sea'], preferences: {}, filters: {} });
+    await renderApp('/explore');
+    const card = await screen.findByTestId('result-kas');
+    expect(within(card).getByText(/^Turkuaz koyları/)).toBeOnTheScreen();
+    expect(within(card).getByText('Deniz ve huzur')).toBeOnTheScreen();
+
+    await fireEvent.press(screen.getByRole('button', { name: 'Kaş, Kaydet' }));
+    expect(useFavoritesStore.getState().ids.city).toEqual(['kas']);
+    expect(screen).toHavePathname('/explore');
+    expect(screen.getByRole('button', { name: 'Kaş, Kayıtlılardan çıkar' })).toBeSelected();
   });
 });
 

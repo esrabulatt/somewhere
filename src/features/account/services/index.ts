@@ -1,15 +1,19 @@
-import { IS_MOCK_LATENCY_ENABLED, MOCK_LATENCY_MS } from '@/shared/constants';
+import { Platform } from 'react-native';
 
-import { TrialAuthClient } from './TrialAuthClient';
+import { API_URL } from '@/shared/constants';
+import { useAccountStore } from '@/store';
+
+import { HttpAuthClient } from './HttpAuthClient';
+import { sessionVault } from './sessionVault';
 
 import type { AuthClient } from './AuthClient';
 
 export { AuthError } from './AuthClient';
 
-/**
- * The app-wide membership client. When the server is ready, replace this line with a client
- * that calls it, then turn `IS_ACCOUNTS_ENABLED` on for released builds.
- */
-export const authClient: AuthClient = new TrialAuthClient({
-  latencyMs: IS_MOCK_LATENCY_ENABLED ? MOCK_LATENCY_MS.max : 0,
+/** The app-wide membership client. */
+export const authClient: AuthClient = new HttpAuthClient({
+  baseUrl: API_URL,
+  platform: Platform.OS === 'web' ? 'web' : 'app',
+  vault: sessionVault,
+  onAccount: (account) => useAccountStore.getState().setAccount(account),
 });

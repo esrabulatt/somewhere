@@ -1,15 +1,30 @@
 import { PLANNER_CONFIG } from './config';
 
-import type { Route, RouteStop } from '@/data';
+import type { Route, RouteDay, RouteStop } from '@/data';
 
 export const DAY_PARTS = ['morning', 'noon', 'evening'] as const;
 export type DayPart = (typeof DAY_PARTS)[number];
+
+export type PlannedStop = RouteStop & {
+  /** The stop's id, or `route/stop` for one added from another route of the city. */
+  key: string;
+  isAdded: boolean;
+};
 
 export type PlannedDay = {
   dayNumber: number;
   titleKey: string;
   /** Morning, afternoon and evening in that order, each with the stops still planned. */
-  parts: { part: DayPart; stops: RouteStop[] }[];
+  parts: { part: DayPart; stops: PlannedStop[] }[];
+  /** Keys of every stop of the day in the user's order, the removed ones included. */
+  order: string[];
+};
+
+/** How the user changed a route, as the journey store keeps it. */
+export type PlanEdits = {
+  removedStopIds: readonly string[];
+  /** Stop keys per day number, only for days that were changed. */
+  dayOrder: Readonly<Record<string, readonly string[]>>;
 };
 
 /** Morning, noon or evening by the stop's time; untimed stops go by their place in the day. */
@@ -25,32 +40,99 @@ export function dayPartOf(stop: RouteStop, index: number, count: number): DayPar
   return hour < PLANNER_CONFIG.eveningFromHour ? 'noon' : 'evening';
 }
 
-function planDays(route: Route) {
-  return route.days.slice(0, PLANNER_CONFIG.maxPlanDays);
+/** Every stop of these routes, ready to be added to another route's plan. */
+function stopsOf(routes: readonly Route[]): PlannedStop[] {
+  return routes.flatMap((route) =>
+    route.days.flatMap((day) =>
+      day.stops.map((stop) => ({ ...stop, key: `${route.id}/${stop.id}`, isAdded: true })),
+    ),
+  );
 }
 
-/** The first days of the route split into parts of the day, without the removed stops. */
-export function buildItinerary(route: Route, removedStopIds: readonly string[]): PlannedDay[] {
-  return planDays(route).map((day) => {
-    const kept = day.stops
-      .map((stop, index) => ({ stop, part: dayPartOf(stop, index, day.stops.length) }))
-      .filter(({ stop }) => !removedStopIds.includes(stop.id));
-    const parts = DAY_PARTS.map((part) => ({
-      part,
-      stops: kept.filter((item) => item.part === part).map((item) => item.stop),
-    }));
-    return { dayNumber: day.dayNumber, titleKey: day.titleKey, parts };
+function orderOf(day: RouteDay, { dayOrder }: PlanEdits): string[] {
+  const own = day.stops.map((stop) => stop.id);
+  const saved = dayOrder[day.dayNumber] ?? [];
+  return [...saved, ...own.filter((id) => !saved.includes(id))];
+}
+
+/**
+ * Hours belong to the day, not to a place: when stops change order, the first one takes the
+ * first hour. Added stops show no hour, since none was planned for them.
+ */
+function planDay(day: RouteDay, edits: PlanEdits, added: readonly PlannedStop[]): PlannedDay {
+  const own = day.stops
+    .map((stop, index) => ({ stop, part: dayPartOf(stop, index, day.stops.length) }))
+    .filter(({ stop }) => !edits.removedStopIds.includes(stop.id));
+  const order = orderOf(day, edits);
+  const slots = own.map(({ stop, part }) => ({ time: stop.time, part }));
+  let part: DayPart = slots[0]?.part ?? 'morning';
+  const planned = order.flatMap((key) => {
+    const ownStop = own.find(({ stop }) => stop.id === key)?.stop;
+    if (ownStop === undefined) {
+      return added
+        .filter((stop) => stop.key === key)
+        .map(({ time: _time, ...stop }) => ({ part, stop }));
+    }
+    const { time: _time, ...rest } = ownStop;
+    const slot = slots.shift();
+    part = slot?.part ?? part;
+    const time = slot?.time;
+    return [{ part, stop: { ...rest, ...(time !== undefined && { time }), key, isAdded: false } }];
   });
+  return {
+    dayNumber: day.dayNumber,
+    titleKey: day.titleKey,
+    order,
+    parts: DAY_PARTS.map((name) => ({
+      part: name,
+      stops: planned.filter((item) => item.part === name).map((item) => item.stop),
+    })),
+  };
+}
+
+/** The route split into days and parts of the day, as the user changed it. */
+export function buildItinerary(
+  route: Route,
+  edits: PlanEdits,
+  otherRoutes: readonly Route[] = [],
+): PlannedDay[] {
+  const added = stopsOf(otherRoutes);
+  return route.days.map((day) => planDay(day, edits, added));
 }
 
 /** Stops the user took out, in route order, so they can be put back. */
 export function removedStops(route: Route, removedStopIds: readonly string[]): RouteStop[] {
-  return planDays(route).flatMap((day) =>
-    day.stops.filter((stop) => removedStopIds.includes(stop.id)),
-  );
+  return route.days.flatMap((day) => day.stops.filter((stop) => removedStopIds.includes(stop.id)));
 }
 
 /** Every stop of the plan in order (for the summary and sharing). */
-export function plannedStops(days: readonly PlannedDay[]): RouteStop[] {
+export function plannedStops(days: readonly PlannedDay[]): PlannedStop[] {
   return days.flatMap((day) => day.parts.flatMap((part) => part.stops));
+}
+
+/** Places of the city's other routes that are not in this plan yet, each of them once. */
+export function addableStops(
+  route: Route,
+  otherRoutes: readonly Route[],
+  days: readonly PlannedDay[],
+): PlannedStop[] {
+  const seen = new Set([
+    ...route.days.flatMap((day) => day.stops.map((stop) => stop.name)),
+    ...plannedStops(days).map((stop) => stop.name),
+  ]);
+  return stopsOf(otherRoutes).filter((stop) => {
+    const isNew = !seen.has(stop.name);
+    seen.add(stop.name);
+    return isNew;
+  });
+}
+
+/** The day's new order after moving a stop one place earlier (-1) or later (1). */
+export function moveStop(day: PlannedDay, key: string, step: -1 | 1): string[] {
+  const visible = plannedStops([day]).map((stop) => stop.key);
+  const neighbour = visible[visible.indexOf(key) + step];
+  if (neighbour === undefined) {
+    return day.order;
+  }
+  return day.order.map((item) => (item === key ? neighbour : item === neighbour ? key : item));
 }

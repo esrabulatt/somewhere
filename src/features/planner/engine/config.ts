@@ -12,8 +12,6 @@ export const PLANNER_CONFIG = {
   peoplePerRoom: 2,
   /** Amounts are rounded to this many lira so the total does not jitter. */
   roundTo: 100,
-  /** The day plan covers at most this many days of the route. */
-  maxPlanDays: 2,
   /** Day parts start at these hours (24 h). */
   noonFromHour: 12,
   eveningFromHour: 17,

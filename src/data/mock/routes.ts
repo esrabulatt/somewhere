@@ -1,6 +1,7 @@
 import { at } from './helpers';
 import { route } from './routeBuilder';
 import { themedRoutes } from './themedRoutes';
+import { worldRoutes } from './worldRoutes';
 
 import type { RouteInput } from '@/data/schemas';
 
@@ -732,4 +733,5 @@ export const routes: RouteInput[] = [
     ],
   ]),
   ...themedRoutes,
+  ...worldRoutes,
 ];

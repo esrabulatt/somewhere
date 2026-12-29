@@ -17,6 +17,9 @@ export const CONTINENTS = [
   'oceania',
 ] as const satisfies readonly DestinationArea[];
 
+/** What can be chosen: a region, or anywhere. */
+export type RegionChoice = DestinationArea | 'all';
+
 const SUBREGIONS: Partial<Record<DestinationArea, readonly DestinationArea[]>> = {
   europe: ['balkans'],
   asia: ['middle-east'],
@@ -55,9 +58,7 @@ export const GLOBE_REGIONS: readonly GlobeRegion[] = [
  * Which region a saved area filter stands for: `all` without a limit, or null for a mix no
  * region covers (put together in the next step).
  */
-export function regionForAreas(
-  areas: readonly DestinationArea[] | undefined,
-): DestinationArea | 'all' | null {
+export function regionForAreas(areas: readonly DestinationArea[] | undefined): RegionChoice | null {
   if (areas === undefined || areas.length === 0 || areas.length === DESTINATION_AREAS.length) {
     return 'all';
   }
@@ -107,10 +108,10 @@ export function summariseRegion(cities: readonly City[], region: DestinationArea
 /** The region's cities within the budget, cheapest first. */
 export function citiesForRegion(
   cities: readonly City[],
-  region: DestinationArea,
+  region: RegionChoice,
   budget: BudgetLimit,
 ): City[] {
-  const areas = regionAreas(region);
+  const areas = region === 'all' ? DESTINATION_AREAS : regionAreas(region);
   return cities
     .filter((city) => areas.includes(city.destinationArea) && fitsBudget(city, budget))
     .sort((a, b) => (cityTripCost(a) ?? Infinity) - (cityTripCost(b) ?? Infinity));
@@ -128,7 +129,7 @@ export type RegionSearch = {
  */
 export function searchRegion(
   cities: readonly City[],
-  region: DestinationArea,
+  region: RegionChoice,
   budget: BudgetLimit,
 ): RegionSearch {
   const fitting = citiesForRegion(cities, region, budget);

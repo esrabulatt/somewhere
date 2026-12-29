@@ -3,6 +3,7 @@ import { useCityRoutes } from '@/features/routes';
 import { selectDraft, useJourneyStore, useSelectionStore } from '@/store';
 
 import {
+  addableStops,
   availableTransports,
   budgetFit,
   buildItinerary,
@@ -12,6 +13,7 @@ import {
   removedStops,
   resolveTripOptions,
 } from '../engine';
+import { usePlanEditor } from './usePlanEditor';
 
 import type { City } from '@/data';
 
@@ -28,6 +30,10 @@ export function useTripPlan(city: City) {
   const routesQuery = useCityRoutes(city.id);
   const routes = routesQuery.data ?? [];
   const route = routes.find((item) => item.id === draft.routeId) ?? routes[0];
+  const otherRoutes = routes.filter((item) => item !== route);
+  const itinerary = route === undefined ? [] : buildItinerary(route, draft, otherRoutes);
+  const addable = route === undefined ? [] : addableStops(route, otherRoutes, itinerary);
+  const editorFor = usePlanEditor(city.id, route?.id, addable);
   const options = resolveTripOptions(city, preferences, draft.options);
   const cost = calculateTripCost(city, options, tripDays(city, preferences));
   const season = packingSeason(city, preferences.season, new Date());
@@ -41,7 +47,8 @@ export function useTripPlan(city: City) {
     routes,
     route,
     isRouteLoading: routesQuery.isPending,
-    itinerary: route === undefined ? [] : buildItinerary(route, draft.removedStopIds),
+    itinerary,
+    editorFor,
     removed: route === undefined ? [] : removedStops(route, draft.removedStopIds),
     season,
     packing: packingItems(city, season),

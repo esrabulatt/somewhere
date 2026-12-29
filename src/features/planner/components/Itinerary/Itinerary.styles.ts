@@ -15,9 +15,12 @@ export function makeStyles(theme: Theme) {
       borderTopColor: colors.border,
     },
     stop: { flexDirection: 'row', alignItems: 'flex-start', gap: spacing.md },
-    time: { width: sizes.touchTarget, paddingTop: spacing.xxs },
+    /** At least this wide, so the names line up; wider when the text is scaled up. */
+    time: { minWidth: sizes.touchTarget + spacing.sm, flexShrink: 0, paddingTop: spacing.xxs },
     stopBody: { flex: 1, gap: spacing.xxs, paddingTop: spacing.xxs },
     removed: { gap: spacing.sm },
-    removedChips: { flexDirection: 'row', flexWrap: 'wrap', gap: spacing.sm },
+    add: { alignItems: 'flex-start', gap: spacing.sm },
+    controls: { flexDirection: 'row', gap: spacing.xs, marginLeft: -spacing.sm },
+    chips: { flexDirection: 'row', flexWrap: 'wrap', gap: spacing.sm },
   });
 }

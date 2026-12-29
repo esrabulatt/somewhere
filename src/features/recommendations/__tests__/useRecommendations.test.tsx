@@ -27,13 +27,13 @@ describe('useRecommendations', () => {
       wrapper: createQueryWrapper(),
     });
     await waitFor(() => expect(result.current.isSuccess).toBe(true));
-    expect(result.current.data?.[0]?.city.id).toBe('mardin');
+    expect(result.current.data?.[0]?.city.id).toBe('cairo');
 
     await act(() => {
       useSelectionStore.getState().clearVibes();
       useSelectionStore.getState().toggleVibe('sea');
     });
-    await waitFor(() => expect(result.current.data?.[0]?.city.id).toBe('kas'));
+    await waitFor(() => expect(result.current.data?.[0]?.city.id).toBe('rio'));
   });
 
   it('applies stored preferences', async () => {

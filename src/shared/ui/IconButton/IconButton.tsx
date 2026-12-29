@@ -16,6 +16,7 @@ export type IconButtonProps = {
   accessibilityHint?: string;
   isSelected?: boolean;
   isFilled?: boolean;
+  isDisabled?: boolean;
   color?: string;
   testID?: string;
 };
@@ -27,6 +28,7 @@ export function IconButton({
   accessibilityHint,
   isSelected,
   isFilled = false,
+  isDisabled = false,
   color,
   testID,
 }: IconButtonProps) {
@@ -37,7 +39,11 @@ export function IconButton({
       accessibilityRole="button"
       accessibilityLabel={accessibilityLabel}
       accessibilityHint={accessibilityHint}
-      accessibilityState={isSelected === undefined ? undefined : { selected: isSelected }}
+      accessibilityState={{
+        ...(isSelected !== undefined && { selected: isSelected }),
+        ...(isDisabled && { disabled: true }),
+      }}
+      disabled={isDisabled}
       onPress={onPress}
       testID={testID}
       style={({ pressed }) => [
@@ -46,7 +52,11 @@ export function IconButton({
         pressed && styles.pressed,
       ]}
     >
-      <Ionicons name={icon} size={theme.sizes.iconLg} color={color ?? theme.colors.textPrimary} />
+      <Ionicons
+        name={icon}
+        size={theme.sizes.iconLg}
+        color={isDisabled ? theme.colors.textMuted : (color ?? theme.colors.textPrimary)}
+      />
     </Pressable>
   );
 }

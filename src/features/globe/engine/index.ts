@@ -23,4 +23,10 @@ export {
   subregionsOf,
   summariseRegion,
 } from './regions';
-export type { BudgetLimit, GlobeRegion, RegionSearch, RegionSummary } from './regions';
+export type {
+  BudgetLimit,
+  GlobeRegion,
+  RegionChoice,
+  RegionSearch,
+  RegionSummary,
+} from './regions';

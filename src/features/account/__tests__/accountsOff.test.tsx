@@ -12,7 +12,7 @@ jest.mock('@/shared/constants', () => ({
 
 beforeEach(() => useSettingsStore.setState({ hasSeenOnboarding: true }));
 
-describe('a released build', () => {
+describe('a released build without a server address', () => {
   it('has no membership on the profile', async () => {
     await renderApp('/profile');
     expect(await screen.findByText('Tema')).toBeOnTheScreen();

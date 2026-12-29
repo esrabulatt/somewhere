@@ -14,7 +14,7 @@ import { PlanetButton } from './PlanetButton';
 
 import { makeStyles } from './RegionPicker.styles';
 
-import type { RegionSummary } from '../engine';
+import type { RegionChoice, RegionSummary } from '../engine';
 import type { DestinationArea } from '@/data';
 import type { ScrollViewInstance } from 'react-native';
 
@@ -32,9 +32,9 @@ function Subregion({ label, isSelected, isSoon = false, onPress, testID }: Subre
   const styles = useThemedStyles(makeStyles);
   return (
     <Pressable
-      accessibilityRole="radio"
+      accessibilityRole="button"
       accessibilityLabel={isSoon ? t('globe.soonA11y', { region: label }) : label}
-      accessibilityState={{ checked: isSelected }}
+      accessibilityState={{ selected: isSelected }}
       onPress={() => {
         haptics.light();
         onPress();
@@ -61,17 +61,20 @@ function Subregion({ label, isSelected, isSoon = false, onPress, testID }: Subre
 
 type RegionPickerProps = {
   /** `all` without a region filter; null when the filter matches no single region. */
-  selected: DestinationArea | 'all' | null;
+  selected: RegionChoice | null;
   summaries: readonly RegionSummary[];
-  onSelect: (region: DestinationArea | 'all') => void;
+  /** Chooses a region and shows its cities. */
+  onOpen: (region: RegionChoice) => void;
+  /** Only chooses a region: there are no cities to show yet. */
+  onSelect: (region: RegionChoice) => void;
 };
 
 /**
- * The optional region filter, and the way to choose a region without aiming at the globe: a
- * row of small planets for anywhere, Türkiye and the continents. The chosen one gets an orbit
- * and a moon; a continent with subregions opens them on a track below.
+ * The way to a region's cities without aiming at the globe: a row of small planets for
+ * anywhere, Türkiye and the continents. The last one opened stays chosen for the search and
+ * gets an orbit and a moon; a continent with subregions shows them on a track below.
  */
-export function RegionPicker({ selected, summaries, onSelect }: RegionPickerProps) {
+export function RegionPicker({ selected, summaries, onOpen, onSelect }: RegionPickerProps) {
   const { t } = useTranslation();
   const styles = useThemedStyles(makeStyles);
   const continent = selected === null || selected === 'all' ? null : continentOf(selected);
@@ -92,6 +95,8 @@ export function RegionPicker({ selected, summaries, onSelect }: RegionPickerProp
 
   const cityCount = (region: DestinationArea) =>
     summaries.find((item) => item.area === region)?.cityCount;
+  const press = (region: DestinationArea) =>
+    cityCount(region) === 0 ? onSelect(region) : onOpen(region);
   // Subregions are part of their continent, so only the first level adds up.
   const total = CONTINENTS.reduce((sum, region) => sum + (cityCount(region) ?? 0), 0);
 
@@ -119,14 +124,13 @@ export function RegionPicker({ selected, summaries, onSelect }: RegionPickerProp
         showsHorizontalScrollIndicator={false}
         style={styles.row}
         contentContainerStyle={styles.rowContent}
-        accessibilityRole="radiogroup"
         accessibilityLabel={t('globe.regionsA11y')}
       >
         <PlanetButton
           planet="all"
           {...describe(t('globe.anywhere'), summaries.length === 0 ? undefined : total)}
           isSelected={selected === 'all'}
-          onPress={() => onSelect('all')}
+          onPress={() => onOpen('all')}
           testID="globe-region-all"
         />
         {CONTINENTS.map((region) => (
@@ -135,7 +139,7 @@ export function RegionPicker({ selected, summaries, onSelect }: RegionPickerProp
             planet={region}
             {...describe(t(`travel.area.${region}`), cityCount(region))}
             isSelected={region === continent}
-            onPress={() => onSelect(region)}
+            onPress={() => press(region)}
             onPlace={(x) => places.current.set(region, x)}
             testID={`globe-region-${region}`}
           />
@@ -144,13 +148,12 @@ export function RegionPicker({ selected, summaries, onSelect }: RegionPickerProp
       {continent !== null && subregions.length > 0 && (
         <View
           style={styles.subregions}
-          accessibilityRole="radiogroup"
           accessibilityLabel={t('globe.subregionsA11y', { region: t(`travel.area.${continent}`) })}
         >
           <Subregion
             label={t('globe.whole', { region: t(`travel.area.${continent}`) })}
             isSelected={selected === continent}
-            onPress={() => onSelect(continent)}
+            onPress={() => press(continent)}
             testID={`globe-subregion-${continent}`}
           />
           {subregions.map((region) => (
@@ -159,7 +162,7 @@ export function RegionPicker({ selected, summaries, onSelect }: RegionPickerProp
               label={t(`travel.area.${region}`)}
               isSelected={selected === region}
               isSoon={cityCount(region) === 0}
-              onPress={() => onSelect(region)}
+              onPress={() => press(region)}
               testID={`globe-subregion-${region}`}
             />
           ))}

@@ -26,6 +26,8 @@ const tripDraftSchema = z.object({
   routeId: idSchema.nullable(),
   /** Stops taken out of the plan; always stops of `routeId`, which is set once any is. */
   removedStopIds: z.array(idSchema),
+  /** Stops in the user's order, per day number, for days they reordered or added to. */
+  dayOrder: z.record(z.string(), z.array(z.string())).default({}),
   /** Packing list items ticked off. */
   packedItemIds: z.array(idSchema),
 });
@@ -39,6 +41,7 @@ export const EMPTY_TRIP_DRAFT: TripDraft = {
   options: {},
   routeId: null,
   removedStopIds: [],
+  dayOrder: {},
   packedItemIds: [],
 };
 
@@ -48,10 +51,16 @@ type JourneyState = {
   /** Each city's plan as the user shaped it on its page, kept even when not active. */
   drafts: Record<string, TripDraft>;
   setOption: <K extends keyof TripOptions>(cityId: string, key: K, value: TripOptions[K]) => void;
-  /** Switching route clears the stops taken out of the previous one. */
+  /** Switching route clears the changes made to the previous one. */
   setRoute: (cityId: string, routeId: string) => void;
   /** `routeId` is the route on screen, so the removed stops are always tied to it. */
   toggleStop: (cityId: string, routeId: string, stopId: string) => void;
+  setDayOrder: (
+    cityId: string,
+    routeId: string,
+    dayNumber: number,
+    order: readonly string[],
+  ) => void;
   togglePacked: (cityId: string, itemId: string) => void;
   /** Makes the city's plan the journey; with `routeId`, it also follows that route. */
   startJourney: (cityId: string, routeId?: string) => void;
@@ -63,9 +72,9 @@ const persistedSchema = z.object({
   drafts: z.record(idSchema, tripDraftSchema),
 });
 
-/** Following another route drops the stops taken out of the previous one. */
+/** Following another route drops the changes made to the previous one. */
 function followRoute(draft: TripDraft, routeId: string): Partial<TripDraft> {
-  return draft.routeId === routeId ? {} : { routeId, removedStopIds: [] };
+  return draft.routeId === routeId ? {} : { routeId, removedStopIds: [], dayOrder: {} };
 }
 
 function toggled(values: readonly string[], value: string): string[] {
@@ -98,7 +107,12 @@ export const useJourneyStore = create<JourneyState>()(
         toggleStop: (cityId, routeId, stopId) =>
           update(cityId, (draft) => {
             const current = { ...draft, ...followRoute(draft, routeId) };
-            return { routeId, removedStopIds: toggled(current.removedStopIds, stopId) };
+            return { ...current, removedStopIds: toggled(current.removedStopIds, stopId) };
+          }),
+        setDayOrder: (cityId, routeId, dayNumber, order) =>
+          update(cityId, (draft) => {
+            const current = { ...draft, ...followRoute(draft, routeId) };
+            return { ...current, dayOrder: { ...current.dayOrder, [dayNumber]: [...order] } };
           }),
         togglePacked: (cityId, itemId) =>
           update(cityId, (draft) => ({ packedItemIds: toggled(draft.packedItemIds, itemId) })),

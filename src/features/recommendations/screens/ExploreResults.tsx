@@ -5,6 +5,8 @@ import { ScrollView, View } from 'react-native';
 import { useRouter } from 'expo-router';
 import { useTranslation } from 'react-i18next';
 
+import { useVibes } from '@/features/vibes';
+import { useContentTranslation } from '@/lib';
 import { ROUTES } from '@/shared/constants';
 import { Button, Text } from '@/shared/ui';
 import { useThemedStyles } from '@/theme';
@@ -21,15 +23,28 @@ export function ExploreResults({ results }: { results: readonly RecommendationRe
   const { t } = useTranslation();
   const router = useRouter();
   const styles = useThemedStyles(makeStyles);
+  const tc = useContentTranslation();
   const explain = useExplanationText();
+  const { data: vibes } = useVibes();
   const relaxed = results[0]?.relaxed ?? [];
   const isExact = relaxed.length === 0;
   const openCity = useCallback((cityId: string) => router.push(ROUTES.city(cityId)), [router]);
 
   // Translated once per result list, so the memoised cards keep the same props on re-render.
-  const reasonsByCity = useMemo(
-    () => new Map(results.map((result) => [result.city.id, result.reasons.map(explain)])),
-    [results, explain],
+  const copyByCity = useMemo(
+    () =>
+      new Map(
+        results.map(({ city, reasons, matchedVibes }) => [
+          city.id,
+          {
+            reasons: reasons.map(explain),
+            matches: (vibes ?? [])
+              .filter((vibe) => matchedVibes.includes(vibe.id))
+              .map((vibe) => tc(vibe.titleKey)),
+          },
+        ]),
+      ),
+    [results, explain, vibes, tc],
   );
 
   return (
@@ -50,7 +65,7 @@ export function ExploreResults({ results }: { results: readonly RecommendationRe
           onPress={() => router.push(ROUTES.preferences)}
         />
       </View>
-      <ResultCarousel results={results} reasonsByCity={reasonsByCity} onOpenCity={openCity} />
+      <ResultCarousel results={results} copyByCity={copyByCity} onOpenCity={openCity} />
     </ScrollView>
   );
 }

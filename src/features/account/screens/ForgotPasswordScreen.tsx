@@ -8,6 +8,7 @@ import { AccountField } from '../components/AccountField';
 import { AccountLayout } from '../components/AccountLayout';
 import { FormError } from '../components/FormError';
 import { usePasswordReset } from '../hooks/useAccountActions';
+import { useAppLanguage } from '../hooks/useAppLanguage';
 import { useField, validateAll } from '../hooks/useField';
 import { checkEmail } from '../services/fieldRules';
 
@@ -15,12 +16,13 @@ import { checkEmail } from '../services/fieldRules';
 export function ForgotPasswordScreen() {
   const { t } = useTranslation();
   const goBack = useGoBack(ROUTES.signIn);
+  const language = useAppLanguage();
   const email = useField(checkEmail);
   const reset = usePasswordReset();
 
   const submit = () => {
     if (!reset.isPending && validateAll([email])) {
-      reset.mutate(email.value);
+      reset.mutate({ email: email.value, language });
     }
   };
 

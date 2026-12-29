@@ -3,28 +3,40 @@ import { Alert } from 'react-native';
 import { act, fireEvent, screen, waitFor } from '@testing-library/react-native';
 
 import { useAccountStore, useFavoritesStore, useSettingsStore } from '@/store';
-import { renderApp } from '@/test';
+import { createFakeAuthServer, renderApp } from '@/test';
 
 import { authClient } from '../services';
 
+import type * as Constants from '@/shared/constants';
 import type { AlertButton } from 'react-native';
 
-const PASSWORD = 'deneme-123';
+jest.mock('@/shared/constants', () => ({
+  ...jest.requireActual<typeof Constants>('@/shared/constants'),
+  API_URL: 'https://api.example.com',
+}));
+
+const PASSWORD = 'gizli-123';
+const realFetch = globalThis.fetch;
+let server = createFakeAuthServer();
 
 beforeEach(() => {
+  server = createFakeAuthServer();
+  Object.assign(globalThis, { fetch: server.fetch });
   useSettingsStore.setState({ hasSeenOnboarding: true });
   useAccountStore.setState({ account: null });
 });
 
-afterEach(() => jest.restoreAllMocks());
+afterEach(() => {
+  Object.assign(globalThis, { fetch: realFetch });
+  jest.restoreAllMocks();
+});
 
 async function fill(testID: string, text: string) {
   await fireEvent.changeText(await screen.findByTestId(testID), text);
 }
 
-/** Each test signs up its own member, since the trial client outlives a test. */
 async function signUp(email: string) {
-  await fill('sign-up-name', 'Deneme Gezgin');
+  await fill('sign-up-name', 'Deniz Gezgin');
   await fill('sign-up-email', email);
   await fill('sign-up-password', PASSWORD);
   await fireEvent.press(screen.getByTestId('sign-up-submit'));
@@ -38,7 +50,7 @@ describe('sign up', () => {
     expect(screen.getByText('E-posta adresini yaz')).toBeOnTheScreen();
     expect(screen.getByText('Şifreni yaz')).toBeOnTheScreen();
 
-    await fill('sign-up-name', 'Deneme');
+    await fill('sign-up-name', 'Deniz');
     expect(screen.queryByText('Adını yaz')).toBeNull();
 
     await fill('sign-up-email', 'gezgin@');
@@ -53,7 +65,6 @@ describe('sign up', () => {
     await renderApp('/profile');
     await fireEvent.press(await screen.findByTestId('account-sign-up'));
     expect(screen).toHavePathname('/sign-up');
-    expect(await screen.findByText(/Lütfen gerçek şifreni yazma/)).toBeOnTheScreen();
     await signUp('uye@example.com');
     await waitFor(() => expect(screen).toHavePathname('/profile'));
     expect(await screen.findByText('uye@example.com')).toBeOnTheScreen();
@@ -63,7 +74,7 @@ describe('sign up', () => {
   });
 
   it('says when the address is taken', async () => {
-    await authClient.signUp({ name: 'Bir', email: 'dolu@example.com', password: PASSWORD });
+    server.addMember('Bir', 'dolu@example.com', PASSWORD);
     await renderApp('/sign-up');
     await signUp('dolu@example.com');
     expect(await screen.findByText(/Bu e-postayla bir hesap var/)).toBeOnTheScreen();
@@ -72,7 +83,7 @@ describe('sign up', () => {
 
 describe('sign in', () => {
   it('refuses a wrong password and lets the right one in', async () => {
-    await authClient.signUp({ name: 'Bir', email: 'giris@example.com', password: PASSWORD });
+    server.addMember('Bir', 'giris@example.com', PASSWORD);
     await renderApp('/sign-in');
     await fill('sign-in-email', 'giris@example.com');
     await fill('sign-in-password', 'yanlis-sifre');
@@ -86,7 +97,7 @@ describe('sign in', () => {
   });
 
   it('asks to try again when the server cannot be reached', async () => {
-    jest.spyOn(authClient, 'signIn').mockRejectedValue(new Error('offline'));
+    server.setOnline(false);
     await renderApp('/sign-in');
     await fill('sign-in-email', 'giris@example.com');
     await fill('sign-in-password', PASSWORD);
@@ -116,13 +127,12 @@ describe('sign in', () => {
 
 describe('member', () => {
   it('deletes the account only after asking, and keeps the saved places', async () => {
-    const account = await authClient.signUp({
-      name: 'Bir',
-      email: 'silinecek@example.com',
-      password: PASSWORD,
-    });
+    const input = { email: 'silinecek@example.com', password: PASSWORD };
+    server.addMember('Bir', input.email, PASSWORD);
+    await authClient.signIn(input);
+    const { account } = useAccountStore.getState();
+    expect(account?.name).toBe('Bir');
     useFavoritesStore.setState({ ids: { city: ['kas'], route: [], experience: [] } });
-    useAccountStore.setState({ account });
     const alert = jest.spyOn(Alert, 'alert').mockImplementation(() => undefined);
     await renderApp('/profile');
     await fireEvent.press(await screen.findByTestId('account-delete'));

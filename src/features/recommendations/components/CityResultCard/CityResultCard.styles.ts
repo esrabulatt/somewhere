@@ -6,7 +6,7 @@ import type { Theme } from '@/theme';
 export const COVER_ASPECT_RATIO = 4 / 3;
 
 export function makeStyles(theme: Theme) {
-  const { colors, spacing, radius } = theme;
+  const { colors, spacing, radius, sizes } = theme;
   return StyleSheet.create({
     cover: { width: '100%', aspectRatio: COVER_ASPECT_RATIO, backgroundColor: colors.skeleton },
     body: { padding: spacing.lg, gap: spacing.sm },
@@ -18,6 +18,15 @@ export function makeStyles(theme: Theme) {
       borderRadius: radius.pill,
       backgroundColor: colors.primaryMuted,
     },
+    matches: { flexDirection: 'row', flexWrap: 'wrap', gap: spacing.xs },
+    match: {
+      paddingHorizontal: spacing.sm,
+      paddingVertical: spacing.xxs,
+      borderRadius: radius.pill,
+      borderWidth: sizes.borderWidth,
+      borderColor: colors.primary,
+    },
+    save: { position: 'absolute', top: spacing.sm, right: spacing.sm },
     cost: { flexDirection: 'row', gap: spacing.sm, alignItems: 'center' },
     reason: { flexDirection: 'row', gap: spacing.sm, alignItems: 'flex-start' },
     reasonText: { flex: 1 },

@@ -380,7 +380,6 @@
   },
   "account": {
     "eyebrow": "Üyelik",
-    "trial": "Deneme modu: gerçek bir hesap açılmaz, e-posta gönderilmez ve bilgilerin saklanmaz. Lütfen gerçek şifreni yazma.",
     "guest": {
       "title": "Yolculuğuna adını yaz",
       "message": "Üye olmak isteğe bağlı. Uygulamanın tamamını üye olmadan da kullanabilirsin."
@@ -422,6 +421,9 @@
     "errors": {
       "email-taken": "Bu e-postayla bir hesap var. Giriş yapmayı dene.",
       "invalid-credentials": "E-posta ya da şifre hatalı.",
+      "invalid-input": "Bilgilerin kabul edilmedi. Kontrol edip tekrar dene.",
+      "session-expired": "Oturumunun süresi doldu. Çıkış yapıp yeniden giriş yap.",
+      "too-many-requests": "Çok fazla deneme yapıldı. Biraz bekleyip tekrar dene.",
       "unknown": "Şu an bağlanamadık. Birazdan tekrar dene."
     },
     "signOut": "Çıkış yap",
@@ -474,6 +476,14 @@
       "packing": "Hazırlık Listesi"
     },
     "itinerary": {
+      "edit": "Planı düzenle",
+      "editDone": "Düzenlemeyi bitir",
+      "add": "Durak ekle",
+      "addClose": "Listeyi kapat",
+      "addHint": "{{day}}. günün sonuna ekler",
+      "addedStop": "Senin eklediğin · {{duration}}",
+      "moveUp": "{{name}} durağını yukarı taşı",
+      "moveDown": "{{name}} durağını aşağı taşı",
       "day": "{{day}}. Gün · {{title}}",
       "parts": {
         "morning": "Sabah",

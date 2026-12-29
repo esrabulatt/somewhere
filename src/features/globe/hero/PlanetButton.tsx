@@ -81,9 +81,9 @@ export function PlanetButton({
   const styles = useThemedStyles(makeStyles);
   return (
     <Pressable
-      accessibilityRole="radio"
+      accessibilityRole="button"
       accessibilityLabel={accessibilityLabel}
-      accessibilityState={{ checked: isSelected }}
+      accessibilityState={{ selected: isSelected }}
       onPress={() => {
         haptics.light();
         onPress();

@@ -55,6 +55,25 @@ describe('useJourneyStore', () => {
     expect(draft('kapadokya').removedStopIds).toEqual(['d1-s1']);
   });
 
+  it('keeps the order of a day until another route is followed', () => {
+    const { setDayOrder, toggleStop, setRoute } = useJourneyStore.getState();
+    setDayOrder('kas', 'kas-coast', 1, ['d1-s2', 'other/d1-s1', 'd1-s1']);
+    toggleStop('kas', 'kas-coast', 'd1-s2');
+    expect(draft('kas')).toMatchObject({
+      routeId: 'kas-coast',
+      removedStopIds: ['d1-s2'],
+      dayOrder: { 1: ['d1-s2', 'other/d1-s1', 'd1-s1'] },
+    });
+    setRoute('kas', 'other');
+    expect(draft('kas')).toMatchObject({ removedStopIds: [], dayOrder: {} });
+  });
+
+  it('restores a plan saved before days could be reordered', async () => {
+    const { dayOrder: _dayOrder, ...old } = EMPTY_TRIP_DRAFT;
+    await rehydrateFrom({ activeCityId: 'kas', drafts: { kas: { ...old, routeId: 'kas-coast' } } });
+    expect(draft('kas')).toEqual({ ...EMPTY_TRIP_DRAFT, routeId: 'kas-coast' });
+  });
+
   it('ticks packing items', () => {
     useJourneyStore.getState().togglePacked('kas', 'sunscreen');
     expect(draft('kas').packedItemIds).toEqual(['sunscreen']);

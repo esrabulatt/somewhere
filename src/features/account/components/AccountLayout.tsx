@@ -9,8 +9,6 @@ import { CoverCaption, IconButton, KenBurnsImage, Screen, Text } from '@/shared/
 import { useAppTheme, useThemedStyles } from '@/theme';
 import coverPhoto from '@assets/images/landing-cover.jpg';
 
-import { TrialNotice } from './TrialNotice';
-
 import { makeStyles } from './AccountLayout.styles';
 
 import type { ReactNode } from 'react';
@@ -22,7 +20,7 @@ export type AccountLayoutProps = {
   children: ReactNode;
 };
 
-/** The shared look of the membership screens: a photo cover, the trial notice and a form. */
+/** The shared look of the membership screens: a photo cover and a form. */
 export function AccountLayout({ eyebrow, title, subtitle, children }: AccountLayoutProps) {
   const { t } = useTranslation();
   const { colors, spacing } = useAppTheme();
@@ -54,7 +52,6 @@ export function AccountLayout({ eyebrow, title, subtitle, children }: AccountLay
           <Text variant="body" color="secondary">
             {subtitle}
           </Text>
-          <TrialNotice />
           {children}
         </View>
       </ScrollView>

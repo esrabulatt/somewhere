@@ -38,7 +38,13 @@
         }
       ],
       "expo-image",
-      "expo-asset"
+      "expo-asset",
+      [
+        "expo-secure-store",
+        {
+          "faceIDPermission": false
+        }
+      ]
     ],
     "scheme": "somewhere",
     "backgroundColor": "#080D17",
