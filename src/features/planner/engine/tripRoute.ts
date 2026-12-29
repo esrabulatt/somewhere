@@ -18,8 +18,7 @@ function takeBusiest(days: SourceDay[]): SourceDay | undefined {
 }
 
 /**
- * The route made as long as the trip, so that the plan and the budget count the same days.
- * A longer trip goes on with days of the city's other routes, leaving out places already
+ * The route made as long as the trip. A longer trip goes on with days of the city's other routes, leaving out places already
  * planned; when those run out, the days left are free. A shorter one takes the first days.
  */
 export function buildTripDays(

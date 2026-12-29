@@ -84,12 +84,10 @@
       "seasonMatch": "Gitmek için iyi bir dönem ({{season}})",
       "durationMatch": "Önerilen {{min}}–{{max}} günlük süre planına uyuyor",
       "travelersMatch": "Kimle gittiğine uygun ({{travelers}})",
-      "styleMatch": "Seyahat temponla uyumlu ({{style}})",
-      "withinBudget": "Kişi başı tahmini {{estimate}} ({{days}} gün), bütçene sığıyor"
+      "styleMatch": "Seyahat temponla uyumlu ({{style}})"
     },
     "caveat": {
       "weakVibe": "{{vibe}} açısından zayıf (%{{score}} uyum)",
-      "overBudget": "Kişi başı tahmini {{estimate}} ({{days}} gün), bütçeni aşıyor",
       "outsideAreas": "Seçtiğin bölgenin dışında",
       "seasonMismatch": "En iyi dönemi değil ({{season}})",
       "durationMismatch": "Önerilen süre {{min}}–{{max}} gün",
@@ -163,8 +161,8 @@
   },
   "filters": {
     "step": "2. adım",
-    "title": "Bütçen ve rotan",
-    "subtitle": "Seçtiğin deneyimlere uyan yerleri bütçene ve rotana göre süzelim.",
+    "title": "Nereye gitmek istersin?",
+    "subtitle": "Seçtiğin deneyimlere uyan yerleri bölgeye göre süzelim.",
     "scope": {
       "label": "Nereye?",
       "all": "Tümü",
@@ -174,14 +172,6 @@
     "areas": {
       "label": "Hangi bölgeler?",
       "hint": "En az bir bölge seçili kalır."
-    },
-    "budget": {
-      "label": "Kişi başı toplam bütçe",
-      "slider": "Bütçe kaydırıcısı",
-      "noLimit": "Sınır yok",
-      "placeholder": "Örn. 20.000",
-      "currency": "₺",
-      "hint": "Ulaşım, konaklama ve günlük harcamalar dahil. Kaydırıcıyı en sağa çekersen ya da tutarı silersen sınır koymayız."
     },
     "count_one": "Bu seçimlere uyan {{count}} yer var",
     "count_other": "Bu seçimlere uyan {{count}} yer var",
@@ -220,7 +210,6 @@
     "closestTitle": "Sana en yakın yerler",
     "closest": {
       "vibes": "Seçtiğin deneyimlere tam uyan yer yok; en yakın olanları gösteriyoruz.",
-      "budget": "Bu bütçeye sığan yer yok; en uygun fiyatlıları öne aldık.",
       "areas": "Seçtiğin bölgede henüz yerimiz yok; başka bölgelerden öneriler getirdik."
     },
     "noSelection": {
@@ -229,8 +218,6 @@
       "action": "Deneyim seç"
     },
     "why": "Neden bu şehir?",
-    "cost_one": "Kişi başı ≈ {{amount}} · {{count}} gün",
-    "cost_other": "Kişi başı ≈ {{amount}} · {{count}} gün",
     "position": "{{current}} / {{total}}"
   },
   "city": {
@@ -243,7 +230,8 @@
       "vibes": "Deneyim uyumu",
       "map": "Harita",
       "stays": "Nerede kalınır?",
-      "dishes": "Ne yenir?"
+      "dishes": "Ne yenir, ne içilir?",
+      "restaurants": "Meşhur mekânlar"
     },
     "facts": {
       "seasons": "En iyi dönem",
@@ -267,8 +255,20 @@
     "vibeScore": "%{{score}}",
     "vibeFitA11y": "{{vibe}}: yüzde {{score}} uyum",
     "mapA11y": "{{city}} haritası, {{count}} konum işaretli",
-    "nightlyPrice": "Gecelik ort. {{amount}}",
-    "staysNote": "Çift kişilik oda için tahmini ortalama fiyatlar."
+    "taste": {
+      "foods": "Yiyecekler",
+      "drinks": "İçecekler"
+    },
+    "restaurants": {
+      "kinds": {
+        "restaurant": "Restoran",
+        "cafe": "Kafe",
+        "bakery": "Fırın & tatlı",
+        "bar": "Bar"
+      },
+      "openMapHint": "Harita uygulamasında arar",
+      "note": "Mekânlar kapanabilir ya da saatleri değişebilir; gitmeden önce haritadan kontrol et."
+    }
   },
   "route": {
     "day": "{{day}}. gün",
@@ -289,13 +289,6 @@
       "location": "Konum"
     },
     "duration": "Süre",
-    "price": "Fiyat",
-    "priceLevels": {
-      "0": "Ücretsiz",
-      "1": "Uygun",
-      "2": "Orta",
-      "3": "Pahalı"
-    },
     "notFound": {
       "title": "Bu deneyimi bulamadık",
       "message": "Bağlantı eski olabilir ya da deneyim artık listede değil."
@@ -330,17 +323,17 @@
   },
   "journey": {
     "title": "Yolculuğum",
+    "length_one": "{{count}} günlük gezi",
+    "length_other": "{{count}} günlük gezi",
     "clear": "Yolculuğu kaldır",
     "openCity": "Planı düzenle",
-    "budgetTitle": "Bütçe özeti",
     "planTitle": "Gezi planı",
     "planStops_one": "{{count}} durak",
     "planStops_other": "{{count}} durak",
     "packingTitle": "Hazırlık",
-    "setup": "{{people}} kişi · {{stay}} · {{transport}}",
     "empty": {
       "title": "Henüz bir yolculuk eklemedin",
-      "message": "Bir şehrin sayfasında \"Yolculuğuma ekle\"ye dokun; planın, bütçen ve hazırlık listen burada toplanır.",
+      "message": "Bir şehrin sayfasında \"Yolculuğuma ekle\"ye dokun; planın ve hazırlık listen burada toplanır.",
       "action": "Önerilere göz at"
     }
   },
@@ -436,40 +429,6 @@
   },
   "planner": {
     "section": "Planın",
-    "calculator": {
-      "title": "Bütçeni hesapla",
-      "travelers": "Kişi sayısı",
-      "stay": "Konaklama tipi",
-      "transport": "Ulaşım",
-      "note": "Tahminidir; gerçek fiyatlar tarihe ve mevsime göre değişir."
-    },
-    "stay": {
-      "economy": "Ekonomik",
-      "boutique": "Butik",
-      "luxury": "Lüks"
-    },
-    "transport": {
-      "ground": "Otobüs / Araç",
-      "flight": "Uçak"
-    },
-    "budget": {
-      "total": "Toplam tahmini maliyet",
-      "perPerson": "Kişi başı {{amount}} · {{span}}",
-      "span_one": "{{count}} gün, {{nights}} gece",
-      "span_other": "{{count}} gün, {{nights}} gece",
-      "parts": {
-        "travel": "Ulaşım (gidiş-dönüş)",
-        "stay": "Konaklama",
-        "spending": "Yeme-içme ve gezme"
-      },
-      "fits": "Bütçene uyuyor",
-      "over": "Bütçeni aşıyor",
-      "remaining": "Kişi başı {{amount}} artıyor.",
-      "excess": "Kişi başı {{amount}} fazla; konaklamayı ya da ulaşımı değiştirmeyi dene.",
-      "shareA11y": "Bütçenin yüzde {{percent}} kadarı",
-      "none": "Keşfet'te bir bütçe girersen bu planın ona uyup uymadığını burada görürsün.",
-      "unknown": "Bu şehir için henüz fiyat bilgimiz yok."
-    },
     "tabs": {
       "a11y": "Plan bölümleri",
       "itinerary": "Gezi Planı",
@@ -528,13 +487,11 @@
       "map": "Haritada gör",
       "mapA11y": "{{name}} konumunu harita uygulamasında açar",
       "share": "Planı paylaş",
-      "shareA11y": "Rotayı ve bütçeyi metin olarak paylaşır",
+      "shareA11y": "Gezi planını metin olarak paylaşır",
       "copied": "Kopyalandı"
     },
     "share": {
       "title": "{{city}} gezi planım",
-      "budget": "Bütçe: {{total}} ({{people}} kişi, kişi başı {{perPerson}})",
-      "options": "{{stay}} konaklama · {{transport}}",
       "footer": "Somewhere ile planlandı"
     }
   },
@@ -554,7 +511,6 @@
       "routes_other": "{{count}} rota",
       "cities_one": "{{count}} şehir",
       "cities_other": "{{count}} şehir",
-      "from": "Kişi başı {{amount}}'den başlayan",
       "soon": "Henüz rota yok; yakında burada.",
       "soonAction": "Yakında",
       "explore": "Keşfet"
@@ -566,19 +522,26 @@
   },
   "region": {
     "eyebrow": "Bölge",
-    "budget": "Kişi başı {{amount}}'e kadar",
-    "anyBudget": "Tüm bütçeler",
     "count_one": "{{count}} şehir",
     "count_other": "{{count}} şehir",
-    "cost_one": "Kişi başı ≈ {{amount}} · {{count}} gün",
-    "cost_other": "Kişi başı ≈ {{amount}} · {{count}} gün",
     "routes_one": "{{count}} hazır rota",
     "routes_other": "{{count}} hazır rota",
-    "overBudget": "Bu bütçeye sığan şehir yok; bölgenin en uygun fiyatlı şehirlerinden başladık.",
     "elsewhere": "{{region}} için rotalar üzerinde çalışıyoruz. Bu arada şu yerlere bakabilirsin:",
     "notFound": {
       "title": "Bu bölgeyi bulamadık",
       "message": "Bağlantı eski olabilir."
     }
+  },
+  "travelTimes": {
+    "walk": "Yürüyerek {{duration}}",
+    "bike": "Bisikletle {{duration}}",
+    "car": "Arabayla {{duration}}",
+    "boat": "Tekneyle gidilir",
+    "rail": "Trenle gidilir",
+    "cable-car": "Teleferikle gidilir",
+    "betweenA11y": "{{from}} – {{to}} arası: {{ways}}",
+    "between": "{{from}} → {{to}}",
+    "centre": "Şehir merkezi",
+    "note": "Süreler yaklaşıktır; trafik, yokuş ve su geçişleri hesaba katılmaz. Yol verisi: © OpenStreetMap katkıcıları."
   }
 }

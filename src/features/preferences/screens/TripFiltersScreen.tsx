@@ -8,14 +8,13 @@ import { ROUTES } from '@/shared/constants';
 import { Button, Header, Screen, Text } from '@/shared/ui';
 import { useThemedStyles } from '@/theme';
 
-import { BudgetField } from '../components/BudgetField';
 import { TripScopePicker } from '../components/TripScopePicker';
 
 import { makeStyles } from './TripFiltersScreen.styles';
 
 /**
- * Step 2 of the search, after the vibes: where to go and how much to spend. The live
- * count shows how many places fit, or how many come closest when none does.
+ * Step 2 of the search, after the vibes: where to go. The live count shows how many
+ * places fit, or how many come closest when none does.
  */
 export function TripFiltersScreen() {
   const { t } = useTranslation();
@@ -41,7 +40,6 @@ export function TripFiltersScreen() {
           </Text>
         </View>
         <TripScopePicker />
-        <BudgetField />
         <Button
           variant="ghost"
           icon="options-outline"

@@ -1,406 +1,293 @@
+export type CityGuide = { stays: string[]; foods: string[]; drinks: string[] };
+
 /**
- * Where to stay and what to eat in each mock city: ids and illustrative nightly prices (TRY,
- * double room). The text lives in the content locale files under `cities.<id>.stays` and
- * `cities.<id>.dishes`. Rough placeholders, not researched prices; the API replaces them.
+ * Where to stay, what to eat and what to drink in each mock city, as ids. The text lives in
+ * the content locale files under `cities.<id>.stays` and `cities.<id>.dishes`.
  */
-export const CITY_GUIDES: Record<string, { stays: [string, number][]; dishes: string[] }> = {
+export const CITY_GUIDES: Record<string, CityGuide> = {
   kas: {
-    stays: [
-      ['center', 3500],
-      ['peninsula', 6000],
-    ],
-    dishes: ['hibes', 'piyaz', 'seafood'],
+    stays: ['center', 'peninsula'],
+    foods: ['hibes', 'piyaz', 'seafood'],
+    drinks: ['orange-juice', 'sage-tea'],
   },
   bozcaada: {
-    stays: [
-      ['village', 4500],
-      ['vineyards', 5500],
-    ],
-    dishes: ['tomato-jam', 'kum-kurabiyesi', 'wine'],
+    stays: ['village', 'vineyards'],
+    foods: ['tomato-jam', 'kum-kurabiyesi', 'vine-leaf-sardines'],
+    drinks: ['wine', 'poppy-sherbet'],
   },
   ayvalik: {
-    stays: [
-      ['old-town', 3000],
-      ['cunda', 4000],
-    ],
-    dishes: ['toast', 'lor-tatlisi', 'olive-oil'],
+    stays: ['old-town', 'cunda'],
+    foods: ['toast', 'lor-tatlisi', 'olive-oil'],
+    drinks: ['koruk', 'mastic-coffee'],
   },
   mardin: {
-    stays: [
-      ['old-mardin', 3000],
-      ['midyat', 2500],
-    ],
-    dishes: ['kaburga', 'ikbebet', 'sembusek'],
+    stays: ['old-mardin', 'midyat'],
+    foods: ['kaburga', 'ikbebet', 'sembusek'],
+    drinks: ['mirra', 'syriac-wine'],
   },
   safranbolu: {
-    stays: [
-      ['carsi', 2500],
-      ['baglar', 2200],
-    ],
-    dishes: ['lokum', 'bukme', 'kuyu-kebabi'],
+    stays: ['carsi', 'baglar'],
+    foods: ['lokum', 'bukme', 'kuyu-kebabi'],
+    drinks: ['saffron-tea', 'baglar-soda'],
   },
   istanbul: {
-    stays: [
-      ['moda', 3500],
-      ['galata', 4500],
-    ],
-    dishes: ['balik-ekmek', 'midye', 'meze'],
+    stays: ['moda', 'galata'],
+    foods: ['balik-ekmek', 'midye', 'meze'],
+    drinks: ['boza', 'salep'],
   },
   bodrum: {
-    stays: [
-      ['center', 4500],
-      ['gumusluk', 5500],
-    ],
-    dishes: ['cokertme', 'mandarin', 'borulce'],
+    stays: ['center', 'gumusluk'],
+    foods: ['cokertme', 'mandarin', 'borulce'],
+    drinks: ['mandarin-soda', 'raki'],
   },
   ayder: {
-    stays: [
-      ['plateau', 2500],
-      ['firtina', 2000],
-    ],
-    dishes: ['muhlama', 'hamsili-pilav', 'laz-boregi'],
+    stays: ['plateau', 'firtina'],
+    foods: ['muhlama', 'hamsili-pilav', 'laz-boregi'],
+    drinks: ['rize-tea', 'ayran'],
   },
   kapadokya: {
-    stays: [
-      ['goreme', 4500],
-      ['uchisar', 6000],
-    ],
-    dishes: ['testi-kebabi', 'manti', 'wine'],
+    stays: ['goreme', 'uchisar'],
+    foods: ['testi-kebabi', 'manti', 'pastirma'],
+    drinks: ['wine', 'sand-coffee'],
   },
   fethiye: {
-    stays: [
-      ['oludeniz', 3500],
-      ['paspatur', 2800],
-    ],
-    dishes: ['fish-market', 'gozleme'],
+    stays: ['oludeniz', 'paspatur'],
+    foods: ['fish-market', 'gozleme', 'shrimp-casserole'],
+    drinks: ['pomegranate-juice', 'sage-tea'],
   },
   gokceada: {
-    stays: [
-      ['villages', 3000],
-      ['kalekoy', 3500],
-    ],
-    dishes: ['dibek', 'cheese', 'octopus'],
+    stays: ['villages', 'kalekoy'],
+    foods: ['cheese', 'octopus', 'cicirya'],
+    drinks: ['dibek', 'island-wine'],
   },
   izmir: {
-    stays: [
-      ['alsancak', 3000],
-      ['konak', 2500],
-    ],
-    dishes: ['boyoz', 'kumru', 'gevrek'],
+    stays: ['alsancak', 'konak'],
+    foods: ['boyoz', 'kumru', 'gevrek'],
+    drinks: ['subye', 'cup-coffee'],
   },
   kotor: {
-    stays: [
-      ['old-town', 4500],
-      ['dobrota', 4000],
-    ],
-    dishes: ['prsut', 'black-risotto', 'buzara'],
+    stays: ['old-town', 'dobrota'],
+    foods: ['prsut', 'black-risotto', 'buzara'],
+    drinks: ['rakija', 'vranac'],
   },
   sarajevo: {
-    stays: [
-      ['bascarsija', 2500],
-      ['center', 2800],
-    ],
-    dishes: ['cevapi', 'burek', 'coffee'],
+    stays: ['bascarsija', 'center'],
+    foods: ['cevapi', 'burek', 'begova'],
+    drinks: ['coffee', 'sarajevsko'],
   },
   lisbon: {
-    stays: [
-      ['baixa', 5500],
-      ['alfama', 4500],
-    ],
-    dishes: ['pastel', 'bacalhau', 'bifana'],
+    stays: ['baixa', 'alfama'],
+    foods: ['pastel', 'bacalhau', 'bifana'],
+    drinks: ['ginjinha', 'vinho-verde'],
   },
   tbilisi: {
-    stays: [
-      ['old-tbilisi', 2500],
-      ['sololaki', 2200],
-    ],
-    dishes: ['khachapuri', 'khinkali', 'churchkhela'],
+    stays: ['old-tbilisi', 'sololaki'],
+    foods: ['khachapuri', 'khinkali', 'churchkhela'],
+    drinks: ['qvevri-wine', 'lagidze'],
   },
   rome: {
-    stays: [
-      ['monti', 6500],
-      ['trastevere', 6000],
-    ],
-    dishes: ['carbonara', 'suppli', 'maritozzo'],
+    stays: ['monti', 'trastevere'],
+    foods: ['carbonara', 'suppli', 'maritozzo'],
+    drinks: ['espresso', 'frascati'],
   },
   barcelona: {
-    stays: [
-      ['el-born', 6500],
-      ['gracia', 5500],
-    ],
-    dishes: ['pa-amb-tomaquet', 'fideua', 'crema-catalana'],
+    stays: ['el-born', 'gracia'],
+    foods: ['pa-amb-tomaquet', 'fideua', 'crema-catalana'],
+    drinks: ['vermut', 'orxata'],
   },
   paris: {
-    stays: [
-      ['marais', 8500],
-      ['montmartre', 6500],
-    ],
-    dishes: ['croissant', 'onion-soup', 'macaron'],
+    stays: ['marais', 'montmartre'],
+    foods: ['croissant', 'onion-soup', 'macaron'],
+    drinks: ['hot-chocolate', 'cafe-creme'],
   },
   prague: {
-    stays: [
-      ['mala-strana', 4800],
-      ['vinohrady', 3500],
-    ],
-    dishes: ['svickova', 'goulash', 'chlebicky'],
+    stays: ['mala-strana', 'vinohrady'],
+    foods: ['svickova', 'goulash', 'chlebicky'],
+    drinks: ['pilsner', 'kofola'],
   },
   ohrid: {
-    stays: [
-      ['old-town', 2200],
-      ['sveti-stefan', 2800],
-    ],
-    dishes: ['tavce-gravce', 'ajvar', 'gjomleze'],
+    stays: ['old-town', 'sveti-stefan'],
+    foods: ['tavce-gravce', 'ajvar', 'gjomleze'],
+    drinks: ['boza', 'vranec'],
   },
   dubai: {
-    stays: [
-      ['marina', 7000],
-      ['deira', 3000],
-    ],
-    dishes: ['machboos', 'luqaimat', 'karak'],
+    stays: ['marina', 'deira'],
+    foods: ['machboos', 'luqaimat', 'shawarma'],
+    drinks: ['karak', 'gahwa'],
   },
   petra: {
-    stays: [
-      ['wadi-musa', 3200],
-      ['wadi-rum', 4000],
-    ],
-    dishes: ['mansaf', 'zarb', 'maqluba'],
+    stays: ['wadi-musa', 'wadi-rum'],
+    foods: ['mansaf', 'zarb', 'maqluba'],
+    drinks: ['bedouin-tea', 'cardamom-coffee'],
   },
   marrakech: {
-    stays: [
-      ['medina', 3200],
-      ['gueliz', 2800],
-    ],
-    dishes: ['tagine', 'tanjia', 'mint-tea'],
+    stays: ['medina', 'gueliz'],
+    foods: ['tagine', 'tanjia', 'pastilla'],
+    drinks: ['mint-tea', 'orange-juice'],
   },
   cairo: {
-    stays: [
-      ['zamalek', 3000],
-      ['giza', 2600],
-    ],
-    dishes: ['koshari', 'ful', 'molokhia'],
+    stays: ['zamalek', 'giza'],
+    foods: ['koshari', 'ful', 'molokhia'],
+    drinks: ['karkadeh', 'sugarcane'],
   },
   'cape-town': {
-    stays: [
-      ['sea-point', 4500],
-      ['gardens', 3800],
-    ],
-    dishes: ['bobotie', 'bunny-chow', 'malva'],
+    stays: ['sea-point', 'gardens'],
+    foods: ['bobotie', 'bunny-chow', 'malva'],
+    drinks: ['rooibos', 'pinotage'],
   },
   tokyo: {
-    stays: [
-      ['asakusa', 4200],
-      ['shinjuku', 6000],
-    ],
-    dishes: ['ramen', 'sushi', 'monjayaki'],
+    stays: ['asakusa', 'shinjuku'],
+    foods: ['ramen', 'sushi', 'monjayaki'],
+    drinks: ['sake', 'hoppy'],
   },
   bangkok: {
-    stays: [
-      ['riverside', 4200],
-      ['ari', 2400],
-    ],
-    dishes: ['pad-thai', 'boat-noodles', 'mango-sticky-rice'],
+    stays: ['riverside', 'ari'],
+    foods: ['pad-thai', 'boat-noodles', 'mango-sticky-rice'],
+    drinks: ['thai-tea', 'coconut'],
   },
   bali: {
-    stays: [
-      ['ubud', 2800],
-      ['sanur', 3000],
-    ],
-    dishes: ['nasi-campur', 'babi-guling', 'sate-lilit'],
+    stays: ['ubud', 'sanur'],
+    foods: ['nasi-campur', 'babi-guling', 'sate-lilit'],
+    drinks: ['jamu', 'young-coconut'],
   },
   'new-york': {
-    stays: [
-      ['lower-east', 11000],
-      ['long-island-city', 7500],
-    ],
-    dishes: ['pizza-slice', 'bagel', 'pastrami'],
+    stays: ['lower-east', 'long-island-city'],
+    foods: ['pizza-slice', 'bagel', 'pastrami'],
+    drinks: ['egg-cream', 'manhattan'],
   },
   'mexico-city': {
-    stays: [
-      ['roma-norte', 4500],
-      ['coyoacan', 3200],
-    ],
-    dishes: ['tacos-al-pastor', 'chilaquiles', 'churros'],
+    stays: ['roma-norte', 'coyoacan'],
+    foods: ['tacos-al-pastor', 'chilaquiles', 'churros'],
+    drinks: ['aguas-frescas', 'pulque'],
   },
   rio: {
-    stays: [
-      ['ipanema', 5500],
-      ['santa-teresa', 3500],
-    ],
-    dishes: ['feijoada', 'acai', 'pao-de-queijo'],
+    stays: ['ipanema', 'santa-teresa'],
+    foods: ['feijoada', 'acai', 'pao-de-queijo'],
+    drinks: ['caipirinha', 'mate'],
   },
   cusco: {
-    stays: [
-      ['san-blas', 2600],
-      ['ollantaytambo', 2400],
-    ],
-    dishes: ['lomo-saltado', 'quinoa-soup', 'chicha-morada'],
+    stays: ['san-blas', 'ollantaytambo'],
+    foods: ['lomo-saltado', 'quinoa-soup', 'choclo'],
+    drinks: ['chicha-morada', 'coca-tea'],
   },
   sydney: {
-    stays: [
-      ['surry-hills', 6500],
-      ['manly', 6000],
-    ],
-    dishes: ['flat-white', 'meat-pie', 'barramundi'],
+    stays: ['surry-hills', 'manly'],
+    foods: ['meat-pie', 'barramundi', 'lamington'],
+    drinks: ['flat-white', 'lemon-lime-bitters'],
   },
   queenstown: {
-    stays: [
-      ['lakefront', 7500],
-      ['arrowtown', 5500],
-    ],
-    dishes: ['fergburger', 'lamb', 'pavlova'],
+    stays: ['lakefront', 'arrowtown'],
+    foods: ['fergburger', 'lamb', 'pavlova'],
+    drinks: ['pinot-noir', 'lp'],
   },
   positano: {
-    stays: [
-      ['center', 9500],
-      ['praiano', 6000],
-    ],
-    dishes: ['delizia-limone', 'scialatielli', 'limoncello'],
+    stays: ['center', 'praiano'],
+    foods: ['delizia-limone', 'scialatielli', 'vongole'],
+    drinks: ['limoncello', 'lemon-granita'],
   },
   hallstatt: {
-    stays: [
-      ['village', 6500],
-      ['obertraun', 4000],
-    ],
-    dishes: ['reinanke', 'kaiserschmarrn', 'kasnocken'],
+    stays: ['village', 'obertraun'],
+    foods: ['reinanke', 'kaiserschmarrn', 'kasnocken'],
+    drinks: ['almdudler', 'zirbenschnaps'],
   },
   vienna: {
-    stays: [
-      ['neubau', 5500],
-      ['leopoldstadt', 4200],
-    ],
-    dishes: ['schnitzel', 'sachertorte', 'melange'],
+    stays: ['neubau', 'leopoldstadt'],
+    foods: ['schnitzel', 'sachertorte', 'apfelstrudel'],
+    drinks: ['melange', 'gemischter-satz'],
   },
   venice: {
-    stays: [
-      ['cannaregio', 6000],
-      ['dorsoduro', 7000],
-    ],
-    dishes: ['cicchetti', 'sarde-in-saor', 'risotto-nero'],
+    stays: ['cannaregio', 'dorsoduro'],
+    foods: ['cicchetti', 'sarde-in-saor', 'risotto-nero'],
+    drinks: ['spritz', 'bellini'],
   },
   santorini: {
-    stays: [
-      ['oia', 11000],
-      ['perissa', 4000],
-    ],
-    dishes: ['fava', 'tomatokeftedes', 'assyrtiko'],
+    stays: ['oia', 'perissa'],
+    foods: ['fava', 'tomatokeftedes', 'octopus'],
+    drinks: ['assyrtiko', 'vinsanto'],
   },
   amsterdam: {
-    stays: [
-      ['jordaan', 8500],
-      ['noord', 5500],
-    ],
-    dishes: ['stroopwafel', 'haring', 'rijsttafel'],
+    stays: ['jordaan', 'noord'],
+    foods: ['stroopwafel', 'haring', 'rijsttafel'],
+    drinks: ['jenever', 'mint-tea'],
   },
   london: {
-    stays: [
-      ['south-bank', 9500],
-      ['shoreditch', 7500],
-    ],
-    dishes: ['sunday-roast', 'afternoon-tea', 'salt-beef-bagel'],
+    stays: ['south-bank', 'shoreditch'],
+    foods: ['sunday-roast', 'afternoon-tea', 'salt-beef-bagel'],
+    drinks: ['ale', 'pimms'],
   },
   interlaken: {
-    stays: [
-      ['center', 9000],
-      ['lauterbrunnen', 8000],
-    ],
-    dishes: ['fondue', 'rosti', 'alplermagronen'],
+    stays: ['center', 'lauterbrunnen'],
+    foods: ['fondue', 'rosti', 'alplermagronen'],
+    drinks: ['rivella', 'ovomaltine'],
   },
   budapest: {
-    stays: [
-      ['jewish-quarter', 3500],
-      ['buda', 4200],
-    ],
-    dishes: ['gulyas', 'langos', 'kurtos'],
+    stays: ['jewish-quarter', 'buda'],
+    foods: ['gulyas', 'langos', 'kurtos'],
+    drinks: ['froccs', 'palinka'],
   },
   kyoto: {
-    stays: [
-      ['gion', 7000],
-      ['kyoto-station', 4200],
-    ],
-    dishes: ['kaiseki', 'yudofu', 'matcha'],
+    stays: ['gion', 'kyoto-station'],
+    foods: ['kaiseki', 'yudofu', 'matcha'],
+    drinks: ['uji-tea', 'fushimi-sake'],
   },
   seoul: {
-    stays: [
-      ['hongdae', 3500],
-      ['bukchon', 4800],
-    ],
-    dishes: ['korean-bbq', 'bibimbap', 'tteokbokki'],
+    stays: ['hongdae', 'bukchon'],
+    foods: ['korean-bbq', 'bibimbap', 'tteokbokki'],
+    drinks: ['makgeolli', 'sikhye'],
   },
   jaipur: {
-    stays: [
-      ['old-city', 2600],
-      ['civil-lines', 2200],
-    ],
-    dishes: ['dal-baati', 'laal-maas', 'lassi'],
+    stays: ['old-city', 'civil-lines'],
+    foods: ['dal-baati', 'laal-maas', 'pyaaz-kachori'],
+    drinks: ['lassi', 'masala-chai'],
   },
   antalya: {
-    stays: [
-      ['kaleici', 3500],
-      ['konyaalti', 3000],
-    ],
-    dishes: ['piyaz-antalya', 'sis-kofte', 'bergamot'],
+    stays: ['kaleici', 'konyaalti'],
+    foods: ['piyaz-antalya', 'sis-kofte', 'bergamot'],
+    drinks: ['orange-juice', 'pomegranate-juice'],
   },
   trabzon: {
-    stays: [
-      ['ortahisar', 2300],
-      ['uzungol', 2800],
-    ],
-    dishes: ['akcaabat-kofte', 'kuymak', 'laz-boregi'],
+    stays: ['ortahisar', 'uzungol'],
+    foods: ['akcaabat-kofte', 'kuymak', 'laz-boregi'],
+    drinks: ['tea', 'ayran'],
   },
   pamukkale: {
-    stays: [
-      ['village', 2200],
-      ['karahayit', 2800],
-    ],
-    dishes: ['denizli-kebabi', 'zafer-gazozu', 'keskek-denizli'],
+    stays: ['village', 'karahayit'],
+    foods: ['denizli-kebabi', 'keskek-denizli', 'leblebi'],
+    drinks: ['zafer-gazozu', 'cal-wine'],
   },
   gaziantep: {
-    stays: [
-      ['bey', 2200],
-      ['kale', 1900],
-    ],
-    dishes: ['baklava', 'beyran', 'katmer'],
+    stays: ['bey', 'kale'],
+    foods: ['baklava', 'beyran', 'katmer'],
+    drinks: ['menengic', 'licorice'],
   },
   sanliurfa: {
-    stays: [
-      ['old-town', 1900],
-      ['halfeti', 2300],
-    ],
-    dishes: ['cig-kofte', 'urfa-kebabi', 'sillik'],
+    stays: ['old-town', 'halfeti'],
+    foods: ['cig-kofte', 'urfa-kebabi', 'sillik'],
+    drinks: ['mirra', 'licorice'],
   },
   eskisehir: {
-    stays: [
-      ['odunpazari', 2200],
-      ['adalar', 1900],
-    ],
-    dishes: ['ci-borek', 'balaban', 'met-helvasi'],
+    stays: ['odunpazari', 'adalar'],
+    foods: ['ci-borek', 'balaban', 'met-helvasi'],
+    drinks: ['boza', 'ayran'],
   },
   amasra: {
-    stays: [
-      ['kaleici', 2200],
-      ['cakraz', 1800],
-    ],
-    dishes: ['amasra-salatasi', 'hamsi', 'pumpum'],
+    stays: ['kaleici', 'cakraz'],
+    foods: ['amasra-salatasi', 'hamsi', 'pumpum'],
+    drinks: ['linden-tea', 'turkish-coffee'],
   },
   van: {
-    stays: [
-      ['center', 1900],
-      ['edremit', 2300],
-    ],
-    dishes: ['van-kahvaltisi', 'inci-kefali', 'keledos'],
+    stays: ['center', 'edremit'],
+    foods: ['van-kahvaltisi', 'inci-kefali', 'keledos'],
+    drinks: ['tea', 'ayran'],
   },
   datca: {
-    stays: [
-      ['eski-datca', 4000],
-      ['palamutbuku', 4500],
-    ],
-    dishes: ['badem', 'ot-kavurma', 'ahtapot'],
+    stays: ['eski-datca', 'palamutbuku'],
+    foods: ['badem', 'ot-kavurma', 'ahtapot'],
+    drinks: ['almond-milk', 'local-wine'],
   },
   bursa: {
-    stays: [
-      ['cekirge', 2500],
-      ['uludag', 5000],
-    ],
-    dishes: ['iskender', 'kestane-sekeri', 'inegol'],
+    stays: ['cekirge', 'uludag'],
+    foods: ['iskender', 'kestane-sekeri', 'inegol'],
+    drinks: ['sira', 'uludag-soda'],
   },
 };

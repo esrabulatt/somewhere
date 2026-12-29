@@ -9,6 +9,7 @@ export function makeStyles(theme: Theme) {
   const { colors, spacing, sizes, radius, motion } = theme;
   return StyleSheet.create({
     row: { flexDirection: 'row', gap: spacing.md, minHeight: sizes.touchTarget },
+    leg: { flexDirection: 'row', gap: spacing.md },
     pressed: { opacity: motion.pressedOpacity },
     rail: { alignItems: 'center', width: sizes.timelineDot },
     dot: {
@@ -31,7 +32,9 @@ export function makeStyles(theme: Theme) {
 export function makeTimeStyles(theme: Theme, fontScale: number) {
   const { spacing, sizes } = theme;
   const scale = clamp(1, MAX_FONT_SIZE_MULTIPLIER, fontScale);
+  const width = (sizes.touchTarget + spacing.md) * scale;
   return StyleSheet.create({
-    time: { width: (sizes.touchTarget + spacing.md) * scale, paddingTop: spacing.xxs },
+    time: { width, paddingTop: spacing.xxs },
+    column: { width },
   });
 }

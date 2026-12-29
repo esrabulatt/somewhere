@@ -1,13 +1,13 @@
 import { EXPERIENCE_PHOTOS } from './experiencePhotos';
 import { BLURHASH, wikimediaImageUrl } from './helpers';
+import { EXPERIENCE_ACCESS } from './placeAccess';
 import { WORLD_EXPERIENCE_PHOTOS } from './worldPhotos';
 
 import type { Palette } from './helpers';
-import type { Coordinates, ExperienceInput, PriceLevel } from '@/data/schemas';
+import type { Coordinates, ExperienceInput } from '@/data/schemas';
 
 type ExperienceDraft = {
   minutes: number;
-  price: PriceLevel;
   at: Coordinates;
   palette: Palette;
   tips?: number;
@@ -26,6 +26,7 @@ export function experience(
   if (photo === undefined) {
     throw new Error(`No photo for the experience "${id}"`);
   }
+  const access = EXPERIENCE_ACCESS[id];
   const tipCount = draft.tips ?? DEFAULT_TIP_COUNT;
   return {
     id,
@@ -37,7 +38,7 @@ export function experience(
     imageUrl: wikimediaImageUrl(photo),
     blurhash: BLURHASH[draft.palette],
     durationMinutes: draft.minutes,
-    priceLevel: draft.price,
     coordinates: draft.at,
+    ...(access !== undefined && { access }),
   };
 }

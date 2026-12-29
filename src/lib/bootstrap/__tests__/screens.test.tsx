@@ -67,10 +67,10 @@ describe('preferences modal', () => {
 });
 
 describe('detail screens', () => {
-  it('shows an experience with its duration, price and tips', async () => {
+  it('shows an experience with its duration and tips, and no price', async () => {
     await renderApp('/experience/kas-kekova-kayak');
     expect(await screen.findByText('Süre')).toBeOnTheScreen();
-    expect(screen.getByText('Fiyat')).toBeOnTheScreen();
+    expect(screen.queryByText('Fiyat')).toBeNull();
     expect(screen.getByText('İpuçları')).toBeOnTheScreen();
   });
 

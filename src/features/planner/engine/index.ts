@@ -13,11 +13,3 @@ export { buildTripDays } from './tripRoute';
 export type { TripDay } from './tripRoute';
 export { PACKING_ITEMS, packingItems, packingSeason, seasonOfDate } from './packingList';
 export type { PackingItemId } from './packingList';
-export {
-  availableTransports,
-  budgetFit,
-  calculateTripCost,
-  defaultTripOptions,
-  resolveTripOptions,
-} from './tripCalculator';
-export type { BudgetFit, TripCostBreakdown } from './tripCalculator';

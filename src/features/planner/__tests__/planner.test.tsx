@@ -5,57 +5,10 @@ import { fireEvent, screen, within } from '@testing-library/react-native';
 import { selectDraft, useJourneyStore, useSelectionStore, useSettingsStore } from '@/store';
 import { firstOf, renderApp } from '@/test';
 
-function totalAmount(): number {
-  const [text] = screen.getByTestId('plan-total').children;
-  return typeof text === 'string' ? Number(text.replace(/\D/g, '')) : Number.NaN;
-}
-
 beforeEach(() => {
   useSettingsStore.setState({ hasSeenOnboarding: true, language: null, themePreference: 'system' });
   useSelectionStore.setState({ selectedVibes: [], preferences: {}, filters: {} });
   useJourneyStore.setState({ activeCityId: null, drafts: {} });
-});
-
-describe('trip calculator', () => {
-  it('reprices the trip as people, stay and transport change', async () => {
-    await renderApp('/city/kapadokya');
-    await screen.findByTestId('plan-total');
-    const start = totalAmount();
-
-    await fireEvent.press(screen.getByTestId('plan-stay-luxury'));
-    const luxury = totalAmount();
-    expect(luxury).toBeGreaterThan(start);
-
-    await fireEvent.press(screen.getByTestId('plan-travelers-4'));
-    expect(totalAmount()).toBeGreaterThan(luxury);
-
-    await fireEvent.press(screen.getByTestId('plan-transport-flight'));
-    expect(selectDraft(useJourneyStore.getState(), 'kapadokya').options).toEqual({
-      stay: 'luxury',
-      travelers: 4,
-      transport: 'flight',
-    });
-  });
-
-  it('says live whether the plan fits the budget', async () => {
-    useSelectionStore.setState({ filters: { budgetAmount: 15_000 } });
-    await renderApp('/city/kapadokya');
-    await fireEvent.press(await screen.findByTestId('plan-stay-economy'));
-    expect(
-      within(screen.getByTestId('plan-budget-fit')).getByText('Bütçene uyuyor'),
-    ).toBeOnTheScreen();
-
-    await fireEvent.press(screen.getByTestId('plan-stay-luxury'));
-    await fireEvent.press(screen.getByTestId('plan-transport-flight'));
-    expect(
-      within(screen.getByTestId('plan-budget-fit')).getByText('Bütçeni aşıyor'),
-    ).toBeOnTheScreen();
-  });
-
-  it('asks for a budget when none was given', async () => {
-    await renderApp('/city/kapadokya');
-    expect(await screen.findByText(/bir bütçe girersen/)).toBeOnTheScreen();
-  });
 });
 
 describe('trip plan', () => {
@@ -121,13 +74,12 @@ describe('trip plan', () => {
     [undefined, 5],
     [2, 2],
     [7, 7],
-  ])('plans as many days as the budget counts (chosen: %s)', async (durationDays, days) => {
+  ])('plans as many days as the trip has (chosen: %s)', async (durationDays, days) => {
     useSelectionStore.setState({
       preferences: durationDays === undefined ? {} : { durationDays },
     });
     await renderApp('/city/tokyo');
-    expect(await screen.findByText(new RegExp(` · ${days} gün, `))).toBeOnTheScreen();
-    expect(screen.getAllByText(/^\d\. Gün · /)).toHaveLength(days);
+    expect(await screen.findAllByText(/^\d\. Gün · /)).toHaveLength(days);
     expect(screen.queryAllByText(/^Gezin \d gün\. /)).toHaveLength(days > 2 ? 1 : 0);
   });
 
@@ -189,7 +141,7 @@ describe('plan action bar', () => {
     const [content] = share.mock.calls[0] ?? [];
     const message = content !== undefined && 'message' in content ? content.message : '';
     expect(message).toContain('Kapadokya gezi planım');
-    expect(message).toContain('Bütçe: ');
+    expect(message).not.toMatch(/bütçe|₺/i);
     expect(message).toContain('• Sabah: 10:30 Göreme Açık Hava Müzesi');
     expect(message).not.toContain('Balon kalkış alanı');
     share.mockRestore();
@@ -197,13 +149,11 @@ describe('plan action bar', () => {
 });
 
 describe('My Journey tab', () => {
-  it('shows the plan, the budget left and the packing done', async () => {
-    useSelectionStore.setState({ filters: { budgetAmount: 50_000 } });
+  it('shows the plan, its length and the packing done', async () => {
     useJourneyStore.setState({
       activeCityId: 'kapadokya',
       drafts: {
         kapadokya: {
-          options: { travelers: 2, stay: 'economy' },
           routeId: 'kapadokya-sunrise',
           removedStopIds: ['d1-s1'],
           dayOrder: {},
@@ -213,8 +163,8 @@ describe('My Journey tab', () => {
     });
     await renderApp('/journey');
     expect(await screen.findByRole('header', { name: 'Kapadokya' })).toBeOnTheScreen();
-    expect(screen.getByText(/^2 kişi · Ekonomik · /)).toBeOnTheScreen();
-    expect(within(screen.getByTestId('plan-budget-fit')).getByText(/artıyor/)).toBeOnTheScreen();
+    expect(screen.getByText('2 günlük gezi')).toBeOnTheScreen();
+    expect(screen.queryByText(/bütçe|₺/i)).toBeNull();
     expect(screen.getByText('4 durak')).toBeOnTheScreen();
     expect(screen.queryByTestId('plan-remove-d1-s2')).toBeNull();
     expect(screen.getByTestId('plan-packing-progress')).toHaveTextContent(/^2\/\d+ hazır$/);

@@ -10,14 +10,11 @@ export const ROUTES = {
   signIn: '/sign-in',
   forgotPassword: '/forgot-password',
   preferences: '/preferences',
-  /** Step 2 of the search: budget and where to go. */
+  /** Step 2 of the search: where to go. */
   trip: '/trip',
   city: (cityId: string) => `/city/${encodeURIComponent(cityId)}`,
   route: (routeId: string) => `/route/${encodeURIComponent(routeId)}`,
   experience: (experienceId: string) => `/experience/${encodeURIComponent(experienceId)}`,
-  /** A region's cities, optionally within a per-person budget. */
-  region: (area: string, budget?: number) =>
-    budget === undefined
-      ? `/region/${encodeURIComponent(area)}`
-      : `/region/${encodeURIComponent(area)}?budget=${budget}`,
+  /** A region's cities. */
+  region: (area: string) => `/region/${encodeURIComponent(area)}`,
 } as const;

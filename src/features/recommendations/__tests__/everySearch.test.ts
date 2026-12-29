@@ -16,26 +16,20 @@ const PICKS = HOME_VIBE_IDS.flatMap((first) => [
     ]),
   ]),
 ]);
-const BUDGETS = [undefined, 1, 5_000, 20_000, 50_000];
 const DAYS = [undefined, 2, 7];
 
 describe('every search on the real catalogue', () => {
   it.each(['all', ...DESTINATION_AREAS] as const)('finds places for %s', (area) => {
     const empty: string[] = [];
-    for (const budgetAmount of BUDGETS) {
-      for (const durationDays of DAYS) {
-        for (const selectedVibes of PICKS) {
-          const results = rankCities(mockDataset.cities, {
-            selectedVibes,
-            preferences: { ...(durationDays !== undefined && { durationDays }) },
-            filters: {
-              ...(area !== 'all' && { areas: [area] }),
-              ...(budgetAmount !== undefined && { budgetAmount }),
-            },
-          });
-          if (results.length === 0) {
-            empty.push(`${selectedVibes.join('+')}, ${budgetAmount} TRY, ${durationDays} days`);
-          }
+    for (const durationDays of DAYS) {
+      for (const selectedVibes of PICKS) {
+        const results = rankCities(mockDataset.cities, {
+          selectedVibes,
+          preferences: { ...(durationDays !== undefined && { durationDays }) },
+          filters: { ...(area !== 'all' && { areas: [area] }) },
+        });
+        if (results.length === 0) {
+          empty.push(`${selectedVibes.join('+')}, ${durationDays} days`);
         }
       }
     }

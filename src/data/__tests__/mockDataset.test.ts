@@ -23,6 +23,15 @@ describe('mock dataset', () => {
     }
   });
 
+  it('names foods, drinks and well-known places to eat in every city', () => {
+    for (const city of dataset.cities) {
+      const count = (kind: 'food' | 'drink') =>
+        (city.dishes ?? []).filter((dish) => dish.kind === kind).length;
+      expect([city.id, count('food') >= 2, count('drink') >= 2]).toEqual([city.id, true, true]);
+      expect([city.id, (city.restaurants ?? []).length >= 2]).toEqual([city.id, true]);
+    }
+  });
+
   it('offers a different mood with every route of a city', () => {
     for (const city of dataset.cities) {
       const vibes = dataset.routes

@@ -15,8 +15,6 @@ import type { IconName } from '@/shared/types';
 export type ListRowProps = {
   title: string;
   subtitle?: string;
-  /** A short emphasised line under the subtitle (a price, a duration). */
-  detail?: string;
   icon?: IconName;
   /** Makes the row a button that opens something; adds a chevron. */
   onPress?: () => void;
@@ -24,13 +22,13 @@ export type ListRowProps = {
 };
 
 /** A card row with an optional leading icon, used for lists of places, routes and stops. */
-export function ListRow({ title, subtitle, detail, icon, onPress, testID }: ListRowProps) {
+export function ListRow({ title, subtitle, icon, onPress, testID }: ListRowProps) {
   const { t } = useTranslation();
   const theme = useAppTheme();
   const styles = useThemedStyles(makeStyles);
   const pressProps = onPress && {
     onPress,
-    accessibilityLabel: [title, subtitle, detail].filter((part) => part !== undefined).join(', '),
+    accessibilityLabel: [title, subtitle].filter((part) => part !== undefined).join(', '),
     accessibilityHint: t('common.a11y.openDetailHint'),
   };
   return (
@@ -42,11 +40,6 @@ export function ListRow({ title, subtitle, detail, icon, onPress, testID }: List
           {subtitle !== undefined && (
             <Text variant="caption" color="secondary">
               {subtitle}
-            </Text>
-          )}
-          {detail !== undefined && (
-            <Text variant="caption" color="accent">
-              {detail}
             </Text>
           )}
         </View>

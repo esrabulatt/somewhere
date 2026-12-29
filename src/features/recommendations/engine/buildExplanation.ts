@@ -1,7 +1,7 @@
 import { ENGINE_CONFIG } from './config';
 import { checkPreferences } from './preferenceChecks';
 import { vibeFit, weightedVibeScore } from './scoreCity';
-import { estimateTripCost, isInAreas, isWithinBudget, tripDays } from './tripFilters';
+import { isInAreas } from './tripFilters';
 
 import type { NormalizedInput } from './normalizeInput';
 import type { Explanation } from './types';
@@ -47,18 +47,6 @@ export function buildExplanation(city: City, input: NormalizedInput): CityExplan
 
   if (!isInAreas(city, input.filters)) {
     caveats.push({ key: 'recommendations.caveat.outsideAreas', params: {} });
-  }
-  if (input.filters.budgetAmount !== undefined) {
-    const days = tripDays(city, input.preferences);
-    const estimate = estimateTripCost(city, days);
-    if (estimate !== null) {
-      const params = { estimate, days };
-      if (isWithinBudget(city, input.filters, input.preferences)) {
-        reasons.push({ key: 'recommendations.why.withinBudget', params });
-      } else {
-        caveats.push({ key: 'recommendations.caveat.overBudget', params });
-      }
-    }
   }
 
   for (const { isMatch, explanation } of checkPreferences(city, input.preferences)) {

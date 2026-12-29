@@ -5,6 +5,7 @@ import { View } from 'react-native';
 import { useRouter } from 'expo-router';
 import { useTranslation } from 'react-i18next';
 
+import { TravelNote } from '@/features/travel';
 import { useContentTranslation } from '@/lib';
 import { ROUTES } from '@/shared/constants';
 import { Button, Chip, Skeleton, Text } from '@/shared/ui';
@@ -76,6 +77,7 @@ export function Itinerary({ cityId, plan }: { cityId: string; plan: TripPlan }) 
       {itinerary.map((day) => (
         <DayPlan key={day.dayNumber} day={day} {...(isEditing && { editor: editorFor(day) })} />
       ))}
+      <TravelNote />
       {removed.length > 0 && (
         <View style={styles.removed}>
           <Text variant="label" color="secondary">

@@ -14,7 +14,7 @@ export const ENGINE_CONFIG = {
   /** Fit of a list-based preference (season, travellers…) that the city does not offer. */
   listMissScore: 30,
   maxResults: 10,
-  /** Trip length used to price a city when neither the user nor the city gives one. */
+  /** Trip length to plan when neither the user nor the city gives one. */
   defaultTripDays: 3,
 } as const;
 

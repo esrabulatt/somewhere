@@ -11,22 +11,13 @@ export {
 export type { GlobeView, ProjectedPoint } from './projection';
 export {
   citiesForRegion,
-  cityTripCost,
   CONTINENTS,
   continentOf,
-  fitsBudget,
   GLOBE_REGIONS,
-  parseBudgetParam,
   regionAreas,
   regionForAreas,
   searchRegion,
   subregionsOf,
   summariseRegion,
 } from './regions';
-export type {
-  BudgetLimit,
-  GlobeRegion,
-  RegionChoice,
-  RegionSearch,
-  RegionSummary,
-} from './regions';
+export type { GlobeRegion, RegionChoice, RegionSearch, RegionSummary } from './regions';

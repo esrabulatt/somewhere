@@ -16,7 +16,6 @@ import Animated, {
 import Svg, { Circle, Path } from 'react-native-svg';
 
 import { Button, Text } from '@/shared/ui';
-import { formatMoney } from '@/shared/utils';
 import { globeColors, useAppTheme, useThemedStyles } from '@/theme';
 
 import { CARD_BLUR, makeCardPlacement, makeStyles } from './GlobeStage.styles';
@@ -45,7 +44,7 @@ type RegionCalloutProps = {
 
 /** A thin line out of the side of the chosen pin to a frosted card about the region. */
 export function RegionCallout({ summary, anchor, stage, delay, onExplore }: RegionCalloutProps) {
-  const { t, i18n } = useTranslation();
+  const { t } = useTranslation();
   const { spacing, motion } = useAppTheme();
   const styles = useThemedStyles(makeStyles);
   const isReducedMotion = useReducedMotion();
@@ -128,13 +127,9 @@ export function RegionCallout({ summary, anchor, stage, delay, onExplore }: Regi
             </Text>
           )}
         </View>
-        {summary.fromAmount === null ? (
+        {isSoon && (
           <Text variant="bodySmall" color="onImage">
             {t('globe.callout.soon')}
-          </Text>
-        ) : (
-          <Text variant="bodySmall" color="onImage">
-            {t('globe.callout.from', { amount: formatMoney(summary.fromAmount, i18n.language) })}
           </Text>
         )}
         <Button

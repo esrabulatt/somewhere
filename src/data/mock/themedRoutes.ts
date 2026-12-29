@@ -177,7 +177,9 @@ export const themedRoutes: RouteInput[] = [
       stop('Rumeli Hisarı', '16:00', 75, [41.0849, 29.0567]),
     ],
     [
-      stop('Kadıköy–Karaköy vapuru', '10:00', 45, [41, 28.99], { experienceId: 'istanbul-ferry' }),
+      stop('Kadıköy–Karaköy vapuru', '10:00', 45, [40.9925, 29.023], {
+        experienceId: 'istanbul-ferry',
+      }),
       stop('Kuzguncuk', '12:00', 150, [41.0322, 29.036]),
       stop('Kız Kulesi', '17:30', 90, [41.021, 29.0041], { hasNote: true }),
     ],

@@ -1,6 +1,6 @@
 import { z } from 'zod';
 
-import { contentKeySchema, coordinatesSchema, idSchema } from './common.schema';
+import { contentKeySchema, coordinatesSchema, idSchema, placeAccessSchema } from './common.schema';
 
 import type { DataIssue } from './issues';
 
@@ -14,6 +14,7 @@ export const routeStopSchema = z.object({
   time: z.string().regex(TIME_OF_DAY).optional(),
   durationMinutes: z.int().positive(),
   coordinates: coordinatesSchema,
+  access: placeAccessSchema.optional(),
   /** Practical note such as how to get there. */
   noteKey: contentKeySchema.optional(),
   experienceId: idSchema.optional(),

@@ -14,6 +14,7 @@ export function collectContentKeys(dataset: Dataset): string[] {
       countryContentKey(city.countryCode),
       ...(city.stays ?? []).flatMap((stay) => [stay.nameKey, stay.conceptKey]),
       ...(city.dishes ?? []).flatMap((dish) => [dish.nameKey, dish.descriptionKey]),
+      ...(city.restaurants ?? []).flatMap((place) => [place.areaKey, place.descriptionKey]),
     ]),
     ...dataset.experiences.flatMap((experience) => [
       experience.titleKey,

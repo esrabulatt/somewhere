@@ -28,10 +28,6 @@ describe('citySchema', () => {
     ['a fractional vibe score', { vibeScores: { sea: 50.5 } }],
     ['a lowercase country code', { countryCode: 'tr' }],
     ['an unknown destination area', { destinationArea: 'moon' }],
-    [
-      'a negative trip cost',
-      { tripCost: { currency: 'TRY', travelPerPerson: -1, dailyPerPerson: 1 } },
-    ],
     ['repeated seasons', { bestSeasons: ['summer', 'summer'] }],
     ['an inverted day range', { recommendedDays: { min: 5, max: 3 } }],
     ['no suitable traveller type', { suitableFor: [] }],
@@ -47,7 +43,7 @@ describe('experienceSchema', () => {
   });
 
   it.each([
-    ['a price level outside 0-3', { priceLevel: 4 }],
+    ['an unknown way to get there', { access: 'rocket' }],
     ['a zero duration', { durationMinutes: 0 }],
     ['no vibes', { vibeIds: [] }],
   ])('rejects %s', (_, override) => {

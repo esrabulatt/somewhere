@@ -11,14 +11,12 @@ type SelectionState = {
   /** In picking order: index 0 is the most important vibe. */
   selectedVibes: VibeId[];
   preferences: TravelPreferences;
-  /** Budget and destination areas, chosen in the step after the vibes. */
+  /** Destination areas, chosen in the step after the vibes. */
   filters: TripFilters;
   toggleVibe: (vibeId: VibeId) => ToggleVibeResult;
   clearVibes: () => void;
   setPreferences: (preferences: TravelPreferences) => void;
   clearPreferences: () => void;
-  /** `undefined` removes the budget limit. */
-  setBudgetAmount: (amount: number | undefined) => void;
   /** Empty or `undefined` removes the area limit. */
   setAreas: (areas: readonly DestinationArea[] | undefined) => void;
   resetSelection: () => void;
@@ -50,10 +48,6 @@ export const useSelectionStore = create<SelectionState>()((set, get) => ({
   clearVibes: () => set({ selectedVibes: [] }),
   setPreferences: (preferences) => set({ preferences }),
   clearPreferences: () => set({ preferences: {} }),
-  setBudgetAmount: (amount) => {
-    const { budgetAmount: _previous, ...rest } = get().filters;
-    set({ filters: amount === undefined ? rest : { ...rest, budgetAmount: amount } });
-  },
   setAreas: (areas) => {
     const { areas: _previous, ...rest } = get().filters;
     set({

@@ -20,13 +20,6 @@ describe('useJourneyStore', () => {
     expect(draft('kas')).toEqual(EMPTY_TRIP_DRAFT);
   });
 
-  it('keeps only the options the user changed', () => {
-    useJourneyStore.getState().setOption('kas', 'travelers', 3);
-    useJourneyStore.getState().setOption('kas', 'stay', 'luxury');
-    expect(draft('kas').options).toEqual({ travelers: 3, stay: 'luxury' });
-    expect(draft('bodrum')).toEqual(EMPTY_TRIP_DRAFT);
-  });
-
   it('takes stops out and puts them back, and resets them with a new route', () => {
     const { toggleStop, setRoute } = useJourneyStore.getState();
     toggleStop('kapadokya', 'kapadokya-sunrise', 'd1-s2');
@@ -74,6 +67,12 @@ describe('useJourneyStore', () => {
     expect(draft('kas')).toEqual({ ...EMPTY_TRIP_DRAFT, routeId: 'kas-coast' });
   });
 
+  it('restores a plan saved while trips still had prices, without them', async () => {
+    const old = { ...EMPTY_TRIP_DRAFT, routeId: 'kas-coast', options: { stay: 'luxury' } };
+    await rehydrateFrom({ activeCityId: 'kas', drafts: { kas: old } });
+    expect(draft('kas')).toEqual({ ...EMPTY_TRIP_DRAFT, routeId: 'kas-coast' });
+  });
+
   it('ticks packing items', () => {
     useJourneyStore.getState().togglePacked('kas', 'sunscreen');
     expect(draft('kas').packedItemIds).toEqual(['sunscreen']);
@@ -94,13 +93,13 @@ describe('useJourneyStore', () => {
   it('restores a valid plan and ignores a broken one', async () => {
     await rehydrateFrom({
       activeCityId: 'kas',
-      drafts: { kas: { ...EMPTY_TRIP_DRAFT, options: { travelers: 2 } } },
+      drafts: { kas: { ...EMPTY_TRIP_DRAFT, routeId: 'kas-coast' } },
     });
     expect(useJourneyStore.getState().activeCityId).toBe('kas');
-    expect(draft('kas').options).toEqual({ travelers: 2 });
+    expect(draft('kas').routeId).toBe('kas-coast');
 
     useJourneyStore.setState({ activeCityId: null, drafts: {} });
-    await rehydrateFrom({ activeCityId: 'kas', drafts: { kas: { options: { travelers: 9 } } } });
+    await rehydrateFrom({ activeCityId: 'kas', drafts: { kas: { routeId: 9 } } });
     expect(useJourneyStore.getState().activeCityId).toBeNull();
   });
 

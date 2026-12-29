@@ -11,10 +11,12 @@ beforeEach(() => {
   useSelectionStore.setState({ selectedVibes: ['sea'], preferences: {}, filters: {} });
 });
 
-describe('budget and route step', () => {
+describe('area step', () => {
   it('narrows the area from all to home or abroad, keeping at least one region', async () => {
     await renderApp('/trip');
-    expect(await screen.findByRole('header', { name: 'Bütçen ve rotan' })).toBeOnTheScreen();
+    expect(
+      await screen.findByRole('header', { name: 'Nereye gitmek istersin?' }),
+    ).toBeOnTheScreen();
     expect(screen.getByTestId('filters-scope-all')).toBeSelected();
     expect(screen.queryByTestId('filters-area-europe')).toBeNull();
 
@@ -38,25 +40,10 @@ describe('budget and route step', () => {
     expect(filters()).toEqual({});
   });
 
-  it('takes a typed budget, shows how many places are left and goes on to results', async () => {
+  it('shows how many places are left and goes on to results', async () => {
     await renderApp('/trip');
-    const slider = await screen.findByRole('adjustable', { name: 'Bütçe kaydırıcısı' });
-    expect(slider).toHaveAccessibilityValue({ text: 'Sınır yok' });
-
-    await fireEvent.changeText(screen.getByTestId('filters-budget'), '20000');
-    expect(filters().budgetAmount).toBe(20000);
-    expect(screen.getByTestId('filters-budget')).toHaveDisplayValue('20.000');
-    expect(slider).toHaveAccessibilityValue({ text: '₺20.000' });
     expect(await screen.findByText(/^Bu seçimlere uyan \d+ yer var$/)).toBeOnTheScreen();
-
-    await fireEvent.changeText(screen.getByTestId('filters-budget'), '999999999');
-    expect(filters().budgetAmount).toBe(20000);
-    await fireEvent.changeText(screen.getByTestId('filters-budget'), '1000');
-    expect(
-      await screen.findByText(/^Tam uyan yer yok; sana en yakın \d+ öneri hazır$/),
-    ).toBeOnTheScreen();
-    await fireEvent.changeText(screen.getByTestId('filters-budget'), '');
-    expect(filters().budgetAmount).toBeUndefined();
+    expect(screen.queryByText(/bütçe|₺/i)).toBeNull();
 
     await fireEvent.press(screen.getByTestId('filters-show'));
     expect(screen).toHavePathname('/explore');

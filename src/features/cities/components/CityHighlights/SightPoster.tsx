@@ -3,7 +3,6 @@ import { Pressable, View } from 'react-native';
 import Ionicons from '@expo/vector-icons/Ionicons';
 import { Image } from 'expo-image';
 import { useRouter } from 'expo-router';
-import { useTranslation } from 'react-i18next';
 
 import { useVibes } from '@/features/vibes';
 import { useContentTranslation } from '@/lib';
@@ -39,7 +38,6 @@ type SightPosterProps = {
 
 /** One thing to see or do as a poster: its photo, number, vibe and what it takes. */
 export function SightPoster({ experience, number }: SightPosterProps) {
-  const { t } = useTranslation();
   const tc = useContentTranslation();
   const router = useRouter();
   const formatDuration = useFormatDuration();
@@ -50,11 +48,10 @@ export function SightPoster({ experience, number }: SightPosterProps) {
   const title = tc(experience.titleKey);
   const description = tc(experience.descriptionKey);
   const duration = formatDuration(experience.durationMinutes);
-  const price = t(`experience.priceLevels.${experience.priceLevel}`);
   return (
     <Pressable
       accessibilityRole="button"
-      accessibilityLabel={[title, description, duration, price].join(', ')}
+      accessibilityLabel={[title, description, duration].join(', ')}
       onPress={() => router.push(ROUTES.experience(experience.id))}
       style={({ pressed }) => [styles.poster, pressed && styles.pressed]}
       testID={`city-sight-${experience.id}`}
@@ -95,7 +92,6 @@ export function SightPoster({ experience, number }: SightPosterProps) {
         </Text>
         <View style={styles.details}>
           <Detail icon="time-outline" text={duration} />
-          <Detail icon="wallet-outline" text={price} />
         </View>
       </View>
     </Pressable>

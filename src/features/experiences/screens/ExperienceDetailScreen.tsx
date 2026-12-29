@@ -4,6 +4,7 @@ import { View } from 'react-native';
 
 import { useTranslation } from 'react-i18next';
 
+import { TravelNote, TravelTimes, useCityCentre } from '@/features/travel';
 import { useContentTranslation } from '@/lib';
 import { useFormatDuration, useGoBack } from '@/shared/hooks';
 import { DetailLayout, FavoriteButton, ListRow, PlaceMap, Section, Text } from '@/shared/ui';
@@ -33,6 +34,7 @@ function ExperienceDetailContent({ experience }: { experience: Experience }) {
   const tc = useContentTranslation();
   const styles = useThemedStyles(makeStyles);
   const formatDuration = useFormatDuration();
+  const centre = useCityCentre(experience.cityId);
   const title = tc(experience.titleKey);
   const points = useMemo<MapPoint[]>(
     () => [{ id: experience.id, title, coordinates: experience.coordinates }],
@@ -51,13 +53,6 @@ function ExperienceDetailContent({ experience }: { experience: Experience }) {
             subtitle={formatDuration(experience.durationMinutes)}
           />
         </View>
-        <View style={styles.fact}>
-          <ListRow
-            icon="wallet-outline"
-            title={t('experience.price')}
-            subtitle={t(`experience.priceLevels.${experience.priceLevel}`)}
-          />
-        </View>
       </View>
       <Section title={t('experience.sections.about')}>
         <Text variant="body">{tc(experience.descriptionKey)}</Text>
@@ -68,6 +63,16 @@ function ExperienceDetailContent({ experience }: { experience: Experience }) {
           accessibilityLabel={t('experience.mapA11y', { title })}
           testID="experience-map"
         />
+        {centre !== undefined && (
+          <>
+            <TravelTimes
+              from={{ ...centre, name: t('travelTimes.centre') }}
+              to={{ ...experience, name: title }}
+              testID="experience-travel"
+            />
+            <TravelNote />
+          </>
+        )}
       </Section>
       {experience.tipsKeys.length > 0 && (
         <Section title={t('experience.sections.tips')}>

@@ -6,11 +6,9 @@ import {
   coordinatesSchema,
   httpsUrlSchema,
   idSchema,
+  placeAccessSchema,
   uniqueArray,
 } from './common.schema';
-
-/** 0 = free, 3 = expensive. */
-export const PRICE_LEVELS = [0, 1, 2, 3] as const;
 
 /** A single thing to do in a city (a tour, a beach, a market). */
 export const experienceSchema = z.object({
@@ -22,11 +20,10 @@ export const experienceSchema = z.object({
   imageUrl: httpsUrlSchema,
   blurhash: blurhashSchema.optional(),
   durationMinutes: z.int().positive(),
-  priceLevel: z.literal(PRICE_LEVELS),
   coordinates: coordinatesSchema,
+  access: placeAccessSchema.optional(),
   tipsKeys: uniqueArray(contentKeySchema),
 });
 
 export type Experience = z.infer<typeof experienceSchema>;
 export type ExperienceInput = z.input<typeof experienceSchema>;
-export type PriceLevel = Experience['priceLevel'];

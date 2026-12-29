@@ -7,7 +7,7 @@ export const ABROAD_AREAS: readonly DestinationArea[] = DESTINATION_AREAS.filter
   (area) => area !== 'domestic',
 );
 
-/** The first question of the budget step: where to look. */
+/** The question of the second step: where to look. */
 export const TRIP_SCOPES = ['all', 'domestic', 'abroad'] as const;
 export type TripScope = (typeof TRIP_SCOPES)[number];
 
@@ -33,6 +33,3 @@ export function areasForScope(scope: TripScope): DestinationArea[] | undefined {
       return [...ABROAD_AREAS];
   }
 }
-
-/** Budget slider range (TRY, per person). The far right end means "no limit". */
-export const BUDGET_SLIDER = { min: 5_000, max: 100_000, step: 2_500 } as const;

@@ -4,7 +4,7 @@ import { GLOBE_REGIONS, summariseRegion } from '../engine';
 
 import type { RegionSummary } from '../engine';
 
-/** Each globe region's cities, routes and starting price (empty while loading). */
+/** Each globe region's cities and routes (empty while loading). */
 export function useRegionSummaries(): RegionSummary[] {
   const { data } = useCities();
   if (data === undefined) {

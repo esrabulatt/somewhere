@@ -52,8 +52,7 @@ export function GlobeHero({ width, height, onScrollCue }: GlobeHeroProps) {
     setOpenRegion(region === 'all' ? null : region);
   };
 
-  const explore = (region: RegionChoice) =>
-    router.push(ROUTES.region(region, filters.budgetAmount));
+  const explore = (region: RegionChoice) => router.push(ROUTES.region(region));
 
   const open = (region: RegionChoice) => {
     select(region);

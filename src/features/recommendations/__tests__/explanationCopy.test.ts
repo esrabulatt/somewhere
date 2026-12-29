@@ -18,14 +18,6 @@ const SAMPLES: Record<Explanation['key'], Explanation> = {
     key: 'recommendations.caveat.outsideAreas',
     params: {},
   },
-  'recommendations.caveat.overBudget': {
-    key: 'recommendations.caveat.overBudget',
-    params: { estimate: 23500, days: 3 },
-  },
-  'recommendations.why.withinBudget': {
-    key: 'recommendations.why.withinBudget',
-    params: { estimate: 16500, days: 3 },
-  },
   'recommendations.why.seasonMatch': {
     key: 'recommendations.why.seasonMatch',
     params: { season: 'summer' },

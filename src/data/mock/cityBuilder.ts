@@ -1,8 +1,10 @@
 import { CITY_GUIDES } from './cityGuides';
+import { CITY_RESTAURANTS } from './cityRestaurants';
+import { DISH_PHOTOS } from './dishPhotos';
 import { unsplashImageUrl, wikimediaImageUrl } from './helpers';
 import { WORLD_COVER_PHOTOS } from './worldPhotos';
 
-import type { CityInput } from '@/data/schemas';
+import type { CityInput, DishKind } from '@/data/schemas';
 
 type CityDraft = Omit<CityInput, 'summaryKey' | 'coverImageUrl'>;
 
@@ -38,6 +40,19 @@ function coverPhoto(cityId: string): string {
   return wikimediaImageUrl(path);
 }
 
+function dish(cityId: string, kind: DishKind) {
+  return (id: string) => {
+    const photo = DISH_PHOTOS[`${cityId}/${id}`];
+    return {
+      id,
+      kind,
+      nameKey: `cities.${cityId}.dishes.${id}.name`,
+      descriptionKey: `cities.${cityId}.dishes.${id}.description`,
+      ...(photo !== undefined && { imageUrl: wikimediaImageUrl(photo) }),
+    };
+  };
+}
+
 /** Stays and dishes from `CITY_GUIDES`, with their content keys filled in. */
 function guide(cityId: string): Pick<CityInput, 'stays' | 'dishes'> {
   const entry = CITY_GUIDES[cityId];
@@ -46,16 +61,29 @@ function guide(cityId: string): Pick<CityInput, 'stays' | 'dishes'> {
   }
   const base = `cities.${cityId}`;
   return {
-    stays: entry.stays.map(([id, amount]) => ({
+    stays: entry.stays.map((id) => ({
       id,
       nameKey: `${base}.stays.${id}.name`,
       conceptKey: `${base}.stays.${id}.concept`,
-      nightlyPrice: { currency: 'TRY', amount },
     })),
-    dishes: entry.dishes.map((id) => ({
-      id,
-      nameKey: `${base}.dishes.${id}.name`,
-      descriptionKey: `${base}.dishes.${id}.description`,
+    dishes: [...entry.foods.map(dish(cityId, 'food')), ...entry.drinks.map(dish(cityId, 'drink'))],
+  };
+}
+
+/** The city's well-known places to eat, with their content keys and map search filled in. */
+function restaurants(cityId: string, cityName: string): Pick<CityInput, 'restaurants'> {
+  const places = CITY_RESTAURANTS[cityId];
+  if (places === undefined) {
+    return {};
+  }
+  // "İstanbul · Kadıköy & Beyoğlu" → "İstanbul": the maps app needs only the city.
+  const [town = cityName] = cityName.split(' · ');
+  return {
+    restaurants: places.map(({ searchIn = town, ...place }) => ({
+      ...place,
+      areaKey: `cities.${cityId}.restaurants.${place.id}.area`,
+      descriptionKey: `cities.${cityId}.restaurants.${place.id}.description`,
+      mapQuery: `${place.name}, ${searchIn}`,
     })),
   };
 }
@@ -65,6 +93,7 @@ export function city(draft: CityDraft): CityInput {
   return {
     ...draft,
     ...guide(draft.id),
+    ...restaurants(draft.id, draft.name),
     summaryKey: `cities.${draft.id}.summary`,
     coverImageUrl: coverPhoto(draft.id),
   };

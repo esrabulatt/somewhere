@@ -256,7 +256,7 @@ export const routes: RouteInput[] = [
         name: 'Kadıköy–Karaköy vapuru',
         time: '18:00',
         durationMinutes: 30,
-        coordinates: at(41.0, 28.99),
+        coordinates: at(40.9925, 29.023),
         experienceId: 'istanbul-ferry',
         hasNote: true,
       },

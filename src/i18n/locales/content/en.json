@@ -108,6 +108,28 @@
         "seafood": {
           "name": "Fresh fish and octopus",
           "description": "The catch of the day or grilled octopus at the harbour restaurants."
+        },
+        "orange-juice": {
+          "name": "Finike orange juice",
+          "description": "Freshly squeezed from the oranges of neighbouring Finike."
+        },
+        "sage-tea": {
+          "name": "Mountain sage tea",
+          "description": "Made with herbs from the Taurus slopes, for cool evenings."
+        }
+      },
+      "restaurants": {
+        "bi-lokma": {
+          "area": "Kaş centre",
+          "description": "Home cooking in a garden, and the lokma that named it."
+        },
+        "bahce": {
+          "area": "Uzun Çarşı",
+          "description": "A generous tray of meze in a garden on the old bazaar street."
+        },
+        "smileys": {
+          "area": "Kaş harbour",
+          "description": "Prawns, calamari and octopus in an old Kaş house."
         }
       }
     },
@@ -135,6 +157,28 @@
         "wine": {
           "name": "Local wines",
           "description": "Wines from island grapes such as Kuntra and Karalahna."
+        },
+        "vine-leaf-sardines": {
+          "name": "Sardines in vine leaves",
+          "description": "Rich late-summer sardines grilled over embers."
+        },
+        "poppy-sherbet": {
+          "name": "Poppy sherbet",
+          "description": "Bright red and cooling, from the island’s spring poppies."
+        }
+      },
+      "restaurants": {
+        "koreli": {
+          "area": "Ayazma",
+          "description": "Seafood and meze above the beach since 1967."
+        },
+        "cabali": {
+          "area": "Bozcaada centre",
+          "description": "An island table of fish and meze."
+        },
+        "cicek": {
+          "area": "Bozcaada centre",
+          "description": "Biscuits from a stone oven and an island breakfast."
         }
       }
     },
@@ -162,6 +206,28 @@
         "olive-oil": {
           "name": "Wild greens in olive oil",
           "description": "Foraged greens cooked in the region’s olive oil."
+        },
+        "koruk": {
+          "name": "Unripe grape juice",
+          "description": "A sour, ice-cold summer drink pressed from green grapes."
+        },
+        "mastic-coffee": {
+          "name": "Mastic Turkish coffee",
+          "description": "Foamy coffee scented with mastic from across the water."
+        }
+      },
+      "restaurants": {
+        "seytanin-kahvesi": {
+          "area": "Ayvalık centre",
+          "description": "An old neighbourhood café for unripe grape juice and coffee."
+        },
+        "bay-nihat": {
+          "area": "Cunda",
+          "description": "Aegean greens and inventive seafood meze on the shore."
+        },
+        "tas-kahve": {
+          "area": "Cunda",
+          "description": "The historic waterfront café with high ceilings and coloured glass."
         }
       }
     },
@@ -174,7 +240,7 @@
         },
         "midyat": {
           "name": "Midyat",
-          "concept": "Syriac stone mansions; quieter and cheaper."
+          "concept": "Syriac stone mansions; quieter and calmer."
         }
       },
       "dishes": {
@@ -189,6 +255,28 @@
         "sembusek": {
           "name": "Sembusek",
           "description": "Half-moon pastries filled with minced meat."
+        },
+        "mirra": {
+          "name": "Mırra",
+          "description": "Bitter coffee boiled down until thick, served in a tiny cup."
+        },
+        "syriac-wine": {
+          "name": "Syriac wine",
+          "description": "From the vineyards of Midyat, in the monastery tradition."
+        }
+      },
+      "restaurants": {
+        "cercis-murat": {
+          "area": "Old Mardin",
+          "description": "Traditional Mardin cooking in a stone mansion above the plain."
+        },
+        "seyri-merdin": {
+          "area": "Old Mardin",
+          "description": "Breakfast and local dishes on a terrace facing Mesopotamia."
+        },
+        "rido": {
+          "area": "Old Mardin",
+          "description": "A simple, well-known kebab house inside the bazaar."
         }
       }
     },
@@ -216,6 +304,28 @@
         "kuyu-kebabi": {
           "name": "Pit-roasted lamb",
           "description": "Lamb roasted for hours in an earth pit."
+        },
+        "saffron-tea": {
+          "name": "Saffron tea",
+          "description": "Golden, from the flower that gave the town its name."
+        },
+        "baglar-soda": {
+          "name": "Bağlar soda",
+          "description": "Safranbolu’s own lemonade soda, cold in a glass bottle."
+        }
+      },
+      "restaurants": {
+        "sehzade": {
+          "area": "Old Bazaar",
+          "description": "Pit-roasted lamb and hot bükme."
+        },
+        "tasev": {
+          "area": "Hıdırlık",
+          "description": "Dinner in a stone house with a view of the town."
+        },
+        "imren": {
+          "area": "Old Bazaar",
+          "description": "Saffron Turkish delight, made here for generations."
         }
       }
     },
@@ -243,6 +353,32 @@
         "meze": {
           "name": "Kadıköy market meze",
           "description": "Pickles and meze from the delis and meyhanes in the market."
+        },
+        "boza": {
+          "name": "Boza",
+          "description": "A thick, tangy winter drink with cinnamon and roasted chickpeas."
+        },
+        "salep": {
+          "name": "Salep",
+          "description": "Hot, milky and dusted with cinnamon; best on a ferry."
+        }
+      },
+      "restaurants": {
+        "ciya": {
+          "area": "Kadıköy",
+          "description": "Anatolia’s forgotten recipes in pots that change daily."
+        },
+        "pandeli": {
+          "area": "Spice Bazaar",
+          "description": "Classic Istanbul cooking in turquoise-tiled rooms, founded in 1901."
+        },
+        "gulluoglu": {
+          "area": "Karaköy",
+          "description": "The best-known address for pistachio baklava."
+        },
+        "vefa": {
+          "area": "Vefa",
+          "description": "Boza since 1876; buy the roasted chickpeas across the street."
         }
       }
     },
@@ -270,6 +406,24 @@
         "borulce": {
           "name": "Samphire",
           "description": "An Aegean meze of samphire with olive oil and garlic."
+        },
+        "mandarin-soda": {
+          "name": "Mandarin soda",
+          "description": "Light and fragrant, made with Bodrum mandarins."
+        },
+        "raki": {
+          "name": "Rakı",
+          "description": "The meze table’s partner by the sea; it turns white with water."
+        }
+      },
+      "restaurants": {
+        "orfoz": {
+          "area": "Kumbahçe",
+          "description": "A family-run seafood table listed in the Michelin Guide."
+        },
+        "limon": {
+          "area": "Gümüşlük",
+          "description": "Sunset and Aegean meze in a garden above Myndos."
         }
       }
     },
@@ -297,6 +451,24 @@
         "laz-boregi": {
           "name": "Laz böreği",
           "description": "A Black Sea pastry filled with custard and soaked in syrup."
+        },
+        "rize-tea": {
+          "name": "Rize tea",
+          "description": "From the gardens on the slopes, in a tulip-shaped glass."
+        },
+        "ayran": {
+          "name": "Highland ayran",
+          "description": "Cold and foamy, from churned yoghurt."
+        }
+      },
+      "restaurants": {
+        "cinciva": {
+          "area": "Şenyuva",
+          "description": "Breakfast with muhlama beside the stone bridge."
+        },
+        "alabalik": {
+          "area": "Ayder",
+          "description": "Trout straight from the pond to the pan."
         }
       }
     },
@@ -324,6 +496,24 @@
         "wine": {
           "name": "Cappadocian wines",
           "description": "Emir and Kalecik Karası wines from volcanic soil."
+        },
+        "pastirma": {
+          "name": "Kayseri pastırma",
+          "description": "Cured beef in fenugreek paste, with eggs or white beans."
+        },
+        "sand-coffee": {
+          "name": "Coffee on hot sand",
+          "description": "Brewed slowly in a cezve set in hot sand."
+        }
+      },
+      "restaurants": {
+        "dibek": {
+          "area": "Göreme",
+          "description": "Floor tables and testi kebab in a centuries-old stone house."
+        },
+        "topdeck": {
+          "area": "Göreme",
+          "description": "Family cooking in a small cave room; book ahead."
         }
       }
     },
@@ -347,6 +537,28 @@
         "gozleme": {
           "name": "Kayaköy gözleme",
           "description": "Flatbreads with cheese or spinach, cooked on a griddle in the village."
+        },
+        "shrimp-casserole": {
+          "name": "Shrimp casserole",
+          "description": "In a clay dish with tomato, garlic and melted cheese."
+        },
+        "pomegranate-juice": {
+          "name": "Pomegranate juice",
+          "description": "Pressed fresh into the glass at the market stalls."
+        },
+        "sage-tea": {
+          "name": "Sage tea",
+          "description": "Sipped in village gardens beside a gözleme."
+        }
+      },
+      "restaurants": {
+        "cin-bal": {
+          "area": "Kayaköy",
+          "description": "Grill your own meat under the pines, since 1975."
+        },
+        "megri": {
+          "area": "Paspatur",
+          "description": "Home-style dishes and grills in the old bazaar."
         }
       }
     },
@@ -374,6 +586,28 @@
         "octopus": {
           "name": "Grilled octopus",
           "description": "Fresh octopus at Kaleköy harbour."
+        },
+        "cicirya": {
+          "name": "Cicirya",
+          "description": "A pan-cooked cheese and mint pie from the Greek villages."
+        },
+        "island-wine": {
+          "name": "Island wine",
+          "description": "House-made red in the tavernas of Tepeköy."
+        }
+      },
+      "restaurants": {
+        "barba-yorgo": {
+          "area": "Tepeköy",
+          "description": "Goat stew and house wine in a Greek village taverna."
+        },
+        "madam": {
+          "area": "Zeytinliköy",
+          "description": "The island’s most famous stone-ground coffee."
+        },
+        "mustafanin-kayfesi": {
+          "area": "Kaleköy",
+          "description": "A village breakfast in the church garden."
         }
       }
     },
@@ -401,6 +635,24 @@
         "gevrek": {
           "name": "Gevrek",
           "description": "İzmir’s sesame bread ring, with tea."
+        },
+        "subye": {
+          "name": "Sübye",
+          "description": "Milk-white and cooling, made from melon seeds."
+        },
+        "cup-coffee": {
+          "name": "Coffee cooked in the cup",
+          "description": "Brewed right in the cup over embers in Kemeraltı’s inns."
+        }
+      },
+      "restaurants": {
+        "dostlar": {
+          "area": "Alsancak",
+          "description": "The first bakery anyone names for boyoz."
+        },
+        "sevki": {
+          "area": "Çeşme",
+          "description": "Çeşme’s well-filled kumru sandwich."
         }
       }
     },
@@ -428,6 +680,28 @@
         "buzara": {
           "name": "Buzara",
           "description": "Mussels or prawns in white wine and garlic."
+        },
+        "rakija": {
+          "name": "Rakija",
+          "description": "Grape loza, poured in a small glass before the meal."
+        },
+        "vranac": {
+          "name": "Vranac",
+          "description": "A dark, full red from Montenegro’s own grape."
+        }
+      },
+      "restaurants": {
+        "galion": {
+          "area": "Kotor waterfront",
+          "description": "Seafood over the water, facing the old walls."
+        },
+        "scala-santa": {
+          "area": "Stari Grad",
+          "description": "One of the old town’s longest-standing taverns."
+        },
+        "stari-mlini": {
+          "area": "Ljuta",
+          "description": "Trout and sea fish by the stream of an old flour mill."
         }
       }
     },
@@ -455,6 +729,28 @@
         "coffee": {
           "name": "Bosnian coffee",
           "description": "Served in a džezva with Turkish delight and sugar cubes."
+        },
+        "begova": {
+          "name": "Begova čorba",
+          "description": "The “bey’s soup”: thick with chicken, okra and sour cream."
+        },
+        "sarajevsko": {
+          "name": "Sarajevsko beer",
+          "description": "From the city brewery, at work since 1864."
+        }
+      },
+      "restaurants": {
+        "zeljo": {
+          "area": "Baščaršija",
+          "description": "The city’s classic for ćevapi."
+        },
+        "bosna": {
+          "area": "Baščaršija",
+          "description": "Burek baked under hot coals."
+        },
+        "inat-kuca": {
+          "area": "Miljacka riverside",
+          "description": "Bosnian cooking in the “house of spite”, moved stone by stone."
         }
       }
     },
@@ -482,6 +778,32 @@
         "bifana": {
           "name": "Bifana",
           "description": "A sandwich of garlicky marinated pork."
+        },
+        "ginjinha": {
+          "name": "Ginjinha",
+          "description": "Sour-cherry liqueur, drunk standing up around Rossio."
+        },
+        "vinho-verde": {
+          "name": "Vinho verde",
+          "description": "A fresh, young white wine with a light sparkle."
+        }
+      },
+      "restaurants": {
+        "pasteis-de-belem": {
+          "area": "Belém",
+          "description": "Custard tarts from a secret recipe since 1837."
+        },
+        "ramiro": {
+          "area": "Intendente",
+          "description": "Prawns, crab and a steak sandwich to finish."
+        },
+        "brasileira": {
+          "area": "Chiado",
+          "description": "Pessoa’s café; take a bica at the bar."
+        },
+        "ginjinha": {
+          "area": "Rossio",
+          "description": "The tiny counter for sour-cherry liqueur."
         }
       }
     },
@@ -509,6 +831,28 @@
         "churchkhela": {
           "name": "Churchkhela",
           "description": "Strings of walnuts dipped in grape must."
+        },
+        "qvevri-wine": {
+          "name": "Qvevri wine",
+          "description": "Amber wine rested in clay jars buried in the ground."
+        },
+        "lagidze": {
+          "name": "Lagidze water",
+          "description": "Bright sodas in tarragon, vanilla and pear."
+        }
+      },
+      "restaurants": {
+        "barbarestan": {
+          "area": "Chughureti",
+          "description": "Recipes from a 19th-century princess’s cookbook."
+        },
+        "shavi-lomi": {
+          "area": "Chughureti",
+          "description": "Modern Georgian cooking in a house with a garden."
+        },
+        "leila": {
+          "area": "Old Tbilisi",
+          "description": "Vegetarian Georgian plates under ornate ceilings."
         }
       }
     },
@@ -536,6 +880,32 @@
         "maritozzo": {
           "name": "Maritozzo",
           "description": "A soft breakfast bun filled with whipped cream."
+        },
+        "espresso": {
+          "name": "Espresso",
+          "description": "Two sips, standing at the bar."
+        },
+        "frascati": {
+          "name": "Frascati",
+          "description": "A light white from the hills south of the city."
+        }
+      },
+      "restaurants": {
+        "armando": {
+          "area": "Pantheon",
+          "description": "Carbonara and amatriciana since 1961."
+        },
+        "roscioli": {
+          "area": "Campo de’ Fiori",
+          "description": "A deli and table famous for its pasta."
+        },
+        "sant-eustachio": {
+          "area": "Pantheon",
+          "description": "Foamy espresso from wood-roasted beans."
+        },
+        "giolitti": {
+          "area": "Montecitorio",
+          "description": "One of the city’s oldest gelato parlours."
         }
       }
     },
@@ -563,6 +933,32 @@
         "crema-catalana": {
           "name": "Crema catalana",
           "description": "A custard scented with lemon and cinnamon under crisp caramel."
+        },
+        "vermut": {
+          "name": "Vermut",
+          "description": "Sunday noon’s ritual, with olives and crisps."
+        },
+        "orxata": {
+          "name": "Orxata",
+          "description": "A cold, milky drink made from tiger nuts."
+        }
+      },
+      "restaurants": {
+        "set-portes": {
+          "area": "Port Vell",
+          "description": "Paella since 1836."
+        },
+        "quatre-gats": {
+          "area": "Barri Gòtic",
+          "description": "The café where a young Picasso held his first show."
+        },
+        "quimet": {
+          "area": "Poble-sec",
+          "description": "Montaditos standing up, between walls of bottles."
+        },
+        "viader": {
+          "area": "El Raval",
+          "description": "Hot chocolate and churros since 1870."
         }
       }
     },
@@ -590,6 +986,32 @@
         "macaron": {
           "name": "Macaron",
           "description": "Almond biscuits with a thin shell and a creamy middle."
+        },
+        "hot-chocolate": {
+          "name": "Hot chocolate",
+          "description": "Thick enough for a spoon, with cream on the side."
+        },
+        "cafe-creme": {
+          "name": "Café crème",
+          "description": "At a pavement table with the morning croissant."
+        }
+      },
+      "restaurants": {
+        "procope": {
+          "area": "Saint-Germain",
+          "description": "Paris’s oldest café, from 1686."
+        },
+        "chartier": {
+          "area": "Grands Boulevards",
+          "description": "French classics since 1896, the bill jotted on the tablecloth."
+        },
+        "flore": {
+          "area": "Saint-Germain",
+          "description": "The pavement tables of writers and philosophers."
+        },
+        "angelina": {
+          "area": "Rue de Rivoli",
+          "description": "Thick hot chocolate and the Mont-Blanc dessert."
         }
       }
     },
@@ -617,6 +1039,28 @@
         "chlebicky": {
           "name": "Chlebíčky",
           "description": "Small open sandwiches piled with toppings."
+        },
+        "pilsner": {
+          "name": "Czech pilsner",
+          "description": "Golden, with a thick head; the style began in this country."
+        },
+        "kofola": {
+          "name": "Kofola",
+          "description": "The Czechs’ own herbal, less sweet cola."
+        }
+      },
+      "restaurants": {
+        "u-fleku": {
+          "area": "Nové Město",
+          "description": "A beer hall brewing its own dark lager since 1499."
+        },
+        "savoy": {
+          "area": "Malá Strana",
+          "description": "Breakfast under a neo-Renaissance ceiling."
+        },
+        "louvre": {
+          "area": "Národní",
+          "description": "The coffee house Kafka and Einstein used to visit."
         }
       }
     },
@@ -644,6 +1088,24 @@
         "gjomleze": {
           "name": "Gjomleze",
           "description": "A layered pie slowly baked in Ohrid style."
+        },
+        "boza": {
+          "name": "Boza",
+          "description": "Sweet and tangy, in the old bazaar."
+        },
+        "vranec": {
+          "name": "Vranec",
+          "description": "The deep red of the Tikveš vineyards."
+        }
+      },
+      "restaurants": {
+        "antiko": {
+          "area": "Old Town",
+          "description": "Macedonian classics in an old mansion."
+        },
+        "letna-bavca": {
+          "area": "Kaneo",
+          "description": "Fish on the lakeshore, facing the church."
         }
       }
     },
@@ -656,7 +1118,7 @@
         },
         "deira": {
           "name": "Deira",
-          "concept": "A better-value district beside the old souks."
+          "concept": "A lively, many-cultured district beside the old souks."
         }
       },
       "dishes": {
@@ -671,6 +1133,28 @@
         "karak": {
           "name": "Karak tea",
           "description": "Strong milky tea with cardamom."
+        },
+        "shawarma": {
+          "name": "Shawarma",
+          "description": "A garlicky wrap from a pavement counter."
+        },
+        "gahwa": {
+          "name": "Gahwa",
+          "description": "Pale Arabic coffee with cardamom, served with dates."
+        }
+      },
+      "restaurants": {
+        "al-ustad": {
+          "area": "Bur Dubai",
+          "description": "Kebabs between photo-covered walls since 1978."
+        },
+        "ravi": {
+          "area": "Satwa",
+          "description": "The city’s best-loved Pakistani kitchen."
+        },
+        "arabian-tea-house": {
+          "area": "Al Fahidi",
+          "description": "An Emirati breakfast in a courtyard."
         }
       }
     },
@@ -679,7 +1163,7 @@
       "stays": {
         "wadi-musa": {
           "name": "Wadi Musa",
-          "concept": "The town nearest the gate, with hotels for every budget."
+          "concept": "The town nearest the gate, where most hotels are."
         },
         "wadi-rum": {
           "name": "Wadi Rum",
@@ -698,6 +1182,28 @@
         "maqluba": {
           "name": "Maqluba",
           "description": "Rice with meat and vegetables, flipped out of the pot."
+        },
+        "bedouin-tea": {
+          "name": "Bedouin tea",
+          "description": "Brewed over the fire with desert herbs."
+        },
+        "cardamom-coffee": {
+          "name": "Cardamom coffee",
+          "description": "The small cup every guest is offered first."
+        }
+      },
+      "restaurants": {
+        "moms-recipe": {
+          "area": "Wadi Musa",
+          "description": "Home-style mansaf and maqluba on a terrace."
+        },
+        "cave-bar": {
+          "area": "Petra entrance",
+          "description": "A break inside a 2,000-year-old Nabataean tomb."
+        },
+        "petra-kitchen": {
+          "area": "Wadi Musa",
+          "description": "A kitchen where you cook dinner with the chefs."
         }
       }
     },
@@ -725,6 +1231,28 @@
         "mint-tea": {
           "name": "Mint tea",
           "description": "Sweet green tea poured from a height."
+        },
+        "pastilla": {
+          "name": "Pastilla",
+          "description": "A crisp savoury pie dusted with cinnamon and sugar."
+        },
+        "orange-juice": {
+          "name": "Orange juice",
+          "description": "Squeezed fresh at the stalls of Jemaa el-Fnaa."
+        }
+      },
+      "restaurants": {
+        "al-fassia": {
+          "area": "Guéliz",
+          "description": "Pastilla and lamb from a kitchen run by women."
+        },
+        "chez-lamine": {
+          "area": "Medina",
+          "description": "Mechoui lamb from a pit oven."
+        },
+        "nomad": {
+          "area": "Place des Épices",
+          "description": "Modern Moroccan food on a terrace over the spice square."
         }
       }
     },
@@ -752,6 +1280,32 @@
         "molokhia": {
           "name": "Molokhia",
           "description": "A garlicky green-leaf soup served with rice."
+        },
+        "karkadeh": {
+          "name": "Karkadeh",
+          "description": "Hibiscus tea, hot or over ice."
+        },
+        "sugarcane": {
+          "name": "Sugarcane juice",
+          "description": "Pressed into the glass at corner shops."
+        }
+      },
+      "restaurants": {
+        "abou-tarek": {
+          "area": "Downtown",
+          "description": "It makes one dish: koshary."
+        },
+        "fishawy": {
+          "area": "Khan el-Khalili",
+          "description": "Mint tea in mirrored passageways."
+        },
+        "riche": {
+          "area": "Downtown",
+          "description": "A meeting place for writers since 1908."
+        },
+        "felfela": {
+          "area": "Downtown",
+          "description": "Taameya and ful since 1959."
         }
       }
     },
@@ -779,6 +1333,28 @@
         "malva": {
           "name": "Malva pudding",
           "description": "An apricot sponge soaked in warm cream sauce."
+        },
+        "rooibos": {
+          "name": "Rooibos",
+          "description": "A red herbal tea that grows only in the Cape mountains."
+        },
+        "pinotage": {
+          "name": "Pinotage",
+          "description": "South Africa’s own grape, born in Stellenbosch."
+        }
+      },
+      "restaurants": {
+        "la-colombe": {
+          "area": "Constantia",
+          "description": "A chef’s menu of many courses on a wooded hill."
+        },
+        "gold": {
+          "area": "Green Point",
+          "description": "A tour of African flavours, with drumming."
+        },
+        "biesmiellah": {
+          "area": "Bo-Kaap",
+          "description": "Cape Malay cooking in the colourful quarter."
         }
       }
     },
@@ -806,6 +1382,28 @@
         "monjayaki": {
           "name": "Monjayaki",
           "description": "A runny Tokyo pancake cooked on the table griddle."
+        },
+        "sake": {
+          "name": "Sake",
+          "description": "From a small cup, chilled or warm."
+        },
+        "hoppy": {
+          "name": "Hoppy",
+          "description": "The beer-like classic of Asakusa’s taverns."
+        }
+      },
+      "restaurants": {
+        "kanda-yabu": {
+          "area": "Kanda",
+          "description": "Hand-cut soba since 1880."
+        },
+        "kamiya": {
+          "area": "Asakusa",
+          "description": "Open since 1880; its signature is Denki Bran."
+        },
+        "tonki": {
+          "area": "Meguro",
+          "description": "Crisp tonkatsu in front of an open kitchen."
         }
       }
     },
@@ -833,6 +1431,28 @@
         "mango-sticky-rice": {
           "name": "Mango sticky rice",
           "description": "Coconut sticky rice with ripe mango."
+        },
+        "thai-tea": {
+          "name": "Thai iced tea",
+          "description": "Milky, sweet and famously orange."
+        },
+        "coconut": {
+          "name": "Fresh coconut",
+          "description": "Served ice-cold in its shell."
+        }
+      },
+      "restaurants": {
+        "thipsamai": {
+          "area": "Phra Nakhon",
+          "description": "The best-known address for pad thai wrapped in egg."
+        },
+        "krua-apsorn": {
+          "area": "Dusit",
+          "description": "Crab omelette and home cooking with palace roots."
+        },
+        "wattana-panich": {
+          "area": "Ekkamai",
+          "description": "Beef noodles from a giant pot kept simmering for decades."
         }
       }
     },
@@ -860,6 +1480,28 @@
         "sate-lilit": {
           "name": "Sate lilit",
           "description": "Spiced minced fish wrapped around lemongrass."
+        },
+        "jamu": {
+          "name": "Jamu",
+          "description": "A traditional drink of turmeric and ginger."
+        },
+        "young-coconut": {
+          "name": "Kelapa muda",
+          "description": "Young coconut, drunk from the shell on the beach."
+        }
+      },
+      "restaurants": {
+        "ibu-oka": {
+          "area": "Ubud",
+          "description": "Babi guling beside the palace."
+        },
+        "bebek-bengil": {
+          "area": "Ubud",
+          "description": "Crispy duck facing the rice fields."
+        },
+        "naughty-nuris": {
+          "area": "Ubud",
+          "description": "Ribs from a roadside grill."
         }
       }
     },
@@ -887,6 +1529,32 @@
         "pastrami": {
           "name": "Pastrami on rye",
           "description": "Hot pastrami stacked high on rye."
+        },
+        "egg-cream": {
+          "name": "Egg cream",
+          "description": "Milk, soda and chocolate syrup, with neither egg nor cream."
+        },
+        "manhattan": {
+          "name": "Manhattan",
+          "description": "The whiskey classic that carries the city’s name."
+        }
+      },
+      "restaurants": {
+        "katz": {
+          "area": "Lower East Side",
+          "description": "Hand-carved pastrami since 1888."
+        },
+        "joes": {
+          "area": "Greenwich Village",
+          "description": "The classic New York slice."
+        },
+        "russ": {
+          "area": "Lower East Side",
+          "description": "Smoked salmon and bagels since 1914."
+        },
+        "oyster-bar": {
+          "area": "Midtown",
+          "description": "Oysters in the station’s vaulted cellar."
         }
       }
     },
@@ -914,6 +1582,32 @@
         "churros": {
           "name": "Churros",
           "description": "Fried dough dipped in hot chocolate."
+        },
+        "aguas-frescas": {
+          "name": "Aguas frescas",
+          "description": "Cooling drinks of hibiscus, tamarind or rice."
+        },
+        "pulque": {
+          "name": "Pulque",
+          "description": "Fermented agave sap, handed down from the Aztecs."
+        }
+      },
+      "restaurants": {
+        "cardenal": {
+          "area": "Centro Histórico",
+          "description": "Breakfast with fresh conchas and hot chocolate."
+        },
+        "tacuba": {
+          "area": "Centro Histórico",
+          "description": "Mexican classics beneath the murals since 1912."
+        },
+        "moro": {
+          "area": "Centro Histórico",
+          "description": "Churros and chocolate since 1935."
+        },
+        "contramar": {
+          "area": "Roma Norte",
+          "description": "Two-sauce grilled fish and tuna tostadas."
         }
       }
     },
@@ -941,6 +1635,28 @@
         "pao-de-queijo": {
           "name": "Pão de queijo",
           "description": "Warm cheese puffs made with cassava flour."
+        },
+        "caipirinha": {
+          "name": "Caipirinha",
+          "description": "Brazil’s signature: cachaça, lime and sugar."
+        },
+        "mate": {
+          "name": "Iced mate",
+          "description": "Cold tea poured from metal drums by Ipanema’s vendors."
+        }
+      },
+      "restaurants": {
+        "colombo": {
+          "area": "Centro",
+          "description": "Cakes and coffee between giant mirrors since 1894."
+        },
+        "mineiro": {
+          "area": "Santa Teresa",
+          "description": "The bohemian quarter’s address for feijoada."
+        },
+        "cervantes": {
+          "area": "Copacabana",
+          "description": "Midnight meat sandwiches with pineapple."
         }
       }
     },
@@ -968,6 +1684,28 @@
         "chicha-morada": {
           "name": "Chicha morada",
           "description": "A spiced, alcohol-free drink made from purple corn."
+        },
+        "choclo": {
+          "name": "Choclo con queso",
+          "description": "Big-kernelled Andean corn with fresh cheese."
+        },
+        "coca-tea": {
+          "name": "Coca tea",
+          "description": "Offered in hotels against the altitude; do not take the leaves abroad."
+        }
+      },
+      "restaurants": {
+        "chicha": {
+          "area": "Plaza Regocijo",
+          "description": "The famous chef’s take on Andean cooking."
+        },
+        "pachapapa": {
+          "area": "San Blas",
+          "description": "Dishes from the clay oven in the courtyard."
+        },
+        "cicciolina": {
+          "area": "Centro Histórico",
+          "description": "Tapas where the Mediterranean meets the Andes."
         }
       }
     },
@@ -995,6 +1733,28 @@
         "barramundi": {
           "name": "Barramundi",
           "description": "A local fish grilled with crisp skin."
+        },
+        "lamington": {
+          "name": "Lamington",
+          "description": "A cube of sponge in chocolate and coconut."
+        },
+        "lemon-lime-bitters": {
+          "name": "Lemon, lime & bitters",
+          "description": "The refreshing, almost alcohol-free Australian pub classic."
+        }
+      },
+      "restaurants": {
+        "harrys": {
+          "area": "Woolloomooloo",
+          "description": "The pie cart, with mash and mushy peas."
+        },
+        "bills": {
+          "area": "Darlinghurst",
+          "description": "Ricotta hotcakes and avocado toast since 1993."
+        },
+        "bennelong": {
+          "area": "Opera House",
+          "description": "Australian cooking beneath the Opera House sails."
         }
       }
     },
@@ -1022,6 +1782,28 @@
         "pavlova": {
           "name": "Pavlova",
           "description": "Crisp meringue with cream and kiwi fruit."
+        },
+        "pinot-noir": {
+          "name": "Central Otago pinot noir",
+          "description": "An elegant red from the Gibbston Valley vineyards."
+        },
+        "lp": {
+          "name": "L&P",
+          "description": "New Zealand’s lemon soda, “world famous in New Zealand”."
+        }
+      },
+      "restaurants": {
+        "fergburger": {
+          "area": "Shotover Street",
+          "description": "The giant burger, famous for its queue."
+        },
+        "rata": {
+          "area": "Queenstown centre",
+          "description": "New Zealand cooking with local lamb and venison."
+        },
+        "vudu": {
+          "area": "Rees Street",
+          "description": "Breakfast and cakes near the lake."
         }
       }
     },
@@ -1049,6 +1831,28 @@
         "limoncello": {
           "name": "Limoncello",
           "description": "Lemon liqueur served ice-cold after a meal."
+        },
+        "vongole": {
+          "name": "Spaghetti alle vongole",
+          "description": "Spaghetti with clams, garlic and parsley."
+        },
+        "lemon-granita": {
+          "name": "Lemon granita",
+          "description": "Crushed-ice lemonade from a stand by the beach."
+        }
+      },
+      "restaurants": {
+        "chez-black": {
+          "area": "Spiaggia Grande",
+          "description": "Seafood pasta on the beach since 1949."
+        },
+        "da-adolfo": {
+          "area": "Laurito",
+          "description": "A cove restaurant reached by the boat with the red fish; closed in winter."
+        },
+        "da-vincenzo": {
+          "area": "Positano centre",
+          "description": "Family cooking since 1958."
         }
       }
     },
@@ -1076,6 +1880,28 @@
         "kasnocken": {
           "name": "Kasnocken",
           "description": "Little cheese dumplings served in the pan."
+        },
+        "almdudler": {
+          "name": "Almdudler",
+          "description": "Austria’s soda flavoured with Alpine herbs."
+        },
+        "zirbenschnaps": {
+          "name": "Zirbenschnaps",
+          "description": "A liqueur of stone-pine cones for after dinner."
+        }
+      },
+      "restaurants": {
+        "seewirt": {
+          "area": "Marktplatz",
+          "description": "A table known across the region for lake fish."
+        },
+        "braugasthof": {
+          "area": "Lakefront",
+          "description": "Fish at tables right by the water."
+        },
+        "konditorei-zauner": {
+          "area": "Bad Ischl",
+          "description": "The emperor’s pastry shop, since 1832."
         }
       }
     },
@@ -1103,6 +1929,32 @@
         "melange": {
           "name": "Wiener Melange",
           "description": "Viennese coffee with milk foam, served with a glass of water."
+        },
+        "apfelstrudel": {
+          "name": "Apfelstrudel",
+          "description": "Apple, cinnamon and raisins in paper-thin pastry."
+        },
+        "gemischter-satz": {
+          "name": "Gemischter Satz",
+          "description": "A white from vineyards inside the city, its grapes picked together."
+        }
+      },
+      "restaurants": {
+        "figlmuller": {
+          "area": "Innere Stadt",
+          "description": "The schnitzel that spills over the plate."
+        },
+        "cafe-central": {
+          "area": "Herrengasse",
+          "description": "The vaulted coffee house where Freud was a regular."
+        },
+        "sacher": {
+          "area": "Opera",
+          "description": "The original Sachertorte."
+        },
+        "demel": {
+          "area": "Kohlmarkt",
+          "description": "The court’s old confectioner, its bakers at work behind glass."
         }
       }
     },
@@ -1130,6 +1982,28 @@
         "risotto-nero": {
           "name": "Squid-ink risotto",
           "description": "A lagoon classic, jet black and full of the sea."
+        },
+        "spritz": {
+          "name": "Spritz",
+          "description": "Orange, iced and served with an olive at sunset."
+        },
+        "bellini": {
+          "name": "Bellini",
+          "description": "White peach and prosecco, born at Harry’s Bar."
+        }
+      },
+      "restaurants": {
+        "do-mori": {
+          "area": "San Polo",
+          "description": "Cicchetti in a bacaro that dates to 1462."
+        },
+        "florian": {
+          "area": "Piazza San Marco",
+          "description": "Coffee and an orchestra on the square since 1720."
+        },
+        "harrys-bar": {
+          "area": "San Marco",
+          "description": "The birthplace of the Bellini and of carpaccio."
         }
       }
     },
@@ -1142,7 +2016,7 @@
         },
         "perissa": {
           "name": "Perissa",
-          "concept": "Better-value guesthouses by the black-sand beach."
+          "concept": "Family-run guesthouses by the black-sand beach."
         }
       },
       "dishes": {
@@ -1157,6 +2031,28 @@
         "assyrtiko": {
           "name": "Assyrtiko",
           "description": "A mineral white wine grown in volcanic soil."
+        },
+        "octopus": {
+          "name": "Grilled octopus",
+          "description": "Dried in the sun at Ammoudi, then grilled over embers."
+        },
+        "vinsanto": {
+          "name": "Vinsanto",
+          "description": "Honeyed sweet wine from sun-dried grapes."
+        }
+      },
+      "restaurants": {
+        "metaxi-mas": {
+          "area": "Exo Gonia",
+          "description": "The island’s favourite taverna, in a hill village."
+        },
+        "selene": {
+          "area": "Fira",
+          "description": "Fine dining with island produce, in season only."
+        },
+        "dimitris": {
+          "area": "Ammoudi",
+          "description": "Grilled octopus at the foot of the cliffs."
         }
       }
     },
@@ -1184,6 +2080,28 @@
         "rijsttafel": {
           "name": "Rijsttafel",
           "description": "An Indonesian feast of many small dishes."
+        },
+        "jenever": {
+          "name": "Jenever",
+          "description": "Gin’s ancestor, in a small glass filled to the brim."
+        },
+        "mint-tea": {
+          "name": "Fresh mint tea",
+          "description": "A handful of mint in the glass; every café has it."
+        }
+      },
+      "restaurants": {
+        "winkel": {
+          "area": "Noordermarkt",
+          "description": "The city’s most famous apple pie."
+        },
+        "frens": {
+          "area": "Koningsplein",
+          "description": "Herring with onion and pickle at the stall."
+        },
+        "het-ij": {
+          "area": "Oost",
+          "description": "A brewery at the foot of a windmill."
         }
       }
     },
@@ -1211,6 +2129,32 @@
         "salt-beef-bagel": {
           "name": "Salt beef bagel",
           "description": "The Brick Lane bagel classic, day and night."
+        },
+        "ale": {
+          "name": "Cask ale",
+          "description": "Hand-pulled from the pub cellar, served cool rather than cold."
+        },
+        "pimms": {
+          "name": "Pimm’s",
+          "description": "Summer in a glass, with strawberry, cucumber and mint."
+        }
+      },
+      "restaurants": {
+        "rules": {
+          "area": "Covent Garden",
+          "description": "London’s oldest restaurant, since 1798."
+        },
+        "st-john": {
+          "area": "Smithfield",
+          "description": "Bone marrow and modern British cooking."
+        },
+        "beigel-bake": {
+          "area": "Brick Lane",
+          "description": "Salt beef bagels, day and night."
+        },
+        "pellicci": {
+          "area": "Bethnal Green",
+          "description": "A full English in a family café since 1900."
         }
       }
     },
@@ -1238,6 +2182,28 @@
         "alplermagronen": {
           "name": "Älplermagronen",
           "description": "Macaroni, potato and cream with apple sauce."
+        },
+        "rivella": {
+          "name": "Rivella",
+          "description": "The Swiss soda made from milk whey."
+        },
+        "ovomaltine": {
+          "name": "Ovomaltine",
+          "description": "Hot malted milk for snowy days."
+        }
+      },
+      "restaurants": {
+        "taverne": {
+          "area": "Höheweg",
+          "description": "Swiss classics such as fondue and rösti."
+        },
+        "stadthaus": {
+          "area": "Unterseen",
+          "description": "Cheese fondue on the old-town square."
+        },
+        "krebs": {
+          "area": "Bahnhofstrasse",
+          "description": "Traditional cooking in a hotel well over a century old."
         }
       }
     },
@@ -1265,6 +2231,32 @@
         "kurtos": {
           "name": "Chimney cake",
           "description": "A sweet spiral cake baked over embers."
+        },
+        "froccs": {
+          "name": "Fröccs",
+          "description": "Wine and soda water, with a name for every ratio."
+        },
+        "palinka": {
+          "name": "Pálinka",
+          "description": "A strong spirit distilled from apricots or plums."
+        }
+      },
+      "restaurants": {
+        "gundel": {
+          "area": "Városliget",
+          "description": "The showcase of Hungarian cooking since 1894."
+        },
+        "new-york": {
+          "area": "Erzsébetváros",
+          "description": "A coffee house gilded like a palace."
+        },
+        "ruszwurm": {
+          "area": "Buda Castle",
+          "description": "Custard krémes since 1827."
+        },
+        "gerbeaud": {
+          "area": "Vörösmarty tér",
+          "description": "Cakes and Esterházy torte since 1858."
         }
       }
     },
@@ -1292,6 +2284,28 @@
         "matcha": {
           "name": "Matcha sweets",
           "description": "Ice cream and parfaits made with Uji tea."
+        },
+        "uji-tea": {
+          "name": "Uji tea",
+          "description": "Green tea from Japan’s most famous gardens."
+        },
+        "fushimi-sake": {
+          "name": "Fushimi sake",
+          "description": "A gentle sake made with soft spring water."
+        }
+      },
+      "restaurants": {
+        "owariya": {
+          "area": "Nakagyō",
+          "description": "Soba, with a history going back to 1465."
+        },
+        "kikunoi": {
+          "area": "Higashiyama",
+          "description": "A master of kaiseki that puts the season on the plate."
+        },
+        "nakamura-tokichi": {
+          "area": "Uji",
+          "description": "Tea since 1854, known for its matcha sweets."
         }
       }
     },
@@ -1319,6 +2333,28 @@
         "tteokbokki": {
           "name": "Tteokbokki",
           "description": "Chewy rice cakes in a spicy sauce."
+        },
+        "makgeolli": {
+          "name": "Makgeolli",
+          "description": "Milky rice wine, drunk from a bowl."
+        },
+        "sikhye": {
+          "name": "Sikhye",
+          "description": "A sweet rice drink for after the meal."
+        }
+      },
+      "restaurants": {
+        "tosokchon": {
+          "area": "Jongno",
+          "description": "Ginseng chicken soup near the palace."
+        },
+        "myeongdong-kyoja": {
+          "area": "Myeongdong",
+          "description": "Knife-cut kalguksu noodles and dumplings."
+        },
+        "imun": {
+          "area": "Jongno",
+          "description": "Ox-bone soup for more than a hundred years."
         }
       }
     },
@@ -1346,6 +2382,28 @@
         "lassi": {
           "name": "Lassi",
           "description": "A thick yoghurt drink in a clay cup."
+        },
+        "pyaaz-kachori": {
+          "name": "Pyaaz kachori",
+          "description": "A crisp breakfast pastry filled with spiced onion."
+        },
+        "masala-chai": {
+          "name": "Masala chai",
+          "description": "Milky tea with cardamom and ginger from a street stall."
+        }
+      },
+      "restaurants": {
+        "lmb": {
+          "area": "Johari Bazaar",
+          "description": "Rajasthani sweets and thali inside the bazaar."
+        },
+        "lassiwala": {
+          "area": "MI Road",
+          "description": "Lassi in clay cups since 1944."
+        },
+        "rawat": {
+          "area": "Station Road",
+          "description": "The best-known address for pyaaz kachori."
         }
       }
     },
@@ -1373,6 +2431,28 @@
         "bergamot": {
           "name": "Bergamot jam",
           "description": "A fragrant breakfast classic of Antalya."
+        },
+        "orange-juice": {
+          "name": "Orange juice",
+          "description": "Squeezed on the corner from the city’s own citrus groves."
+        },
+        "pomegranate-juice": {
+          "name": "Pomegranate juice",
+          "description": "Sweetest in autumn, over ice."
+        }
+      },
+      "restaurants": {
+        "7-mehmet": {
+          "area": "Atatürk Kültür Parkı",
+          "description": "The city’s classic since 1937, with hundreds of dishes."
+        },
+        "ramazan": {
+          "area": "Muratpaşa",
+          "description": "The pairing of skewered köfte and tahini piyaz."
+        },
+        "tevfik": {
+          "area": "Muratpaşa",
+          "description": "Hand-stretched serpme börek; go before noon."
         }
       }
     },
@@ -1400,6 +2480,28 @@
         "laz-boregi": {
           "name": "Laz böreği",
           "description": "A crisp syrupy pastry filled with custard."
+        },
+        "tea": {
+          "name": "Black Sea tea",
+          "description": "From a samovar up at Boztepe, facing the sea."
+        },
+        "ayran": {
+          "name": "Ayran",
+          "description": "Foamy and salty, beside a plate of köfte."
+        }
+      },
+      "restaurants": {
+        "nihat-usta": {
+          "area": "Akçaabat",
+          "description": "Akçaabat köfte by the sea."
+        },
+        "cemil-usta": {
+          "area": "Meydan",
+          "description": "Köfte and kuymak in an old stone building."
+        },
+        "kalender": {
+          "area": "Ortahisar",
+          "description": "Black Sea home cooking in a small lokanta."
         }
       }
     },
@@ -1427,6 +2529,24 @@
         "keskek-denizli": {
           "name": "Keşkek",
           "description": "A wedding dish of pounded wheat and meat."
+        },
+        "leblebi": {
+          "name": "Denizli leblebi",
+          "description": "Crunchy chickpeas roasted in the ovens of Serinhisar."
+        },
+        "cal-wine": {
+          "name": "Çal Karası wine",
+          "description": "From the native grape of Denizli’s highlands."
+        }
+      },
+      "restaurants": {
+        "enver": {
+          "area": "Denizli centre",
+          "description": "Denizli kebab, eaten by hand, since 1927."
+        },
+        "haci": {
+          "area": "Denizli centre",
+          "description": "Lamb from a wood oven since 1977."
         }
       }
     },
@@ -1454,6 +2574,32 @@
         "katmer": {
           "name": "Katmer",
           "description": "A paper-thin breakfast pastry with cream and pistachio."
+        },
+        "menengic": {
+          "name": "Menengiç coffee",
+          "description": "Caffeine-free, made with milk from wild pistachio."
+        },
+        "licorice": {
+          "name": "Liquorice sherbet",
+          "description": "Cool and bittersweet, from vendors with a jug on their back."
+        }
+      },
+      "restaurants": {
+        "imam-cagdas": {
+          "area": "Uzun Çarşı",
+          "description": "Ali Nazik and baklava since 1887."
+        },
+        "metanet": {
+          "area": "Kozluca",
+          "description": "Beyran at the crack of dawn."
+        },
+        "zekeriya": {
+          "area": "Şahinbey",
+          "description": "Breakfast katmer with clotted cream and pistachio."
+        },
+        "tahmis": {
+          "area": "Buğday Pazarı",
+          "description": "Menengiç in a coffee house from 1635."
         }
       }
     },
@@ -1481,6 +2627,28 @@
         "sillik": {
           "name": "Şıllık",
           "description": "Walnut-filled crêpes in syrup."
+        },
+        "mirra": {
+          "name": "Mırra",
+          "description": "Bitter coffee passed round in one cup on sıra nights."
+        },
+        "licorice": {
+          "name": "Biyan balı",
+          "description": "Liquorice-root sherbet, the cure for Urfa’s summer heat."
+        }
+      },
+      "restaurants": {
+        "aziz-usta": {
+          "area": "Balıklıgöl",
+          "description": "Liver kebab on low stools inside the bazaar."
+        },
+        "cevahir-han": {
+          "area": "Eyyübiye",
+          "description": "Borani and çiğ köfte in the courtyard of an old inn."
+        },
+        "culcuoglu": {
+          "area": "Şanlıurfa centre",
+          "description": "Kebabs and pistachio baklava."
         }
       }
     },
@@ -1508,6 +2676,28 @@
         "met-helvasi": {
           "name": "Met helva",
           "description": "A flaky helva unique to Eskişehir."
+        },
+        "boza": {
+          "name": "Boza",
+          "description": "Karakedi’s thick version, with roasted chickpeas."
+        },
+        "ayran": {
+          "name": "Ayran",
+          "description": "The twin of a hot çibörek."
+        }
+      },
+      "restaurants": {
+        "papagan": {
+          "area": "Eskişehir centre",
+          "description": "The city’s most famous place for çibörek."
+        },
+        "abdusselam": {
+          "area": "Eskişehir centre",
+          "description": "Balaban kebab since 1938."
+        },
+        "karakedi": {
+          "area": "Eskişehir centre",
+          "description": "Thick boza since 1925."
         }
       }
     },
@@ -1535,6 +2725,24 @@
         "pumpum": {
           "name": "Pumpum soup",
           "description": "A local Bartın soup made with cornmeal."
+        },
+        "linden-tea": {
+          "name": "Linden tea",
+          "description": "From the Black Sea forests, with chestnut honey."
+        },
+        "turkish-coffee": {
+          "name": "Turkish coffee",
+          "description": "By the Little Harbour, after the fish."
+        }
+      },
+      "restaurants": {
+        "canli-balik": {
+          "area": "Little Harbour",
+          "description": "Fish and the famous Amasra salad since 1945."
+        },
+        "cesmi-cihan": {
+          "area": "Great Harbour",
+          "description": "Fish and meze above the beach."
         }
       }
     },
@@ -1562,6 +2770,24 @@
         "keledos": {
           "name": "Keledoş",
           "description": "Wheat, chickpeas, wild herbs and dried yoghurt."
+        },
+        "tea": {
+          "name": "Strong black tea",
+          "description": "Dark and steeped, glass after glass with a sugar lump."
+        },
+        "ayran": {
+          "name": "Churned ayran",
+          "description": "From highland yoghurt, after breakfast."
+        }
+      },
+      "restaurants": {
+        "sutcu-kenan": {
+          "area": "Kahvaltıcılar Sokağı",
+          "description": "Van breakfast from three generations, since 1946."
+        },
+        "sutcu-fevzi": {
+          "area": "Kahvaltıcılar Sokağı",
+          "description": "Herbed cheese, honey with clotted cream, and murtuğa."
         }
       }
     },
@@ -1589,6 +2815,28 @@
         "ahtapot": {
           "name": "Grilled octopus",
           "description": "A classic of the cove restaurants."
+        },
+        "almond-milk": {
+          "name": "Almond milk",
+          "description": "Cold and gently sweet, from Datça almonds."
+        },
+        "local-wine": {
+          "name": "Datça wine",
+          "description": "From the vineyards beside the old windmills."
+        }
+      },
+      "restaurants": {
+        "ege-meyhanesi": {
+          "area": "Datça centre",
+          "description": "Fresh fish and plenty of meze."
+        },
+        "emek-balik": {
+          "area": "Harbour",
+          "description": "A fish table by the harbour."
+        },
+        "meze-evi": {
+          "area": "Datça centre",
+          "description": "Small plates made with fresh ingredients."
         }
       }
     },
@@ -1616,6 +2864,28 @@
         "inegol": {
           "name": "İnegöl köfte",
           "description": "Tender grilled meatballs without spices."
+        },
+        "sira": {
+          "name": "Şıra",
+          "description": "Lightly fermented grape juice, İskender’s classic partner."
+        },
+        "uludag-soda": {
+          "name": "Uludağ soda",
+          "description": "The city’s much-loved soda since the 1930s."
+        }
+      },
+      "restaurants": {
+        "iskender": {
+          "area": "Bursa centre",
+          "description": "The inventing family’s shop, since 1867."
+        },
+        "uludag-kebapcisi": {
+          "area": "Osmangazi",
+          "description": "İskender by the masters Cemal and Cemil."
+        },
+        "kafkas": {
+          "area": "Bursa centre",
+          "description": "The well-known name for candied chestnuts."
         }
       }
     }
@@ -3327,7 +4597,7 @@
     },
     "eskisehir-bar-street": {
       "title": "A student-town night",
-      "description": "Live music, fair prices and busy street tables.",
+      "description": "Live music and busy street tables.",
       "tips": {
         "1": "Go early for a table at weekends.",
         "2": "Çibörek is the cure for late-night hunger."

@@ -1,6 +1,6 @@
 import { Linking, Platform, Share } from 'react-native';
 
-import { mapUrl, openInMaps, shareText } from '@/shared/utils';
+import { mapSearchUrl, mapUrl, openInMaps, searchInMaps, shareText } from '@/shared/utils';
 
 const place = { latitude: 38.6431, longitude: 34.8289 };
 
@@ -22,6 +22,26 @@ describe('openInMaps', () => {
     await openInMaps(place, 'Göreme');
     expect(openURL).toHaveBeenLastCalledWith(
       'https://www.google.com/maps/search/?api=1&query=38.6431,34.8289',
+    );
+  });
+});
+
+describe('searchInMaps', () => {
+  it('looks a place up by its name', () => {
+    expect(mapSearchUrl('Pandeli, İstanbul')).toBe(
+      'https://maps.apple.com/?q=Pandeli%2C%20%C4%B0stanbul',
+    );
+  });
+
+  it('falls back to the web map when the app cannot open', async () => {
+    const openURL = jest
+      .spyOn(Linking, 'openURL')
+      .mockRejectedValueOnce(new Error('no app'))
+      .mockResolvedValueOnce(undefined);
+    jest.spyOn(console, 'warn').mockImplementation(() => undefined);
+    await searchInMaps('Pandeli, İstanbul');
+    expect(openURL).toHaveBeenLastCalledWith(
+      'https://www.google.com/maps/search/?api=1&query=Pandeli%2C%20%C4%B0stanbul',
     );
   });
 });

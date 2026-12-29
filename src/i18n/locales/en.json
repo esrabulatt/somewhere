@@ -84,12 +84,10 @@
       "seasonMatch": "A good time to go ({{season}})",
       "durationMatch": "The suggested {{min}}–{{max}} days fit your plan",
       "travelersMatch": "Suits who you are travelling with ({{travelers}})",
-      "styleMatch": "Matches your travel pace ({{style}})",
-      "withinBudget": "About {{estimate}} per person for {{days}} days, within your budget"
+      "styleMatch": "Matches your travel pace ({{style}})"
     },
     "caveat": {
       "weakVibe": "Not much for {{vibe}} ({{score}}% match)",
-      "overBudget": "About {{estimate}} per person for {{days}} days, over your budget",
       "outsideAreas": "Outside the region you chose",
       "seasonMismatch": "Not its best season ({{season}})",
       "durationMismatch": "The suggested stay is {{min}}–{{max}} days",
@@ -163,8 +161,8 @@
   },
   "filters": {
     "step": "Step 2",
-    "title": "Your budget and route",
-    "subtitle": "Let’s narrow the places that fit your experiences to your budget and route.",
+    "title": "Where would you like to go?",
+    "subtitle": "Let’s narrow the places that fit your picks by region.",
     "scope": {
       "label": "Where to?",
       "all": "All",
@@ -174,14 +172,6 @@
     "areas": {
       "label": "Which regions?",
       "hint": "At least one region stays selected."
-    },
-    "budget": {
-      "label": "Total budget per person",
-      "slider": "Budget slider",
-      "noLimit": "No limit",
-      "placeholder": "e.g. 20,000",
-      "currency": "₺",
-      "hint": "Travel, stay and daily spending included. Drag the slider to the far right or clear the amount for no limit."
     },
     "count_one": "{{count}} place fits these choices",
     "count_other": "{{count}} places fit these choices",
@@ -220,7 +210,6 @@
     "closestTitle": "The closest places for you",
     "closest": {
       "vibes": "Nothing fits your experiences exactly, so here are the closest.",
-      "budget": "Nothing fits this budget, so the cheapest come first.",
       "areas": "We have no places in that region yet, so these are from elsewhere."
     },
     "noSelection": {
@@ -229,8 +218,6 @@
       "action": "Pick experiences"
     },
     "why": "Why this city?",
-    "cost_one": "≈ {{amount}} per person · {{count}} day",
-    "cost_other": "≈ {{amount}} per person · {{count}} days",
     "position": "{{current}} of {{total}}"
   },
   "city": {
@@ -243,7 +230,8 @@
       "vibes": "Vibe fit",
       "map": "Map",
       "stays": "Where to stay",
-      "dishes": "What to eat"
+      "dishes": "What to eat and drink",
+      "restaurants": "Famous places to eat"
     },
     "facts": {
       "seasons": "Best time",
@@ -267,8 +255,20 @@
     "vibeScore": "{{score}}%",
     "vibeFitA11y": "{{vibe}}: {{score}} percent match",
     "mapA11y": "Map of {{city}} with {{count}} places marked",
-    "nightlyPrice": "Avg. {{amount}} a night",
-    "staysNote": "Estimated average prices for a double room."
+    "taste": {
+      "foods": "Food",
+      "drinks": "Drinks"
+    },
+    "restaurants": {
+      "kinds": {
+        "restaurant": "Restaurant",
+        "cafe": "Café",
+        "bakery": "Bakery & sweets",
+        "bar": "Bar"
+      },
+      "openMapHint": "Searches for it in the maps app",
+      "note": "Places can close or change their hours; check on the map before you go."
+    }
   },
   "route": {
     "day": "Day {{day}}",
@@ -289,13 +289,6 @@
       "location": "Location"
     },
     "duration": "Duration",
-    "price": "Price",
-    "priceLevels": {
-      "0": "Free",
-      "1": "Affordable",
-      "2": "Moderate",
-      "3": "Expensive"
-    },
     "notFound": {
       "title": "We couldn't find this experience",
       "message": "The link may be old, or the experience is no longer listed."
@@ -330,17 +323,17 @@
   },
   "journey": {
     "title": "My Journey",
+    "length_one": "{{count}}-day trip",
+    "length_other": "{{count}}-day trip",
     "clear": "Remove the journey",
     "openCity": "Edit the plan",
-    "budgetTitle": "Budget",
     "planTitle": "Trip plan",
     "planStops_one": "{{count}} stop",
     "planStops_other": "{{count}} stops",
     "packingTitle": "Packing",
-    "setup": "{{people}} people · {{stay}} · {{transport}}",
     "empty": {
       "title": "No journey yet",
-      "message": "Tap \"Add to my journey\" on a city's page; your plan, budget and packing list will gather here.",
+      "message": "Tap \"Add to my journey\" on a city’s page; your plan and packing list gather here.",
       "action": "Browse suggestions"
     }
   },
@@ -436,40 +429,6 @@
   },
   "planner": {
     "section": "Your plan",
-    "calculator": {
-      "title": "Work out your budget",
-      "travelers": "Travellers",
-      "stay": "Place to stay",
-      "transport": "Getting there",
-      "note": "An estimate; real prices change with the dates and the season."
-    },
-    "stay": {
-      "economy": "Budget",
-      "boutique": "Boutique",
-      "luxury": "Luxury"
-    },
-    "transport": {
-      "ground": "Bus / car",
-      "flight": "Plane"
-    },
-    "budget": {
-      "total": "Estimated total",
-      "perPerson": "{{amount}} per person · {{span}}",
-      "span_one": "{{count}} day, {{nights}} night",
-      "span_other": "{{count}} days, {{nights}} nights",
-      "parts": {
-        "travel": "Travel (return)",
-        "stay": "Stay",
-        "spending": "Food and getting around"
-      },
-      "fits": "Fits your budget",
-      "over": "Over your budget",
-      "remaining": "{{amount}} per person left over.",
-      "excess": "{{amount}} per person over; try another stay or way of travelling.",
-      "shareA11y": "{{percent}} percent of your budget",
-      "none": "Enter a budget in Discover to see here whether this plan fits it.",
-      "unknown": "We have no prices for this city yet."
-    },
     "tabs": {
       "a11y": "Plan sections",
       "itinerary": "Trip plan",
@@ -528,13 +487,11 @@
       "map": "See on map",
       "mapA11y": "Opens {{name}} in your maps app",
       "share": "Share the plan",
-      "shareA11y": "Shares the route and budget as text",
+      "shareA11y": "Shares the day plan as text",
       "copied": "Copied"
     },
     "share": {
       "title": "My {{city}} trip plan",
-      "budget": "Budget: {{total}} ({{people}} people, {{perPerson}} each)",
-      "options": "{{stay}} stay · {{transport}}",
       "footer": "Planned with Somewhere"
     }
   },
@@ -554,7 +511,6 @@
       "routes_other": "{{count}} routes",
       "cities_one": "{{count}} city",
       "cities_other": "{{count}} cities",
-      "from": "From {{amount}} per person",
       "soon": "No routes yet; coming soon.",
       "soonAction": "Coming soon",
       "explore": "Explore"
@@ -566,19 +522,26 @@
   },
   "region": {
     "eyebrow": "Region",
-    "budget": "Up to {{amount}} per person",
-    "anyBudget": "Any budget",
     "count_one": "{{count}} city",
     "count_other": "{{count}} cities",
-    "cost_one": "≈ {{amount}} per person · {{count}} day",
-    "cost_other": "≈ {{amount}} per person · {{count}} days",
     "routes_one": "{{count}} ready-made route",
     "routes_other": "{{count}} ready-made routes",
-    "overBudget": "No city fits this budget, so here are the region's cities, cheapest first.",
     "elsewhere": "We are working on routes for {{region}}. Meanwhile, have a look at these:",
     "notFound": {
       "title": "We could not find this region",
       "message": "The link may be out of date."
     }
+  },
+  "travelTimes": {
+    "walk": "{{duration}} on foot",
+    "bike": "{{duration}} by bike",
+    "car": "{{duration}} by car",
+    "boat": "Go by boat",
+    "rail": "Go by train",
+    "cable-car": "Go by cable car",
+    "betweenA11y": "{{from}} to {{to}}: {{ways}}",
+    "between": "{{from}} → {{to}}",
+    "centre": "City centre",
+    "note": "Times are approximate; traffic, hills and water crossings are not counted. Road data: © OpenStreetMap contributors."
   }
 }

@@ -65,19 +65,12 @@ describe('useSelectionStore: a clean start', () => {
   it('saves nothing, so the next start begins with an empty search', async () => {
     actions().toggleVibe('sea');
     actions().setPreferences({ travelers: 'couple' });
-    actions().setBudgetAmount(20000);
+    actions().setAreas(['domestic']);
     expect(await AsyncStorage.getAllKeys()).toEqual([]);
   });
 });
 
 describe('useSelectionStore: trip filters', () => {
-  it('sets and clears the budget', () => {
-    actions().setBudgetAmount(20000);
-    expect(actions().filters).toEqual({ budgetAmount: 20000 });
-    actions().setBudgetAmount(undefined);
-    expect(actions().filters).toEqual({});
-  });
-
   it('sets areas without repeats and drops an empty list', () => {
     actions().setAreas(['balkans', 'europe', 'balkans']);
     expect(actions().filters.areas).toEqual(['balkans', 'europe']);
@@ -89,7 +82,7 @@ describe('useSelectionStore: trip filters', () => {
   });
 
   it('clears filters with the rest of the selection', () => {
-    actions().setBudgetAmount(20000);
+    actions().setAreas(['domestic']);
     actions().resetSelection();
     expect(actions().filters).toEqual({});
   });

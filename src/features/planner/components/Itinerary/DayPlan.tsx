@@ -1,7 +1,10 @@
+import { Fragment } from 'react';
+
 import { View } from 'react-native';
 
 import { useTranslation } from 'react-i18next';
 
+import { TravelTimes } from '@/features/travel';
 import { useContentTranslation } from '@/lib';
 import { Card, Text } from '@/shared/ui';
 import { useThemedStyles } from '@/theme';
@@ -19,7 +22,7 @@ type DayPlanProps = {
   editor?: DayEditor;
 };
 
-/** One day of the plan, split into morning, afternoon and evening. */
+/** One day of the plan by part of the day, with how long it takes from stop to stop. */
 export function DayPlan({ day, editor }: DayPlanProps) {
   const { t } = useTranslation();
   const tc = useContentTranslation();
@@ -44,15 +47,24 @@ export function DayPlan({ day, editor }: DayPlanProps) {
                 {t('planner.itinerary.free')}
               </Text>
             ) : (
-              partStops.map((stop) => (
-                <StopRow
-                  key={stop.key}
-                  stop={stop}
-                  isFirst={stop === stops[0]}
-                  isLast={stop === stops.at(-1)}
-                  controls={editor}
-                />
-              ))
+              partStops.map((stop) => {
+                const previous = stops[stops.indexOf(stop) - 1];
+                return (
+                  <Fragment key={stop.key}>
+                    {previous !== undefined && (
+                      <View style={styles.leg}>
+                        <TravelTimes from={previous} to={stop} testID={`plan-leg-${stop.key}`} />
+                      </View>
+                    )}
+                    <StopRow
+                      stop={stop}
+                      isFirst={previous === undefined}
+                      isLast={stop === stops.at(-1)}
+                      controls={editor}
+                    />
+                  </Fragment>
+                );
+              })
             )}
           </View>
         ))}

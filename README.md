@@ -412,6 +412,8 @@ The cities added later use Wikimedia Commons photos too, for their covers and ex
 | Uludağ by cable car                    | [Sarıalan14Teleferik](https://commons.wikimedia.org/wiki/File:Sar%C4%B1alan14Teleferik.JPG)                                                                                                                                                                                                                                                                                                              | Yurekli74 at Turkish Wikipedia                                                   | Public domain   |
 | A thermal bath in Çekirge              | [Umurbey hamamı ve Camii. Bursa - panoramio](https://commons.wikimedia.org/wiki/File:Umurbey_hamam%C4%B1_ve_Camii._Bursa_-_panoramio.jpg)                                                                                                                                                                                                                                                                | HALUK COMERTEL                                                                   | CC BY 3.0       |
 
+The food and drink photos on the city page are credited in [`docs/FOTOGRAF_KAYNAKLARI_YEMEK.md`](docs/FOTOGRAF_KAYNAKLARI_YEMEK.md).
+
 ## Manual accessibility check
 
 Automated tests cannot replace a screen reader. Before a release, go through the main flow with VoiceOver (iOS) and TalkBack (Android):
@@ -429,7 +431,8 @@ somewhere/
 ├── src/
 │   ├── app/             # Expo Router route files only
 │   ├── features/        # onboarding, vibes, preferences, recommendations,
-│   │                    # cities, routes, experiences, favorites, settings, account
+│   │                    # cities, routes, experiences, favorites, settings, account,
+│   │                    # planner, journey, globe, travel
 │   ├── shared/
 │   │   ├── ui/          # design system components
 │   │   ├── hooks/

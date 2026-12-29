@@ -3,24 +3,19 @@ import { makeCity } from '@/test/cityFactory';
 import {
   citiesForRegion,
   continentOf,
-  fitsBudget,
   regionAreas,
   regionForAreas,
+  searchRegion,
   summariseRegion,
 } from '../index';
 
-const price = (travel: number, daily: number) => ({
-  tripCost: { currency: 'TRY' as const, travelPerPerson: travel, dailyPerPerson: daily },
-  recommendedDays: { min: 2, max: 3 },
-});
-
 const cities = [
-  makeCity({ id: 'kas', routeIds: ['a', 'b'], ...price(4000, 4000) }), // 12.000
-  makeCity({ id: 'ayder', routeIds: ['c'], ...price(5000, 3000) }), // 11.000
-  makeCity({ id: 'bodrum', routeIds: ['d'], ...price(5000, 6000) }), // 17.000
-  makeCity({ id: 'kotor', destinationArea: 'balkans', routeIds: ['e'], ...price(11000, 4500) }),
-  makeCity({ id: 'nowhere', routeIds: ['f'] }),
+  makeCity({ id: 'kas', name: 'Kaş', routeIds: ['a', 'b'] }),
+  makeCity({ id: 'ayder', name: 'Ayder', routeIds: ['c'] }),
+  makeCity({ id: 'bodrum', name: 'Bodrum', routeIds: ['d'] }),
+  makeCity({ id: 'kotor', name: 'Kotor', destinationArea: 'balkans', routeIds: ['e'] }),
 ];
+const ids = (list: { id: string }[]) => list.map((city) => city.id);
 
 describe('regions', () => {
   it('counts the Balkans in Europe and the Middle East in Asia', () => {
@@ -43,33 +38,26 @@ describe('regions', () => {
 });
 
 describe('region summaries', () => {
-  it('counts cities and routes and finds the cheapest trip', () => {
+  it('counts cities and routes', () => {
     expect(summariseRegion(cities, 'domestic')).toEqual({
       area: 'domestic',
-      cityCount: 4,
-      routeCount: 5,
-      fromAmount: 11000,
+      cityCount: 3,
+      routeCount: 4,
     });
     expect(summariseRegion(cities, 'europe')).toMatchObject({ cityCount: 1, routeCount: 1 });
+    expect(summariseRegion(cities, 'middle-east')).toMatchObject({ cityCount: 0, routeCount: 0 });
   });
 
-  it('says a region without cities has nothing yet', () => {
-    expect(summariseRegion(cities, 'middle-east')).toEqual({
-      area: 'middle-east',
-      cityCount: 0,
-      routeCount: 0,
-      fromAmount: null,
-    });
+  it('lists the cities by name', () => {
+    expect(ids(citiesForRegion(cities, 'domestic'))).toEqual(['ayder', 'bodrum', 'kas']);
+    expect(ids(citiesForRegion(cities, 'europe'))).toEqual(['kotor']);
+    expect(citiesForRegion(cities, 'all')).toHaveLength(cities.length);
   });
 
-  it('lists the cities within budget, cheapest first, and leaves out unpriced ones', () => {
-    expect(citiesForRegion(cities, 'domestic', 15_000).map((city) => city.id)).toEqual([
-      'ayder',
-      'kas',
-    ]);
-    expect(citiesForRegion(cities, 'europe', undefined).map((city) => city.id)).toEqual(['kotor']);
-    expect(cities.filter((city) => fitsBudget(city, 30_000)).map((city) => city.id)).not.toContain(
-      'nowhere',
-    );
+  it('looks elsewhere for a region without cities', () => {
+    expect(searchRegion(cities, 'domestic').isElsewhere).toBe(false);
+    const { cities: shown, isElsewhere } = searchRegion(cities, 'middle-east');
+    expect(isElsewhere).toBe(true);
+    expect(ids(shown)).toEqual(['ayder', 'bodrum', 'kas', 'kotor']);
   });
 });

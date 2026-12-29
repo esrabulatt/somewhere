@@ -46,12 +46,7 @@ export type Explanation =
     }
   | { key: 'recommendations.caveat.transportMismatch'; params: { transport: TransportMode } }
   | { key: 'recommendations.why.closestMatch'; params: Record<string, never> }
-  | { key: 'recommendations.caveat.outsideAreas'; params: Record<string, never> }
-  | {
-      key: 'recommendations.why.withinBudget' | 'recommendations.caveat.overBudget';
-      /** `estimate` is the whole trip for one person in TRY, over `days` days. */
-      params: { estimate: number; days: number };
-    };
+  | { key: 'recommendations.caveat.outsideAreas'; params: Record<string, never> };
 
 export type ExplanationKey = Explanation['key'];
 
@@ -67,10 +62,10 @@ export type CityScore = {
 };
 
 /**
- * What a search asks for: a minimum fit for the picked vibes, a budget and areas. When no
- * city meets them all, the closest ones are recommended and say which they miss.
+ * What a search asks for: a minimum fit for the picked vibes, and areas. When no city
+ * meets them all, the closest ones are recommended and say which they miss.
  */
-export type SearchLimit = 'vibes' | 'budget' | 'areas';
+export type SearchLimit = 'vibes' | 'areas';
 
 export type RecommendationResult = CityScore & {
   city: City;
@@ -80,8 +75,4 @@ export type RecommendationResult = CityScore & {
   matchedVibes: VibeId[];
   reasons: Explanation[];
   caveats: Explanation[];
-  /** Whole trip for one person (TRY) over `days` days, or null when the city has no price. */
-  estimate: TripEstimate | null;
 };
-
-export type TripEstimate = { amount: number; days: number };

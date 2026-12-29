@@ -8,15 +8,8 @@ export {
   useIsFavorite,
 } from './useFavoritesStore';
 export type { FavoriteKind } from './useFavoritesStore';
-export {
-  EMPTY_TRIP_DRAFT,
-  MAX_TRAVELERS,
-  selectDraft,
-  STAY_TYPES,
-  TRIP_TRANSPORTS,
-  useJourneyStore,
-} from './useJourneyStore';
-export type { StayType, TripDraft, TripOptions, TripTransport } from './useJourneyStore';
+export { EMPTY_TRIP_DRAFT, selectDraft, useJourneyStore } from './useJourneyStore';
+export type { TripDraft } from './useJourneyStore';
 export { useSelectionStore } from './useSelectionStore';
 export type { ToggleVibeResult } from './useSelectionStore';
 export { useSettingsHydrated, useSettingsStore } from './useSettingsStore';

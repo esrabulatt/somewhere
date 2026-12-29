@@ -46,7 +46,6 @@ export const validExperience: ExperienceInput = {
   descriptionKey: 'experiences.kas-kaputas.description',
   imageUrl: IMAGE,
   durationMinutes: 180,
-  priceLevel: 0,
   coordinates: POINT,
   tipsKeys: ['experiences.kas-kaputas.tips.1'],
 };

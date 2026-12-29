@@ -1,6 +1,5 @@
 import { FlatList, View } from 'react-native';
 
-import { useRouter } from 'expo-router';
 import { useTranslation } from 'react-i18next';
 import { z } from 'zod';
 
@@ -8,11 +7,10 @@ import { destinationAreaSchema } from '@/data/schemas';
 import { useCities } from '@/features/cities';
 import { ROUTES } from '@/shared/constants';
 import { useGoBack } from '@/shared/hooks';
-import { Chip, EmptyState, Header, ListSkeleton, QueryView, Screen, Text } from '@/shared/ui';
-import { formatMoney } from '@/shared/utils';
+import { EmptyState, Header, ListSkeleton, QueryView, Screen, Text } from '@/shared/ui';
 import { useThemedStyles } from '@/theme';
 
-import { parseBudgetParam, searchRegion } from '../engine';
+import { searchRegion } from '../engine';
 import { RegionCityCard } from './RegionCityCard';
 
 import { makeStyles, REGION_SKELETON_HEIGHT } from './RegionScreen.styles';
@@ -25,15 +23,11 @@ const SKELETON_COUNT = 3;
 /** `/region/all` lists every city; any other address has to be a known region. */
 const regionChoiceSchema = destinationAreaSchema.or(z.literal('all'));
 
-type RegionListProps = { area: RegionChoice; budget: number | undefined; cities: City[] };
-
-function RegionList({ area, budget, cities }: RegionListProps) {
-  const { t, i18n } = useTranslation();
-  const router = useRouter();
+function RegionList({ area, cities }: { area: RegionChoice; cities: City[] }) {
+  const { t } = useTranslation();
   const styles = useThemedStyles(makeStyles);
   const region = area === 'all' ? t('globe.anywhere') : t(`travel.area.${area}`);
-  const { cities: shown, instead } = searchRegion(cities, area, budget);
-  const clearBudget = () => router.replace(ROUTES.region(area));
+  const { cities: shown, isElsewhere } = searchRegion(cities, area);
   const intro = (
     <View style={styles.intro}>
       <Text variant="eyebrow" color="secondary">
@@ -43,22 +37,10 @@ function RegionList({ area, budget, cities }: RegionListProps) {
         {region}
       </Text>
       <Text variant="bodySmall" color="secondary">
-        {instead === null
-          ? t('region.count', { count: shown.length })
-          : t(instead === 'elsewhere' ? 'region.elsewhere' : 'region.overBudget', { region })}
+        {isElsewhere
+          ? t('region.elsewhere', { region })
+          : t('region.count', { count: shown.length })}
       </Text>
-      {budget !== undefined && (
-        <View style={styles.filters}>
-          <Chip
-            label={t('region.budget', { amount: formatMoney(budget, i18n.language) })}
-            icon="close"
-            isSelected
-            accessibilityHint={t('region.anyBudget')}
-            onPress={clearBudget}
-            testID="region-budget"
-          />
-        </View>
-      )}
     </View>
   );
   return (
@@ -73,11 +55,8 @@ function RegionList({ area, budget, cities }: RegionListProps) {
   );
 }
 
-/**
- * The cities of a region (or of every region) within the budget picked on the globe, cheapest first; when there are
- * none, the closest alternatives and why.
- */
-export function RegionScreen({ area, budget }: { area: string; budget: string }) {
+/** The cities of a region (or of every region); cities elsewhere while it has none. */
+export function RegionScreen({ area }: { area: string }) {
   const { t } = useTranslation();
   const goBack = useGoBack(ROUTES.discover);
   const query = useCities();
@@ -91,9 +70,7 @@ export function RegionScreen({ area, budget }: { area: string; budget: string })
           loading={<ListSkeleton count={SKELETON_COUNT} itemHeight={REGION_SKELETON_HEIGHT} />}
           empty={null}
         >
-          {(cities) => (
-            <RegionList area={parsed.data} budget={parseBudgetParam(budget)} cities={cities} />
-          )}
+          {(cities) => <RegionList area={parsed.data} cities={cities} />}
         </QueryView>
       ) : (
         <EmptyState

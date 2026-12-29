@@ -12,33 +12,17 @@ beforeEach(() => {
 });
 
 describe('region screen', () => {
-  it("lists the region's cities within the budget, cheapest first", async () => {
-    await renderApp('/region/domestic?budget=15000');
+  it("lists the region's cities by name", async () => {
+    await renderApp('/region/domestic');
     expect(await screen.findByRole('header', { name: 'Türkiye' })).toBeOnTheScreen();
-    const fitting = citiesForRegion(cities, 'domestic', 15000);
-    expect(fitting.length).toBeGreaterThan(0);
-    expect(fitting.map((city) => city.id)).not.toContain('bodrum');
-    expect(screen.getByText(`${fitting.length} şehir`)).toBeOnTheScreen();
-    const cheapest = fitting[0]?.id ?? '';
+    const expected = citiesForRegion(cities, 'domestic');
+    expect(screen.getByText(`${expected.length} şehir`)).toBeOnTheScreen();
+    const first = expected[0]?.id ?? '';
     const cards = screen.getAllByTestId(/^region-city-/);
-    expect(cards[0]).toHaveProp('testID', `region-city-${cheapest}`);
+    expect(cards[0]).toHaveProp('testID', `region-city-${first}`);
 
-    await fireEvent.press(screen.getByTestId(`region-city-${cheapest}`));
-    expect(screen).toHavePathname(`/city/${cheapest}`);
-  });
-
-  it("shows the region's cities when none fits the budget", async () => {
-    await renderApp('/region/europe?budget=5000');
-    expect(await screen.findByText(/^Bu bütçeye sığan şehir yok/)).toBeOnTheScreen();
-    expect(screen.getAllByTestId(/^region-city-/).length).toBeGreaterThan(0);
-    await fireEvent.press(screen.getByTestId('region-budget'));
-    expect(screen.queryByTestId('region-budget')).toBeNull();
-  });
-
-  it('drops the budget from its chip', async () => {
-    await renderApp('/region/balkans?budget=30000');
-    await fireEvent.press(await screen.findByTestId('region-budget'));
-    expect(screen).toHaveSearchParams({ area: 'balkans' });
+    await fireEvent.press(screen.getByTestId(`region-city-${first}`));
+    expect(screen).toHavePathname(`/city/${first}`);
   });
 
   it('offers cities elsewhere for a region that has none yet', async () => {

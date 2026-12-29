@@ -108,6 +108,28 @@
         "seafood": {
           "name": "Taze balık ve ahtapot",
           "description": "Limandaki lokantalarda günün balığı ya da ızgara ahtapot."
+        },
+        "orange-juice": {
+          "name": "Finike portakalı suyu",
+          "description": "Komşu Finike’nin portakalından taze sıkılır."
+        },
+        "sage-tea": {
+          "name": "Ada çayı",
+          "description": "Toros yamaçlarından toplanan otla, akşam serinliğinde."
+        }
+      },
+      "restaurants": {
+        "bi-lokma": {
+          "area": "Kaş Merkez",
+          "description": "Bahçe içinde ev yemekleri ve tatlıya adını veren lokma."
+        },
+        "bahce": {
+          "area": "Uzun Çarşı",
+          "description": "Kral mezarının yanındaki bahçede zengin meze tepsisi."
+        },
+        "smileys": {
+          "area": "Kaş Limanı",
+          "description": "Eski bir Kaş evinde karides, kalamar ve ahtapot."
         }
       }
     },
@@ -135,6 +157,28 @@
         "wine": {
           "name": "Yerel şaraplar",
           "description": "Kuntra ve Karalahna gibi ada üzümlerinden şaraplar."
+        },
+        "vine-leaf-sardines": {
+          "name": "Asma yaprağında sardalya",
+          "description": "Yaz sonunda, közde pişen yağlı sardalya."
+        },
+        "poppy-sherbet": {
+          "name": "Gelincik şerbeti",
+          "description": "Adanın bahar gelinciklerinden, ferah ve kıpkırmızı."
+        }
+      },
+      "restaurants": {
+        "koreli": {
+          "area": "Ayazma",
+          "description": "1967’den beri plajın üstünde deniz ürünü ve meze."
+        },
+        "cabali": {
+          "area": "Bozcaada Merkez",
+          "description": "Ada usulü balık ve meze sofrası."
+        },
+        "cicek": {
+          "area": "Bozcaada Merkez",
+          "description": "Taş fırından kurabiyeler ve ada kahvaltısı."
         }
       }
     },
@@ -162,6 +206,28 @@
         "olive-oil": {
           "name": "Zeytinyağlı otlar",
           "description": "Bölgenin zeytinyağıyla pişmiş kekik, şevketibostan gibi otlar."
+        },
+        "koruk": {
+          "name": "Koruk suyu",
+          "description": "Ham üzümden sıkılan, ekşi ve buz gibi yaz içeceği."
+        },
+        "mastic-coffee": {
+          "name": "Sakızlı Türk kahvesi",
+          "description": "Karşı kıyı Sakız’ın kokusunu taşıyan köpüklü kahve."
+        }
+      },
+      "restaurants": {
+        "seytanin-kahvesi": {
+          "area": "Ayvalık Merkez",
+          "description": "Koruk suyu ve Türk kahvesiyle eski mahalle kahvesi."
+        },
+        "bay-nihat": {
+          "area": "Cunda",
+          "description": "Sahilde Ege otları ve yaratıcı deniz mezeleri."
+        },
+        "tas-kahve": {
+          "area": "Cunda",
+          "description": "Yüksek tavanlı, renkli camlı tarihi kıyı kahvesi."
         }
       }
     },
@@ -174,7 +240,7 @@
         },
         "midyat": {
           "name": "Midyat",
-          "concept": "Süryani taş konakları; daha sakin ve uygun fiyatlı."
+          "concept": "Süryani taş konakları; daha sakin ve dingin."
         }
       },
       "dishes": {
@@ -189,6 +255,28 @@
         "sembusek": {
           "name": "Sembusek",
           "description": "Kıymalı, yarım ay şeklinde fırın böreği."
+        },
+        "mirra": {
+          "name": "Mırra",
+          "description": "Küçücük fincanda sunulan, kaynatıla kaynatıla koyulaşan acı kahve."
+        },
+        "syriac-wine": {
+          "name": "Süryani şarabı",
+          "description": "Midyat bağlarının üzümünden, manastır geleneğiyle."
+        }
+      },
+      "restaurants": {
+        "cercis-murat": {
+          "area": "Eski Mardin",
+          "description": "Ova manzaralı taş konakta geleneksel Mardin mutfağı."
+        },
+        "seyri-merdin": {
+          "area": "Eski Mardin",
+          "description": "Mezopotamya’ya bakan terasında kahvaltı ve yöresel yemekler."
+        },
+        "rido": {
+          "area": "Eski Mardin",
+          "description": "Çarşının içinde, sade ve ünlü bir kebapçı."
         }
       }
     },
@@ -216,6 +304,28 @@
         "kuyu-kebabi": {
           "name": "Kuyu kebabı",
           "description": "Toprak kuyuda saatlerce pişen kuzu eti."
+        },
+        "saffron-tea": {
+          "name": "Safran çayı",
+          "description": "Kasabaya adını veren çiçekten, altın sarısı."
+        },
+        "baglar-soda": {
+          "name": "Bağlar gazozu",
+          "description": "Safranbolu’nun kendi gazozu; cam şişede, soğuk."
+        }
+      },
+      "restaurants": {
+        "sehzade": {
+          "area": "Eski Çarşı",
+          "description": "Kuyu kebabı ve sıcak bükme."
+        },
+        "tasev": {
+          "area": "Hıdırlık",
+          "description": "Taş evde, kasaba manzaralı akşam yemeği."
+        },
+        "imren": {
+          "area": "Eski Çarşı",
+          "description": "Kuşaklardır yapılan safranlı lokum."
         }
       }
     },
@@ -243,6 +353,32 @@
         "meze": {
           "name": "Kadıköy çarşı mezeleri",
           "description": "Çarşıdaki şarküteri ve meyhanelerden turşu ve mezeler."
+        },
+        "boza": {
+          "name": "Boza",
+          "description": "Kışın tarçın ve leblebiyle içilen koyu, mayhoş darı içeceği."
+        },
+        "salep": {
+          "name": "Salep",
+          "description": "Vapurda, üstüne tarçın serpilmiş sıcak süt keyfi."
+        }
+      },
+      "restaurants": {
+        "ciya": {
+          "area": "Kadıköy",
+          "description": "Anadolu’nun unutulmuş tarifleri, her gün değişen tencerelerle."
+        },
+        "pandeli": {
+          "area": "Mısır Çarşısı",
+          "description": "1901’den kalma, turkuaz çinili salonda klasik İstanbul mutfağı."
+        },
+        "gulluoglu": {
+          "area": "Karaköy",
+          "description": "Fıstıklı baklavanın en ünlü adresi."
+        },
+        "vefa": {
+          "area": "Vefa",
+          "description": "1876’dan beri boza; leblebisini karşı dükkândan al."
         }
       }
     },
@@ -270,6 +406,24 @@
         "borulce": {
           "name": "Deniz börülcesi",
           "description": "Zeytinyağı ve sarımsakla yapılan Ege mezesi."
+        },
+        "mandarin-soda": {
+          "name": "Mandalina gazozu",
+          "description": "Bodrum mandalinasından, hafif ve kokulu."
+        },
+        "raki": {
+          "name": "Rakı",
+          "description": "Deniz kenarında meze sofrasının eşlikçisi; suyla beyazlaşır."
+        }
+      },
+      "restaurants": {
+        "orfoz": {
+          "area": "Kumbahçe",
+          "description": "Aile işletmesi; Michelin Rehberi’ndeki deniz ürünleri sofrası."
+        },
+        "limon": {
+          "area": "Gümüşlük",
+          "description": "Myndos’a bakan bahçede gün batımı ve Ege mezeleri."
         }
       }
     },
@@ -297,6 +451,24 @@
         "laz-boregi": {
           "name": "Laz böreği",
           "description": "Muhallebili, şerbetli Karadeniz tatlısı."
+        },
+        "rize-tea": {
+          "name": "Rize çayı",
+          "description": "Yamaçlardaki bahçelerden, ince belli bardakta."
+        },
+        "ayran": {
+          "name": "Yayla ayranı",
+          "description": "Yayık yoğurdundan, köpüklü ve soğuk."
+        }
+      },
+      "restaurants": {
+        "cinciva": {
+          "area": "Şenyuva",
+          "description": "Taş köprünün yanında muhlamalı kahvaltı."
+        },
+        "alabalik": {
+          "area": "Ayder",
+          "description": "Havuzdan tavaya taze alabalık."
         }
       }
     },
@@ -324,6 +496,24 @@
         "wine": {
           "name": "Kapadokya şarapları",
           "description": "Volkanik topraktan Emir ve Kalecik Karası şarapları."
+        },
+        "pastirma": {
+          "name": "Kayseri pastırması",
+          "description": "Çemenli kuru et; yumurtayla ya da kuru fasulyeyle."
+        },
+        "sand-coffee": {
+          "name": "Kumda Türk kahvesi",
+          "description": "Sıcak kumun üstünde, cezvede yavaş yavaş pişer."
+        }
+      },
+      "restaurants": {
+        "dibek": {
+          "area": "Göreme",
+          "description": "Yüzyıllık taş evde yer sofrası ve testi kebabı."
+        },
+        "topdeck": {
+          "area": "Göreme",
+          "description": "Küçük bir mağara odasında aile yemekleri; yerini ayırt."
         }
       }
     },
@@ -347,6 +537,28 @@
         "gozleme": {
           "name": "Kayaköy gözlemesi",
           "description": "Köy kadınlarının sacda pişirdiği peynirli, ıspanaklı gözleme."
+        },
+        "shrimp-casserole": {
+          "name": "Karides güveç",
+          "description": "Toprak kapta domates, sarımsak ve erimiş kaşarla."
+        },
+        "pomegranate-juice": {
+          "name": "Nar suyu",
+          "description": "Pazar tezgâhında, bardağa taze sıkılır."
+        },
+        "sage-tea": {
+          "name": "Ada çayı",
+          "description": "Köy bahçelerinde gözlemenin yanında içilir."
+        }
+      },
+      "restaurants": {
+        "cin-bal": {
+          "area": "Kayaköy",
+          "description": "1975’ten beri çam altında, mangalını kendin yakarak et."
+        },
+        "megri": {
+          "area": "Paspatur",
+          "description": "Eski çarşıda ev yemeği ve ızgara."
         }
       }
     },
@@ -374,6 +586,28 @@
         "octopus": {
           "name": "Izgara ahtapot",
           "description": "Kaleköy limanında taze ahtapot."
+        },
+        "cicirya": {
+          "name": "Cicirya",
+          "description": "Rum köylerinden, tavada pişen peynirli ve naneli börek."
+        },
+        "island-wine": {
+          "name": "Ada şarabı",
+          "description": "Tepeköy’ün tavernalarında ev yapımı kırmızı."
+        }
+      },
+      "restaurants": {
+        "barba-yorgo": {
+          "area": "Tepeköy",
+          "description": "Rum tavernasında keçi yahnisi ve ev şarabı."
+        },
+        "madam": {
+          "area": "Zeytinliköy",
+          "description": "Adanın en ünlü dibek kahvesi."
+        },
+        "mustafanin-kayfesi": {
+          "area": "Kaleköy",
+          "description": "Kilise bahçesinde köy kahvaltısı."
         }
       }
     },
@@ -401,6 +635,24 @@
         "gevrek": {
           "name": "Gevrek",
           "description": "İzmir’in simidi; çayla birlikte."
+        },
+        "subye": {
+          "name": "Sübye",
+          "description": "Kavun çekirdeğinden yapılan, süt gibi beyaz ve serinletici."
+        },
+        "cup-coffee": {
+          "name": "Fincanda pişen kahve",
+          "description": "Kemeraltı hanlarında, közde fincanın içinde pişer."
+        }
+      },
+      "restaurants": {
+        "dostlar": {
+          "area": "Alsancak",
+          "description": "Boyoz denince akla ilk gelen fırın."
+        },
+        "sevki": {
+          "area": "Çeşme",
+          "description": "Çeşme usulü bol malzemeli kumru."
         }
       }
     },
@@ -428,6 +680,28 @@
         "buzara": {
           "name": "Buzara",
           "description": "Beyaz şarap ve sarımsaklı midye ya da karides."
+        },
+        "rakija": {
+          "name": "Rakija",
+          "description": "Üzümden damıtılan loza; yemeğin başında küçük kadehte."
+        },
+        "vranac": {
+          "name": "Vranac",
+          "description": "Karadağ’ın kendi üzümünden koyu, dolgun kırmızı."
+        }
+      },
+      "restaurants": {
+        "galion": {
+          "area": "Kotor kıyısı",
+          "description": "Surlara karşı, suyun üstünde deniz ürünleri."
+        },
+        "scala-santa": {
+          "area": "Stari Grad",
+          "description": "Eski şehrin en köklü tavernalarından."
+        },
+        "stari-mlini": {
+          "area": "Ljuta",
+          "description": "Eski un değirmeninde, dere kenarında alabalık ve balık."
         }
       }
     },
@@ -455,6 +729,28 @@
         "coffee": {
           "name": "Boşnak kahvesi",
           "description": "Cezvede, lokum ve şekerle servis edilir."
+        },
+        "begova": {
+          "name": "Begova çorba",
+          "description": "Tavuk, bamya ve ekşi kremayla koyu “bey çorbası”."
+        },
+        "sarajevsko": {
+          "name": "Sarajevsko",
+          "description": "Şehrin 1864’ten beri çalışan bira fabrikasından."
+        }
+      },
+      "restaurants": {
+        "zeljo": {
+          "area": "Baščaršija",
+          "description": "Şehrin ćevapi klasiği."
+        },
+        "bosna": {
+          "area": "Baščaršija",
+          "description": "Kömür altında pişen burek."
+        },
+        "inat-kuca": {
+          "area": "Miljacka kıyısı",
+          "description": "Nehrin karşısına taş taş taşınan “inat evi”nde Boşnak mutfağı."
         }
       }
     },
@@ -482,6 +778,32 @@
         "bifana": {
           "name": "Bifana",
           "description": "Sarımsaklı, marine domuz eti sandviçi."
+        },
+        "ginjinha": {
+          "name": "Ginjinha",
+          "description": "Rossio’da ayakta içilen vişne likörü."
+        },
+        "vinho-verde": {
+          "name": "Vinho verde",
+          "description": "Hafif köpüren, taze ve genç beyaz şarap."
+        }
+      },
+      "restaurants": {
+        "pasteis-de-belem": {
+          "area": "Belém",
+          "description": "1837’den beri gizli tarifle nata tartı."
+        },
+        "ramiro": {
+          "area": "Intendente",
+          "description": "Karides, yengeç ve en sonda etli sandviç."
+        },
+        "brasileira": {
+          "area": "Chiado",
+          "description": "Pessoa’nın kafesi; ayakta bir “bica”."
+        },
+        "ginjinha": {
+          "area": "Rossio",
+          "description": "Vişne likörünün küçücük tezgâhı."
         }
       }
     },
@@ -509,6 +831,28 @@
         "churchkhela": {
           "name": "Çurçhela",
           "description": "Üzüm şırasına batırılmış ceviz dizisi."
+        },
+        "qvevri-wine": {
+          "name": "Kvevri şarabı",
+          "description": "Toprağa gömülü küplerde dinlenen amber renkli şarap."
+        },
+        "lagidze": {
+          "name": "Lagidze suyu",
+          "description": "Tarhunlu, vanilyalı, armutlu renkli gazozlar."
+        }
+      },
+      "restaurants": {
+        "barbarestan": {
+          "area": "Chughureti",
+          "description": "19. yüzyıldan bir prensesin yemek kitabından tarifler."
+        },
+        "shavi-lomi": {
+          "area": "Chughureti",
+          "description": "Bahçeli evde modern Gürcü mutfağı."
+        },
+        "leila": {
+          "area": "Eski Tiflis",
+          "description": "Süslü tavanların altında vejetaryen Gürcü tabakları."
         }
       }
     },
@@ -536,6 +880,32 @@
         "maritozzo": {
           "name": "Maritozzo",
           "description": "Kahvaltıda yenen, krema dolgulu yumuşak çörek."
+        },
+        "espresso": {
+          "name": "Espresso",
+          "description": "Bar tezgâhında, ayakta, iki yudumda."
+        },
+        "frascati": {
+          "name": "Frascati",
+          "description": "Şehrin güney tepelerinden hafif beyaz şarap."
+        }
+      },
+      "restaurants": {
+        "armando": {
+          "area": "Pantheon",
+          "description": "1961’den beri carbonara ve amatriciana."
+        },
+        "roscioli": {
+          "area": "Campo de’ Fiori",
+          "description": "Şarküteri, fırın ve makarnasıyla ünlü sofra."
+        },
+        "sant-eustachio": {
+          "area": "Pantheon",
+          "description": "Odun ateşinde kavrulan köpüklü espresso."
+        },
+        "giolitti": {
+          "area": "Montecitorio",
+          "description": "Kentin en köklü dondurmacılarından."
         }
       }
     },
@@ -563,6 +933,32 @@
         "crema-catalana": {
           "name": "Crema catalana",
           "description": "Üstü çıtır karamelli, limon ve tarçın kokulu tatlı."
+        },
+        "vermut": {
+          "name": "Vermut",
+          "description": "Pazar öğleni zeytin ve cipsle içilir."
+        },
+        "orxata": {
+          "name": "Orxata",
+          "description": "Yer bademinden yapılan soğuk, sütsü içecek."
+        }
+      },
+      "restaurants": {
+        "set-portes": {
+          "area": "Port Vell",
+          "description": "1836’dan beri paella."
+        },
+        "quatre-gats": {
+          "area": "Barri Gòtic",
+          "description": "Genç Picasso’nun ilk sergisini açtığı kafe."
+        },
+        "quimet": {
+          "area": "Poble-sec",
+          "description": "Şişe dolu duvarlar arasında, ayakta montadito."
+        },
+        "viader": {
+          "area": "El Raval",
+          "description": "1870’ten beri sıcak çikolata ve churros."
         }
       }
     },
@@ -590,6 +986,32 @@
         "macaron": {
           "name": "Makaron",
           "description": "İnce kabuklu, kremalı badem kurabiyesi."
+        },
+        "hot-chocolate": {
+          "name": "Sıcak çikolata",
+          "description": "Kaşıkla içilecek kadar koyu, yanında krema."
+        },
+        "cafe-creme": {
+          "name": "Café crème",
+          "description": "Kaldırım masasında, sabah kruvasanıyla."
+        }
+      },
+      "restaurants": {
+        "procope": {
+          "area": "Saint-Germain",
+          "description": "1686’dan kalma, Paris’in en eski kafesi."
+        },
+        "chartier": {
+          "area": "Grands Boulevards",
+          "description": "1896’dan beri Fransız klasikleri, hesap masa örtüsüne yazılır."
+        },
+        "flore": {
+          "area": "Saint-Germain",
+          "description": "Yazarların ve filozofların kaldırım masaları."
+        },
+        "angelina": {
+          "area": "Rue de Rivoli",
+          "description": "Koyu sıcak çikolata ve Mont-Blanc tatlısı."
         }
       }
     },
@@ -617,6 +1039,28 @@
         "chlebicky": {
           "name": "Chlebíčky",
           "description": "Üstü bol malzemeli, açık küçük sandviçler."
+        },
+        "pilsner": {
+          "name": "Çek birası",
+          "description": "Bol köpüklü altın renkli pils; dünyaya buradan yayıldı."
+        },
+        "kofola": {
+          "name": "Kofola",
+          "description": "Çeklerin otlu ve az şekerli kolası."
+        }
+      },
+      "restaurants": {
+        "u-fleku": {
+          "area": "Nové Město",
+          "description": "1499’dan beri kendi siyah birasını yapan birahane."
+        },
+        "savoy": {
+          "area": "Malá Strana",
+          "description": "Neo-Rönesans tavanın altında kahvaltı."
+        },
+        "louvre": {
+          "area": "Národní",
+          "description": "Kafka ile Einstein’ın uğradığı kahvehane."
         }
       }
     },
@@ -644,6 +1088,24 @@
         "gjomleze": {
           "name": "Gyomleze",
           "description": "Kat kat pişirilen, Ohri’ye özgü ince börek."
+        },
+        "boza": {
+          "name": "Boza",
+          "description": "Eski çarşıda, tatlı ve mayhoş."
+        },
+        "vranec": {
+          "name": "Vranec",
+          "description": "Tikveş bağlarının koyu kırmızısı."
+        }
+      },
+      "restaurants": {
+        "antiko": {
+          "area": "Eski Şehir",
+          "description": "Eski bir konakta Makedon klasikleri."
+        },
+        "letna-bavca": {
+          "area": "Kaneo",
+          "description": "Kiliseye karşı, göl kıyısında balık."
         }
       }
     },
@@ -656,7 +1118,7 @@
         },
         "deira": {
           "name": "Deira",
-          "concept": "Eski çarşıların yanında daha uygun fiyatlı bir semt."
+          "concept": "Eski çarşıların yanında, canlı ve çok kültürlü bir semt."
         }
       },
       "dishes": {
@@ -671,6 +1133,28 @@
         "karak": {
           "name": "Karak çayı",
           "description": "Kakuleli, sütlü, koyu çay."
+        },
+        "shawarma": {
+          "name": "Şavurma",
+          "description": "Kaldırım büfesinde, sarımsak soslu dürüm."
+        },
+        "gahwa": {
+          "name": "Gahva",
+          "description": "Kakuleli, açık renkli Arap kahvesi; hurmayla sunulur."
+        }
+      },
+      "restaurants": {
+        "al-ustad": {
+          "area": "Bur Dubai",
+          "description": "1978’den beri fotoğraf kaplı duvarlar arasında kebap."
+        },
+        "ravi": {
+          "area": "Satwa",
+          "description": "Şehrin en sevilen Pakistan mutfağı."
+        },
+        "arabian-tea-house": {
+          "area": "Al Fahidi",
+          "description": "Avluda Emirlik kahvaltısı."
         }
       }
     },
@@ -679,7 +1163,7 @@
       "stays": {
         "wadi-musa": {
           "name": "Vadi Musa",
-          "concept": "Petra’nın girişine en yakın kasaba; her bütçeye otel var."
+          "concept": "Petra’nın girişine en yakın kasaba; otellerin çoğu burada."
         },
         "wadi-rum": {
           "name": "Vadi Rum",
@@ -698,6 +1182,28 @@
         "maqluba": {
           "name": "Maklube",
           "description": "Tencereden ters çevrilen sebzeli etli pilav."
+        },
+        "bedouin-tea": {
+          "name": "Bedevi çayı",
+          "description": "Çöl otlarıyla, ateşin üstünde demlenir."
+        },
+        "cardamom-coffee": {
+          "name": "Kakuleli kahve",
+          "description": "Misafire ilk ikram edilen küçük fincan."
+        }
+      },
+      "restaurants": {
+        "moms-recipe": {
+          "area": "Vadi Musa",
+          "description": "Teras katında ev usulü mansaf ve maklube."
+        },
+        "cave-bar": {
+          "area": "Petra girişi",
+          "description": "2000 yıllık Nabati mezarının içinde bir mola."
+        },
+        "petra-kitchen": {
+          "area": "Vadi Musa",
+          "description": "Akşam yemeğini aşçılarla birlikte pişirdiğin mutfak."
         }
       }
     },
@@ -725,6 +1231,28 @@
         "mint-tea": {
           "name": "Nane çayı",
           "description": "Yüksekten dökülen, bol şekerli yeşil çay."
+        },
+        "pastilla": {
+          "name": "Pastilla",
+          "description": "Tarçın ve pudra şekerli, çıtır etli börek."
+        },
+        "orange-juice": {
+          "name": "Portakal suyu",
+          "description": "Cemaa el-Fna’nın tezgâhlarında taze sıkılır."
+        }
+      },
+      "restaurants": {
+        "al-fassia": {
+          "area": "Guéliz",
+          "description": "Kadınların yönettiği mutfakta pastilla ve kuzu."
+        },
+        "chez-lamine": {
+          "area": "Medina",
+          "description": "Çukur fırında kuzu “mechoui”."
+        },
+        "nomad": {
+          "area": "Place des Épices",
+          "description": "Baharat meydanına bakan terasta modern Fas mutfağı."
         }
       }
     },
@@ -752,6 +1280,32 @@
         "molokhia": {
           "name": "Mülukhiye",
           "description": "Sarımsaklı yeşil yaprak çorbası, pilavla."
+        },
+        "karkadeh": {
+          "name": "Kerkede",
+          "description": "Hibisküs çiçeğinden, sıcak ya da buzlu."
+        },
+        "sugarcane": {
+          "name": "Şeker kamışı suyu",
+          "description": "Köşe başı dükkânlarında, bardağa taze sıkılır."
+        }
+      },
+      "restaurants": {
+        "abou-tarek": {
+          "area": "Downtown",
+          "description": "Tek yemek yapar: koşari."
+        },
+        "fishawy": {
+          "area": "Han el-Halili",
+          "description": "Aynalı koridorlarında nane çayı."
+        },
+        "riche": {
+          "area": "Downtown",
+          "description": "1908’den beri yazarların buluşma yeri."
+        },
+        "felfela": {
+          "area": "Downtown",
+          "description": "1959’dan beri taameya ve ful."
         }
       }
     },
@@ -779,6 +1333,28 @@
         "malva": {
           "name": "Malva pudding",
           "description": "Sıcak kremalı sosa doymuş kayısılı kek."
+        },
+        "rooibos": {
+          "name": "Rooibos",
+          "description": "Yalnızca Batı Kap dağlarında yetişen kızıl bitki çayı."
+        },
+        "pinotage": {
+          "name": "Pinotage",
+          "description": "Stellenbosch’ta doğan Güney Afrika üzümü."
+        }
+      },
+      "restaurants": {
+        "la-colombe": {
+          "area": "Constantia",
+          "description": "Ormanlık tepede çok tabaklı şef menüsü."
+        },
+        "gold": {
+          "area": "Green Point",
+          "description": "Davul eşliğinde Afrika lezzetleri turu."
+        },
+        "biesmiellah": {
+          "area": "Bo-Kaap",
+          "description": "Renkli mahallede Cape Malay mutfağı."
         }
       }
     },
@@ -806,6 +1382,28 @@
         "monjayaki": {
           "name": "Monjayaki",
           "description": "Masadaki sacda pişen, akışkan Tokyo krepi."
+        },
+        "sake": {
+          "name": "Sake",
+          "description": "Küçük kadehte, soğuk ya da ılık."
+        },
+        "hoppy": {
+          "name": "Hoppy",
+          "description": "Asakusa meyhanelerinin birayı andıran klasiği."
+        }
+      },
+      "restaurants": {
+        "kanda-yabu": {
+          "area": "Kanda",
+          "description": "1880’den beri el kesmesi soba."
+        },
+        "kamiya": {
+          "area": "Asakusa",
+          "description": "1880’den beri açık; imza içkisi Denki Bran."
+        },
+        "tonki": {
+          "area": "Meguro",
+          "description": "Açık mutfağın önünde çıtır tonkatsu."
         }
       }
     },
@@ -833,6 +1431,28 @@
         "mango-sticky-rice": {
           "name": "Mangolu pirinç tatlısı",
           "description": "Hindistan cevizi sütlü yapışkan pirinç ve olgun mango."
+        },
+        "thai-tea": {
+          "name": "Tay buzlu çayı",
+          "description": "Turuncu rengiyle ünlü, sütlü ve tatlı."
+        },
+        "coconut": {
+          "name": "Taze Hindistan cevizi",
+          "description": "Kabuğunda, buz gibi sunulur."
+        }
+      },
+      "restaurants": {
+        "thipsamai": {
+          "area": "Phra Nakhon",
+          "description": "Yumurtaya sarılı pad thai’nin en ünlü adresi."
+        },
+        "krua-apsorn": {
+          "area": "Dusit",
+          "description": "Yengeçli omlet ve saray usulü ev yemekleri."
+        },
+        "wattana-panich": {
+          "area": "Ekkamai",
+          "description": "On yıllardır kaynayan dev kazandan etli erişte."
         }
       }
     },
@@ -860,6 +1480,28 @@
         "sate-lilit": {
           "name": "Sate lilit",
           "description": "Limon otuna sarılan baharatlı balık köftesi."
+        },
+        "jamu": {
+          "name": "Jamu",
+          "description": "Zerdeçal ve zencefilli geleneksel bitki içeceği."
+        },
+        "young-coconut": {
+          "name": "Kelapa muda",
+          "description": "Plajda, kabuğundan içilen genç Hindistan cevizi."
+        }
+      },
+      "restaurants": {
+        "ibu-oka": {
+          "area": "Ubud",
+          "description": "Sarayın yanında babi guling."
+        },
+        "bebek-bengil": {
+          "area": "Ubud",
+          "description": "Pirinç tarlalarına karşı çıtır ördek."
+        },
+        "naughty-nuris": {
+          "area": "Ubud",
+          "description": "Yol kenarında mangalda kaburga."
         }
       }
     },
@@ -887,6 +1529,32 @@
         "pastrami": {
           "name": "Pastırmalı sandviç",
           "description": "Çavdar ekmeğinde kat kat sıcak pastrami."
+        },
+        "egg-cream": {
+          "name": "Egg cream",
+          "description": "Süt, soda ve çikolata şurubu; içinde ne yumurta ne krema var."
+        },
+        "manhattan": {
+          "name": "Manhattan",
+          "description": "Şehrin adını taşıyan viskili klasik kokteyl."
+        }
+      },
+      "restaurants": {
+        "katz": {
+          "area": "Lower East Side",
+          "description": "1888’den beri elde kesilen pastrami."
+        },
+        "joes": {
+          "area": "Greenwich Village",
+          "description": "Klasik New York dilimi."
+        },
+        "russ": {
+          "area": "Lower East Side",
+          "description": "1914’ten beri füme somon ve bagel."
+        },
+        "oyster-bar": {
+          "area": "Midtown",
+          "description": "Garın kemerli mahzeninde istiridye."
         }
       }
     },
@@ -914,6 +1582,32 @@
         "churros": {
           "name": "Churros",
           "description": "Sıcak çikolataya batırılan kızarmış hamur."
+        },
+        "aguas-frescas": {
+          "name": "Aguas frescas",
+          "description": "Hibisküs, demirhindi ya da pirinçli serin içecekler."
+        },
+        "pulque": {
+          "name": "Pulque",
+          "description": "Agave özünden mayalanan, Azteklerden kalma içki."
+        }
+      },
+      "restaurants": {
+        "cardenal": {
+          "area": "Centro Histórico",
+          "description": "Taze conchas ve sıcak çikolatayla kahvaltı."
+        },
+        "tacuba": {
+          "area": "Centro Histórico",
+          "description": "1912’den beri fresklerin altında Meksika klasikleri."
+        },
+        "moro": {
+          "area": "Centro Histórico",
+          "description": "1935’ten beri churros ve çikolata."
+        },
+        "contramar": {
+          "area": "Roma Norte",
+          "description": "İki renkli soslu bütün balık ve ton balıklı tostada."
         }
       }
     },
@@ -941,6 +1635,28 @@
         "pao-de-queijo": {
           "name": "Pão de queijo",
           "description": "Manyok unundan sıcak peynirli toplar."
+        },
+        "caipirinha": {
+          "name": "Caipirinha",
+          "description": "Cachaça, misket limonu ve şekerle Brezilya’nın simgesi."
+        },
+        "mate": {
+          "name": "Buzlu mate",
+          "description": "Ipanema’da satıcıların metal bidondan doldurduğu soğuk çay."
+        }
+      },
+      "restaurants": {
+        "colombo": {
+          "area": "Centro",
+          "description": "1894’ten beri dev aynalar arasında pasta ve kahve."
+        },
+        "mineiro": {
+          "area": "Santa Teresa",
+          "description": "Feijoadanın bohem mahalledeki adresi."
+        },
+        "cervantes": {
+          "area": "Copacabana",
+          "description": "Gece yarısı ananaslı et sandviçi."
         }
       }
     },
@@ -968,6 +1684,28 @@
         "chicha-morada": {
           "name": "Chicha morada",
           "description": "Mor mısırdan yapılan alkolsüz baharatlı içecek."
+        },
+        "choclo": {
+          "name": "Choclo con queso",
+          "description": "İri taneli And mısırı ve taze peynir."
+        },
+        "coca-tea": {
+          "name": "Koka çayı",
+          "description": "Yüksekliğe alışmak için otellerde ikram edilir; yaprağını ülke dışına çıkarma."
+        }
+      },
+      "restaurants": {
+        "chicha": {
+          "area": "Plaza Regocijo",
+          "description": "Ünlü şefin yöresel And mutfağı."
+        },
+        "pachapapa": {
+          "area": "San Blas",
+          "description": "Avludaki kil fırınından yemekler."
+        },
+        "cicciolina": {
+          "area": "Centro Histórico",
+          "description": "Akdeniz ile And mutfağını buluşturan tapaslar."
         }
       }
     },
@@ -995,6 +1733,28 @@
         "barramundi": {
           "name": "Barramundi",
           "description": "Derisi çıtır ızgara yerel balık."
+        },
+        "lamington": {
+          "name": "Lamington",
+          "description": "Çikolata ve Hindistan cevizine bulanmış pandispanya küpü."
+        },
+        "lemon-lime-bitters": {
+          "name": "Lemon, lime & bitters",
+          "description": "Avustralya publarının ferah, neredeyse alkolsüz klasiği."
+        }
+      },
+      "restaurants": {
+        "harrys": {
+          "area": "Woolloomooloo",
+          "description": "Bezelye püreli etli pay arabası."
+        },
+        "bills": {
+          "area": "Darlinghurst",
+          "description": "1993’ten beri ricotta pankek ve avokado tost."
+        },
+        "bennelong": {
+          "area": "Opera House",
+          "description": "Opera Binası’nın yelkenleri altında Avustralya mutfağı."
         }
       }
     },
@@ -1022,6 +1782,28 @@
         "pavlova": {
           "name": "Pavlova",
           "description": "Çıtır beze, krema ve kivi."
+        },
+        "pinot-noir": {
+          "name": "Central Otago pinot noir",
+          "description": "Gibbston Vadisi bağlarından zarif kırmızı."
+        },
+        "lp": {
+          "name": "L&P",
+          "description": "Limonlu Yeni Zelanda gazozu; “dünyaca ünlü, Yeni Zelanda’da”."
+        }
+      },
+      "restaurants": {
+        "fergburger": {
+          "area": "Shotover Street",
+          "description": "Kuyruğuyla ünlü dev burger."
+        },
+        "rata": {
+          "area": "Queenstown Merkez",
+          "description": "Yerel kuzu ve geyikle Yeni Zelanda mutfağı."
+        },
+        "vudu": {
+          "area": "Rees Street",
+          "description": "Göl kenarında kahvaltı ve kek."
         }
       }
     },
@@ -1049,6 +1831,28 @@
         "limoncello": {
           "name": "Limoncello",
           "description": "Yemekten sonra buz gibi içilen limon likörü."
+        },
+        "vongole": {
+          "name": "Spaghetti alle vongole",
+          "description": "Kum midyesi, sarımsak ve maydanozlu makarna."
+        },
+        "lemon-granita": {
+          "name": "Limonlu granita",
+          "description": "Sahildeki tezgâhtan, buz kırıntılı limonata."
+        }
+      },
+      "restaurants": {
+        "chez-black": {
+          "area": "Spiaggia Grande",
+          "description": "1949’dan beri sahilde deniz ürünlü makarna."
+        },
+        "da-adolfo": {
+          "area": "Laurito",
+          "description": "Kırmızı balıklı tekneyle gidilen koy lokantası; kışın kapalı."
+        },
+        "da-vincenzo": {
+          "area": "Positano Merkez",
+          "description": "1958’den beri aile mutfağı."
         }
       }
     },
@@ -1076,6 +1880,28 @@
         "kasnocken": {
           "name": "Kasnocken",
           "description": "Tavada peynirli küçük hamur parçaları."
+        },
+        "almdudler": {
+          "name": "Almdudler",
+          "description": "Avusturya’nın dağ otlu gazozu."
+        },
+        "zirbenschnaps": {
+          "name": "Zirbenschnaps",
+          "description": "Dağ çamı kozalağından, yemek sonrası içilen likör."
+        }
+      },
+      "restaurants": {
+        "seewirt": {
+          "area": "Marktplatz",
+          "description": "Göl balığıyla bölgede ünlü sofra."
+        },
+        "braugasthof": {
+          "area": "Göl kıyısı",
+          "description": "Suyun kenarındaki masalarda balık."
+        },
+        "konditorei-zauner": {
+          "area": "Bad Ischl",
+          "description": "1832’den beri imparatorun pastacısı."
         }
       }
     },
@@ -1103,6 +1929,32 @@
         "melange": {
           "name": "Wiener Melange",
           "description": "Süt köpüklü Viyana kahvesi, yanında bir bardak suyla."
+        },
+        "apfelstrudel": {
+          "name": "Apfelstrudel",
+          "description": "İncecik hamurda elma, tarçın ve kuru üzüm."
+        },
+        "gemischter-satz": {
+          "name": "Gemischter Satz",
+          "description": "Şehir içindeki bağlardan, üzümleri birlikte toplanan beyaz."
+        }
+      },
+      "restaurants": {
+        "figlmuller": {
+          "area": "Innere Stadt",
+          "description": "Tabaktan taşan şinitsel."
+        },
+        "cafe-central": {
+          "area": "Herrengasse",
+          "description": "Freud’un da uğradığı kemerli kahvehane."
+        },
+        "sacher": {
+          "area": "Opera",
+          "description": "Özgün Sachertorte."
+        },
+        "demel": {
+          "area": "Kohlmarkt",
+          "description": "Sarayın eski pastacısı; vitrinde pasta ustaları çalışır."
         }
       }
     },
@@ -1130,6 +1982,28 @@
         "risotto-nero": {
           "name": "Mürekkepli risotto",
           "description": "Lagünün klasiği, simsiyah ve deniz kokulu."
+        },
+        "spritz": {
+          "name": "Spritz",
+          "description": "Turuncu, buzlu ve zeytinli; gün batımının kadehi."
+        },
+        "bellini": {
+          "name": "Bellini",
+          "description": "Beyaz şeftali ve prosecco; Harry’s Bar’da doğdu."
+        }
+      },
+      "restaurants": {
+        "do-mori": {
+          "area": "San Polo",
+          "description": "1462’den kalma bacaro’da cicchetti."
+        },
+        "florian": {
+          "area": "Piazza San Marco",
+          "description": "1720’den beri meydanda kahve ve orkestra."
+        },
+        "harrys-bar": {
+          "area": "San Marco",
+          "description": "Bellini ve carpaccio burada doğdu."
         }
       }
     },
@@ -1142,7 +2016,7 @@
         },
         "perissa": {
           "name": "Perissa",
-          "concept": "Siyah kumlu plajın yanında uygun fiyatlı pansiyonlar."
+          "concept": "Siyah kumlu plajın yanında aile işletmesi pansiyonlar."
         }
       },
       "dishes": {
@@ -1157,6 +2031,28 @@
         "assyrtiko": {
           "name": "Assyrtiko",
           "description": "Volkanik toprakta yetişen, mineralli beyaz şarap."
+        },
+        "octopus": {
+          "name": "Izgara ahtapot",
+          "description": "Ammoudi’de güneşte kurutulup közde pişer."
+        },
+        "vinsanto": {
+          "name": "Vinsanto",
+          "description": "Güneşte kurutulan üzümden bal gibi tatlı şarap."
+        }
+      },
+      "restaurants": {
+        "metaxi-mas": {
+          "area": "Exo Gonia",
+          "description": "Tepe köyünde adanın en sevilen tavernası."
+        },
+        "selene": {
+          "area": "Fira",
+          "description": "Ada ürünleriyle ince mutfak; yalnızca sezonda."
+        },
+        "dimitris": {
+          "area": "Ammoudi",
+          "description": "Kayalıkların dibinde ızgara ahtapot."
         }
       }
     },
@@ -1184,6 +2080,28 @@
         "rijsttafel": {
           "name": "Rijsttafel",
           "description": "Onlarca küçük tabaktan oluşan Endonezya sofrası."
+        },
+        "jenever": {
+          "name": "Jenever",
+          "description": "Cinin atası; ağzına kadar dolu küçük kadehte."
+        },
+        "mint-tea": {
+          "name": "Taze nane çayı",
+          "description": "Bardağa bir tutam nane; kafelerin vazgeçilmezi."
+        }
+      },
+      "restaurants": {
+        "winkel": {
+          "area": "Noordermarkt",
+          "description": "Şehrin en ünlü elmalı turtası."
+        },
+        "frens": {
+          "area": "Koningsplein",
+          "description": "Tezgâhta soğanlı ve turşulu ringa."
+        },
+        "het-ij": {
+          "area": "Oost",
+          "description": "Yel değirmeninin dibinde bira fabrikası."
         }
       }
     },
@@ -1211,6 +2129,32 @@
         "salt-beef-bagel": {
           "name": "Salt beef bagel",
           "description": "Brick Lane’in gece gündüz açık bagel klasiği."
+        },
+        "ale": {
+          "name": "Cask ale",
+          "description": "Pub mahzeninden elle çekilen, oda ısısına yakın bira."
+        },
+        "pimms": {
+          "name": "Pimm’s",
+          "description": "Çilek, salatalık ve naneli yaz içkisi."
+        }
+      },
+      "restaurants": {
+        "rules": {
+          "area": "Covent Garden",
+          "description": "1798’den beri; Londra’nın en eski restoranı."
+        },
+        "st-john": {
+          "area": "Smithfield",
+          "description": "Kemik iliği ve modern İngiliz mutfağı."
+        },
+        "beigel-bake": {
+          "area": "Brick Lane",
+          "description": "Gece gündüz salt beef bagel."
+        },
+        "pellicci": {
+          "area": "Bethnal Green",
+          "description": "1900’den beri aile kafesinde İngiliz kahvaltısı."
         }
       }
     },
@@ -1238,6 +2182,28 @@
         "alplermagronen": {
           "name": "Älplermagronen",
           "description": "Makarna, patates, krema ve elma püresi."
+        },
+        "rivella": {
+          "name": "Rivella",
+          "description": "Peynir altı suyundan yapılan İsviçre gazozu."
+        },
+        "ovomaltine": {
+          "name": "Ovomaltine",
+          "description": "Karlı günlerin maltlı, sıcak sütü."
+        }
+      },
+      "restaurants": {
+        "taverne": {
+          "area": "Höheweg",
+          "description": "Fondü ve rösti gibi İsviçre klasikleri."
+        },
+        "stadthaus": {
+          "area": "Unterseen",
+          "description": "Eski şehir meydanında peynir fondüsü."
+        },
+        "krebs": {
+          "area": "Bahnhofstrasse",
+          "description": "Bir asrı aşkın otelde geleneksel mutfak."
         }
       }
     },
@@ -1265,6 +2231,32 @@
         "kurtos": {
           "name": "Kürtőskalács",
           "description": "Közde pişen, şekerli tarçınlı baca kek."
+        },
+        "froccs": {
+          "name": "Fröccs",
+          "description": "Şarap ve soda; her karışım oranının ayrı bir adı var."
+        },
+        "palinka": {
+          "name": "Pálinka",
+          "description": "Kayısı ya da erikten damıtılan sert içki."
+        }
+      },
+      "restaurants": {
+        "gundel": {
+          "area": "Városliget",
+          "description": "1894’ten beri Macar mutfağının vitrini."
+        },
+        "new-york": {
+          "area": "Erzsébetváros",
+          "description": "Altın yaldızlı saray gibi kahvehane."
+        },
+        "ruszwurm": {
+          "area": "Buda Kalesi",
+          "description": "1827’den beri kremalı krémes."
+        },
+        "gerbeaud": {
+          "area": "Vörösmarty tér",
+          "description": "1858’den beri pasta ve Esterházy."
         }
       }
     },
@@ -1292,6 +2284,28 @@
         "matcha": {
           "name": "Matcha tatlıları",
           "description": "Uji çayıyla dondurma ve parfe."
+        },
+        "uji-tea": {
+          "name": "Uji çayı",
+          "description": "Japonya’nın en ünlü çay bahçelerinden yeşil çay."
+        },
+        "fushimi-sake": {
+          "name": "Fushimi sakesi",
+          "description": "Yumuşak kaynak suyuyla yapılan zarif sake."
+        }
+      },
+      "restaurants": {
+        "owariya": {
+          "area": "Nakagyō",
+          "description": "1465’e uzanan geçmişiyle soba."
+        },
+        "kikunoi": {
+          "area": "Higashiyama",
+          "description": "Mevsimi tabağa koyan kaiseki ustası."
+        },
+        "nakamura-tokichi": {
+          "area": "Uji",
+          "description": "1854’ten beri çay; matcha tatlılarıyla ünlü."
         }
       }
     },
@@ -1319,6 +2333,28 @@
         "tteokbokki": {
           "name": "Tteokbokki",
           "description": "Acı soslu yumuşak pirinç kekleri."
+        },
+        "makgeolli": {
+          "name": "Makgeolli",
+          "description": "Süt beyazı pirinç içkisi; kâseden içilir."
+        },
+        "sikhye": {
+          "name": "Sikhye",
+          "description": "Yemekten sonra içilen tatlı pirinç şerbeti."
+        }
+      },
+      "restaurants": {
+        "tosokchon": {
+          "area": "Jongno",
+          "description": "Sarayın yanında ginsengli tavuk çorbası."
+        },
+        "myeongdong-kyoja": {
+          "area": "Myeongdong",
+          "description": "El kesmesi kalguksu ve mantı."
+        },
+        "imun": {
+          "area": "Jongno",
+          "description": "Yüz yılı aşkın süredir kemik suyu çorbası."
         }
       }
     },
@@ -1346,6 +2382,28 @@
         "lassi": {
           "name": "Lassi",
           "description": "Toprak bardakta koyu yoğurt içeceği."
+        },
+        "pyaaz-kachori": {
+          "name": "Pyaaz kachori",
+          "description": "Baharatlı soğan dolgulu, çıtır kahvaltılık börek."
+        },
+        "masala-chai": {
+          "name": "Masala çayı",
+          "description": "Kakule ve zencefilli sütlü çay, sokak tezgâhından."
+        }
+      },
+      "restaurants": {
+        "lmb": {
+          "area": "Johari Bazaar",
+          "description": "Çarşının içinde Rajasthan tatlıları ve thali."
+        },
+        "lassiwala": {
+          "area": "MI Road",
+          "description": "1944’ten beri toprak bardakta lassi."
+        },
+        "rawat": {
+          "area": "Station Road",
+          "description": "Pyaaz kachorinin en ünlü adresi."
         }
       }
     },
@@ -1373,6 +2431,28 @@
         "bergamot": {
           "name": "Bergamot reçeli",
           "description": "Kahvaltının kokulu Antalya klasiği."
+        },
+        "orange-juice": {
+          "name": "Portakal suyu",
+          "description": "Şehrin turunçgil bahçelerinden, köşe başında taze sıkılır."
+        },
+        "pomegranate-juice": {
+          "name": "Nar suyu",
+          "description": "Sonbaharda en tatlı hâlinde, buzlu."
+        }
+      },
+      "restaurants": {
+        "7-mehmet": {
+          "area": "Atatürk Kültür Parkı",
+          "description": "1937’den beri yüzlerce tencere yemeğiyle şehrin klasiği."
+        },
+        "ramazan": {
+          "area": "Muratpaşa",
+          "description": "Şiş köfte ve tahinli piyaz ikilisi."
+        },
+        "tevfik": {
+          "area": "Muratpaşa",
+          "description": "Elde açılan serpme börek; öğleden önce git."
         }
       }
     },
@@ -1400,6 +2480,28 @@
         "laz-boregi": {
           "name": "Laz böreği",
           "description": "İçi muhallebili, çıtır şerbetli tatlı."
+        },
+        "tea": {
+          "name": "Karadeniz çayı",
+          "description": "Boztepe’de semaverle, denize karşı."
+        },
+        "ayran": {
+          "name": "Ayran",
+          "description": "Köftenin yanında, bol köpüklü."
+        }
+      },
+      "restaurants": {
+        "nihat-usta": {
+          "area": "Akçaabat",
+          "description": "Deniz kıyısında Akçaabat köftesi."
+        },
+        "cemil-usta": {
+          "area": "Meydan",
+          "description": "Eski taş binada köfte ve kuymak."
+        },
+        "kalender": {
+          "area": "Ortahisar",
+          "description": "Küçük lokantada Karadeniz ev yemekleri."
         }
       }
     },
@@ -1427,6 +2529,24 @@
         "keskek-denizli": {
           "name": "Keşkek",
           "description": "Dövülmüş buğday ve etle düğün yemeği."
+        },
+        "leblebi": {
+          "name": "Denizli leblebisi",
+          "description": "Serinhisar’da taş ocaklarda kavrulan çıtır nohut."
+        },
+        "cal-wine": {
+          "name": "Çal Karası şarabı",
+          "description": "Denizli yaylalarının kendi üzümünden."
+        }
+      },
+      "restaurants": {
+        "enver": {
+          "area": "Denizli Merkez",
+          "description": "1927’den beri elle yenen Denizli kebabı."
+        },
+        "haci": {
+          "area": "Denizli Merkez",
+          "description": "1977’den beri odun fırınında kuzu."
         }
       }
     },
@@ -1454,6 +2574,32 @@
         "katmer": {
           "name": "Katmer",
           "description": "Kaymaklı, fıstıklı incecik kahvaltı tatlısı."
+        },
+        "menengic": {
+          "name": "Menengiç kahvesi",
+          "description": "Yabani fıstıktan, sütle pişen kafeinsiz kahve."
+        },
+        "licorice": {
+          "name": "Meyan şerbeti",
+          "description": "Sırtında ibrikle gezen satıcılardan, acımsı ve serin."
+        }
+      },
+      "restaurants": {
+        "imam-cagdas": {
+          "area": "Uzun Çarşı",
+          "description": "1887’den beri Ali Nazik ve baklava."
+        },
+        "metanet": {
+          "area": "Kozluca",
+          "description": "Sabahın köründe beyran."
+        },
+        "zekeriya": {
+          "area": "Şahinbey",
+          "description": "Kaymaklı, fıstıklı kahvaltılık katmer."
+        },
+        "tahmis": {
+          "area": "Buğday Pazarı",
+          "description": "1635’ten kalma kahvede menengiç."
         }
       }
     },
@@ -1481,6 +2627,28 @@
         "sillik": {
           "name": "Şıllık tatlısı",
           "description": "Cevizli krep üzerine şerbet."
+        },
+        "mirra": {
+          "name": "Mırra",
+          "description": "Sıra gecesinde aynı fincandan sırayla içilen acı kahve."
+        },
+        "licorice": {
+          "name": "Biyan balı",
+          "description": "Yaz sıcağında kovayla satılan meyan kökü şerbeti."
+        }
+      },
+      "restaurants": {
+        "aziz-usta": {
+          "area": "Balıklıgöl",
+          "description": "Çarşı içinde, tabure üstünde ciğer kebabı."
+        },
+        "cevahir-han": {
+          "area": "Eyyübiye",
+          "description": "Tarihi han avlusunda borani ve çiğ köfte."
+        },
+        "culcuoglu": {
+          "area": "Şanlıurfa Merkez",
+          "description": "Kebap ve fıstıklı baklava."
         }
       }
     },
@@ -1508,6 +2676,28 @@
         "met-helvasi": {
           "name": "Met helvası",
           "description": "Eskişehir’e özgü, tel tel ayrılan helva."
+        },
+        "boza": {
+          "name": "Boza",
+          "description": "Karakedi’nin koyu kıvamlı bozası, leblebiyle."
+        },
+        "ayran": {
+          "name": "Ayran",
+          "description": "Sıcak çibörekle ikiz gibi."
+        }
+      },
+      "restaurants": {
+        "papagan": {
+          "area": "Eskişehir Merkez",
+          "description": "Şehrin en ünlü çibörekçisi."
+        },
+        "abdusselam": {
+          "area": "Eskişehir Merkez",
+          "description": "1938’den beri balaban kebap."
+        },
+        "karakedi": {
+          "area": "Eskişehir Merkez",
+          "description": "1925’ten beri koyu kıvamlı boza."
         }
       }
     },
@@ -1535,6 +2725,24 @@
         "pumpum": {
           "name": "Pumpum çorbası",
           "description": "Bartın’ın mısır unlu yöresel çorbası."
+        },
+        "linden-tea": {
+          "name": "Ihlamur",
+          "description": "Batı Karadeniz ormanlarından, kestane balıyla."
+        },
+        "turkish-coffee": {
+          "name": "Türk kahvesi",
+          "description": "Küçük Liman’da, balıktan sonra."
+        }
+      },
+      "restaurants": {
+        "canli-balik": {
+          "area": "Küçük Liman",
+          "description": "1945’ten beri balık ve meşhur Amasra salatası."
+        },
+        "cesmi-cihan": {
+          "area": "Büyük Liman",
+          "description": "Kumsalın üstünde balık ve meze."
         }
       }
     },
@@ -1562,6 +2770,24 @@
         "keledos": {
           "name": "Keledoş",
           "description": "Buğday, nohut, yaban otları ve kurutla."
+        },
+        "tea": {
+          "name": "Kaçak çay",
+          "description": "Koyu ve demli; kıtlama şekerle, bardak bardak."
+        },
+        "ayran": {
+          "name": "Yayık ayranı",
+          "description": "Yayla yoğurdundan, kahvaltının ardından."
+        }
+      },
+      "restaurants": {
+        "sutcu-kenan": {
+          "area": "Kahvaltıcılar Sokağı",
+          "description": "1946’dan beri üç kuşaktır Van kahvaltısı."
+        },
+        "sutcu-fevzi": {
+          "area": "Kahvaltıcılar Sokağı",
+          "description": "Otlu peynir, bal kaymak ve murtuğa."
         }
       }
     },
@@ -1589,6 +2815,28 @@
         "ahtapot": {
           "name": "Izgara ahtapot",
           "description": "Koy lokantalarının klasiği."
+        },
+        "almond-milk": {
+          "name": "Badem sütü",
+          "description": "Datça bademinden, soğuk ve hafif tatlı."
+        },
+        "local-wine": {
+          "name": "Datça şarabı",
+          "description": "Eski yel değirmenlerinin yanındaki bağlardan."
+        }
+      },
+      "restaurants": {
+        "ege-meyhanesi": {
+          "area": "Datça Merkez",
+          "description": "Taze balık ve bol meze."
+        },
+        "emek-balik": {
+          "area": "İskele",
+          "description": "Liman kıyısında balık sofrası."
+        },
+        "meze-evi": {
+          "area": "Datça Merkez",
+          "description": "Taze malzemeyle hazırlanan küçük tabaklar."
         }
       }
     },
@@ -1616,6 +2864,28 @@
         "inegol": {
           "name": "İnegöl köfte",
           "description": "Baharatsız, yumuşacık ızgara köfte."
+        },
+        "sira": {
+          "name": "Şıra",
+          "description": "İskenderin yanında içilen hafif mayalı üzüm suyu."
+        },
+        "uludag-soda": {
+          "name": "Uludağ gazoz",
+          "description": "Kentin 1930’lardan beri sevilen gazozu."
+        }
+      },
+      "restaurants": {
+        "iskender": {
+          "area": "Bursa Merkez",
+          "description": "Kebabı bulan ailenin 1867’den beri süren dükkânı."
+        },
+        "uludag-kebapcisi": {
+          "area": "Osmangazi",
+          "description": "Cemal ve Cemil Usta’nın iskenderi."
+        },
+        "kafkas": {
+          "area": "Bursa Merkez",
+          "description": "Kestane şekerinin bilinen markası."
         }
       }
     }
@@ -3327,7 +4597,7 @@
     },
     "eskisehir-bar-street": {
       "title": "Öğrenci şehrinin gecesi",
-      "description": "Canlı müzik, uygun fiyatlar ve kalabalık sokak masaları.",
+      "description": "Canlı müzik ve kalabalık sokak masaları.",
       "tips": {
         "1": "Hafta sonu masa için erken git.",
         "2": "Gece açlığına çibörek birebir."

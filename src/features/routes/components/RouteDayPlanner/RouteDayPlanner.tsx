@@ -4,6 +4,7 @@ import { ScrollView, View } from 'react-native';
 
 import { useTranslation } from 'react-i18next';
 
+import { TravelNote } from '@/features/travel';
 import { useContentTranslation } from '@/lib';
 import { Chip, PlaceMap, Text } from '@/shared/ui';
 import { useThemedStyles } from '@/theme';
@@ -65,6 +66,7 @@ export function RouteDayPlanner({ route }: { route: Route }) {
         testID="route-map"
       />
       <RouteTimeline stops={day.stops} />
+      {day.stops.length > 1 && <TravelNote />}
     </View>
   );
 }

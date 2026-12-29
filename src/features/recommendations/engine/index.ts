@@ -8,7 +8,7 @@ export { checkPreferences } from './preferenceChecks';
 export type { PreferenceCheck } from './preferenceChecks';
 export { rankCities } from './rankCities';
 export { scoreCity, vibeFit } from './scoreCity';
-export { estimateTripCost, isInAreas, isWithinBudget, tripDays } from './tripFilters';
+export { isInAreas, tripDays } from './tripFilters';
 export type {
   CityScore,
   Explanation,
@@ -16,5 +16,4 @@ export type {
   RecommendationInput,
   RecommendationResult,
   SearchLimit,
-  TripEstimate,
 } from './types';

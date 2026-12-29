@@ -2,17 +2,11 @@ import { buildExplanation } from './buildExplanation';
 import { ENGINE_CONFIG } from './config';
 import { normalizeInput } from './normalizeInput';
 import { scoreCity } from './scoreCity';
-import { estimateTripCost, isInAreas, isWithinBudget, tripDays } from './tripFilters';
+import { isInAreas } from './tripFilters';
 
 import type { NormalizedInput } from './normalizeInput';
-import type {
-  CityScore,
-  RecommendationInput,
-  RecommendationResult,
-  SearchLimit,
-  TripEstimate,
-} from './types';
-import type { City, TravelPreferences } from '@/data/schemas';
+import type { CityScore, RecommendationInput, RecommendationResult, SearchLimit } from './types';
+import type { City } from '@/data/schemas';
 
 type Scored = CityScore & { city: City };
 
@@ -25,19 +19,14 @@ function compare(a: Scored, b: Scored): number {
 }
 
 /**
- * Which limits to let go of when no city meets them all, tried in this order: a place
- * that suits the vibes but costs more is worth more than a cheap one that does not, and the
- * areas are left only when nothing else helps.
+ * Which limits to let go of when no city meets them all, tried in this order: the areas are
+ * left only when nothing else helps.
  */
 const RELAXATIONS: readonly (readonly SearchLimit[])[] = [
   [],
-  ['budget'],
   ['vibes'],
-  ['budget', 'vibes'],
   ['areas'],
-  ['areas', 'budget'],
   ['areas', 'vibes'],
-  ['areas', 'budget', 'vibes'],
 ];
 
 function findCities(
@@ -45,13 +34,10 @@ function findCities(
   input: NormalizedInput,
   relaxed: readonly SearchLimit[],
 ): Scored[] {
-  const { filters, preferences } = input;
   const minVibeScore = relaxed.includes('vibes') ? 0 : ENGINE_CONFIG.minVibeScore;
   const found: Scored[] = [];
   for (const city of cities) {
-    const isAllowed =
-      (relaxed.includes('areas') || isInAreas(city, filters)) &&
-      (relaxed.includes('budget') || isWithinBudget(city, filters, preferences));
+    const isAllowed = relaxed.includes('areas') || isInAreas(city, input.filters);
     const score = isAllowed ? scoreCity(city, input, minVibeScore) : null;
     if (score) {
       found.push({ ...score, city });
@@ -61,11 +47,10 @@ function findCities(
 }
 
 /**
- * Cities inside the trip filters (areas, budget) that fit the vibes, best matches first, at
+ * Cities inside the chosen areas that fit the vibes, best matches first, at
  * most `maxResults`. Ties go to the stronger first vibe, then to alphabetical order. When
  * nothing meets every limit, the nearest cities are returned instead and each says what it
- * misses (`relaxed`), so a search with a vibe never comes back empty; over budget, the
- * cheapest come first. No selected vibe is a valid input and simply yields no results.
+ * misses (`relaxed`), so a search with a vibe never comes back empty. No selected vibe is a valid input and simply yields no results.
  */
 export function rankCities(
   cities: readonly City[],
@@ -75,23 +60,11 @@ export function rankCities(
   for (const relaxed of RELAXATIONS) {
     const found = findCities(cities, normalized, relaxed);
     if (found.length > 0) {
-      const results = found.sort(compare).map((entry) => ({
-        ...entry,
-        ...buildExplanation(entry.city, normalized),
-        relaxed,
-        estimate: estimateFor(entry.city, normalized.preferences),
-      }));
-      if (relaxed.includes('budget')) {
-        results.sort((a, b) => (a.estimate?.amount ?? Infinity) - (b.estimate?.amount ?? Infinity));
-      }
-      return results.slice(0, ENGINE_CONFIG.maxResults);
+      return found
+        .sort(compare)
+        .slice(0, ENGINE_CONFIG.maxResults)
+        .map((entry) => ({ ...entry, ...buildExplanation(entry.city, normalized), relaxed }));
     }
   }
   return [];
-}
-
-function estimateFor(city: City, preferences: TravelPreferences): TripEstimate | null {
-  const days = tripDays(city, preferences);
-  const amount = estimateTripCost(city, days);
-  return amount === null ? null : { amount, days };
 }

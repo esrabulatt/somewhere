@@ -1,3 +1,5 @@
+import { Linking } from 'react-native';
+
 import { fireEvent, screen, within } from '@testing-library/react-native';
 
 import { haptics } from '@/shared/utils';
@@ -63,18 +65,30 @@ describe('city detail', () => {
     await renderApp('/city/kapadokya');
     expect(await screen.findByRole('header', { name: 'Mutlaka gör & yap' })).toBeOnTheScreen();
     const balloon = await screen.findByTestId('city-sight-kapadokya-balloon');
-    expect(balloon).toHaveAccessibleName(/, 3 sa, Pahalı$/);
-    expect(within(balloon).getByText('Pahalı')).toBeOnTheScreen();
+    expect(balloon).toHaveAccessibleName(/, 3 sa$/);
 
     const stay = screen.getByTestId('city-stay-goreme');
     expect(within(stay).getByText('Göreme')).toBeOnTheScreen();
-    expect(within(stay).getByText('Gecelik ort. ₺4.500')).toBeOnTheScreen();
+    expect(screen.queryByText(/₺|bütçe/i)).toBeNull();
     expect(screen.getByTestId('city-stay-uchisar')).toBeOnTheScreen();
 
-    expect(screen.getByRole('header', { name: 'Ne yenir?' })).toBeOnTheScreen();
+    expect(screen.getByRole('header', { name: 'Ne yenir, ne içilir?' })).toBeOnTheScreen();
     expect(
       within(screen.getByTestId('city-dish-testi-kebabi')).getByText('Testi kebabı'),
     ).toBeOnTheScreen();
+    expect(screen.getByRole('header', { name: 'İçecekler' })).toBeOnTheScreen();
+    expect(screen.getByTestId('city-dish-wine')).toBeOnTheScreen();
+  });
+
+  it('looks up a well-known restaurant in the maps app', async () => {
+    const openURL = jest.spyOn(Linking, 'openURL').mockResolvedValue(undefined);
+    await renderApp('/city/istanbul');
+    const place = await screen.findByTestId('city-restaurant-pandeli');
+    expect(place).toHaveAccessibleName(/^Pandeli, Restoran · Mısır Çarşısı, /);
+    await fireEvent.press(place);
+    expect(openURL).toHaveBeenCalledWith(
+      `https://maps.apple.com/?q=${encodeURIComponent('Pandeli, İstanbul')}`,
+    );
   });
 
   it('says the best seasons and the recommended stay in words', async () => {

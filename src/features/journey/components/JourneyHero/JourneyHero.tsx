@@ -17,17 +17,11 @@ type JourneyHeroProps = {
   onPress: () => void;
 };
 
-/** The journey's city on its photo, with who is going and how; opens the city's page. */
+/** The journey's city on its photo, with how long the trip is; opens the city's page. */
 export function JourneyHero({ city, plan, onPress }: JourneyHeroProps) {
   const { t } = useTranslation();
   const theme = useAppTheme();
   const styles = useThemedStyles(makeStyles);
-  const { options } = plan;
-  const setup = t('journey.setup', {
-    people: options.travelers,
-    stay: t(`planner.stay.${options.stay}`),
-    transport: t(`planner.transport.${options.transport}`),
-  });
   return (
     <View style={styles.root}>
       <Pressable
@@ -48,9 +42,11 @@ export function JourneyHero({ city, plan, onPress }: JourneyHeroProps) {
         />
         <CoverCaption eyebrow={t('journey.title')} title={city.name} titleVariant="h1" />
       </Pressable>
-      <Text variant="label" color="secondary">
-        {setup}
-      </Text>
+      {plan.itinerary.length > 0 && (
+        <Text variant="label" color="secondary">
+          {t('journey.length', { count: plan.itinerary.length })}
+        </Text>
+      )}
     </View>
   );
 }

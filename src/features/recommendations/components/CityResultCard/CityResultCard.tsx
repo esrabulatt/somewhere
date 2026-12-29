@@ -9,7 +9,6 @@ import { useTranslation } from 'react-i18next';
 import { countryContentKey } from '@/data';
 import { useContentTranslation } from '@/lib';
 import { Card, FavoriteButton, ProgressBar, Text } from '@/shared/ui';
-import { formatMoney } from '@/shared/utils';
 import { useFavoriteToggle } from '@/store';
 import { useAppTheme, useThemedStyles } from '@/theme';
 
@@ -29,20 +28,13 @@ export type CityResultCardProps = {
 const VISIBLE_REASONS = 2;
 
 function CityResultCardComponent({ result, reasons, matches, onPress }: CityResultCardProps) {
-  const { t, i18n } = useTranslation();
+  const { t } = useTranslation();
   const tc = useContentTranslation();
   const theme = useAppTheme();
   const styles = useThemedStyles(makeStyles);
-  const { city, matchScore, estimate } = result;
+  const { city, matchScore } = result;
   const [isSaved, toggleSaved] = useFavoriteToggle('city', city.id);
   const place = `${city.region}, ${tc(countryContentKey(city.countryCode))}`;
-  const cost =
-    estimate === null
-      ? null
-      : t('results.cost', {
-          amount: formatMoney(estimate.amount, i18n.language),
-          count: estimate.days,
-        });
 
   // The heart sits beside the card, not inside it: a button cannot hold another button.
   return (
@@ -54,11 +46,8 @@ function CityResultCardComponent({ result, reasons, matches, onPress }: CityResu
           city.name,
           place,
           t('results.matchA11y', { score: matchScore }),
-          cost,
           ...matches,
-        ]
-          .filter((part) => part !== null)
-          .join(', ')}
+        ].join(', ')}
         accessibilityHint={t('common.a11y.openDetailHint')}
         testID={`result-${city.id}`}
       >
@@ -94,18 +83,6 @@ function CityResultCardComponent({ result, reasons, matches, onPress }: CityResu
                   </Text>
                 </View>
               ))}
-            </View>
-          )}
-          {cost !== null && (
-            <View style={styles.cost} testID={`result-${city.id}-cost`}>
-              <Ionicons
-                name="wallet-outline"
-                size={theme.sizes.iconSm}
-                color={theme.colors.textSecondary}
-              />
-              <Text variant="label" color="primary">
-                {cost}
-              </Text>
             </View>
           )}
           <ProgressBar

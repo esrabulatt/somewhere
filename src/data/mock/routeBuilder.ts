@@ -1,4 +1,5 @@
 import { at } from './helpers';
+import { STOP_ACCESS } from './placeAccess';
 
 import type { RouteInput, RouteStopInput } from '@/data/schemas';
 
@@ -22,9 +23,13 @@ export function route(
       titleKey: `routes.${id}.days.${dayIndex + 1}`,
       stops: stops.map(({ hasNote, ...stop }, stopIndex) => {
         const stopId = `d${dayIndex + 1}-s${stopIndex + 1}`;
-        return hasNote
-          ? { ...stop, id: stopId, noteKey: `routes.${id}.notes.${stopId}` }
-          : { ...stop, id: stopId };
+        const access = STOP_ACCESS[stop.name];
+        return {
+          ...stop,
+          id: stopId,
+          ...(access !== undefined && { access }),
+          ...(hasNote && { noteKey: `routes.${id}.notes.${stopId}` }),
+        };
       }),
     })),
   };

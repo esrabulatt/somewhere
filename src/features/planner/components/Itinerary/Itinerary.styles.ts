@@ -17,6 +17,8 @@ export function makeStyles(theme: Theme) {
     stop: { flexDirection: 'row', alignItems: 'flex-start', gap: spacing.md },
     /** At least this wide, so the names line up; wider when the text is scaled up. */
     time: { minWidth: sizes.touchTarget + spacing.sm, flexShrink: 0, paddingTop: spacing.xxs },
+    /** In line with the stops' names. */
+    leg: { paddingLeft: sizes.touchTarget + spacing.sm + spacing.md, paddingVertical: spacing.xs },
     stopBody: { flex: 1, gap: spacing.xxs, paddingTop: spacing.xxs },
     removed: { gap: spacing.sm },
     add: { alignItems: 'flex-start', gap: spacing.sm },

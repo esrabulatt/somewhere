@@ -4,7 +4,6 @@ import {
   blurhashSchema,
   contentKeySchema,
   coordinatesSchema,
-  currencySchema,
   destinationAreaSchema,
   httpsUrlSchema,
   idSchema,
@@ -18,30 +17,36 @@ import {
 
 const vibeScoreSchema = z.int().min(0).max(100);
 
-/**
- * Backend estimate of a whole trip for one person: the return journey (from the user's
- * departure city, or a typical one) plus accommodation, food and local spending per day.
- */
-const tripCostSchema = z.object({
-  currency: currencySchema,
-  travelPerPerson: z.int().min(0),
-  dailyPerPerson: z.int().positive(),
-});
-
-/** A neighbourhood to stay in, what it is like, and a typical price for one night. */
+/** A neighbourhood to stay in and what it is like. */
 const staySchema = z.object({
   id: idSchema,
   nameKey: contentKeySchema,
   conceptKey: contentKeySchema,
-  /** Average price of a night for a double room. */
-  nightlyPrice: z.object({ currency: currencySchema, amount: z.int().positive() }),
 });
 
-/** A local dish worth trying. */
+/** What a local taste is: something to eat or something to drink. */
+export const DISH_KINDS = ['food', 'drink'] as const;
+
+/** A local food or drink worth trying. */
 const dishSchema = z.object({
   id: idSchema,
+  kind: z.enum(DISH_KINDS),
   nameKey: contentKeySchema,
   descriptionKey: contentKeySchema,
+  imageUrl: httpsUrlSchema.optional(),
+});
+
+export const RESTAURANT_KINDS = ['restaurant', 'cafe', 'bakery', 'bar'] as const;
+
+/** A well-known place to eat or drink. Its position is not stored: the maps app finds it. */
+const restaurantSchema = z.object({
+  id: idSchema,
+  kind: z.enum(RESTAURANT_KINDS),
+  name: z.string().trim().min(1),
+  areaKey: contentKeySchema,
+  descriptionKey: contentKeySchema,
+  /** What to search for in the maps app, such as "Pandeli, İstanbul". */
+  mapQuery: z.string().trim().min(1),
 });
 
 const dayRangeSchema = z
@@ -65,8 +70,6 @@ export const citySchema = z.object({
   blurhash: blurhashSchema.optional(),
   summaryKey: contentKeySchema,
   vibeScores: z.record(idSchema, vibeScoreSchema),
-  /** Missing means the price is not known; such cities are left out of budget searches. */
-  tripCost: tripCostSchema.optional(),
   bestSeasons: uniqueArray(seasonSchema),
   recommendedDays: dayRangeSchema.optional(),
   suitableFor: uniqueArray(travelerTypeSchema).min(1),
@@ -75,14 +78,19 @@ export const citySchema = z.object({
   highlightExperienceIds: uniqueArray(idSchema),
   /** Best areas to stay in, best first. Missing means not known yet. */
   stays: uniqueById(staySchema).max(3).optional(),
-  /** Local dishes to try. Missing means not known yet. */
-  dishes: uniqueById(dishSchema).max(4).optional(),
+  /** Local foods and drinks to try. Missing means not known yet. */
+  dishes: uniqueById(dishSchema).max(8).optional(),
+  /** Well-known places to eat and drink. Missing means not known yet. */
+  restaurants: uniqueById(restaurantSchema).max(4).optional(),
   routeIds: uniqueArray(idSchema),
 });
 
 export type City = z.infer<typeof citySchema>;
 export type CityInput = z.input<typeof citySchema>;
 export type DayRange = z.infer<typeof dayRangeSchema>;
-export type TripCost = z.infer<typeof tripCostSchema>;
 export type Stay = z.infer<typeof staySchema>;
 export type Dish = z.infer<typeof dishSchema>;
+export type DishKind = Dish['kind'];
+export type Restaurant = z.infer<typeof restaurantSchema>;
+export type RestaurantInput = z.input<typeof restaurantSchema>;
+export type RestaurantKind = Restaurant['kind'];

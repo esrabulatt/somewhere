@@ -1,7 +1,7 @@
 import { useTranslation } from 'react-i18next';
 
 import { countryContentKey } from '@/data';
-import { PlanActionBar, TripCalculator, TripPlanTabs, useTripPlan } from '@/features/planner';
+import { PlanActionBar, TripPlanTabs, useTripPlan } from '@/features/planner';
 import { useContentTranslation } from '@/lib';
 import { useGoBack } from '@/shared/hooks';
 import { DetailLayout, FavoriteButton, Text } from '@/shared/ui';
@@ -12,6 +12,7 @@ import { CityFacts } from '../components/CityFacts';
 import { CityHighlights } from '../components/CityHighlights';
 import { CityMap } from '../components/CityMap';
 import { CityMatch } from '../components/CityMatch';
+import { CityRestaurants } from '../components/CityRestaurants';
 import { CityRoutes } from '../components/CityRoutes';
 import { CityStays } from '../components/CityStays';
 import { CityVibeFit } from '../components/CityVibeFit';
@@ -45,11 +46,11 @@ function CityDetailContent({ city }: { city: City }) {
       <CityMatch cityId={city.id} />
       <CityVibeFit city={city} />
       <CityFacts city={city} />
-      <TripCalculator city={city} plan={plan} />
       <TripPlanTabs cityId={city.id} plan={plan} />
       <CityHighlights city={city} />
       <CityStays city={city} />
       <CityDishes city={city} />
+      <CityRestaurants city={city} />
       <CityMap city={city} />
       <CityRoutes cityId={city.id} />
     </>

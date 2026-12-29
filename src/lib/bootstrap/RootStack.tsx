@@ -9,7 +9,7 @@ export const ROOT_ANCHOR = '(tabs)';
 
 /**
  * Root navigator. Onboarding is shown once: until it is completed the detail screens, the
- * budget step and the preferences modal redirect to it, and so do the tabs (from `TabsLayout`; the anchor
+ * area step and the preferences modal redirect to it, and so do the tabs (from `TabsLayout`; the anchor
  * must stay unguarded on first render). Afterwards onboarding redirects to the tabs.
  * The membership screens exist only for guests, so signing in closes them by itself.
  * Flipping `hasSeenOnboarding` is enough; Expo Router moves the user.

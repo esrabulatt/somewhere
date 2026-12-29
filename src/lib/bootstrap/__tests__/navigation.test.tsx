@@ -35,7 +35,7 @@ describe('after onboarding', () => {
     expect(screen).toHavePathname('/');
   });
 
-  it('goes from vibes through the budget step and the preferences modal to a city', async () => {
+  it('goes from vibes through the area step and the preferences modal to a city', async () => {
     const app = await renderApp();
     await fireEvent.press(await screen.findByTestId('vibe-sea'));
     expect(
@@ -75,7 +75,7 @@ describe('after onboarding', () => {
     const title = await screen.findByRole('header', { name: 'Kaş' });
     expect(title).toHaveTextContent('KAŞ');
     expect(screen.getByText('ANTALYA, TÜRKİYE')).toBeOnTheScreen();
-    expect(screen.getByTestId('plan-total')).toBeOnTheScreen();
+    expect(screen.getByTestId('plan-edit')).toBeOnTheScreen();
     await fireEvent.press(screen.getByTestId('city-save'));
     expect(screen.getByRole('button', { name: 'Kayıtlılardan çıkar' })).toBeOnTheScreen();
   });

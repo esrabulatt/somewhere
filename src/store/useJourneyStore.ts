@@ -7,21 +7,7 @@ import { STORAGE_KEYS } from '@/shared/constants';
 
 import { zustandStorage } from './storage';
 
-/** Kind of place to stay; prices scale from the city's typical nightly rate. */
-export const STAY_TYPES = ['economy', 'boutique', 'luxury'] as const;
-/** `ground`: bus or car; `flight`: by plane. */
-export const TRIP_TRANSPORTS = ['ground', 'flight'] as const;
-export const MAX_TRAVELERS = 4;
-
-const tripOptionsSchema = z.object({
-  travelers: z.int().min(1).max(MAX_TRAVELERS),
-  stay: z.enum(STAY_TYPES),
-  transport: z.enum(TRIP_TRANSPORTS),
-});
-
 const tripDraftSchema = z.object({
-  /** Only what the user changed; the rest comes from the city and their preferences. */
-  options: tripOptionsSchema.partial(),
   /** The route the day plan follows; null means the city's first route. */
   routeId: idSchema.nullable(),
   /**
@@ -35,13 +21,9 @@ const tripDraftSchema = z.object({
   packedItemIds: z.array(idSchema),
 });
 
-export type StayType = (typeof STAY_TYPES)[number];
-export type TripTransport = (typeof TRIP_TRANSPORTS)[number];
-export type TripOptions = z.infer<typeof tripOptionsSchema>;
 export type TripDraft = z.infer<typeof tripDraftSchema>;
 
 export const EMPTY_TRIP_DRAFT: TripDraft = {
-  options: {},
   routeId: null,
   removedStopIds: [],
   dayOrder: {},
@@ -53,7 +35,6 @@ type JourneyState = {
   activeCityId: string | null;
   /** Each city's plan as the user shaped it on its page, kept even when not active. */
   drafts: Record<string, TripDraft>;
-  setOption: <K extends keyof TripOptions>(cityId: string, key: K, value: TripOptions[K]) => void;
   /** Switching route clears the changes made to the previous one. */
   setRoute: (cityId: string, routeId: string) => void;
   /** `routeId` is the route on screen, so the removed stops are always tied to it. */
@@ -104,8 +85,6 @@ export const useJourneyStore = create<JourneyState>()(
       return {
         activeCityId: null,
         drafts: {},
-        setOption: (cityId, key, value) =>
-          update(cityId, (draft) => ({ options: { ...draft.options, [key]: value } })),
         setRoute: (cityId, routeId) => update(cityId, (draft) => followRoute(draft, routeId)),
         toggleStop: (cityId, routeId, stopId) =>
           update(cityId, (draft) => {

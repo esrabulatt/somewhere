@@ -47,11 +47,15 @@ export const DESTINATION_AREAS = [
 ] as const;
 export const destinationAreaSchema = z.enum(DESTINATION_AREAS);
 
-/** Prices are in Turkish lira for now; the field is explicit so the backend can add more. */
-export const currencySchema = z.literal('TRY');
-
 export const TRANSPORT_MODES = ['flight', 'car', 'train', 'bus'] as const;
 export const transportModeSchema = z.enum(TRANSPORT_MODES);
+
+/**
+ * How a place is reached when a car does not get there: only on foot (a pedestrian quarter, a
+ * trail), or by boat, train or cable car. Missing means an ordinary road leads to it.
+ */
+export const PLACE_ACCESS = ['foot', 'boat', 'rail', 'cable-car'] as const;
+export const placeAccessSchema = z.enum(PLACE_ACCESS);
 
 /** An array whose items must not repeat. */
 export function uniqueArray<T extends z.ZodType>(item: T): z.ZodArray<T> {
@@ -74,5 +78,5 @@ export type Season = z.infer<typeof seasonSchema>;
 export type TravelerType = z.infer<typeof travelerTypeSchema>;
 export type TravelStyle = z.infer<typeof travelStyleSchema>;
 export type TransportMode = z.infer<typeof transportModeSchema>;
+export type PlaceAccess = z.infer<typeof placeAccessSchema>;
 export type DestinationArea = z.infer<typeof destinationAreaSchema>;
-export type Currency = z.infer<typeof currencySchema>;

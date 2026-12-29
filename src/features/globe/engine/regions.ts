@@ -1,5 +1,4 @@
 import { DESTINATION_AREAS } from '@/data/schemas';
-import { estimateTripCost, tripDays } from '@/features/recommendations';
 
 import type { City, DestinationArea } from '@/data';
 
@@ -69,86 +68,42 @@ export function regionForAreas(areas: readonly DestinationArea[] | undefined): R
   return match?.area ?? null;
 }
 
-/** A per-person ceiling; `undefined` means no limit. */
-export type BudgetLimit = number | undefined;
-
 export type RegionSummary = {
   area: DestinationArea;
   cityCount: number;
   routeCount: number;
-  /** The cheapest trip in the region for one person, or null without prices. */
-  fromAmount: number | null;
 };
 
-/** One person's trip for the city's shortest recommended stay, as everywhere else. */
-export function cityTripCost(city: City): number | null {
-  return estimateTripCost(city, tripDays(city, {}));
+/** The region's cities (every city for `all`) by name. */
+export function citiesForRegion(cities: readonly City[], region: RegionChoice): City[] {
+  const areas = region === 'all' ? DESTINATION_AREAS : regionAreas(region);
+  return byName(cities.filter((city) => areas.includes(city.destinationArea)));
 }
 
-export function fitsBudget(city: City, budget: BudgetLimit): boolean {
-  if (budget === undefined) {
-    return true;
-  }
-  const cost = cityTripCost(city);
-  return cost !== null && cost <= budget;
+function byName(cities: readonly City[]): City[] {
+  return [...cities].sort((a, b) => a.name.localeCompare(b.name, 'tr'));
 }
 
 /** What the globe says about a region. */
 export function summariseRegion(cities: readonly City[], region: DestinationArea): RegionSummary {
-  const inRegion = citiesForRegion(cities, region, undefined);
-  const costs = inRegion.map(cityTripCost).filter((cost) => cost !== null);
+  const inRegion = citiesForRegion(cities, region);
   return {
     area: region,
     cityCount: inRegion.length,
     routeCount: inRegion.reduce((sum, city) => sum + city.routeIds.length, 0),
-    fromAmount: costs.length === 0 ? null : Math.min(...costs),
   };
-}
-
-/** The region's cities within the budget, cheapest first. */
-export function citiesForRegion(
-  cities: readonly City[],
-  region: RegionChoice,
-  budget: BudgetLimit,
-): City[] {
-  const areas = region === 'all' ? DESTINATION_AREAS : regionAreas(region);
-  return cities
-    .filter((city) => areas.includes(city.destinationArea) && fitsBudget(city, budget))
-    .sort((a, b) => (cityTripCost(a) ?? Infinity) - (cityTripCost(b) ?? Infinity));
 }
 
 export type RegionSearch = {
   cities: City[];
-  /** Why these are not simply the region's cities within the budget, if they are not. */
-  instead: 'over-budget' | 'elsewhere' | null;
+  /** The region has no city yet, so these are cities elsewhere. */
+  isElsewhere: boolean;
 };
 
-/**
- * What to show for a region, cheapest first and never empty while there are cities: those
- * within the budget, else the region's others, else (no city there yet) cities elsewhere.
- */
-export function searchRegion(
-  cities: readonly City[],
-  region: RegionChoice,
-  budget: BudgetLimit,
-): RegionSearch {
-  const fitting = citiesForRegion(cities, region, budget);
-  if (fitting.length > 0) {
-    return { cities: fitting, instead: null };
-  }
-  const inRegion = citiesForRegion(cities, region, undefined);
-  if (inRegion.length > 0) {
-    return { cities: inRegion, instead: 'over-budget' };
-  }
-  const byCost = [...cities].sort(
-    (a, b) => (cityTripCost(a) ?? Infinity) - (cityTripCost(b) ?? Infinity),
-  );
-  const affordable = byCost.filter((city) => fitsBudget(city, budget));
-  return { cities: affordable.length > 0 ? affordable : byCost, instead: 'elsewhere' };
-}
-
-/** Reads a `?budget=` link parameter: a whole positive number, or no limit. */
-export function parseBudgetParam(value: string): number | undefined {
-  const amount = Number(value);
-  return value !== '' && Number.isInteger(amount) && amount > 0 ? amount : undefined;
+/** What to show for a region; never empty while there are cities anywhere. */
+export function searchRegion(cities: readonly City[], region: RegionChoice): RegionSearch {
+  const inRegion = citiesForRegion(cities, region);
+  return inRegion.length > 0
+    ? { cities: inRegion, isElsewhere: false }
+    : { cities: byName(cities), isElsewhere: true };
 }

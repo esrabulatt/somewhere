@@ -4,13 +4,8 @@ import { useRouter } from 'expo-router';
 import { useTranslation } from 'react-i18next';
 
 import { useCity } from '@/features/cities';
-import {
-  BudgetSummary,
-  DayPlan,
-  PackingChecklist,
-  plannedStops,
-  useTripPlan,
-} from '@/features/planner';
+import { DayPlan, PackingChecklist, plannedStops, useTripPlan } from '@/features/planner';
+import { TravelNote } from '@/features/travel';
 import { ROUTES } from '@/shared/constants';
 import {
   Button,
@@ -58,17 +53,6 @@ function JourneyPlan({ city }: { city: City }) {
   return (
     <ScrollView contentContainerStyle={styles.content}>
       <JourneyHero city={city} plan={plan} onPress={openCity} />
-      <Section title={t('journey.budgetTitle')}>
-        <Card>
-          {plan.cost === null ? (
-            <Text variant="bodySmall" color="secondary">
-              {t('planner.budget.unknown')}
-            </Text>
-          ) : (
-            <BudgetSummary cost={plan.cost} fit={plan.fit} />
-          )}
-        </Card>
-      </Section>
       {plan.itinerary.length > 0 && (
         <Section title={t('journey.planTitle')}>
           <Text variant="bodySmall" color="secondary">
@@ -79,6 +63,7 @@ function JourneyPlan({ city }: { city: City }) {
               <DayPlan key={day.dayNumber} day={day} />
             ))}
           </View>
+          <TravelNote />
         </Section>
       )}
       <Section title={t('journey.packingTitle')}>
@@ -117,7 +102,7 @@ function JourneyCity({ cityId }: { cityId: string }) {
   );
 }
 
-/** My Journey tab: the plan the user added, its budget and how packing is going. */
+/** My Journey tab: the plan the user added and how packing is going. */
 export function JourneyScreen() {
   const cityId = useJourneyStore((state) => state.activeCityId);
   return (

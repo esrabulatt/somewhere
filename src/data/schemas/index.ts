@@ -1,9 +1,18 @@
-export { citySchema } from './city.schema';
-export type { City, CityInput, DayRange, Dish, Stay, TripCost } from './city.schema';
+export { citySchema, DISH_KINDS } from './city.schema';
+export type {
+  City,
+  CityInput,
+  DayRange,
+  Dish,
+  DishKind,
+  Restaurant,
+  RestaurantInput,
+  RestaurantKind,
+  Stay,
+} from './city.schema';
 export {
   contentKeySchema,
   coordinatesSchema,
-  currencySchema,
   DESTINATION_AREAS,
   destinationAreaSchema,
   idSchema,
@@ -18,8 +27,8 @@ export {
 } from './common.schema';
 export type {
   Coordinates,
-  Currency,
   DestinationArea,
+  PlaceAccess,
   Season,
   TransportMode,
   TravelerType,
@@ -27,15 +36,14 @@ export type {
 } from './common.schema';
 export { datasetSchema } from './dataset.schema';
 export type { Dataset, DatasetInput } from './dataset.schema';
-export { experienceSchema, PRICE_LEVELS } from './experience.schema';
-export type { Experience, ExperienceInput, PriceLevel } from './experience.schema';
+export { experienceSchema } from './experience.schema';
+export type { Experience, ExperienceInput } from './experience.schema';
 export type { DataIssue } from './issues';
 export { routeDaySchema, routeSchema, routeStopSchema } from './route.schema';
 export type { Route, RouteDay, RouteInput, RouteStop, RouteStopInput } from './route.schema';
 export { vibeSchema } from './vibe.schema';
 export type { Vibe, VibeId, VibeInput } from './vibe.schema';
 export {
-  MAX_BUDGET_AMOUNT,
   MAX_TRIP_DAYS,
   recommendationRequestSchema,
   travelPreferencesSchema,

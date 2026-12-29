@@ -33,11 +33,11 @@ async function openHome() {
 }
 
 describe('home: the globe', () => {
-  it('opens on the title and the globe, without the budget or the next step', async () => {
+  it('opens on the title and the globe, without prices or the next step', async () => {
     await openHome();
     expect(screen.getByRole('header', { name: 'Bir sonraki hikâyen nerede?' })).toBeOnTheScreen();
     expect(screen.getByTestId('globe-stage')).toBeOnTheScreen();
-    expect(screen.queryByText(/bütçe/i)).toBeNull();
+    expect(screen.queryByText(/bütçe|₺/i)).toBeNull();
     expect(screen.queryByTestId('vibes-continue')).toBeNull();
   });
 
@@ -78,7 +78,7 @@ describe('home: the globe', () => {
     await openHome();
     await fireEvent.press(screen.getByTestId('globe-region-domestic'));
     expect(screen).toHavePathname('/region/domestic');
-    expect(await screen.findByTestId('region-city-safranbolu')).toBeOnTheScreen();
+    expect(await screen.findByTestId('region-city-amasra')).toBeOnTheScreen();
     expect(filters().areas).toEqual(['domestic']);
 
     await fireEvent.press(screen.getByRole('button', { name: 'Geri' }));
@@ -115,7 +115,6 @@ describe('home: the globe', () => {
     expect(
       within(callout).getByText(new RegExp(`^\\d+ rota · ${inEurope.length} şehir$`)),
     ).toBeOnTheScreen();
-    expect(within(callout).getByText(/^Kişi başı ₺[\d.]+'den başlayan$/)).toBeOnTheScreen();
 
     await fireEvent.press(within(callout).getByTestId('globe-explore'));
     expect(screen).toHavePathname('/region/europe');

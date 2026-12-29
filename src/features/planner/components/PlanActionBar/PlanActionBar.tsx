@@ -8,7 +8,7 @@ import { useTranslation } from 'react-i18next';
 import { useContentTranslation } from '@/lib';
 import { ROUTES } from '@/shared/constants';
 import { ActionBar, Button, IconButton } from '@/shared/ui';
-import { formatMoney, haptics, openInMaps, shareText } from '@/shared/utils';
+import { haptics, openInMaps, shareText } from '@/shared/utils';
 import { useJourneyStore } from '@/store';
 import { useThemedStyles } from '@/theme';
 
@@ -23,7 +23,7 @@ const COPIED_NOTICE_MS = 2000;
 
 /** Pinned under the city page: add the plan to My Journey, see the city on a map, share it. */
 export function PlanActionBar({ city, plan }: { city: City; plan: TripPlan }) {
-  const { t, i18n } = useTranslation();
+  const { t } = useTranslation();
   const tc = useContentTranslation();
   const router = useRouter();
   const styles = useThemedStyles(makeStyles);
@@ -48,8 +48,7 @@ export function PlanActionBar({ city, plan }: { city: City; plan: TripPlan }) {
   };
 
   const share = async () => {
-    const money = (amount: number) => formatMoney(amount, i18n.language);
-    const message = planShareText({ city, plan, t, tc, money });
+    const message = planShareText({ city, plan, t, tc });
     const outcome = await shareText(t('planner.share.title', { city: city.name }), message);
     setIsCopied(outcome === 'copied');
   };

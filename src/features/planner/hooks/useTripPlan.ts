@@ -4,15 +4,11 @@ import { selectDraft, useJourneyStore, useSelectionStore } from '@/store';
 
 import {
   addableStops,
-  availableTransports,
-  budgetFit,
   buildItinerary,
   buildTripDays,
-  calculateTripCost,
   packingItems,
   packingSeason,
   removedStops,
-  resolveTripOptions,
 } from '../engine';
 import { usePlanEditor } from './usePlanEditor';
 
@@ -25,7 +21,6 @@ import type { City } from '@/data';
  */
 export function useTripPlan(city: City) {
   const preferences = useSelectionStore((state) => state.preferences);
-  const budget = useSelectionStore((state) => state.filters.budgetAmount);
   const draft = useJourneyStore((state) => selectDraft(state, city.id));
   const isActive = useJourneyStore((state) => state.activeCityId === city.id);
   const routesQuery = useCityRoutes(city.id);
@@ -37,16 +32,9 @@ export function useTripPlan(city: City) {
   const itinerary = buildItinerary(days, draft, routes);
   const addable = addableStops(days, routes, itinerary);
   const editorFor = usePlanEditor(city.id, route?.id, addable);
-  const options = resolveTripOptions(city, preferences, draft.options);
-  const cost = calculateTripCost(city, options, length);
   const season = packingSeason(city, preferences.season, new Date());
   return {
     isActive,
-    options,
-    transports: availableTransports(city),
-    cost,
-    budget,
-    fit: cost === null ? budgetFit(0, undefined) : budgetFit(cost.perPerson, budget),
     routes,
     route,
     isRouteLoading: routesQuery.isPending,
