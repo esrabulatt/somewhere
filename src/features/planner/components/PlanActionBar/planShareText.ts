@@ -30,7 +30,8 @@ export function planShareText({ city, plan, t, tc, money }: ShareTextInput): str
     }),
   );
   for (const day of itinerary) {
-    lines.push('', t('planner.itinerary.day', { day: day.dayNumber, title: tc(day.titleKey) }));
+    const title = day.titleKey === null ? t('planner.itinerary.freeDay') : tc(day.titleKey);
+    lines.push('', t('planner.itinerary.day', { day: day.dayNumber, title }));
     for (const { part, stops } of day.parts) {
       if (stops.length > 0) {
         const names = stops.map((stop) =>

@@ -58,6 +58,14 @@ export function Itinerary({ cityId, plan }: { cityId: string; plan: TripPlan }) 
           ))}
         </View>
       )}
+      {plan.isExtended && (
+        <Text variant="bodySmall" color="secondary">
+          {t('planner.itinerary.extended', {
+            count: itinerary.length,
+            routeDays: route.durationDays,
+          })}
+        </Text>
+      )}
       <Button
         variant="secondary"
         icon={isEditing ? 'checkmark' : 'create-outline'}

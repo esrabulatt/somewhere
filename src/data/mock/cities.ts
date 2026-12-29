@@ -157,7 +157,7 @@ export const cities: CityInput[] = [
     },
     tripCost: mockTripCost(1500, 2500),
     bestSeasons: ['spring', 'autumn', 'winter'],
-    recommendedDays: { min: 1, max: 2 },
+    recommendedDays: { min: 2, max: 3 },
     suitableFor: ['solo', 'couple', 'family'],
     travelStyles: ['relaxed', 'balanced'],
     transportModes: ['car', 'bus'],

@@ -29,7 +29,10 @@ export function DayPlan({ day, editor }: DayPlanProps) {
     <Card>
       <View style={styles.day}>
         <Text variant="h3" accessibilityRole="header">
-          {t('planner.itinerary.day', { day: day.dayNumber, title: tc(day.titleKey) })}
+          {t('planner.itinerary.day', {
+            day: day.dayNumber,
+            title: day.titleKey === null ? t('planner.itinerary.freeDay') : tc(day.titleKey),
+          })}
         </Text>
         {day.parts.map(({ part, stops: partStops }) => (
           <View key={part} style={styles.part}>

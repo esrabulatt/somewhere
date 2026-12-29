@@ -7,6 +7,7 @@ import {
   availableTransports,
   budgetFit,
   buildItinerary,
+  buildTripDays,
   calculateTripCost,
   packingItems,
   packingSeason,
@@ -31,11 +32,13 @@ export function useTripPlan(city: City) {
   const routes = routesQuery.data ?? [];
   const route = routes.find((item) => item.id === draft.routeId) ?? routes[0];
   const otherRoutes = routes.filter((item) => item !== route);
-  const itinerary = route === undefined ? [] : buildItinerary(route, draft, otherRoutes);
-  const addable = route === undefined ? [] : addableStops(route, otherRoutes, itinerary);
+  const length = tripDays(city, preferences);
+  const days = route === undefined ? [] : buildTripDays(route, otherRoutes, length, draft.dayOrder);
+  const itinerary = buildItinerary(days, draft, routes);
+  const addable = addableStops(days, routes, itinerary);
   const editorFor = usePlanEditor(city.id, route?.id, addable);
   const options = resolveTripOptions(city, preferences, draft.options);
-  const cost = calculateTripCost(city, options, tripDays(city, preferences));
+  const cost = calculateTripCost(city, options, length);
   const season = packingSeason(city, preferences.season, new Date());
   return {
     isActive,
@@ -48,8 +51,10 @@ export function useTripPlan(city: City) {
     route,
     isRouteLoading: routesQuery.isPending,
     itinerary,
+    /** Whether days of other routes or free days follow the chosen route. */
+    isExtended: route !== undefined && days.length > route.days.length,
     editorFor,
-    removed: route === undefined ? [] : removedStops(route, draft.removedStopIds),
+    removed: removedStops(days, draft.removedStopIds),
     season,
     packing: packingItems(city, season),
     packedItemIds: draft.packedItemIds,

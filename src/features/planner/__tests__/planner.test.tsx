@@ -117,6 +117,31 @@ describe('trip plan', () => {
     expect(screen.getByRole('button', { name })).toBeOnTheScreen();
   });
 
+  it.each([
+    [undefined, 5],
+    [2, 2],
+    [7, 7],
+  ])('plans as many days as the budget counts (chosen: %s)', async (durationDays, days) => {
+    useSelectionStore.setState({
+      preferences: durationDays === undefined ? {} : { durationDays },
+    });
+    await renderApp('/city/tokyo');
+    expect(await screen.findByText(new RegExp(` · ${days} gün, `))).toBeOnTheScreen();
+    expect(screen.getAllByText(/^\d\. Gün · /)).toHaveLength(days);
+    expect(screen.queryAllByText(/^Gezin \d gün\. /)).toHaveLength(days > 2 ? 1 : 0);
+  });
+
+  it('takes a stop out of a day that comes from another route', async () => {
+    await renderApp('/city/tokyo');
+    await fireEvent.press(await screen.findByTestId('plan-edit'));
+    const remove = firstOf(screen.getAllByTestId(/^plan-remove-tokyo-/));
+    const key = String(remove.props['testID']).replace('plan-remove-', '');
+    await fireEvent.press(remove);
+    expect(screen.queryByTestId(`plan-stop-${key}`)).toBeNull();
+    await fireEvent.press(screen.getByTestId(`plan-restore-${key}`));
+    expect(screen.getByTestId(`plan-stop-${key}`)).toBeOnTheScreen();
+  });
+
   it('ticks off the packing list', async () => {
     await renderApp('/city/kapadokya');
     await fireEvent.press(await screen.findByTestId('plan-tab-packing'));

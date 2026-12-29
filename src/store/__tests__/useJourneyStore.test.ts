@@ -103,4 +103,11 @@ describe('useJourneyStore', () => {
     await rehydrateFrom({ activeCityId: 'kas', drafts: { kas: { options: { travelers: 9 } } } });
     expect(useJourneyStore.getState().activeCityId).toBeNull();
   });
+
+  it('keeps a stop of another route that was taken out', async () => {
+    const removedStopIds = ['kas-other/d1-s1'];
+    useJourneyStore.getState().toggleStop('kas', 'kas-coast', 'kas-other/d1-s1');
+    await rehydrateFrom({ activeCityId: null, drafts: { kas: draft('kas') } });
+    expect(draft('kas')).toMatchObject({ removedStopIds });
+  });
 });

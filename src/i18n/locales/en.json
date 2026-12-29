@@ -491,6 +491,9 @@
         "evening": "Evening"
       },
       "free": "Free time",
+      "freeDay": "Free day",
+      "extended_one": "Your trip is {{count}} days long. The route you picked covers {{routeDays}}; the city’s other stops fill the rest.",
+      "extended_other": "Your trip is {{count}} days long. The route you picked covers {{routeDays}}; the city’s other stops fill the rest.",
       "remove": "Remove {{name}} from the plan",
       "restore": "Put {{name}} back in the plan",
       "removedTitle": "Taken out of the plan",

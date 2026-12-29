@@ -491,6 +491,9 @@
         "evening": "Akşam"
       },
       "free": "Serbest zaman",
+      "freeDay": "Serbest gün",
+      "extended_one": "Gezin {{count}} gün. Seçtiğin rota {{routeDays}} günlük; kalan günleri şehrin diğer duraklarıyla doldurduk.",
+      "extended_other": "Gezin {{count}} gün. Seçtiğin rota {{routeDays}} günlük; kalan günleri şehrin diğer duraklarıyla doldurduk.",
       "remove": "{{name}} durağını plandan çıkar",
       "restore": "{{name}} durağını plana geri ekle",
       "removedTitle": "Plandan çıkardıkların",

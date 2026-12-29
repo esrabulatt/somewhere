@@ -24,8 +24,11 @@ const tripDraftSchema = z.object({
   options: tripOptionsSchema.partial(),
   /** The route the day plan follows; null means the city's first route. */
   routeId: idSchema.nullable(),
-  /** Stops taken out of the plan; always stops of `routeId`, which is set once any is. */
-  removedStopIds: z.array(idSchema),
+  /**
+   * Stops taken out of the plan that follows `routeId`, which is set once any is. A stop of
+   * another route, on a later day of a longer trip, is kept as `route/stop`.
+   */
+  removedStopIds: z.array(z.string()),
   /** Stops in the user's order, per day number, for days they reordered or added to. */
   dayOrder: z.record(z.string(), z.array(z.string())).default({}),
   /** Packing list items ticked off. */
