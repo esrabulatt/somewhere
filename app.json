@@ -4,7 +4,7 @@
     "slug": "somewhere",
     "version": "1.0.0",
     "orientation": "portrait",
-    "icon": "./assets/icon.png",
+    "icon": "./assets/simge/icon.png",
     "userInterfaceStyle": "automatic",
     "ios": {
       "supportsTablet": true,
@@ -13,9 +13,9 @@
     "android": {
       "adaptiveIcon": {
         "backgroundColor": "#1F4E5A",
-        "foregroundImage": "./assets/android-icon-foreground.png",
-        "backgroundImage": "./assets/android-icon-background.png",
-        "monochromeImage": "./assets/android-icon-monochrome.png"
+        "foregroundImage": "./assets/simge/android-icon-foreground.png",
+        "backgroundImage": "./assets/simge/android-icon-background.png",
+        "monochromeImage": "./assets/simge/android-icon-monochrome.png"
       },
       "predictiveBackGestureEnabled": false,
       "package": "com.enesakmehmet.gezirotam"
@@ -31,7 +31,7 @@
       [
         "expo-splash-screen",
         {
-          "image": "./assets/splash-icon-dark.png",
+          "image": "./assets/simge/splash-icon.png",
           "imageWidth": 200,
           "resizeMode": "contain",
           "backgroundColor": "#080D17"
