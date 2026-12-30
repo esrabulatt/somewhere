@@ -29,7 +29,7 @@ type FavoritesState = {
 
 const EMPTY: FavoriteIds = { city: [], route: [], experience: [] };
 
-/** Saved cities, routes and experiences, kept on the device (no account in the MVP). */
+/** Saved cities, routes and experiences, kept on the device. */
 export const useFavoritesStore = create<FavoritesState>()(
   persist(
     (set, get) => ({

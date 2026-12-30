@@ -32,6 +32,8 @@ export function makeStyles(theme: Theme) {
       alignItems: 'center',
       justifyContent: 'space-between',
     },
+    brand: { flexShrink: 1 },
+    topBarActions: { flexDirection: 'row', alignItems: 'center', gap: spacing.xs },
     menu: {
       width: sizes.touchTarget,
       height: sizes.touchTarget,

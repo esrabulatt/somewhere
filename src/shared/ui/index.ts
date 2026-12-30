@@ -44,5 +44,3 @@ export { Skeleton } from './Skeleton';
 export type { SkeletonProps } from './Skeleton';
 export { Text } from './Text';
 export type { TextColor, TextProps } from './Text';
-export { TextField } from './TextField';
-export type { TextFieldProps } from './TextField';

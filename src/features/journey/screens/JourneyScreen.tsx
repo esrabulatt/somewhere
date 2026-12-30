@@ -53,6 +53,9 @@ function JourneyPlan({ city }: { city: City }) {
   return (
     <ScrollView contentContainerStyle={styles.content}>
       <JourneyHero city={city} plan={plan} onPress={openCity} />
+      <Text variant="caption" color="secondary" testID="journey-offline">
+        {t('journey.offline')}
+      </Text>
       {plan.itinerary.length > 0 && (
         <Section title={t('journey.planTitle')}>
           <Text variant="bodySmall" color="secondary">

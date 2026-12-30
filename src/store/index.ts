@@ -1,6 +1,4 @@
 export { zustandStorage } from './storage';
-export { useAccountStore } from './useAccountStore';
-export type { Account } from './useAccountStore';
 export {
   FAVORITE_KINDS,
   useFavoritesStore,

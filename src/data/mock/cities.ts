@@ -1,5 +1,6 @@
 import { city } from './cityBuilder';
 import { at, BLURHASH } from './helpers';
+import { moreCities } from './moreCities';
 import { worldCities } from './worldCities';
 
 import type { CityInput } from '@/data/schemas';
@@ -507,4 +508,5 @@ export const cities: CityInput[] = [
     routeIds: ['tbilisi-old-quarter-days', 'tbilisi-mtskheta-and-views', 'tbilisi-kakheti-wine'],
   }),
   ...worldCities,
+  ...moreCities,
 ];

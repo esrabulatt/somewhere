@@ -6,10 +6,9 @@ export const ROUTES = {
   saved: '/saved',
   journey: '/journey',
   profile: '/profile',
-  signUp: '/sign-up',
-  signIn: '/sign-in',
-  forgotPassword: '/forgot-password',
   preferences: '/preferences',
+  /** Finds a city by name. */
+  search: '/search',
   /** Step 2 of the search: where to go. */
   trip: '/trip',
   city: (cityId: string) => `/city/${encodeURIComponent(cityId)}`,

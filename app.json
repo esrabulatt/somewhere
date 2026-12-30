@@ -1,6 +1,6 @@
 {
   "expo": {
-    "name": "Somewhere",
+    "name": "Gezi Rotam",
     "slug": "somewhere",
     "version": "1.0.0",
     "orientation": "portrait",
@@ -8,7 +8,7 @@
     "userInterfaceStyle": "automatic",
     "ios": {
       "supportsTablet": true,
-      "bundleIdentifier": "com.somewhere.app"
+      "bundleIdentifier": "com.enesakmehmet.gezirotam"
     },
     "android": {
       "adaptiveIcon": {
@@ -18,7 +18,7 @@
         "monochromeImage": "./assets/android-icon-monochrome.png"
       },
       "predictiveBackGestureEnabled": false,
-      "package": "com.somewhere.app"
+      "package": "com.enesakmehmet.gezirotam"
     },
     "web": {
       "favicon": "./assets/favicon.png"
@@ -38,13 +38,7 @@
         }
       ],
       "expo-image",
-      "expo-asset",
-      [
-        "expo-secure-store",
-        {
-          "faceIDPermission": false
-        }
-      ]
+      "expo-asset"
     ],
     "scheme": "somewhere",
     "backgroundColor": "#080D17",

@@ -3,7 +3,6 @@ import { ScrollView } from 'react-native';
 import Constants from 'expo-constants';
 import { useTranslation } from 'react-i18next';
 
-import { AccountCard } from '@/features/account';
 import { SUPPORTED_LANGUAGES } from '@/shared/constants';
 import { Screen, Text } from '@/shared/ui';
 import { useSettingsStore } from '@/store';
@@ -17,7 +16,7 @@ import { makeStyles } from './ProfileScreen.styles';
 const SYSTEM = 'system';
 const LANGUAGE_OPTIONS = [SYSTEM, ...SUPPORTED_LANGUAGES] as const;
 
-/** Profile tab: language, theme and local data, with the optional account on top. */
+/** Profile tab: language, theme and local data. */
 export function ProfileScreen() {
   const { t } = useTranslation();
   const styles = useThemedStyles(makeStyles);
@@ -33,7 +32,6 @@ export function ProfileScreen() {
         <Text variant="h1" accessibilityRole="header">
           {t('profile.title')}
         </Text>
-        <AccountCard />
         <SettingGroup
           title={t('profile.language')}
           options={LANGUAGE_OPTIONS}

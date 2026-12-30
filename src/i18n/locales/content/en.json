@@ -2888,6 +2888,594 @@
           "description": "The well-known name for candied chestnuts."
         }
       }
+    },
+    "porto": {
+      "summary": "Colourful houses stepping down to the river, tiled churches and port cellars on the far bank.",
+      "stays": {
+        "ribeira": {
+          "name": "Ribeira",
+          "concept": "The old quarter by the river, all narrow lanes."
+        },
+        "cedofeita": {
+          "name": "Cedofeita",
+          "concept": "A calmer, local area of galleries and small cafés."
+        }
+      },
+      "dishes": {
+        "francesinha": {
+          "name": "Francesinha",
+          "description": "A towering meat sandwich under melted cheese and spicy beer sauce."
+        },
+        "caldo-verde": {
+          "name": "Caldo verde",
+          "description": "Soup of finely cut greens, potato and chouriço."
+        },
+        "tripas": {
+          "name": "Porto-style tripe",
+          "description": "Stewed with beans; it gave locals the nickname “tripeiros”."
+        },
+        "port": {
+          "name": "Port wine",
+          "description": "From the Douro vineyards, aged in the cellars of Gaia."
+        },
+        "super-bock": {
+          "name": "Super Bock",
+          "description": "The city’s own beer, always beside a francesinha."
+        }
+      },
+      "restaurants": {
+        "majestic": {
+          "area": "Rua de Santa Catarina",
+          "description": "Known for its mirrored room from 1921."
+        },
+        "santiago": {
+          "area": "Baixa",
+          "description": "One of the first names for francesinha."
+        },
+        "guedes": {
+          "area": "Praça dos Poveiros",
+          "description": "Roast pork sandwiches with sheep’s cheese."
+        }
+      }
+    },
+    "florence": {
+      "summary": "Where the Renaissance began: a tiled dome, sculptures and sunsets from the hill.",
+      "stays": {
+        "santa-croce": {
+          "name": "Santa Croce",
+          "concept": "Walkable to everything and lively at night."
+        },
+        "oltrarno": {
+          "name": "Oltrarno",
+          "concept": "Across the river: craft workshops and wine bars."
+        }
+      },
+      "dishes": {
+        "bistecca": {
+          "name": "Bistecca alla fiorentina",
+          "description": "A thick T-bone, rare from the coals and sold by weight."
+        },
+        "lampredotto": {
+          "name": "Lampredotto",
+          "description": "A tripe sandwich with green sauce, a street-cart classic."
+        },
+        "ribollita": {
+          "name": "Ribollita",
+          "description": "A thick soup of bread, beans and black kale."
+        },
+        "chianti": {
+          "name": "Chianti",
+          "description": "Red wine from the hills just south of the city."
+        },
+        "negroni": {
+          "name": "Negroni",
+          "description": "A bitter cocktail said to have been born here in 1919."
+        }
+      },
+      "restaurants": {
+        "antico-vinaio": {
+          "area": "Via dei Neri",
+          "description": "Huge sandwiches on schiacciata bread."
+        },
+        "mario": {
+          "area": "San Lorenzo",
+          "description": "Lunch since 1953 at shared tables."
+        },
+        "vivoli": {
+          "area": "Santa Croce",
+          "description": "One of the city’s oldest gelato shops."
+        }
+      }
+    },
+    "seville": {
+      "summary": "Orange-tree courtyards, a Moorish palace and flamenco into the night.",
+      "stays": {
+        "santa-cruz": {
+          "name": "Santa Cruz",
+          "concept": "White houses and tight lanes beside the Alcázar."
+        },
+        "triana": {
+          "name": "Triana",
+          "concept": "Across the river, the quarter of potters and flamenco."
+        }
+      },
+      "dishes": {
+        "salmorejo": {
+          "name": "Salmorejo",
+          "description": "Thicker than gazpacho: cold tomato cream with egg and ham."
+        },
+        "espinacas": {
+          "name": "Spinach with chickpeas",
+          "description": "A Seville tapa with cumin and garlic."
+        },
+        "pescaito": {
+          "name": "Pescaíto frito",
+          "description": "Small fish floured and fried crisp."
+        },
+        "tinto-de-verano": {
+          "name": "Tinto de verano",
+          "description": "Red wine and soda, what locals drink instead of sangria."
+        },
+        "manzanilla": {
+          "name": "Manzanilla",
+          "description": "A dry sherry from Sanlúcar, served cold."
+        }
+      },
+      "restaurants": {
+        "rinconcillo": {
+          "area": "Calle Gerona",
+          "description": "Open since 1670; the bill is chalked on the bar."
+        },
+        "morales": {
+          "area": "El Arenal",
+          "description": "Tapas among giant wine jars."
+        },
+        "santa-cruz": {
+          "area": "Santa Cruz",
+          "description": "A busy, stand-up tapas bar."
+        }
+      }
+    },
+    "nice": {
+      "summary": "A turquoise bay, a palm-lined promenade and clifftop villages half an hour away.",
+      "stays": {
+        "old-town": {
+          "name": "Vieux Nice",
+          "concept": "Ochre houses, the market and the sea two minutes away."
+        },
+        "port": {
+          "name": "The port",
+          "concept": "Antique shops and fish restaurants, calmer than the old town."
+        }
+      },
+      "dishes": {
+        "socca": {
+          "name": "Socca",
+          "description": "A thin chickpea pancake from a wood oven."
+        },
+        "pissaladiere": {
+          "name": "Pissaladière",
+          "description": "Dough with caramelised onion, anchovy and olives."
+        },
+        "pan-bagnat": {
+          "name": "Pan bagnat",
+          "description": "A niçoise salad in a bun, soaked in olive oil."
+        },
+        "rose": {
+          "name": "Provence rosé",
+          "description": "Pale pink and ice cold, made for lunch."
+        },
+        "pastis": {
+          "name": "Pastis",
+          "description": "An aniseed aperitif that clouds with water."
+        }
+      },
+      "restaurants": {
+        "pipo": {
+          "area": "The port",
+          "description": "Socca from a wood oven since 1923."
+        },
+        "fenocchio": {
+          "area": "Place Rossetti",
+          "description": "Dozens of ice creams, from tomato to lavender."
+        },
+        "merenda": {
+          "area": "Vieux Nice",
+          "description": "Classic Niçois cooking in a tiny room."
+        }
+      }
+    },
+    "athens": {
+      "summary": "The Acropolis above; tavernas, street art and late bars below.",
+      "stays": {
+        "plaka": {
+          "name": "Plaka",
+          "concept": "Neoclassical houses at the foot of the Acropolis."
+        },
+        "koukaki": {
+          "name": "Koukaki",
+          "concept": "Near the museum, still a real neighbourhood."
+        }
+      },
+      "dishes": {
+        "souvlaki": {
+          "name": "Souvlaki",
+          "description": "Grilled skewers with pita, tomato and tzatziki."
+        },
+        "koulouri": {
+          "name": "Koulouri",
+          "description": "A sesame bread ring from the street, for breakfast."
+        },
+        "moussaka": {
+          "name": "Moussaka",
+          "description": "Layers of aubergine, mince and thick béchamel."
+        },
+        "freddo": {
+          "name": "Freddo cappuccino",
+          "description": "Iced espresso under cold milk foam."
+        },
+        "ouzo": {
+          "name": "Ouzo",
+          "description": "Aniseed spirit, sipped slowly with small plates."
+        }
+      },
+      "restaurants": {
+        "diporto": {
+          "area": "Varvakios Market",
+          "description": "A basement taverna with no sign and no menu."
+        },
+        "krinos": {
+          "area": "Aiolou Street",
+          "description": "Loukoumades since 1923."
+        },
+        "brettos": {
+          "area": "Plaka",
+          "description": "An old distillery with a wall of coloured bottles."
+        }
+      }
+    },
+    "mostar": {
+      "summary": "A stone arch over an emerald river, with waterfalls and stone villages around.",
+      "stays": {
+        "old-town": {
+          "name": "The old town",
+          "concept": "Stone houses on both sides of the bridge."
+        },
+        "blagaj": {
+          "name": "Blagaj",
+          "concept": "Quiet and green, by the source of the Buna."
+        }
+      },
+      "dishes": {
+        "cevapi": {
+          "name": "Ćevapi",
+          "description": "Grilled minced meat in flatbread with raw onion."
+        },
+        "japrak": {
+          "name": "Japrak",
+          "description": "Small vine leaves stuffed with meat and rice."
+        },
+        "trout": {
+          "name": "Buna trout",
+          "description": "Grilled right beside the spring."
+        },
+        "coffee": {
+          "name": "Bosnian coffee",
+          "description": "Comes in a copper pot with Turkish delight."
+        },
+        "zilavka": {
+          "name": "Žilavka",
+          "description": "White wine from Herzegovina’s stony vineyards."
+        }
+      },
+      "restaurants": {
+        "sadrvan": {
+          "area": "The old town",
+          "description": "Herzegovinian dishes in a leafy courtyard."
+        },
+        "hindin-han": {
+          "area": "By the Radobolja",
+          "description": "The feel of an old mill by the stream."
+        },
+        "tima-irma": {
+          "area": "Kujundžiluk",
+          "description": "Big grill plates and a short queue."
+        }
+      }
+    },
+    "edinburgh": {
+      "summary": "A castle on volcanic rock, medieval lanes and a mountain in the middle of town.",
+      "stays": {
+        "old-town": {
+          "name": "Old Town",
+          "concept": "Stone buildings and passages around the Royal Mile."
+        },
+        "stockbridge": {
+          "name": "Stockbridge",
+          "concept": "Village-like, with a market on Sundays."
+        }
+      },
+      "dishes": {
+        "haggis": {
+          "name": "Haggis",
+          "description": "Spiced offal and oats with turnip and potato."
+        },
+        "cullen-skink": {
+          "name": "Cullen skink",
+          "description": "A creamy soup of smoked haddock and potato."
+        },
+        "shortbread": {
+          "name": "Shortbread",
+          "description": "Buttery biscuits that crumble in the mouth."
+        },
+        "whisky": {
+          "name": "Scotch whisky",
+          "description": "It changes region by region; small glass, no hurry."
+        },
+        "irn-bru": {
+          "name": "Irn-Bru",
+          "description": "The bright orange soda Scots swear by."
+        }
+      },
+      "restaurants": {
+        "sheep-heid": {
+          "area": "Duddingston",
+          "description": "Behind Arthur’s Seat, one of the city’s oldest pubs."
+        },
+        "witchery": {
+          "area": "Royal Mile",
+          "description": "Candlelit dinners at the castle gate."
+        },
+        "marys": {
+          "area": "Grassmarket",
+          "description": "Gelato with a view of the castle."
+        }
+      }
+    },
+    "osaka": {
+      "summary": "A neon canal, street food and the best jokers in Japan.",
+      "stays": {
+        "namba": {
+          "name": "Namba",
+          "concept": "Walkable to Dōtonbori and busy at night."
+        },
+        "nakazakicho": {
+          "name": "Nakazakichō",
+          "concept": "Cafés in old houses next to Umeda."
+        }
+      },
+      "dishes": {
+        "takoyaki": {
+          "name": "Takoyaki",
+          "description": "Octopus balls, crisp outside and molten inside."
+        },
+        "okonomiyaki": {
+          "name": "Okonomiyaki",
+          "description": "A thick cabbage pancake cooked on the griddle in front of you."
+        },
+        "kushikatsu": {
+          "name": "Kushikatsu",
+          "description": "Breaded, fried skewers; never dip twice in the shared sauce."
+        },
+        "mixed-juice": {
+          "name": "Mix juice",
+          "description": "An old coffee-shop drink of banana, mandarin and milk."
+        },
+        "highball": {
+          "name": "Highball",
+          "description": "Whisky, soda and plenty of ice."
+        }
+      },
+      "restaurants": {
+        "mizuno": {
+          "area": "Dōtonbori",
+          "description": "Okonomiyaki since 1945."
+        },
+        "daruma": {
+          "area": "Shinsekai",
+          "description": "The best-known name for kushikatsu."
+        },
+        "kani-doraku": {
+          "area": "Dōtonbori",
+          "description": "Known by the giant moving crab over the door."
+        }
+      }
+    },
+    "chiang-mai": {
+      "summary": "Golden temples inside a moated old city, with forested mountains right behind.",
+      "stays": {
+        "old-city": {
+          "name": "The old city",
+          "concept": "Small hotels inside the walls and a temple on every corner."
+        },
+        "nimman": {
+          "name": "Nimman",
+          "concept": "Cafés, design shops and a young crowd."
+        }
+      },
+      "dishes": {
+        "khao-soi": {
+          "name": "Khao soi",
+          "description": "Coconut curry noodles topped with crispy ones."
+        },
+        "nam-phrik-num": {
+          "name": "Nam phrik num",
+          "description": "A dip of charred green chillies, eaten with pork crackling."
+        },
+        "mango-sticky-rice": {
+          "name": "Mango sticky rice",
+          "description": "Rice in coconut milk with ripe mango."
+        },
+        "thai-tea": {
+          "name": "Thai tea",
+          "description": "Orange, milky and iced."
+        },
+        "hill-coffee": {
+          "name": "Hill coffee",
+          "description": "Arabica grown in the surrounding hill villages."
+        }
+      },
+      "restaurants": {
+        "khun-yai": {
+          "area": "North of the old city",
+          "description": "A courtyard known for khao soi, open for lunch only."
+        },
+        "huen-phen": {
+          "area": "The old city",
+          "description": "Northern dishes in a house full of antiques."
+        },
+        "ristr8to": {
+          "area": "Nimman",
+          "description": "A coffee bar with prize-winning latte art."
+        }
+      }
+    },
+    "luxor": {
+      "summary": "Tombs of the pharaohs, columns like a forest and sunsets under sail on the Nile.",
+      "stays": {
+        "east-bank": {
+          "name": "The East Bank",
+          "concept": "Walking distance to Luxor Temple."
+        },
+        "west-bank": {
+          "name": "The West Bank",
+          "concept": "Small hotels among the fields, close to the tombs."
+        }
+      },
+      "dishes": {
+        "taameya": {
+          "name": "Ta’ameya",
+          "description": "Egypt’s green falafel, made with broad beans."
+        },
+        "hamam-mahshi": {
+          "name": "Hamam mahshi",
+          "description": "Pigeon stuffed with rice or green wheat."
+        },
+        "fatta": {
+          "name": "Fatta",
+          "description": "Rice, crisp bread and meat with garlic and vinegar."
+        },
+        "karkadeh": {
+          "name": "Karkadeh",
+          "description": "Hibiscus tea, hot or iced."
+        },
+        "sugarcane": {
+          "name": "Sugarcane juice",
+          "description": "Pressed while you watch."
+        }
+      },
+      "restaurants": {
+        "sofra": {
+          "area": "The East Bank",
+          "description": "Egyptian dishes in a 1930s house."
+        },
+        "al-sahaby": {
+          "area": "The souk",
+          "description": "A rooftop overlooking Luxor Temple."
+        }
+      }
+    },
+    "san-francisco": {
+      "summary": "A red bridge in the fog, steep hills and a different kitchen in every neighbourhood.",
+      "stays": {
+        "north-beach": {
+          "name": "North Beach",
+          "concept": "Italian cafés, close to the cable cars and the waterfront."
+        },
+        "mission": {
+          "name": "The Mission",
+          "concept": "Sunny, full of murals and the best place to eat."
+        }
+      },
+      "dishes": {
+        "burrito": {
+          "name": "Mission burrito",
+          "description": "A giant foil-wrapped burrito with rice and beans."
+        },
+        "clam-chowder": {
+          "name": "Clam chowder",
+          "description": "Creamy clam soup, often in a bread bowl."
+        },
+        "dungeness-crab": {
+          "name": "Dungeness crab",
+          "description": "The winter favourite, with butter."
+        },
+        "irish-coffee": {
+          "name": "Irish coffee",
+          "description": "Coffee, whiskey and cream, made famous in America here."
+        },
+        "steam-beer": {
+          "name": "Steam beer",
+          "description": "A local beer style from the Gold Rush years."
+        }
+      },
+      "restaurants": {
+        "taqueria": {
+          "area": "The Mission",
+          "description": "Famous for burritos without rice."
+        },
+        "tartine": {
+          "area": "The Mission",
+          "description": "Sourdough and morning croissants."
+        },
+        "swan": {
+          "area": "Polk Gulch",
+          "description": "Seafood at a single counter since 1912."
+        },
+        "buena-vista": {
+          "area": "Fisherman’s Wharf",
+          "description": "The American home of Irish coffee."
+        }
+      }
+    },
+    "batumi": {
+      "summary": "Bamboo paths by the Black Sea, odd skyscrapers and a rainforest behind.",
+      "stays": {
+        "old-town": {
+          "name": "The old town",
+          "concept": "Low buildings, cafés and five minutes to the shore."
+        },
+        "gonio": {
+          "name": "Gonio",
+          "concept": "Cleaner sea and quiet guesthouses south of the city."
+        }
+      },
+      "dishes": {
+        "adjaruli": {
+          "name": "Adjarian khachapuri",
+          "description": "A boat of cheese bread with egg and butter in the middle."
+        },
+        "borano": {
+          "name": "Borano",
+          "description": "Cheese and potato melted in butter."
+        },
+        "sinori": {
+          "name": "Sinori",
+          "description": "Thin rolled dough with curd cheese and garlic butter."
+        },
+        "tarkhuna": {
+          "name": "Tarragon soda",
+          "description": "Bright green, sweet and herbal."
+        },
+        "sand-coffee": {
+          "name": "Coffee on sand",
+          "description": "Cooked in a small pot at the harbour cafés."
+        }
+      },
+      "restaurants": {
+        "retro": {
+          "area": "The centre",
+          "description": "Known for Adjarian khachapuri."
+        },
+        "laguna": {
+          "area": "The centre",
+          "description": "Where locals go for khachapuri."
+        },
+        "fanfan": {
+          "area": "The old town",
+          "description": "Modern Georgian dishes in a blue and white room."
+        }
+      }
     }
   },
   "experiences": {
@@ -4730,6 +5318,390 @@
         "1": "A wrap is provided; bring your own slippers.",
         "2": "Keep it short if you have heart or blood-pressure problems."
       }
+    },
+    "porto-ribeira": {
+      "title": "A riverside walk in Ribeira",
+      "description": "Colourful fronts, street music and the iron bridge overhead.",
+      "tips": {
+        "1": "Watch the sunset from the bridge’s upper deck.",
+        "2": "The cobbles are steep; wear comfortable shoes."
+      }
+    },
+    "porto-port-cellars": {
+      "title": "A port cellar tour in Gaia",
+      "description": "A cool walk between the barrels, ending with a tasting.",
+      "tips": {
+        "1": "Book ahead at the big cellars.",
+        "2": "Cross the bridge on foot; the view is half the trip."
+      }
+    },
+    "porto-lello": {
+      "title": "Livraria Lello",
+      "description": "A bookshop from 1906 with a red staircase and a stained-glass ceiling.",
+      "tips": {
+        "1": "Entry is ticketed; pick a time online.",
+        "2": "Go at opening; it gets very crowded later."
+      }
+    },
+    "porto-foz": {
+      "title": "The ocean at Foz",
+      "description": "A lighthouse, beaches and waves where the river meets the Atlantic.",
+      "tips": {
+        "1": "The old tram 1 follows the river towards Foz.",
+        "2": "Stay off the breakwater when the sea is rough."
+      }
+    },
+    "florence-uffizi": {
+      "title": "The Uffizi",
+      "description": "The family album of the Renaissance, from Botticelli to Caravaggio.",
+      "tips": {
+        "1": "Buy a timed ticket in advance.",
+        "2": "It is closed on Mondays."
+      }
+    },
+    "florence-mercato": {
+      "title": "Lunch at Mercato Centrale",
+      "description": "Butchers and cheesemongers below, food counters above.",
+      "tips": {
+        "1": "The ground floor closes in the afternoon.",
+        "2": "Try the lampredotto while it is hot."
+      }
+    },
+    "florence-piazzale-sunset": {
+      "title": "Sunset at Piazzale Michelangelo",
+      "description": "Bridges, dome and red roofs in one frame.",
+      "tips": {
+        "1": "Get there an hour before sunset.",
+        "2": "If it is crowded, San Miniato is just above and quieter."
+      }
+    },
+    "florence-boboli": {
+      "title": "The Boboli Gardens",
+      "description": "Statues, pools and cypress avenues behind the Medici palace.",
+      "tips": {
+        "1": "It is hilly; go in the cool of the morning.",
+        "2": "Bring water; there are few places inside."
+      }
+    },
+    "seville-alcazar": {
+      "title": "The Real Alcázar",
+      "description": "Carved arches, tiled walls and gardens scented with orange.",
+      "tips": {
+        "1": "Timed tickets sell out days ahead.",
+        "2": "Leave at least an hour for the gardens."
+      }
+    },
+    "seville-cathedral": {
+      "title": "The cathedral and La Giralda",
+      "description": "The largest Gothic cathedral and its tower, once a minaret.",
+      "tips": {
+        "1": "The tower is climbed by ramps, not stairs.",
+        "2": "It is closed to visitors on Sunday mornings."
+      }
+    },
+    "seville-triana-flamenco": {
+      "title": "A flamenco night in Triana",
+      "description": "Guitar, footwork and clapping in a small room.",
+      "tips": {
+        "1": "Small venues need booking.",
+        "2": "Do not take photos during the show."
+      }
+    },
+    "seville-setas": {
+      "title": "An evening on Las Setas",
+      "description": "A winding terrace on top of giant wooden mushrooms.",
+      "tips": {
+        "1": "Go up when the lights come on.",
+        "2": "Have tapas in the market below."
+      }
+    },
+    "nice-promenade-beach": {
+      "title": "A swim in the Bay of Angels",
+      "description": "Pebble beaches along the Promenade des Anglais and its famous blue chairs.",
+      "tips": {
+        "1": "The beach is pebbles; bring water shoes.",
+        "2": "The water gets deep fast; take care when there are waves."
+      }
+    },
+    "nice-cours-saleya": {
+      "title": "The Cours Saleya market",
+      "description": "Flowers, fruit and hot socca under striped awnings.",
+      "tips": {
+        "1": "On Mondays antiques replace the flowers and food.",
+        "2": "Go before midday."
+      }
+    },
+    "nice-eze": {
+      "title": "Èze, a village above the sea",
+      "description": "Stone lanes end in a cactus garden at the top of the rock.",
+      "tips": {
+        "1": "The Nietzsche path runs down to the sea; it is steep and rocky.",
+        "2": "Go in the morning, before the tour buses."
+      }
+    },
+    "nice-villefranche": {
+      "title": "The bay of Villefranche",
+      "description": "A sandy beach, pastel houses and sailing boats at anchor.",
+      "tips": {
+        "1": "It is a few minutes by train from Nice.",
+        "2": "In summer, claim a spot early."
+      }
+    },
+    "athens-acropolis": {
+      "title": "The Acropolis and the Parthenon",
+      "description": "A temple 2,500 years old, with all of Athens below.",
+      "tips": {
+        "1": "Buy a timed ticket and pick the first entry.",
+        "2": "The marble is slippery; wear shoes with grip."
+      }
+    },
+    "athens-anafiotika": {
+      "title": "The white houses of Anafiotika",
+      "description": "Tiny lanes like a Cycladic island in the middle of the city.",
+      "tips": {
+        "1": "People live here; keep your voice down.",
+        "2": "Unmarked steps lead up from Plaka."
+      }
+    },
+    "athens-sounion": {
+      "title": "Sunset at Sounion",
+      "description": "The temple of Poseidon on a cape above the sea.",
+      "tips": {
+        "1": "It is about an hour and a half along the coast from Athens.",
+        "2": "It is windy; bring a layer."
+      }
+    },
+    "athens-psyri-night": {
+      "title": "A taverna night in Psyri",
+      "description": "Meze plates, live bouzouki and tables out on the street.",
+      "tips": {
+        "1": "Things pick up after ten.",
+        "2": "Try one street back from the main one."
+      }
+    },
+    "mostar-old-bridge": {
+      "title": "Stari Most and the bazaar",
+      "description": "An arch from 1566, destroyed and rebuilt stone by stone.",
+      "tips": {
+        "1": "The stones are polished and slippery.",
+        "2": "Leave the jumping to the club’s divers."
+      }
+    },
+    "mostar-blagaj": {
+      "title": "The Blagaj tekke",
+      "description": "A dervish house under a cliff where a river bursts from a cave.",
+      "tips": {
+        "1": "Cover your shoulders and knees.",
+        "2": "Photos are far better from the opposite bank."
+      }
+    },
+    "mostar-kravica": {
+      "title": "The Kravica waterfalls",
+      "description": "Falls in a half circle and a pool you can swim in.",
+      "tips": {
+        "1": "June to September is best for swimming.",
+        "2": "The rocks are slippery; bring water shoes."
+      }
+    },
+    "mostar-pocitelj": {
+      "title": "The stone village of Počitelj",
+      "description": "An Ottoman village above the Neretva with a fort on top.",
+      "tips": {
+        "1": "The climb has no shade; avoid the midday heat.",
+        "2": "Buy a cone of seasonal fruit from the sellers."
+      }
+    },
+    "edinburgh-castle": {
+      "title": "Edinburgh Castle",
+      "description": "Scotland’s crown jewels and walls that overlook the whole city.",
+      "tips": {
+        "1": "A gun fires at one o’clock, except on Sundays.",
+        "2": "Buy online; there may be none left at the gate."
+      }
+    },
+    "edinburgh-arthurs-seat": {
+      "title": "Climbing Arthur’s Seat",
+      "description": "The city and the sea from the top of an extinct volcano.",
+      "tips": {
+        "1": "The top is windy; wear a jacket.",
+        "2": "The grass paths are slippery after rain."
+      }
+    },
+    "edinburgh-dean-village": {
+      "title": "Dean Village and the riverside",
+      "description": "Old millers’ houses and a path under the trees.",
+      "tips": {
+        "1": "Follow the water to Stockbridge.",
+        "2": "People live here; stay out of the courtyards."
+      }
+    },
+    "edinburgh-grassmarket": {
+      "title": "A pub night in the Grassmarket",
+      "description": "Live music and shelves of whisky under the castle.",
+      "tips": {
+        "1": "Kitchens close early; eat first.",
+        "2": "Ask the bartender to pick a whisky for you."
+      }
+    },
+    "osaka-dotonbori": {
+      "title": "A night in Dōtonbori",
+      "description": "Giant signs and the smell of food on both sides of the canal.",
+      "tips": {
+        "1": "Ebisu Bridge is the best spot for the signs.",
+        "2": "Hōzenji lane, just behind, turns suddenly quiet."
+      }
+    },
+    "osaka-shinsekai": {
+      "title": "Kushikatsu in Shinsekai",
+      "description": "A 1950s-looking quarter under Tsūtenkaku tower.",
+      "tips": {
+        "1": "One dip in the sauce; the rule is firm.",
+        "2": "Go up the tower in the late afternoon."
+      }
+    },
+    "osaka-kaiyukan": {
+      "title": "The Kaiyūkan aquarium",
+      "description": "A path winding down eight floors around a whale shark.",
+      "tips": {
+        "1": "Tickets are timed.",
+        "2": "Go on a weekday rather than a weekend."
+      }
+    },
+    "osaka-umeda-sky": {
+      "title": "Sunset at Umeda Sky",
+      "description": "The city lighting up from an open deck between two towers.",
+      "tips": {
+        "1": "The last stretch is a glass escalator in mid-air.",
+        "2": "Arrive forty minutes before sunset."
+      }
+    },
+    "chiang-mai-old-city": {
+      "title": "Temples of the old city",
+      "description": "A giant stupa half lost to an earthquake, and monks in orange robes.",
+      "tips": {
+        "1": "Cover shoulders and knees, and take your shoes off.",
+        "2": "Wat Chedi Luang is another place once it is lit."
+      }
+    },
+    "chiang-mai-doi-inthanon": {
+      "title": "Doi Inthanon National Park",
+      "description": "Thailand’s highest point, waterfalls and twin pagodas.",
+      "tips": {
+        "1": "The summit is cool; bring a jacket.",
+        "2": "Give it a full day and leave early."
+      }
+    },
+    "chiang-mai-night-bazaar": {
+      "title": "The night bazaar",
+      "description": "Craft stalls, food carts and live music.",
+      "tips": {
+        "1": "On Sundays the walking street in the old city is better.",
+        "2": "Bargain with a smile."
+      }
+    },
+    "chiang-mai-cooking": {
+      "title": "A Thai cooking class",
+      "description": "First the market, then pounding curry paste in a mortar.",
+      "tips": {
+        "1": "Eat a light breakfast; you eat what you cook.",
+        "2": "Tell them about allergies in advance."
+      }
+    },
+    "luxor-karnak": {
+      "title": "Karnak Temple",
+      "description": "Walk among 134 giant columns.",
+      "tips": {
+        "1": "Go at opening; the midday heat is harsh.",
+        "2": "Allow at least two hours."
+      }
+    },
+    "luxor-valley-of-the-kings": {
+      "title": "The Valley of the Kings",
+      "description": "Colours three thousand years old in corridors cut into the rock.",
+      "tips": {
+        "1": "A standard ticket covers a few tombs; Tutankhamun’s is extra.",
+        "2": "Bring a hat and plenty of water."
+      }
+    },
+    "luxor-hatshepsut": {
+      "title": "The temple of Hatshepsut",
+      "description": "Terraces a female pharaoh built against the cliff.",
+      "tips": {
+        "1": "The sun is on the front in the morning.",
+        "2": "A small shuttle runs from the car park."
+      }
+    },
+    "luxor-felucca": {
+      "title": "A sunset felucca on the Nile",
+      "description": "No engine, just wind, palms and reddening water.",
+      "tips": {
+        "1": "Agree the price and the time before boarding.",
+        "2": "Without wind the boat has to be towed; late afternoon is best."
+      }
+    },
+    "san-francisco-lands-end": {
+      "title": "The Lands End coastal trail",
+      "description": "A clifftop path through cypresses with views of the Golden Gate.",
+      "tips": {
+        "1": "The weather turns in ten minutes; dress in layers.",
+        "2": "Stay on the trail; the edges are loose."
+      }
+    },
+    "san-francisco-alcatraz": {
+      "title": "Alcatraz Island",
+      "description": "A tour of the cells in the voices of former inmates and guards.",
+      "tips": {
+        "1": "Tickets sell out weeks ahead.",
+        "2": "The ferry leaves from Pier 33."
+      }
+    },
+    "san-francisco-mission": {
+      "title": "Murals in the Mission",
+      "description": "The painted garage doors of Balmy Alley and a taqueria on the corner.",
+      "tips": {
+        "1": "Go hungry.",
+        "2": "Stick to the main streets after dark."
+      }
+    },
+    "san-francisco-cable-car": {
+      "title": "Riding the hills by cable car",
+      "description": "Standing on the running board of a historic car as it drops towards the bay.",
+      "tips": {
+        "1": "The Powell–Hyde line has the best views.",
+        "2": "Ride early to skip the queue."
+      }
+    },
+    "batumi-boulevard": {
+      "title": "The seaside Boulevard",
+      "description": "A seaside park begun in 1881 that runs for kilometres.",
+      "tips": {
+        "1": "Rent a bike; the path is flat.",
+        "2": "In the evening, watch the Ali and Nino statue move."
+      }
+    },
+    "batumi-botanical-garden": {
+      "title": "The Botanical Garden",
+      "description": "Bamboo, eucalyptus and magnolia on a slope above the sea.",
+      "tips": {
+        "1": "Enter at the top gate and walk down.",
+        "2": "It rains often; bring a raincoat."
+      }
+    },
+    "batumi-mtirala": {
+      "title": "Mtirala National Park",
+      "description": "A waterfall trail in one of Europe’s wettest places.",
+      "tips": {
+        "1": "Wear waterproof shoes.",
+        "2": "The last stretch of road is rough; choose a high vehicle."
+      }
+    },
+    "batumi-old-town": {
+      "title": "An evening in old Batumi",
+      "description": "The mosaics of the Piazza, live music and tables until late.",
+      "tips": {
+        "1": "In summer, go early for a table.",
+        "2": "One khachapuri feeds two."
+      }
     }
   },
   "routes": {
@@ -6345,6 +7317,337 @@
       },
       "notes": {
         "d2-s2": "A seaside town known for its old Greek houses and olives."
+      }
+    },
+    "porto-tiles-and-towers": {
+      "title": "Tiles and towers",
+      "days": {
+        "1": "The old town",
+        "2": "From the cathedral to the river"
+      },
+      "notes": {
+        "d1-s1": "Look at the twenty thousand tiles in the entrance hall."
+      }
+    },
+    "porto-cellars-and-markets": {
+      "title": "Cellars and markets",
+      "days": {
+        "1": "From the market to Gaia",
+        "2": "A day for fish"
+      },
+      "notes": {
+        "d1-s1": "Closed on Sundays."
+      }
+    },
+    "porto-river-and-ocean": {
+      "title": "River and ocean",
+      "days": {
+        "1": "Along the river",
+        "2": "An Atlantic day"
+      },
+      "notes": {
+        "d2-s2": "Watch the sunset by the lighthouse."
+      }
+    },
+    "florence-renaissance-days": {
+      "title": "Renaissance days",
+      "days": {
+        "1": "The dome and David",
+        "2": "The Uffizi and the square"
+      },
+      "notes": {
+        "d1-s1": "Climbing the dome needs its own timed ticket."
+      }
+    },
+    "florence-tuscan-table": {
+      "title": "The Tuscan table",
+      "days": {
+        "1": "Market and sandwiches",
+        "2": "Lunch on the hill"
+      },
+      "notes": {
+        "d1-s3": "Aperitivo in the square starts towards seven.",
+        "d2-s1": "A city bus runs up from Florence."
+      }
+    },
+    "florence-gardens-and-sunsets": {
+      "title": "Gardens and sunsets",
+      "days": {
+        "1": "Across the river",
+        "2": "A slow day"
+      }
+    },
+    "seville-palaces-and-towers": {
+      "title": "Palaces and towers",
+      "days": {
+        "1": "The Alcázar and the cathedral",
+        "2": "The square and the park"
+      },
+      "notes": {
+        "d2-s1": "Early morning is both cool and empty."
+      }
+    },
+    "seville-flamenco-nights": {
+      "title": "Flamenco nights",
+      "days": {
+        "1": "Triana",
+        "2": "A night at the Alameda"
+      },
+      "notes": {
+        "d2-s2": "Dinner rarely starts before nine."
+      }
+    },
+    "seville-tapas-trail": {
+      "title": "On the tapas trail",
+      "days": {
+        "1": "Tapas in the centre",
+        "2": "Both banks of the river"
+      },
+      "notes": {
+        "d1-s3": "Eat one plate in each bar, then walk on."
+      }
+    },
+    "nice-riviera-days": {
+      "title": "Riviera days",
+      "days": {
+        "1": "The Bay of Angels",
+        "2": "The bays to the east"
+      },
+      "notes": {
+        "d1-s3": "A free lift also goes up."
+      }
+    },
+    "nice-cliffs-and-villas": {
+      "title": "Cliffs and villas",
+      "days": {
+        "1": "Èze and the villa",
+        "2": "Antibes"
+      },
+      "notes": {
+        "d2-s1": "About half an hour by train."
+      }
+    },
+    "nice-markets-and-matisse": {
+      "title": "Markets and Matisse",
+      "days": {
+        "1": "Cimiez",
+        "2": "The old town"
+      }
+    },
+    "athens-ancient-athens": {
+      "title": "Ancient Athens",
+      "days": {
+        "1": "The Acropolis",
+        "2": "The Agora and the museum"
+      },
+      "notes": {
+        "d2-s3": "A funicular also goes up."
+      }
+    },
+    "athens-tavernas-and-bars": {
+      "title": "Tavernas and bars",
+      "days": {
+        "1": "The market and Psyri",
+        "2": "A late start"
+      }
+    },
+    "athens-coast-and-capes": {
+      "title": "Coast and cape",
+      "days": {
+        "1": "The Athens riviera",
+        "2": "An easy day in town"
+      },
+      "notes": {
+        "d1-s1": "The lake is warm all year; entry is paid."
+      }
+    },
+    "mostar-bridge-and-bazaar": {
+      "title": "Bridge and bazaar",
+      "days": {
+        "1": "The old town",
+        "2": "Down the river"
+      },
+      "notes": {
+        "d1-s2": "The best view of the bridge is from the minaret."
+      }
+    },
+    "mostar-waterfalls-and-springs": {
+      "title": "Waterfalls and springs",
+      "days": {
+        "1": "Kravica",
+        "2": "The source of the Buna"
+      }
+    },
+    "mostar-slow-herzegovina": {
+      "title": "Slow Herzegovina",
+      "days": {
+        "1": "The bridge, morning and evening",
+        "2": "The stone village"
+      },
+      "notes": {
+        "d2-s2": "Have lunch at the water’s edge."
+      }
+    },
+    "edinburgh-castle-to-palace": {
+      "title": "From castle to palace",
+      "days": {
+        "1": "The Royal Mile",
+        "2": "The museum and the streets"
+      },
+      "notes": {
+        "d1-s2": "Step into the side passages; each has a story."
+      }
+    },
+    "edinburgh-hills-and-water": {
+      "title": "Hills and water",
+      "days": {
+        "1": "The volcano",
+        "2": "A green walk"
+      }
+    },
+    "edinburgh-pubs-and-drams": {
+      "title": "Pubs and whisky",
+      "days": {
+        "1": "The Grassmarket",
+        "2": "The port of Leith"
+      },
+      "notes": {
+        "d2-s2": "The tram runs down from the centre."
+      }
+    },
+    "osaka-kitchen-of-japan": {
+      "title": "The kitchen of Japan",
+      "days": {
+        "1": "Market and canal",
+        "2": "Skewers and a tower"
+      },
+      "notes": {
+        "d1-s1": "Do not eat while walking; finish at the stall."
+      }
+    },
+    "osaka-neon-nights": {
+      "title": "Neon nights",
+      "days": {
+        "1": "Minami, the south",
+        "2": "Kita, the north"
+      }
+    },
+    "osaka-castle-and-bay": {
+      "title": "Castle and bay",
+      "days": {
+        "1": "Castle and shrine",
+        "2": "The bay"
+      },
+      "notes": {
+        "d1-s1": "In cherry season, try Nishinomaru garden on the west side."
+      }
+    },
+    "chiang-mai-temples-and-monks": {
+      "title": "Temples",
+      "days": {
+        "1": "Inside the walls",
+        "2": "The temple on the mountain"
+      },
+      "notes": {
+        "d1-s3": "Only men may enter the silver temple’s main hall."
+      }
+    },
+    "chiang-mai-lanna-kitchen": {
+      "title": "The Lanna kitchen",
+      "days": {
+        "1": "Market and stove",
+        "2": "Coffee and the bazaar"
+      }
+    },
+    "chiang-mai-mountains": {
+      "title": "The mountains",
+      "days": {
+        "1": "The roof of Thailand",
+        "2": "Above the city"
+      },
+      "notes": {
+        "d2-s1": "The road carries on up past Doi Suthep."
+      }
+    },
+    "luxor-temples-of-thebes": {
+      "title": "The temples of Thebes",
+      "days": {
+        "1": "The East Bank",
+        "2": "The West Bank"
+      },
+      "notes": {
+        "d1-s3": "It is lit after dark."
+      }
+    },
+    "luxor-nile-romance": {
+      "title": "Romance on the Nile",
+      "days": {
+        "1": "Under sail",
+        "2": "Light and colour"
+      },
+      "notes": {
+        "d2-s2": "The workers’ tombs keep the brightest colours."
+      }
+    },
+    "luxor-desert-tombs": {
+      "title": "Desert and tombs",
+      "days": {
+        "1": "Kings and queens",
+        "2": "The quieter temples"
+      }
+    },
+    "san-francisco-icons": {
+      "title": "City icons",
+      "days": {
+        "1": "The bay",
+        "2": "The bridge"
+      },
+      "notes": {
+        "d2-s1": "Walk across and take the bus back."
+      }
+    },
+    "san-francisco-neighbourhood-tables": {
+      "title": "Eating by neighbourhood",
+      "days": {
+        "1": "The Mission",
+        "2": "From the ferry market to Chinatown"
+      },
+      "notes": {
+        "d2-s1": "The farmers’ market is at its fullest on Saturdays."
+      }
+    },
+    "san-francisco-coast-and-redwoods": {
+      "title": "Coast and redwoods",
+      "days": {
+        "1": "The Pacific edge",
+        "2": "The giant trees"
+      },
+      "notes": {
+        "d2-s1": "Parking or a shuttle seat must be booked ahead."
+      }
+    },
+    "batumi-black-sea-days": {
+      "title": "Black Sea days",
+      "days": {
+        "1": "The Boulevard",
+        "2": "The bays to the south"
+      },
+      "notes": {
+        "d1-s3": "The movement starts after seven in the evening."
+      }
+    },
+    "batumi-green-adjara": {
+      "title": "Green Adjara",
+      "days": {
+        "1": "Garden and fortress",
+        "2": "The rainforest"
+      }
+    },
+    "batumi-city-nights": {
+      "title": "City nights",
+      "days": {
+        "1": "The old town",
+        "2": "From the hill to the shore"
       }
     }
   }

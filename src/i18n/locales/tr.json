@@ -1,6 +1,6 @@
 {
   "app": {
-    "name": "Somewhere",
+    "name": "Gezi Rotam",
     "tagline": "Nereye gitsem?"
   },
   "common": {
@@ -335,7 +335,8 @@
       "title": "Henüz bir yolculuk eklemedin",
       "message": "Bir şehrin sayfasında \"Yolculuğuma ekle\"ye dokun; planın ve hazırlık listen burada toplanır.",
       "action": "Önerilere göz at"
-    }
+    },
+    "offline": "Planın bu telefonda kayıtlı, internetsiz de açılır. Haritalar için bağlantı gerekir."
   },
   "profile": {
     "title": "Profil",
@@ -369,62 +370,6 @@
         "confirm": "Temizle",
         "done": "Kaydedilenler temizlendi"
       }
-    }
-  },
-  "account": {
-    "eyebrow": "Üyelik",
-    "guest": {
-      "title": "Yolculuğuna adını yaz",
-      "message": "Üye olmak isteğe bağlı. Uygulamanın tamamını üye olmadan da kullanabilirsin."
-    },
-    "signUp": {
-      "title": "Aramıza katıl",
-      "subtitle": "Adın, e-postan ve bir şifre yeterli.",
-      "submit": "Üye ol",
-      "toSignIn": "Zaten üye misin? Giriş yap"
-    },
-    "signIn": {
-      "title": "Tekrar hoş geldin",
-      "subtitle": "E-postan ve şifrenle devam et.",
-      "submit": "Giriş yap",
-      "forgot": "Şifremi unuttum",
-      "toSignUp": "Hesabın yok mu? Üye ol"
-    },
-    "forgot": {
-      "title": "Şifreni yenile",
-      "subtitle": "E-posta adresini yaz, sana bir yenileme bağlantısı gönderelim.",
-      "submit": "Bağlantı gönder",
-      "done": "Bu adresle bir hesap varsa yenileme bağlantısı birazdan gelir. Gelmezse istenmeyen e-postalara da bak.",
-      "back": "Girişe dön"
-    },
-    "fields": {
-      "name": "Adın",
-      "email": "E-posta",
-      "password": "Şifre",
-      "newPassword": "Şifre",
-      "passwordHint": "En az {{count}} karakter"
-    },
-    "fieldErrors": {
-      "nameRequired": "Adını yaz",
-      "emailRequired": "E-posta adresini yaz",
-      "emailInvalid": "Geçerli bir e-posta adresi yaz, örneğin ad@ornek.com",
-      "passwordRequired": "Şifreni yaz",
-      "passwordTooShort": "Şifre en az {{count}} karakter olmalı"
-    },
-    "errors": {
-      "email-taken": "Bu e-postayla bir hesap var. Giriş yapmayı dene.",
-      "invalid-credentials": "E-posta ya da şifre hatalı.",
-      "invalid-input": "Bilgilerin kabul edilmedi. Kontrol edip tekrar dene.",
-      "session-expired": "Oturumunun süresi doldu. Çıkış yapıp yeniden giriş yap.",
-      "too-many-requests": "Çok fazla deneme yapıldı. Biraz bekleyip tekrar dene.",
-      "unknown": "Şu an bağlanamadık. Birazdan tekrar dene."
-    },
-    "signOut": "Çıkış yap",
-    "delete": {
-      "action": "Hesabımı sil",
-      "title": "Hesabın silinsin mi?",
-      "message": "Hesabın kalıcı olarak silinir. Bu cihazda kaydettiğin yerler kalır.",
-      "confirm": "Hesabı sil"
     }
   },
   "planner": {
@@ -492,11 +437,11 @@
     },
     "share": {
       "title": "{{city}} gezi planım",
-      "footer": "Somewhere ile planlandı"
+      "footer": "Gezi Rotam ile planlandı"
     }
   },
   "home": {
-    "brand": "SOMEWHERE.",
+    "brand": "GEZİ ROTAM.",
     "menu": "Profil ve ayarlar",
     "eyebrow": "Your next chapter starts here",
     "title": "Bir sonraki hikâyen nerede?",
@@ -543,5 +488,15 @@
     "between": "{{from}} → {{to}}",
     "centre": "Şehir merkezi",
     "note": "Süreler yaklaşıktır; trafik, yokuş ve su geçişleri hesaba katılmaz. Yol verisi: © OpenStreetMap katkıcıları."
+  },
+  "search": {
+    "open": "Şehir ara",
+    "title": "Şehir ara",
+    "placeholder": "Şehir ya da ülke",
+    "clear": "Aramayı temizle",
+    "empty": {
+      "title": "Böyle bir şehir bulamadık",
+      "message": "Yazımı kontrol et ya da ülke adıyla ara."
+    }
   }
 }

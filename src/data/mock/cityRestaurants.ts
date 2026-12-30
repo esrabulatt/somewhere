@@ -304,4 +304,64 @@ export const CITY_RESTAURANTS: Record<string, RestaurantDraft[]> = {
     { id: 'uludag-kebapcisi', kind: 'restaurant', name: 'Uludağ Kebapçısı' },
     { id: 'kafkas', kind: 'bakery', name: 'Kafkas' },
   ],
+  porto: [
+    { id: 'majestic', kind: 'cafe', name: 'Majestic Café' },
+    { id: 'santiago', kind: 'restaurant', name: 'Café Santiago' },
+    { id: 'guedes', kind: 'restaurant', name: 'Casa Guedes' },
+  ],
+  florence: [
+    { id: 'antico-vinaio', kind: 'restaurant', name: 'All’Antico Vinaio' },
+    { id: 'mario', kind: 'restaurant', name: 'Trattoria Mario' },
+    { id: 'vivoli', kind: 'cafe', name: 'Vivoli' },
+  ],
+  seville: [
+    { id: 'rinconcillo', kind: 'restaurant', name: 'El Rinconcillo' },
+    { id: 'morales', kind: 'bar', name: 'Casa Morales' },
+    { id: 'santa-cruz', kind: 'bar', name: 'Bodega Santa Cruz' },
+  ],
+  nice: [
+    { id: 'pipo', kind: 'restaurant', name: 'Chez Pipo' },
+    { id: 'fenocchio', kind: 'cafe', name: 'Fenocchio' },
+    { id: 'merenda', kind: 'restaurant', name: 'La Merenda' },
+  ],
+  athens: [
+    { id: 'diporto', kind: 'restaurant', name: 'Diporto' },
+    { id: 'krinos', kind: 'cafe', name: 'Krinos' },
+    { id: 'brettos', kind: 'bar', name: 'Brettos' },
+  ],
+  mostar: [
+    { id: 'sadrvan', kind: 'restaurant', name: 'Šadrvan' },
+    { id: 'hindin-han', kind: 'restaurant', name: 'Hindin Han' },
+    { id: 'tima-irma', kind: 'restaurant', name: 'Tima-Irma' },
+  ],
+  edinburgh: [
+    { id: 'sheep-heid', kind: 'bar', name: 'The Sheep Heid Inn' },
+    { id: 'witchery', kind: 'restaurant', name: 'The Witchery by the Castle' },
+    { id: 'marys', kind: 'cafe', name: 'Mary’s Milk Bar' },
+  ],
+  osaka: [
+    { id: 'mizuno', kind: 'restaurant', name: 'Mizuno' },
+    { id: 'daruma', kind: 'restaurant', name: 'Kushikatsu Daruma' },
+    { id: 'kani-doraku', kind: 'restaurant', name: 'Kani Dōraku' },
+  ],
+  'chiang-mai': [
+    { id: 'khun-yai', kind: 'restaurant', name: 'Khao Soi Khun Yai' },
+    { id: 'huen-phen', kind: 'restaurant', name: 'Huen Phen' },
+    { id: 'ristr8to', kind: 'cafe', name: 'Ristr8to' },
+  ],
+  luxor: [
+    { id: 'sofra', kind: 'restaurant', name: 'Sofra' },
+    { id: 'al-sahaby', kind: 'restaurant', name: 'Al-Sahaby Lane' },
+  ],
+  'san-francisco': [
+    { id: 'taqueria', kind: 'restaurant', name: 'La Taqueria' },
+    { id: 'tartine', kind: 'bakery', name: 'Tartine Bakery' },
+    { id: 'swan', kind: 'restaurant', name: 'Swan Oyster Depot' },
+    { id: 'buena-vista', kind: 'cafe', name: 'The Buena Vista' },
+  ],
+  batumi: [
+    { id: 'retro', kind: 'restaurant', name: 'Retro' },
+    { id: 'laguna', kind: 'restaurant', name: 'Laguna' },
+    { id: 'fanfan', kind: 'restaurant', name: 'Fanfan' },
+  ],
 };

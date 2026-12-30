@@ -63,6 +63,13 @@ export const STOP_ACCESS: Record<string, PlaceAccess> = {
   'Rialto Pazarı': 'foot',
   'Rialto Köprüsü': 'foot',
   Cannaregio: 'foot',
+  'Alcatraz Adası': 'boat',
+  'Argo Teleferiği': 'cable-car',
+  'Stari Most': 'foot',
+  'Eğri Köprü': 'foot',
+  'Ponte Vecchio': 'foot',
+  Anafiotika: 'foot',
+  'Arthur’s Seat': 'foot',
 };
 
 /** Experiences a car does not reach from the centre of their city, by id. */
@@ -92,4 +99,8 @@ export const EXPERIENCE_ACCESS: Record<string, PlaceAccess> = {
   'venice-san-marco': 'foot',
   'venice-gondola': 'foot',
   'venice-bacari': 'foot',
+  'san-francisco-alcatraz': 'boat',
+  'mostar-old-bridge': 'foot',
+  'athens-anafiotika': 'foot',
+  'edinburgh-arthurs-seat': 'foot',
 };
