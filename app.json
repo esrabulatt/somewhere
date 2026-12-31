@@ -1,14 +1,17 @@
 {
   "expo": {
     "name": "Gezi Rotam",
-    "slug": "somewhere",
+    "slug": "gezirotam",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/simge/icon.png",
     "userInterfaceStyle": "automatic",
     "ios": {
       "supportsTablet": true,
-      "bundleIdentifier": "com.enesakmehmet.gezirotam"
+      "bundleIdentifier": "com.enesakmehmet.gezirotam",
+      "infoPlist": {
+        "ITSAppUsesNonExemptEncryption": false
+      }
     },
     "android": {
       "adaptiveIcon": {
@@ -40,10 +43,21 @@
       "expo-image",
       "expo-asset"
     ],
-    "scheme": "somewhere",
+    "scheme": "gezirotam",
     "backgroundColor": "#080D17",
     "experiments": {
       "reactCompiler": true
-    }
+    },
+    "extra": {
+      "router": {
+        "asyncRoutes": {
+          "web": true
+        }
+      },
+      "eas": {
+        "projectId": "7afad1f4-de81-4d2d-9bc6-b34f12fdfbbe"
+      }
+    },
+    "owner": "sanane53"
   }
 }

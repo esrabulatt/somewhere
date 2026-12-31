@@ -356,6 +356,9 @@
     "resetSelection": "Seçimlerimi sıfırla",
     "clearFavorites": "Kaydedilenleri temizle",
     "showOnboarding": "Tanıtımı tekrar göster",
+    "about": "Hakkında",
+    "photoCredits": "Fotoğraf kaynakları",
+    "privacy": "Gizlilik politikası",
     "version": "Sürüm {{version}}",
     "confirm": {
       "selection": {

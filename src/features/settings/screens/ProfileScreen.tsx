@@ -8,6 +8,7 @@ import { Screen, Text } from '@/shared/ui';
 import { useSettingsStore } from '@/store';
 import { themePreferences, useThemedStyles } from '@/theme';
 
+import { AboutLinks } from '../components/AboutLinks';
 import { DataSettings } from '../components/DataSettings';
 import { SettingGroup } from '../components/SettingGroup';
 
@@ -47,6 +48,7 @@ export function ProfileScreen() {
           onChange={setThemePreference}
         />
         <DataSettings />
+        <AboutLinks />
         {version !== undefined && (
           <Text variant="caption" color="muted">
             {t('profile.version', { version })}

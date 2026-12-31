@@ -356,6 +356,9 @@
     "resetSelection": "Reset my picks",
     "clearFavorites": "Clear saved items",
     "showOnboarding": "Show the intro again",
+    "about": "About",
+    "photoCredits": "Photo credits",
+    "privacy": "Privacy policy",
     "version": "Version {{version}}",
     "confirm": {
       "selection": {
