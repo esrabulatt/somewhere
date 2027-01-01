@@ -501,5 +501,57 @@
       "title": "Böyle bir şehir bulamadık",
       "message": "Yazımı kontrol et ya da ülke adıyla ara."
     }
+  },
+  "surprise": {
+    "title": "Bana sürpriz yap",
+    "open": "Bana sürpriz yap",
+    "openHint": "Sana uygun bir şehir seçer",
+    "teaser": "Kararsız mısın? Dokun ya da telefonunu salla.",
+    "match": "Seçimlerine %{{score}} uyuyor",
+    "another": "Başka göster",
+    "visit": "Şehri keşfet",
+    "shakeHint": "Yenisi için telefonunu sallayabilirsin.",
+    "empty": {
+      "title": "Şehirler yüklenemedi",
+      "message": "Bağlantını kontrol edip tekrar dene."
+    }
+  },
+  "weather": {
+    "title": "Hava durumu",
+    "today": "Bugün",
+    "credit": "Veri: MET Norway (CC BY 4.0)",
+    "day": "{{day}}: {{sky}}, en yüksek {{max}}, en düşük {{min}} derece",
+    "sky": {
+      "clear": "açık",
+      "partly-cloudy": "parçalı bulutlu",
+      "cloudy": "bulutlu",
+      "fog": "sisli",
+      "rain": "yağmurlu",
+      "snow": "karlı",
+      "thunder": "gök gürültülü"
+    }
+  },
+  "tripDate": {
+    "title": "Ne zaman gidiyorsun?",
+    "pick": "Gezi tarihini seç",
+    "change": "Tarihi değiştir",
+    "remove": "Tarihi kaldır",
+    "previousMonth": "Önceki ay",
+    "nextMonth": "Sonraki ay",
+    "starts": "Başlangıç: {{date}}",
+    "before_one": "{{count}} gün kaldı",
+    "before_other": "{{count}} gün kaldı",
+    "first": "Yolculuk bugün başlıyor!",
+    "during": "Gezinin {{day}}. günü",
+    "after": "Bu gezi tamamlandı"
+  },
+  "planCard": {
+    "open": "Görsel olarak paylaş",
+    "title": "Gezi kartın",
+    "subtitle": "Hikâyende ya da mesajlarında paylaşabileceğin bir görsel.",
+    "share": "Paylaş",
+    "failed": "Görsel paylaşılamadı. Tekrar dene.",
+    "credit": "Fotoğraf kaynakları: {{link}}",
+    "preview": "{{city}} gezi kartı"
   }
 }

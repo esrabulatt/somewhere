@@ -8,6 +8,7 @@ import { useTranslation } from 'react-i18next';
 import { useReducedMotion } from 'react-native-reanimated';
 
 import { GlobeHero } from '@/features/globe';
+import { SurpriseCard, useShake } from '@/features/surprise';
 import { SelectionFooter, useVibeSelection, VibeGrid } from '@/features/vibes';
 import { MAX_SELECTED_VIBES, ROUTES } from '@/shared/constants';
 import { Screen, Text } from '@/shared/ui';
@@ -33,6 +34,8 @@ function HomePage() {
   const scrollRef = useRef<ScrollViewInstance>(null);
   const [heroHeight, setHeroHeight] = useState(0);
   const [hasLeftHero, setHasLeftHero] = useState(false);
+  const openSurprise = () => router.push(ROUTES.surprise);
+  useShake(openSurprise, isFocused);
   const { selectedVibes, isLimitMessageVisible, handleToggle, handleClear } = useVibeSelection();
 
   return (
@@ -82,6 +85,7 @@ function HomePage() {
                 {t('vibes.selection.subtitle', { max: MAX_SELECTED_VIBES })}
               </Text>
             </View>
+            <SurpriseCard onPress={openSurprise} />
             <VibeGrid selectedVibes={selectedVibes} onToggle={handleToggle} />
           </View>
         </View>

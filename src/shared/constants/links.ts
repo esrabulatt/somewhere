@@ -4,4 +4,6 @@ const SITE = 'https://enesakmehmet.github.io/gezi-rotam-gizlilik';
 export const LINKS = {
   privacy: `${SITE}/`,
   photoCredits: `${SITE}/fotograflar.html`,
+  /** The source of the forecast, whose licence asks for credit. */
+  weather: 'https://www.met.no/en',
 } as const;

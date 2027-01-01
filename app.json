@@ -2,7 +2,7 @@
   "expo": {
     "name": "Gezi Rotam",
     "slug": "gezirotam",
-    "version": "1.0.0",
+    "version": "1.1.0",
     "orientation": "portrait",
     "icon": "./assets/simge/icon.png",
     "userInterfaceStyle": "automatic",
@@ -41,7 +41,13 @@
         }
       ],
       "expo-image",
-      "expo-asset"
+      "expo-asset",
+      [
+        "expo-sensors",
+        {
+          "motionPermission": false
+        }
+      ]
     ],
     "scheme": "gezirotam",
     "backgroundColor": "#080D17",

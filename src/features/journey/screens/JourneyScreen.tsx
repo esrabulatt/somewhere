@@ -6,6 +6,7 @@ import { useTranslation } from 'react-i18next';
 import { useCity } from '@/features/cities';
 import { DayPlan, PackingChecklist, plannedStops, useTripPlan } from '@/features/planner';
 import { TravelNote } from '@/features/travel';
+import { CityWeather } from '@/features/weather';
 import { ROUTES } from '@/shared/constants';
 import {
   Button,
@@ -21,6 +22,7 @@ import { useJourneyStore } from '@/store';
 import { useThemedStyles } from '@/theme';
 
 import { JourneyHero } from '../components/JourneyHero';
+import { TripDate } from '../components/TripDate';
 
 import { JOURNEY_SKELETON_HEIGHT, makeStyles } from './JourneyScreen.styles';
 
@@ -56,6 +58,8 @@ function JourneyPlan({ city }: { city: City }) {
       <Text variant="caption" color="secondary" testID="journey-offline">
         {t('journey.offline')}
       </Text>
+      <TripDate cityId={city.id} startDate={plan.startDate} length={plan.itinerary.length} />
+      <CityWeather cityId={city.id} />
       {plan.itinerary.length > 0 && (
         <Section title={t('journey.planTitle')}>
           <Text variant="bodySmall" color="secondary">
@@ -75,6 +79,12 @@ function JourneyPlan({ city }: { city: City }) {
         </Card>
       </Section>
       <View style={styles.actions}>
+        <Button
+          icon="images-outline"
+          label={t('planCard.open')}
+          onPress={() => router.push(ROUTES.sharePlan)}
+          testID="journey-share"
+        />
         <Button
           variant="secondary"
           icon="create-outline"

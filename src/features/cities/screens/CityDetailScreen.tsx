@@ -2,6 +2,7 @@ import { useTranslation } from 'react-i18next';
 
 import { countryContentKey } from '@/data';
 import { PlanActionBar, TripPlanTabs, useTripPlan } from '@/features/planner';
+import { CityWeather } from '@/features/weather';
 import { useContentTranslation } from '@/lib';
 import { useGoBack } from '@/shared/hooks';
 import { DetailLayout, FavoriteButton, Text } from '@/shared/ui';
@@ -46,6 +47,7 @@ function CityDetailContent({ city }: { city: City }) {
       <CityMatch cityId={city.id} />
       <CityVibeFit city={city} />
       <CityFacts city={city} />
+      <CityWeather cityId={city.id} />
       <TripPlanTabs cityId={city.id} plan={plan} />
       <CityHighlights city={city} />
       <CityStays city={city} />

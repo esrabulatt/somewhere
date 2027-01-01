@@ -28,6 +28,8 @@ export function RootStack() {
       <Stack.Screen name={ROOT_ANCHOR} />
       <Stack.Protected guard={hasSeenOnboarding} redirectTo="onboarding">
         <Stack.Screen name="search" />
+        <Stack.Screen name="surprise" />
+        <Stack.Screen name="share-plan" />
         <Stack.Screen name="trip" />
         <Stack.Screen name="preferences" options={{ presentation: 'modal' }} />
         <Stack.Screen name="city/[cityId]" />

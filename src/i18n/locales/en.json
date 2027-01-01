@@ -501,5 +501,57 @@
       "title": "We could not find that city",
       "message": "Check the spelling, or search by country."
     }
+  },
+  "surprise": {
+    "title": "Surprise me",
+    "open": "Surprise me",
+    "openHint": "Picks a city that suits you",
+    "teaser": "Can't decide? Tap, or shake your phone.",
+    "match": "{{score}}% match with your picks",
+    "another": "Show another",
+    "visit": "Explore the city",
+    "shakeHint": "Shake your phone for a new one.",
+    "empty": {
+      "title": "Couldn't load the cities",
+      "message": "Check your connection and try again."
+    }
+  },
+  "weather": {
+    "title": "Weather",
+    "today": "Today",
+    "credit": "Data: MET Norway (CC BY 4.0)",
+    "day": "{{day}}: {{sky}}, high {{max}}, low {{min}} degrees",
+    "sky": {
+      "clear": "clear",
+      "partly-cloudy": "partly cloudy",
+      "cloudy": "cloudy",
+      "fog": "foggy",
+      "rain": "rain",
+      "snow": "snow",
+      "thunder": "thunderstorms"
+    }
+  },
+  "tripDate": {
+    "title": "When are you going?",
+    "pick": "Pick your trip date",
+    "change": "Change the date",
+    "remove": "Remove the date",
+    "previousMonth": "Previous month",
+    "nextMonth": "Next month",
+    "starts": "Starts on {{date}}",
+    "before_one": "{{count}} day to go",
+    "before_other": "{{count}} days to go",
+    "first": "Your trip starts today!",
+    "during": "Day {{day}} of your trip",
+    "after": "This trip is done"
+  },
+  "planCard": {
+    "open": "Share as a picture",
+    "title": "Your trip card",
+    "subtitle": "A picture to share in your story or messages.",
+    "share": "Share",
+    "failed": "Couldn't share the picture. Try again.",
+    "credit": "Photo credits: {{link}}",
+    "preview": "Trip card for {{city}}"
   }
 }

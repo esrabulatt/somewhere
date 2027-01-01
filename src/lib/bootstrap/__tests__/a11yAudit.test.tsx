@@ -19,6 +19,8 @@ const SCREENS = [
   '/',
   '/preferences',
   '/search',
+  '/surprise',
+  '/share-plan',
   '/explore',
   '/saved',
   '/journey',

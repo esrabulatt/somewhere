@@ -9,6 +9,10 @@ export const ROUTES = {
   preferences: '/preferences',
   /** Finds a city by name. */
   search: '/search',
+  /** A city picked for the user. */
+  surprise: '/surprise',
+  /** The journey as a picture to share. */
+  sharePlan: '/share-plan',
   /** Step 2 of the search: where to go. */
   trip: '/trip',
   city: (cityId: string) => `/city/${encodeURIComponent(cityId)}`,
