@@ -2888,6 +2888,594 @@
           "description": "Kestane şekerinin bilinen markası."
         }
       }
+    },
+    "porto": {
+      "summary": "Nehre inen renkli evler, çinili kiliseler ve karşı kıyıda porto şarabı mahzenleri.",
+      "stays": {
+        "ribeira": {
+          "name": "Ribeira",
+          "concept": "Nehir kıyısında, dar sokaklı eski mahalle."
+        },
+        "cedofeita": {
+          "name": "Cedofeita",
+          "concept": "Galeriler ve küçük kafelerle daha sakin, yerel bir semt."
+        }
+      },
+      "dishes": {
+        "francesinha": {
+          "name": "Francesinha",
+          "description": "Kat kat et, erimiş peynir ve baharatlı bira sosuyla dev sandviç."
+        },
+        "caldo-verde": {
+          "name": "Caldo verde",
+          "description": "İnce kıyılmış lahana, patates ve chouriço çorbası."
+        },
+        "tripas": {
+          "name": "Porto usulü işkembe",
+          "description": "Kuru fasulyeyle pişen, kente “tripeiros” lakabını veren yemek."
+        },
+        "port": {
+          "name": "Porto şarabı",
+          "description": "Douro bağlarından gelir, Gaia mahzenlerinde yıllanır."
+        },
+        "super-bock": {
+          "name": "Super Bock",
+          "description": "Şehrin kendi birası, francesinhanın değişmez eşi."
+        }
+      },
+      "restaurants": {
+        "majestic": {
+          "area": "Rua de Santa Catarina",
+          "description": "1921’den kalma aynalı salonuyla ünlü."
+        },
+        "santiago": {
+          "area": "Baixa",
+          "description": "Francesinha denince ilk sayılan yerlerden."
+        },
+        "guedes": {
+          "area": "Praça dos Poveiros",
+          "description": "Kızarmış domuz etli, koyun peynirli sandviç."
+        }
+      }
+    },
+    "florence": {
+      "summary": "Rönesans’ın doğduğu şehir: kiremit kubbe, heykeller ve tepeden izlenen gün batımı.",
+      "stays": {
+        "santa-croce": {
+          "name": "Santa Croce",
+          "concept": "Merkeze yürüme mesafesinde, akşamları canlı."
+        },
+        "oltrarno": {
+          "name": "Oltrarno",
+          "concept": "Nehrin öte yakası; zanaatkâr atölyeleri ve şarap barları."
+        }
+      },
+      "dishes": {
+        "bistecca": {
+          "name": "Bistecca alla fiorentina",
+          "description": "Kalın kesilmiş, közde az pişmiş T-bone; kiloyla satılır."
+        },
+        "lampredotto": {
+          "name": "Lampredotto",
+          "description": "Yeşil soslu işkembe sandviçi, sokak arabalarının klasiği."
+        },
+        "ribollita": {
+          "name": "Ribollita",
+          "description": "Ekmek, fasulye ve kara lahanalı koyu çorba."
+        },
+        "chianti": {
+          "name": "Chianti",
+          "description": "Şehrin hemen güneyindeki tepelerden gelen kırmızı şarap."
+        },
+        "negroni": {
+          "name": "Negroni",
+          "description": "1919’da burada doğduğu anlatılan acı kokteyl."
+        }
+      },
+      "restaurants": {
+        "antico-vinaio": {
+          "area": "Via dei Neri",
+          "description": "Schiacciata ekmeğiyle dev sandviçler."
+        },
+        "mario": {
+          "area": "San Lorenzo",
+          "description": "1953’ten beri öğle yemeği; masalar paylaşılır."
+        },
+        "vivoli": {
+          "area": "Santa Croce",
+          "description": "Şehrin en eski dondurmacılarından."
+        }
+      }
+    },
+    "seville": {
+      "summary": "Portakal ağaçlı avlular, Endülüs sarayı ve gece yarısına kadar flamenko.",
+      "stays": {
+        "santa-cruz": {
+          "name": "Santa Cruz",
+          "concept": "Alcázar’ın dibinde beyaz evler ve dar geçitler."
+        },
+        "triana": {
+          "name": "Triana",
+          "concept": "Nehrin karşısında seramikçilerin ve flamenkonun mahallesi."
+        }
+      },
+      "dishes": {
+        "salmorejo": {
+          "name": "Salmorejo",
+          "description": "Gazpaçodan koyu soğuk domates kreması; üstünde yumurta ve jambon."
+        },
+        "espinacas": {
+          "name": "Nohutlu ıspanak",
+          "description": "Kimyonlu, sarımsaklı bir Sevilla tapası."
+        },
+        "pescaito": {
+          "name": "Pescaíto frito",
+          "description": "Una bulanıp çıtır kızartılan küçük balıklar."
+        },
+        "tinto-de-verano": {
+          "name": "Tinto de verano",
+          "description": "Kırmızı şarap ve gazoz; yerlilerin sangriası."
+        },
+        "manzanilla": {
+          "name": "Manzanilla",
+          "description": "Sanlúcar’dan gelen, soğuk içilen sek şeri."
+        }
+      },
+      "restaurants": {
+        "rinconcillo": {
+          "area": "Calle Gerona",
+          "description": "1670’ten beri açık; hesap tezgâha tebeşirle yazılır."
+        },
+        "morales": {
+          "area": "El Arenal",
+          "description": "Dev şarap küplerinin arasında tapas."
+        },
+        "santa-cruz": {
+          "area": "Santa Cruz",
+          "description": "Ayakta yenen, kalabalık ve ucuz bir tapas barı."
+        }
+      }
+    },
+    "nice": {
+      "summary": "Turkuaz koy, palmiyeli sahil yolu ve yarım saat ötede uçurum köyleri.",
+      "stays": {
+        "old-town": {
+          "name": "Vieux Nice",
+          "concept": "Hardal rengi evler, pazar ve denize iki dakika."
+        },
+        "port": {
+          "name": "Liman",
+          "concept": "Antikacılar ve balık lokantaları; eski şehirden sakin."
+        }
+      },
+      "dishes": {
+        "socca": {
+          "name": "Socca",
+          "description": "Odun fırınından çıkan nohut unlu ince krep."
+        },
+        "pissaladiere": {
+          "name": "Pissaladière",
+          "description": "Karamelize soğan, ançüez ve zeytinli hamur."
+        },
+        "pan-bagnat": {
+          "name": "Pan bagnat",
+          "description": "Nice salatasının sandviç hâli, zeytinyağına doymuş."
+        },
+        "rose": {
+          "name": "Provence rozesi",
+          "description": "Soluk pembe ve buz gibi; öğle yemeğinin eşi."
+        },
+        "pastis": {
+          "name": "Pastis",
+          "description": "Suyla bulanan anasonlu aperitif."
+        }
+      },
+      "restaurants": {
+        "pipo": {
+          "area": "Liman",
+          "description": "1923’ten beri odun fırınında socca."
+        },
+        "fenocchio": {
+          "area": "Place Rossetti",
+          "description": "Domatesten lavantaya onlarca dondurma çeşidi."
+        },
+        "merenda": {
+          "area": "Vieux Nice",
+          "description": "Küçük salonda klasik Nice yemekleri."
+        }
+      }
+    },
+    "athens": {
+      "summary": "Tepede Akropolis, altında tavernalar, grafitiler ve sabaha kadar açık barlar.",
+      "stays": {
+        "plaka": {
+          "name": "Plaka",
+          "concept": "Akropolis’in eteğinde neoklasik evler."
+        },
+        "koukaki": {
+          "name": "Koukaki",
+          "concept": "Müzeye yakın, mahalle havası süren bir semt."
+        }
+      },
+      "dishes": {
+        "souvlaki": {
+          "name": "Souvlaki",
+          "description": "Közde şiş, pide, domates ve cacık."
+        },
+        "koulouri": {
+          "name": "Koulouri",
+          "description": "Susamlı sokak simidi; güne onunla başlanır."
+        },
+        "moussaka": {
+          "name": "Musakka",
+          "description": "Patlıcan, kıyma ve kalın beşamel katları."
+        },
+        "freddo": {
+          "name": "Freddo cappuccino",
+          "description": "Buzlu espresso üstünde soğuk süt köpüğü."
+        },
+        "ouzo": {
+          "name": "Uzo",
+          "description": "Anasonlu içki, küçük mezelerle yavaş içilir."
+        }
+      },
+      "restaurants": {
+        "diporto": {
+          "area": "Varvakios Pazarı",
+          "description": "Tabelasız bir bodrum taverna; menü yoktur."
+        },
+        "krinos": {
+          "area": "Aiolou Caddesi",
+          "description": "1923’ten beri lokma."
+        },
+        "brettos": {
+          "area": "Plaka",
+          "description": "Renkli şişe duvarıyla eski bir damıtımevi."
+        }
+      }
+    },
+    "mostar": {
+      "summary": "Zümrüt yeşili nehrin üstünde taş bir kemer, çevresinde şelaleler ve taş köyler.",
+      "stays": {
+        "old-town": {
+          "name": "Eski şehir",
+          "concept": "Köprünün iki yakasında taş konaklar."
+        },
+        "blagaj": {
+          "name": "Blagaj",
+          "concept": "Buna kaynağının yanında, sakin ve yeşil."
+        }
+      },
+      "dishes": {
+        "cevapi": {
+          "name": "Ćevapi",
+          "description": "Somun içinde közlenmiş köfte, yanında çiğ soğan."
+        },
+        "japrak": {
+          "name": "Japrak",
+          "description": "Kıymalı, pirinçli küçük yaprak sarması."
+        },
+        "trout": {
+          "name": "Buna alabalığı",
+          "description": "Kaynağın yanı başında ızgarada pişer."
+        },
+        "coffee": {
+          "name": "Boşnak kahvesi",
+          "description": "Bakır cezvede gelir, yanında lokum."
+        },
+        "zilavka": {
+          "name": "Žilavka",
+          "description": "Hersek’in taşlı bağlarından beyaz şarap."
+        }
+      },
+      "restaurants": {
+        "sadrvan": {
+          "area": "Eski şehir",
+          "description": "Asmalı avluda Hersek yemekleri."
+        },
+        "hindin-han": {
+          "area": "Radobolja kıyısı",
+          "description": "Dere kenarında eski bir değirmen havası."
+        },
+        "tima-irma": {
+          "area": "Kujundžiluk",
+          "description": "Büyük porsiyon ızgara, kısa bir sıra."
+        }
+      }
+    },
+    "edinburgh": {
+      "summary": "Volkanik kayanın üstünde bir kale, ortaçağ sokakları ve şehrin içinde bir dağ.",
+      "stays": {
+        "old-town": {
+          "name": "Old Town",
+          "concept": "Royal Mile’ın çevresinde taş binalar ve geçitler."
+        },
+        "stockbridge": {
+          "name": "Stockbridge",
+          "concept": "Köy havasında, pazar günleri pazarı olan bir semt."
+        }
+      },
+      "dishes": {
+        "haggis": {
+          "name": "Haggis",
+          "description": "Baharatlı sakatat ve yulaf; şalgam ve patatesle gelir."
+        },
+        "cullen-skink": {
+          "name": "Cullen skink",
+          "description": "Tütsülenmiş mezgit, patates ve sütlü çorba."
+        },
+        "shortbread": {
+          "name": "Shortbread",
+          "description": "Bol tereyağlı, ağızda dağılan kurabiye."
+        },
+        "whisky": {
+          "name": "İskoç viskisi",
+          "description": "Bölge bölge tadı değişir; küçük bardakta, acelesiz."
+        },
+        "irn-bru": {
+          "name": "Irn-Bru",
+          "description": "Turuncu renkli, İskoçların vazgeçmediği gazoz."
+        }
+      },
+      "restaurants": {
+        "sheep-heid": {
+          "area": "Duddingston",
+          "description": "Arthur’s Seat’in ardında, şehrin en eski publarından."
+        },
+        "witchery": {
+          "area": "Royal Mile",
+          "description": "Kalenin kapısında mum ışığında akşam yemeği."
+        },
+        "marys": {
+          "area": "Grassmarket",
+          "description": "Kaleye bakan bir dondurmacı."
+        }
+      }
+    },
+    "osaka": {
+      "summary": "Neon ışıklı kanal, sokak yemeği ve Japonya’nın en şakacı insanları.",
+      "stays": {
+        "namba": {
+          "name": "Namba",
+          "concept": "Dōtonbori’ye yürüme mesafesi; gece de hareketli."
+        },
+        "nakazakicho": {
+          "name": "Nakazakichō",
+          "concept": "Umeda’nın yanında eski evlerde kafeler."
+        }
+      },
+      "dishes": {
+        "takoyaki": {
+          "name": "Takoyaki",
+          "description": "Dışı çıtır, içi akışkan ahtapot topları."
+        },
+        "okonomiyaki": {
+          "name": "Okonomiyaki",
+          "description": "Lahanalı kalın krep; önündeki sacda pişer."
+        },
+        "kushikatsu": {
+          "name": "Kushikatsu",
+          "description": "Panelenip kızartılan şişler; ortak sosa iki kez batırılmaz."
+        },
+        "mixed-juice": {
+          "name": "Mix juice",
+          "description": "Muz, mandalina ve sütle yapılan eski usul kahvehane içeceği."
+        },
+        "highball": {
+          "name": "Highball",
+          "description": "Viski, soda ve bol buz."
+        }
+      },
+      "restaurants": {
+        "mizuno": {
+          "area": "Dōtonbori",
+          "description": "1945’ten beri okonomiyaki."
+        },
+        "daruma": {
+          "area": "Shinsekai",
+          "description": "Kushikatsunun en bilinen adresi."
+        },
+        "kani-doraku": {
+          "area": "Dōtonbori",
+          "description": "Kapısındaki dev hareketli yengeçle tanınır."
+        }
+      }
+    },
+    "chiang-mai": {
+      "summary": "Hendekle çevrili eski şehirde altın tapınaklar, hemen ardında ormanlı dağlar.",
+      "stays": {
+        "old-city": {
+          "name": "Eski şehir",
+          "concept": "Surların içinde küçük oteller, her köşede bir tapınak."
+        },
+        "nimman": {
+          "name": "Nimman",
+          "concept": "Kafeler, tasarım dükkânları ve gençlerin semti."
+        }
+      },
+      "dishes": {
+        "khao-soi": {
+          "name": "Khao soi",
+          "description": "Hindistancevizli körili erişte; üstünde çıtır erişte."
+        },
+        "nam-phrik-num": {
+          "name": "Nam phrik num",
+          "description": "Közlenmiş yeşil biber ezmesi, çıtır deriyle yenir."
+        },
+        "mango-sticky-rice": {
+          "name": "Mangolu yapışkan pirinç",
+          "description": "Hindistancevizi sütlü pirinç ve olgun mango."
+        },
+        "thai-tea": {
+          "name": "Tay çayı",
+          "description": "Turuncu renkli, sütlü ve buzlu."
+        },
+        "hill-coffee": {
+          "name": "Dağ kahvesi",
+          "description": "Çevredeki dağ köylerinde yetişen arabica."
+        }
+      },
+      "restaurants": {
+        "khun-yai": {
+          "area": "Eski şehrin kuzeyi",
+          "description": "Yalnız öğlen açılan, khao soi’siyle ünlü bir avlu."
+        },
+        "huen-phen": {
+          "area": "Eski şehir",
+          "description": "Antikalarla dolu bir evde kuzey yemekleri."
+        },
+        "ristr8to": {
+          "area": "Nimman",
+          "description": "Latte sanatıyla ödül almış bir kahveci."
+        }
+      }
+    },
+    "luxor": {
+      "summary": "Firavunların mezarları, orman gibi sütunlar ve Nil’de yelkenle batan güneş.",
+      "stays": {
+        "east-bank": {
+          "name": "Doğu yakası",
+          "concept": "Luksor Tapınağı’na yürüme mesafesi."
+        },
+        "west-bank": {
+          "name": "Batı yakası",
+          "concept": "Tarlaların arasında küçük oteller, mezarlara yakın."
+        }
+      },
+      "dishes": {
+        "taameya": {
+          "name": "Ta’ameya",
+          "description": "Baklayla yapılan yeşil Mısır falafeli."
+        },
+        "hamam-mahshi": {
+          "name": "Hamam mahşi",
+          "description": "Pirinç ya da firikle doldurulmuş güvercin."
+        },
+        "fatta": {
+          "name": "Fatta",
+          "description": "Pirinç, çıtır ekmek ve sarımsaklı sirkeli et."
+        },
+        "karkadeh": {
+          "name": "Karkade",
+          "description": "Sıcak ya da buzlu içilen hibiskus çayı."
+        },
+        "sugarcane": {
+          "name": "Şeker kamışı suyu",
+          "description": "Gözünün önünde sıkılır."
+        }
+      },
+      "restaurants": {
+        "sofra": {
+          "area": "Doğu yakası",
+          "description": "1930’lardan bir evde Mısır yemekleri."
+        },
+        "al-sahaby": {
+          "area": "Çarşı",
+          "description": "Luksor Tapınağı’na bakan bir çatı."
+        }
+      }
+    },
+    "san-francisco": {
+      "summary": "Sise giren kızıl köprü, dik yokuşlar ve her mahallede başka bir mutfak.",
+      "stays": {
+        "north-beach": {
+          "name": "North Beach",
+          "concept": "İtalyan kafeleri; tramvaya ve limana yakın."
+        },
+        "mission": {
+          "name": "Mission",
+          "concept": "Güneşli, duvar resimli, yemeği en iyi semt."
+        }
+      },
+      "dishes": {
+        "burrito": {
+          "name": "Mission burritosu",
+          "description": "Folyoya sarılı, pirinçli ve fasulyeli dev dürüm."
+        },
+        "clam-chowder": {
+          "name": "Clam chowder",
+          "description": "Deniz taraklı kremalı çorba; ekmek kâsesinde de gelir."
+        },
+        "dungeness-crab": {
+          "name": "Dungeness yengeci",
+          "description": "Kış mevsiminin gözdesi, tereyağıyla."
+        },
+        "irish-coffee": {
+          "name": "Irish coffee",
+          "description": "Kahve, viski ve krema; Amerika’da burada ünlendi."
+        },
+        "steam-beer": {
+          "name": "Steam beer",
+          "description": "Altına hücum yıllarından kalma yerel bira türü."
+        }
+      },
+      "restaurants": {
+        "taqueria": {
+          "area": "Mission",
+          "description": "Pirinçsiz burritosuyla ünlü."
+        },
+        "tartine": {
+          "area": "Mission",
+          "description": "Ekşi mayalı ekmek ve sabah kruvasanı."
+        },
+        "swan": {
+          "area": "Polk Gulch",
+          "description": "1912’den beri tek tezgâhta deniz ürünü."
+        },
+        "buena-vista": {
+          "area": "Fisherman’s Wharf",
+          "description": "Irish coffee’nin Amerika’daki evi."
+        }
+      }
+    },
+    "batumi": {
+      "summary": "Karadeniz kıyısında bambu yollar, tuhaf gökdelenler ve ardında yağmur ormanı.",
+      "stays": {
+        "old-town": {
+          "name": "Eski şehir",
+          "concept": "Alçak binalar, kafeler ve sahile beş dakika."
+        },
+        "gonio": {
+          "name": "Gonio",
+          "concept": "Şehrin güneyinde daha temiz deniz ve sakin pansiyonlar."
+        }
+      },
+      "dishes": {
+        "adjaruli": {
+          "name": "Acara haçapurisi",
+          "description": "Kayık biçiminde peynirli ekmek; ortasında yumurta ve tereyağı."
+        },
+        "borano": {
+          "name": "Borano",
+          "description": "Tereyağında eriyen peynir ve patates."
+        },
+        "sinori": {
+          "name": "Sinori",
+          "description": "İnce hamur ruloları, lor ve sarımsaklı tereyağıyla."
+        },
+        "tarkhuna": {
+          "name": "Tarhun gazozu",
+          "description": "Parlak yeşil, tatlı ve otsu."
+        },
+        "sand-coffee": {
+          "name": "Kumda kahve",
+          "description": "Liman kahvelerinde cezvede pişer."
+        }
+      },
+      "restaurants": {
+        "retro": {
+          "area": "Merkez",
+          "description": "Acara haçapurisiyle tanınır."
+        },
+        "laguna": {
+          "area": "Merkez",
+          "description": "Haçapuri için yerlilerin adresi."
+        },
+        "fanfan": {
+          "area": "Eski şehir",
+          "description": "Mavi–beyaz salonda güncel Gürcü yemekleri."
+        }
+      }
     }
   },
   "experiences": {
@@ -4730,6 +5318,390 @@
         "1": "Peştamal verilir; terliğini getir.",
         "2": "Kalp ya da tansiyon sorunun varsa kısa kal."
       }
+    },
+    "porto-ribeira": {
+      "title": "Ribeira’da nehir yürüyüşü",
+      "description": "Renkli cepheler, sokak müziği ve başının üstünde demir köprü.",
+      "tips": {
+        "1": "Gün batımını köprünün üst katından izle.",
+        "2": "Arnavut kaldırımı diktir; rahat ayakkabı giy."
+      }
+    },
+    "porto-port-cellars": {
+      "title": "Gaia’da şarap mahzeni turu",
+      "description": "Fıçıların arasında serin bir yürüyüş, sonunda tadım.",
+      "tips": {
+        "1": "Büyük mahzenlerde turu önceden ayırt.",
+        "2": "Köprüyü yürüyerek geç, manzara yolun yarısı."
+      }
+    },
+    "porto-lello": {
+      "title": "Livraria Lello",
+      "description": "Kırmızı merdiveni ve vitray tavanıyla 1906’dan kalma kitapçı.",
+      "tips": {
+        "1": "Giriş biletlidir; saatini internetten seç.",
+        "2": "Açılışta git, sonrası çok kalabalık olur."
+      }
+    },
+    "porto-foz": {
+      "title": "Foz’da okyanus kıyısı",
+      "description": "Nehrin Atlantik’e döküldüğü yerde fener, kumsal ve dalgalar.",
+      "tips": {
+        "1": "1 numaralı eski tramvay nehir boyunca Foz yönüne gider.",
+        "2": "Dalgalı havada dalgakırana çıkma."
+      }
+    },
+    "florence-uffizi": {
+      "title": "Uffizi Galerisi",
+      "description": "Botticelli’den Caravaggio’ya Rönesans’ın aile albümü.",
+      "tips": {
+        "1": "Saatli bileti önceden al.",
+        "2": "Pazartesi günleri kapalıdır."
+      }
+    },
+    "florence-mercato": {
+      "title": "Mercato Centrale’de öğle",
+      "description": "Alt katta kasaplar ve peynirciler, üst katta yemek tezgâhları.",
+      "tips": {
+        "1": "Alt kat öğleden sonra kapanır.",
+        "2": "Lampredottoyu sıcakken dene."
+      }
+    },
+    "florence-piazzale-sunset": {
+      "title": "Piazzale Michelangelo’da gün batımı",
+      "description": "Köprüler, kubbe ve kırmızı çatılar tek karede.",
+      "tips": {
+        "1": "Gün batımından bir saat önce çık.",
+        "2": "Kalabalıksa San Miniato biraz yukarıda ve sakindir."
+      }
+    },
+    "florence-boboli": {
+      "title": "Boboli Bahçeleri",
+      "description": "Medicilerin sarayının arkasında heykeller, havuzlar ve servi yolları.",
+      "tips": {
+        "1": "Yokuş çoktur; sabah serininde gez.",
+        "2": "Yanına su al, içeride az yer var."
+      }
+    },
+    "seville-alcazar": {
+      "title": "Real Alcázar",
+      "description": "Oymalı kemerler, çini duvarlar ve portakal kokan bahçeler.",
+      "tips": {
+        "1": "Saatli bilet günler önce biter.",
+        "2": "Bahçelere de en az bir saat ayır."
+      }
+    },
+    "seville-cathedral": {
+      "title": "Katedral ve Giralda",
+      "description": "Dünyanın en büyük gotik katedrali ve minareden dönme kulesi.",
+      "tips": {
+        "1": "Kuleye basamakla değil rampayla çıkılır.",
+        "2": "Pazar sabahları ziyarete kapalıdır."
+      }
+    },
+    "seville-triana-flamenco": {
+      "title": "Triana’da flamenko gecesi",
+      "description": "Küçük bir salonda gitar, ayak sesi ve alkış.",
+      "tips": {
+        "1": "Küçük mekânlarda yer önceden ayrılır.",
+        "2": "Gösteri sırasında fotoğraf çekme."
+      }
+    },
+    "seville-setas": {
+      "title": "Las Setas’ta akşam",
+      "description": "Dev ahşap mantarların üstünde kıvrılan bir teras.",
+      "tips": {
+        "1": "Işıklar yandığında çık.",
+        "2": "Altındaki pazarda tapas ye."
+      }
+    },
+    "nice-promenade-beach": {
+      "title": "Melekler Koyu’nda deniz",
+      "description": "Promenade des Anglais boyunca çakıl plaj ve ünlü mavi sandalyeler.",
+      "tips": {
+        "1": "Plaj çakıllıdır; deniz ayakkabısı al.",
+        "2": "Dalgalı günde su hızla derinleşir, dikkat et."
+      }
+    },
+    "nice-cours-saleya": {
+      "title": "Cours Saleya pazarı",
+      "description": "Çizgili tentelerin altında çiçek, meyve ve sıcak socca.",
+      "tips": {
+        "1": "Çiçek ve gıda pazarı pazartesi yoktur; antikacılar gelir.",
+        "2": "Öğleden önce git."
+      }
+    },
+    "nice-eze": {
+      "title": "Èze: denizin üstünde bir köy",
+      "description": "Taş sokaklar kayanın tepesinde bir kaktüs bahçesinde biter.",
+      "tips": {
+        "1": "Nietzsche patikası denize iner; dik ve taşlıdır.",
+        "2": "Tur otobüslerinden önce, sabah git."
+      }
+    },
+    "nice-villefranche": {
+      "title": "Villefranche koyu",
+      "description": "Kumlu plaj, pastel evler ve demirli yelkenliler.",
+      "tips": {
+        "1": "Nice’ten trenle birkaç dakika.",
+        "2": "Yazın sabah erken yer kap."
+      }
+    },
+    "athens-acropolis": {
+      "title": "Akropolis ve Parthenon",
+      "description": "İki bin beş yüz yıllık tapınak ve ayaklarının altında bütün Atina.",
+      "tips": {
+        "1": "Saatli bilet al, ilk girişi seç.",
+        "2": "Mermerler kaygandır; tabanı tutan ayakkabı giy."
+      }
+    },
+    "athens-anafiotika": {
+      "title": "Anafiotika’nın beyaz evleri",
+      "description": "Şehrin ortasında bir Kiklad adası gibi daracık sokaklar.",
+      "tips": {
+        "1": "Evlerde yaşayanlar var; sessiz gez.",
+        "2": "Plaka’dan yukarı işaretsiz merdivenlerle çıkılır."
+      }
+    },
+    "athens-sounion": {
+      "title": "Sounion’da gün batımı",
+      "description": "Denizin üstündeki burunda Poseidon Tapınağı.",
+      "tips": {
+        "1": "Atina’dan kıyı yoluyla bir buçuk saate yakın sürer.",
+        "2": "Rüzgârlıdır, yanına bir üst al."
+      }
+    },
+    "athens-psyri-night": {
+      "title": "Psyri’de taverna gecesi",
+      "description": "Meze tabakları, canlı buzuki ve sokağa taşan masalar.",
+      "tips": {
+        "1": "Hareket ondan sonra başlar.",
+        "2": "Ana sokaktan bir arka sokağa geç."
+      }
+    },
+    "mostar-old-bridge": {
+      "title": "Stari Most ve çarşı",
+      "description": "1566’dan kalma kemer; yıkıldı, taş taş yeniden yapıldı.",
+      "tips": {
+        "1": "Taşlar cilalı gibi kaygandır.",
+        "2": "Köprüden atlamayı kulübün dalgıçlarına bırak."
+      }
+    },
+    "mostar-blagaj": {
+      "title": "Blagaj Tekkesi",
+      "description": "Uçurumun dibinde, nehrin mağaradan fışkırdığı yerde bir derviş evi.",
+      "tips": {
+        "1": "Omuz ve dizleri örten bir şey giy.",
+        "2": "Karşı kıyıdan fotoğraf çok daha iyi çıkar."
+      }
+    },
+    "mostar-kravica": {
+      "title": "Kravica Şelaleleri",
+      "description": "Yarım daire biçiminde dökülen sular ve yüzülebilen bir göl.",
+      "tips": {
+        "1": "Yüzmek için en iyi zaman haziran–eylül arasıdır.",
+        "2": "Kayalar kaygandır, deniz ayakkabısı al."
+      }
+    },
+    "mostar-pocitelj": {
+      "title": "Počitelj taş köyü",
+      "description": "Neretva’ya bakan Osmanlı köyü ve tepesinde kale.",
+      "tips": {
+        "1": "Kaleye çıkan yol gölgesizdir; öğle sıcağından kaçın.",
+        "2": "Satıcılardan külahta mevsim meyvesi al."
+      }
+    },
+    "edinburgh-castle": {
+      "title": "Edinburgh Kalesi",
+      "description": "İskoç kraliyet mücevherleri ve şehrin her yanını gören surlar.",
+      "tips": {
+        "1": "Saat 13.00’te top atılır; pazar günleri atılmaz.",
+        "2": "Bileti internetten al, kapıda kalmayabilir."
+      }
+    },
+    "edinburgh-arthurs-seat": {
+      "title": "Arthur’s Seat’e tırmanış",
+      "description": "Sönmüş bir yanardağın tepesinden şehir ve deniz.",
+      "tips": {
+        "1": "Tepede rüzgâr serttir; rüzgârlık giy.",
+        "2": "Yağmurdan sonra çim yollar kaygandır."
+      }
+    },
+    "edinburgh-dean-village": {
+      "title": "Dean Village ve dere yolu",
+      "description": "Eski değirmen evleri ve ağaçların altından giden patika.",
+      "tips": {
+        "1": "Dere boyunca Stockbridge’e kadar yürü.",
+        "2": "Burada insanlar yaşıyor; avlulara girme."
+      }
+    },
+    "edinburgh-grassmarket": {
+      "title": "Grassmarket’te pub gecesi",
+      "description": "Kalenin altında canlı müzik ve viski rafları.",
+      "tips": {
+        "1": "Mutfaklar erken kapanır; önce yemek ye.",
+        "2": "Viskiyi barmene sor, sana göre bir şey seçer."
+      }
+    },
+    "osaka-dotonbori": {
+      "title": "Dōtonbori’de gece",
+      "description": "Kanalın iki yanında dev tabelalar ve yemek kokusu.",
+      "tips": {
+        "1": "Ebisu Köprüsü tabelaları görmek için en iyi yer.",
+        "2": "Arkadaki Hōzenji sokağı bir anda sessizleşir."
+      }
+    },
+    "osaka-shinsekai": {
+      "title": "Shinsekai’de kushikatsu",
+      "description": "Tsūtenkaku Kulesi’nin altında 1950’lerden kalma bir mahalle.",
+      "tips": {
+        "1": "Sosa bir kez batır; kural kesindir.",
+        "2": "Kuleye akşamüstü çık."
+      }
+    },
+    "osaka-kaiyukan": {
+      "title": "Kaiyūkan Akvaryumu",
+      "description": "Balina köpekbalığının çevresinde sekiz kat aşağı inen yol.",
+      "tips": {
+        "1": "Biletler saatlidir.",
+        "2": "Hafta sonu yerine hafta içi git."
+      }
+    },
+    "osaka-umeda-sky": {
+      "title": "Umeda Sky’da gün batımı",
+      "description": "İki kuleyi bağlayan açık terastan ışıkları yanan şehir.",
+      "tips": {
+        "1": "Son kat camlı yürüyen merdivenle çıkılır.",
+        "2": "Gün batımından kırk dakika önce gel."
+      }
+    },
+    "chiang-mai-old-city": {
+      "title": "Eski şehrin tapınakları",
+      "description": "Yarısı depremde yıkılan dev bir stupa ve turuncu cüppeli keşişler.",
+      "tips": {
+        "1": "Omuz ve dizlerini ört, girişte ayakkabını çıkar.",
+        "2": "Wat Chedi Luang ışıklandırıldığında bambaşkadır."
+      }
+    },
+    "chiang-mai-doi-inthanon": {
+      "title": "Doi Inthanon Milli Parkı",
+      "description": "Tayland’ın en yüksek noktası, şelaleler ve ikiz pagodalar.",
+      "tips": {
+        "1": "Zirve serindir; yanına bir mont al.",
+        "2": "Tam gün ayır, erken yola çık."
+      }
+    },
+    "chiang-mai-night-bazaar": {
+      "title": "Gece pazarı",
+      "description": "El işi tezgâhları, yemek arabaları ve canlı müzik.",
+      "tips": {
+        "1": "Pazar günü eski şehirdeki yürüyüş sokağı daha güzeldir.",
+        "2": "Gülümseyerek pazarlık et."
+      }
+    },
+    "chiang-mai-cooking": {
+      "title": "Tay yemeği dersi",
+      "description": "Önce pazarda malzeme, sonra havan başında köri ezmesi.",
+      "tips": {
+        "1": "Kahvaltıyı hafif tut; pişirdiğini yersin.",
+        "2": "Alerjini önceden bildir."
+      }
+    },
+    "luxor-karnak": {
+      "title": "Karnak Tapınağı",
+      "description": "Yüz otuz dört dev sütunun arasında yürü.",
+      "tips": {
+        "1": "Açılışta git; öğlen sıcağı serttir.",
+        "2": "Bir tapınağa en az iki saat ayır."
+      }
+    },
+    "luxor-valley-of-the-kings": {
+      "title": "Krallar Vadisi",
+      "description": "Kayanın içine inen koridorlarda üç bin yıllık renkler.",
+      "tips": {
+        "1": "Standart bilet birkaç mezarı kapsar; Tutankhamun için ayrı bilet alınır.",
+        "2": "Yanına şapka ve bol su al."
+      }
+    },
+    "luxor-hatshepsut": {
+      "title": "Hatşepsut Tapınağı",
+      "description": "Kadın firavunun uçurumun dibine kurduğu teraslar.",
+      "tips": {
+        "1": "Güneş sabah cepheye vurur.",
+        "2": "Otoparktan girişe küçük bir araç gider."
+      }
+    },
+    "luxor-felucca": {
+      "title": "Nil’de felukayla gün batımı",
+      "description": "Motor yok; yalnız rüzgâr, palmiyeler ve kızaran su.",
+      "tips": {
+        "1": "Fiyatı ve süreyi binmeden konuş.",
+        "2": "Rüzgâr yoksa tekne çekilerek gider; akşamüstünü seç."
+      }
+    },
+    "san-francisco-lands-end": {
+      "title": "Lands End kıyı yolu",
+      "description": "Selvilerin arasından Golden Gate manzaralı uçurum patikası.",
+      "tips": {
+        "1": "Hava on dakikada değişir; kat kat giyin.",
+        "2": "Patikadan ayrılma, kenarlar gevşektir."
+      }
+    },
+    "san-francisco-alcatraz": {
+      "title": "Alcatraz Adası",
+      "description": "Eski mahkûm ve gardiyanların sesiyle hücrelerde bir tur.",
+      "tips": {
+        "1": "Biletler haftalar önce biter.",
+        "2": "Feribot Pier 33’ten kalkar."
+      }
+    },
+    "san-francisco-mission": {
+      "title": "Mission’da duvar resimleri",
+      "description": "Balmy Alley’nin boyalı garaj kapıları ve köşede bir taqueria.",
+      "tips": {
+        "1": "Aç git.",
+        "2": "Akşam ana caddelerde kal."
+      }
+    },
+    "san-francisco-cable-car": {
+      "title": "Tramvayla yokuşlar",
+      "description": "Basamakta ayakta, körfeze doğru inen bir tarihî tramvay.",
+      "tips": {
+        "1": "Powell–Hyde hattı en güzel manzaraya sahip.",
+        "2": "Sıra beklememek için sabah erken bin."
+      }
+    },
+    "batumi-boulevard": {
+      "title": "Bulvar’da deniz kıyısı",
+      "description": "1881’de kurulan, kilometrelerce uzayan sahil parkı.",
+      "tips": {
+        "1": "Bisiklet kirala; yol dümdüzdür.",
+        "2": "Akşam Ali ile Nino heykelinin hareketini izle."
+      }
+    },
+    "batumi-botanical-garden": {
+      "title": "Botanik Bahçesi",
+      "description": "Denize inen yamaçta bambu, okaliptüs ve manolya.",
+      "tips": {
+        "1": "Üst kapıdan gir, aşağı doğru yürü.",
+        "2": "Yağmur sık yağar; yağmurluk al."
+      }
+    },
+    "batumi-mtirala": {
+      "title": "Mtirala Milli Parkı",
+      "description": "Avrupa’nın en çok yağış alan yerlerinden birinde şelaleli patika.",
+      "tips": {
+        "1": "Su geçirmez ayakkabı giy.",
+        "2": "Yolun sonu bozuktur; yüksek bir araç seç."
+      }
+    },
+    "batumi-old-town": {
+      "title": "Eski Batum’da akşam",
+      "description": "Piazza’nın mozaikleri, canlı müzik ve geç saate kadar masalar.",
+      "tips": {
+        "1": "Yazın masa için erken git.",
+        "2": "Bir haçapuri iki kişiye yeter."
+      }
     }
   },
   "routes": {
@@ -6345,6 +7317,337 @@
       },
       "notes": {
         "d2-s2": "Eski Rum evleri ve zeytiniyle bilinen sahil kasabası."
+      }
+    },
+    "porto-tiles-and-towers": {
+      "title": "Çiniler ve kuleler",
+      "days": {
+        "1": "Eski şehir",
+        "2": "Katedralden nehre"
+      },
+      "notes": {
+        "d1-s1": "Giriş holündeki yirmi bin çiniye bak."
+      }
+    },
+    "porto-cellars-and-markets": {
+      "title": "Mahzenler ve pazarlar",
+      "days": {
+        "1": "Pazardan Gaia’ya",
+        "2": "Balık günü"
+      },
+      "notes": {
+        "d1-s1": "Pazar günleri kapalıdır."
+      }
+    },
+    "porto-river-and-ocean": {
+      "title": "Nehir ve okyanus",
+      "days": {
+        "1": "Nehir boyunca",
+        "2": "Atlantik günü"
+      },
+      "notes": {
+        "d2-s2": "Gün batımını fenerin yanından izle."
+      }
+    },
+    "florence-renaissance-days": {
+      "title": "Rönesans günleri",
+      "days": {
+        "1": "Kubbe ve Davut",
+        "2": "Uffizi ve meydan"
+      },
+      "notes": {
+        "d1-s1": "Kubbeye çıkmak için ayrı ve saatli bilet gerekir."
+      }
+    },
+    "florence-tuscan-table": {
+      "title": "Toskana sofrası",
+      "days": {
+        "1": "Pazar ve sandviç",
+        "2": "Tepede öğle"
+      },
+      "notes": {
+        "d1-s3": "Meydandaki barlarda aperitivo saati yediye doğru başlar.",
+        "d2-s1": "Şehirden belediye otobüsüyle çıkılır."
+      }
+    },
+    "florence-gardens-and-sunsets": {
+      "title": "Bahçeler ve gün batımı",
+      "days": {
+        "1": "Nehrin öte yakası",
+        "2": "Yavaş bir gün"
+      }
+    },
+    "seville-palaces-and-towers": {
+      "title": "Saraylar ve kuleler",
+      "days": {
+        "1": "Alcázar ve katedral",
+        "2": "Meydan ve park"
+      },
+      "notes": {
+        "d2-s1": "Sabah erken saatte hem serin hem boştur."
+      }
+    },
+    "seville-flamenco-nights": {
+      "title": "Flamenko geceleri",
+      "days": {
+        "1": "Triana",
+        "2": "Alameda gecesi"
+      },
+      "notes": {
+        "d2-s2": "Akşam yemeği dokuzdan önce pek başlamaz."
+      }
+    },
+    "seville-tapas-trail": {
+      "title": "Tapas izinde",
+      "days": {
+        "1": "Merkezde tapas",
+        "2": "Nehrin iki yakası"
+      },
+      "notes": {
+        "d1-s3": "Her barda bir tabak ye, sonra yürü."
+      }
+    },
+    "nice-riviera-days": {
+      "title": "Riviera günleri",
+      "days": {
+        "1": "Melekler Koyu",
+        "2": "Doğudaki koylar"
+      },
+      "notes": {
+        "d1-s3": "Tepeye ücretsiz asansörle de çıkılır."
+      }
+    },
+    "nice-cliffs-and-villas": {
+      "title": "Uçurumlar ve villalar",
+      "days": {
+        "1": "Èze ve villa",
+        "2": "Antibes"
+      },
+      "notes": {
+        "d2-s1": "Trenle yaklaşık yarım saat sürer."
+      }
+    },
+    "nice-markets-and-matisse": {
+      "title": "Pazar ve Matisse",
+      "days": {
+        "1": "Cimiez",
+        "2": "Eski şehir"
+      }
+    },
+    "athens-ancient-athens": {
+      "title": "Antik Atina",
+      "days": {
+        "1": "Akropolis",
+        "2": "Agora ve müze"
+      },
+      "notes": {
+        "d2-s3": "Tepeye füniküler de çıkar."
+      }
+    },
+    "athens-tavernas-and-bars": {
+      "title": "Tavernalar ve barlar",
+      "days": {
+        "1": "Pazar ve Psyri",
+        "2": "Geç başlayan gün"
+      }
+    },
+    "athens-coast-and-capes": {
+      "title": "Kıyı ve burun",
+      "days": {
+        "1": "Atina rivierası",
+        "2": "Şehirde sakin gün"
+      },
+      "notes": {
+        "d1-s1": "Göl yıl boyu ılıktır; girişi ücretlidir."
+      }
+    },
+    "mostar-bridge-and-bazaar": {
+      "title": "Köprü ve çarşı",
+      "days": {
+        "1": "Eski şehir",
+        "2": "Nehir boyunca"
+      },
+      "notes": {
+        "d1-s2": "Minareden köprünün en iyi görüntüsü."
+      }
+    },
+    "mostar-waterfalls-and-springs": {
+      "title": "Şelaleler ve kaynaklar",
+      "days": {
+        "1": "Kravica",
+        "2": "Buna kaynağı"
+      }
+    },
+    "mostar-slow-herzegovina": {
+      "title": "Yavaş Hersek",
+      "days": {
+        "1": "Sabah ve akşam köprü",
+        "2": "Taş köy"
+      },
+      "notes": {
+        "d2-s2": "Öğle yemeğini suyun kenarında ye."
+      }
+    },
+    "edinburgh-castle-to-palace": {
+      "title": "Kaleden saraya",
+      "days": {
+        "1": "Royal Mile",
+        "2": "Müze ve sokaklar"
+      },
+      "notes": {
+        "d1-s2": "Yan geçitlere de gir; her birinin bir hikâyesi var."
+      }
+    },
+    "edinburgh-hills-and-water": {
+      "title": "Tepeler ve su",
+      "days": {
+        "1": "Yanardağ",
+        "2": "Yeşil yürüyüş"
+      }
+    },
+    "edinburgh-pubs-and-drams": {
+      "title": "Publar ve viski",
+      "days": {
+        "1": "Grassmarket",
+        "2": "Leith limanı"
+      },
+      "notes": {
+        "d2-s2": "Tramvay merkezden limana iner."
+      }
+    },
+    "osaka-kitchen-of-japan": {
+      "title": "Japonya’nın mutfağı",
+      "days": {
+        "1": "Pazar ve kanal",
+        "2": "Şiş ve kule"
+      },
+      "notes": {
+        "d1-s1": "Yürürken yeme; tezgâhın önünde bitir."
+      }
+    },
+    "osaka-neon-nights": {
+      "title": "Neon geceler",
+      "days": {
+        "1": "Güney: Minami",
+        "2": "Kuzey: Kita"
+      }
+    },
+    "osaka-castle-and-bay": {
+      "title": "Kale ve körfez",
+      "days": {
+        "1": "Kale ve tapınak",
+        "2": "Körfez"
+      },
+      "notes": {
+        "d1-s1": "Kiraz zamanı batıdaki Nishinomaru bahçesine geç."
+      }
+    },
+    "chiang-mai-temples-and-monks": {
+      "title": "Tapınaklar",
+      "days": {
+        "1": "Surların içi",
+        "2": "Dağdaki tapınak"
+      },
+      "notes": {
+        "d1-s3": "Gümüş tapınağın iç salonuna yalnız erkekler girebilir."
+      }
+    },
+    "chiang-mai-lanna-kitchen": {
+      "title": "Lanna mutfağı",
+      "days": {
+        "1": "Pazar ve ocak",
+        "2": "Kahve ve çarşı"
+      }
+    },
+    "chiang-mai-mountains": {
+      "title": "Dağlar",
+      "days": {
+        "1": "Tayland’ın çatısı",
+        "2": "Şehrin üstü"
+      },
+      "notes": {
+        "d2-s1": "Yol Doi Suthep’ten yukarı devam eder."
+      }
+    },
+    "luxor-temples-of-thebes": {
+      "title": "Teb’in tapınakları",
+      "days": {
+        "1": "Doğu yakası",
+        "2": "Batı yakası"
+      },
+      "notes": {
+        "d1-s3": "Hava kararınca ışıklandırılır."
+      }
+    },
+    "luxor-nile-romance": {
+      "title": "Nil’de romantik günler",
+      "days": {
+        "1": "Yelken",
+        "2": "Işık ve renk"
+      },
+      "notes": {
+        "d2-s2": "İşçilerin mezarları en canlı renkleri saklar."
+      }
+    },
+    "luxor-desert-tombs": {
+      "title": "Çöl ve mezarlar",
+      "days": {
+        "1": "Krallar ve kraliçeler",
+        "2": "Unutulan tapınaklar"
+      }
+    },
+    "san-francisco-icons": {
+      "title": "Şehrin simgeleri",
+      "days": {
+        "1": "Körfez",
+        "2": "Köprü"
+      },
+      "notes": {
+        "d2-s1": "Karşıya yürü, dönüşte otobüse bin."
+      }
+    },
+    "san-francisco-neighbourhood-tables": {
+      "title": "Mahalle mahalle yemek",
+      "days": {
+        "1": "Mission",
+        "2": "Çarşıdan Çin Mahallesi’ne"
+      },
+      "notes": {
+        "d2-s1": "Çiftçi pazarı en kalabalık hâliyle cumartesi kurulur."
+      }
+    },
+    "san-francisco-coast-and-redwoods": {
+      "title": "Kıyı ve sekoyalar",
+      "days": {
+        "1": "Pasifik kıyısı",
+        "2": "Dev ağaçlar"
+      },
+      "notes": {
+        "d2-s1": "Otopark ya da servis için önceden yer ayırtmak zorunludur."
+      }
+    },
+    "batumi-black-sea-days": {
+      "title": "Karadeniz günleri",
+      "days": {
+        "1": "Bulvar",
+        "2": "Güneydeki koylar"
+      },
+      "notes": {
+        "d1-s3": "Hareket akşam yediden sonra başlar."
+      }
+    },
+    "batumi-green-adjara": {
+      "title": "Yeşil Acara",
+      "days": {
+        "1": "Bahçe ve kale",
+        "2": "Yağmur ormanı"
+      }
+    },
+    "batumi-city-nights": {
+      "title": "Şehir geceleri",
+      "days": {
+        "1": "Eski şehir",
+        "2": "Tepeden sahile"
       }
     }
   }

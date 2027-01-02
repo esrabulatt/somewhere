@@ -19,6 +19,8 @@ const tripDraftSchema = z.object({
   dayOrder: z.record(z.string(), z.array(z.string())).default({}),
   /** Packing list items ticked off. */
   packedItemIds: z.array(idSchema),
+  /** First day of the trip, `2027-03-14`; null until the user picks one. */
+  startDate: z.iso.date().nullable().default(null),
 });
 
 export type TripDraft = z.infer<typeof tripDraftSchema>;
@@ -28,6 +30,7 @@ export const EMPTY_TRIP_DRAFT: TripDraft = {
   removedStopIds: [],
   dayOrder: {},
   packedItemIds: [],
+  startDate: null,
 };
 
 type JourneyState = {
@@ -46,6 +49,7 @@ type JourneyState = {
     order: readonly string[],
   ) => void;
   togglePacked: (cityId: string, itemId: string) => void;
+  setStartDate: (cityId: string, startDate: string | null) => void;
   /** Makes the city's plan the journey; with `routeId`, it also follows that route. */
   startJourney: (cityId: string, routeId?: string) => void;
   clearJourney: () => void;
@@ -98,6 +102,7 @@ export const useJourneyStore = create<JourneyState>()(
           }),
         togglePacked: (cityId, itemId) =>
           update(cityId, (draft) => ({ packedItemIds: toggled(draft.packedItemIds, itemId) })),
+        setStartDate: (cityId, startDate) => update(cityId, () => ({ startDate })),
         startJourney: (cityId, routeId) => {
           if (routeId !== undefined) {
             update(cityId, (draft) => followRoute(draft, routeId));

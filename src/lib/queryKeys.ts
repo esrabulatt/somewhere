@@ -30,6 +30,10 @@ export const queryKeys = {
     detail: (experienceId: string) => ['experiences', 'detail', experienceId] as const,
     byCity: (cityId: string) => ['experiences', 'byCity', cityId] as const,
   },
+  weather: {
+    all: ['weather'] as const,
+    byCity: (cityId: string) => ['weather', 'byCity', cityId] as const,
+  },
   recommendations: {
     all: ['recommendations'] as const,
     /** The whole request is the key, so every distinct search is cached on its own. */

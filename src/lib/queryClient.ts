@@ -16,6 +16,8 @@ export function createQueryClient(): QueryClient {
         gcTime: QUERY_DEFAULTS.gcTime,
         retry: QUERY_DEFAULTS.retry,
         refetchOnWindowFocus: false,
+        // Without a connection the repository answers from the phone, so queries never wait for one.
+        networkMode: 'always',
       },
     },
   });

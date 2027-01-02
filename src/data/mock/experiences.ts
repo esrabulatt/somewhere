@@ -1,5 +1,6 @@
 import { experience } from './experienceBuilder';
 import { at } from './helpers';
+import { moreExperiences } from './moreExperiences';
 import { worldExperiences } from './worldExperiences';
 
 import type { ExperienceInput } from '@/data/schemas';
@@ -372,4 +373,5 @@ export const experiences: ExperienceInput[] = [
     palette: 'valley',
   }),
   ...worldExperiences,
+  ...moreExperiences,
 ];

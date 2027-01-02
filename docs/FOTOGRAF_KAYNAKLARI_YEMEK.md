@@ -244,3 +244,49 @@ A dish without a photo that really shows it is not listed; its card uses an icon
 | İnegöl köfte (bursa) | [İnegöl köfte](https://commons.wikimedia.org/wiki/File:%C4%B0neg%C3%B6l_k%C3%B6fte.jpg) | E4024 | CC BY-SA 4.0 |
 | Şıra (bursa) | [Sira, a fermented grape drink (not wine) (8406169465)](https://commons.wikimedia.org/wiki/File:Sira,_a_fermented_grape_drink_%28not_wine%29_%288406169465%29.jpg) | Angela from Amherst, MA, United States | CC BY 2.0 |
 | Uludağ soda (bursa) | [Uludağ GAZOZ im Glas IMG 8852](https://commons.wikimedia.org/wiki/File:Uluda%C4%9F_GAZOZ_im_Glas_IMG_8852.jpg) | Hans Haase | CC BY-SA 4.0 |
+| Francesinha (porto) | [Francesinha especial 41](https://commons.wikimedia.org/wiki/File:Francesinha_especial_41.jpg) | Kent Wang | CC BY 4.0 |
+| Caldo verde (porto) | [Caldo verde](https://commons.wikimedia.org/wiki/File:Caldo_verde.jpg) | Mateus Hidalgo | CC BY-SA 2.5 br |
+| Porto-style tripe (porto) | [Tripas (8907365960)](https://commons.wikimedia.org/wiki/File:Tripas_%288907365960%29.jpg) | Jeremy Keith from Brighton & Hove, United Kingdom | CC BY 2.0 |
+| Port wine (porto) | [Port wine](https://commons.wikimedia.org/wiki/File:Port_wine.jpg) | Jon Sullivan | Public domain |
+| Bistecca alla fiorentina (florence) | [Bistecca alla fiorentina](https://commons.wikimedia.org/wiki/File:Bistecca_alla_fiorentina.jpg) | Microsoikos at Italian Wikipedia | Public domain |
+| Lampredotto (florence) | [Lampredotto 2](https://commons.wikimedia.org/wiki/File:Lampredotto_2.jpg) | Lucarelli | CC BY-SA 3.0 |
+| Ribollita (florence) | [Ribollita Siena](https://commons.wikimedia.org/wiki/File:Ribollita_Siena.jpg) | Ta4e Negodue | CC BY-SA 4.0 |
+| Chianti (florence) | [Chianti Classico example bottle - Annata type](https://commons.wikimedia.org/wiki/File:Chianti_Classico_example_bottle_-_Annata_type.jpg) | FranzKafka2000 | CC BY-SA 4.0 |
+| Negroni (florence) | [Negroni (cocktail)](https://commons.wikimedia.org/wiki/File:Negroni_%28cocktail%29.jpg) | Sudhertzen | CC BY-SA 4.0 |
+| Salmorejo (seville) | [Salmorejo cordouan](https://commons.wikimedia.org/wiki/File:Salmorejo_cordouan.JPG) | P.Lechien | CC0 |
+| Spinach with chickpeas (seville) | [GarbanzosConEspinacas](https://commons.wikimedia.org/wiki/File:GarbanzosConEspinacas.jpg) | Tubamirum at French Wikipedia | Public domain |
+| Pescaíto frito (seville) | [Frito gaditano- 2009](https://commons.wikimedia.org/wiki/File:Frito_gaditano-_2009.jpg) | Tamorlan | CC BY 3.0 |
+| Tinto de verano (seville) | [Tinto de Verano 2](https://commons.wikimedia.org/wiki/File:Tinto_de_Verano_2.jpg) | Xemenendura | CC BY-SA 4.0 |
+| Socca (nice) | [Socca a Nice](https://commons.wikimedia.org/wiki/File:Socca_a_Nice.jpg) | Myrabella | CC BY-SA 3.0 |
+| Pissaladière (nice) | [Pissaladière](https://commons.wikimedia.org/wiki/File:Pissaladi%C3%A8re.jpg) | Cdg83 | CC BY-SA 4.0 |
+| Pan bagnat (nice) | [Pan-bagnat002](https://commons.wikimedia.org/wiki/File:Pan-bagnat002.jpg) | Arnaud 25 | CC BY-SA 4.0 |
+| Provence rosé (nice) | [Rosé wine - July 2023 - Sarah Stierch 01-cropped](https://commons.wikimedia.org/wiki/File:Ros%C3%A9_wine_-_July_2023_-_Sarah_Stierch_01-cropped.jpg) | User:Missvain | CC BY 4.0 |
+| Pastis (nice) | [Diluted pastis in a whisky glass](https://commons.wikimedia.org/wiki/File:Diluted_pastis_in_a_whisky_glass.jpg) | JIP | CC BY-SA 4.0 |
+| Souvlaki (athens) | [Ελληνικό Σουβλάκι - panoramio](https://commons.wikimedia.org/wiki/File:%CE%95%CE%BB%CE%BB%CE%B7%CE%BD%CE%B9%CE%BA%CF%8C_%CE%A3%CE%BF%CF%85%CE%B2%CE%BB%CE%AC%CE%BA%CE%B9_-_panoramio.jpg) | EntaXoyas | CC BY-SA 3.0 |
+| Moussaka (athens) | [MussakasMeMelitsanesKePatates01](https://commons.wikimedia.org/wiki/File:MussakasMeMelitsanesKePatates01.JPG) | Robert Kindermann aka RobertK | CC BY-SA 2.5 |
+| Freddo cappuccino (athens) | [Freddo cappuccino](https://commons.wikimedia.org/wiki/File:Freddo_cappuccino.jpg) | Nbarth | CC0 |
+| Ćevapi (mostar) | [Closeup grilled Serbian sausages (49152328346)](https://commons.wikimedia.org/wiki/File:Closeup_grilled_Serbian_sausages_%2849152328346%29.jpg) | Nenad Stojkovic from Srbija | CC BY 2.0 |
+| Japrak (mostar) | [Yaprak sarma, Kayseri style](https://commons.wikimedia.org/wiki/File:Yaprak_sarma,_Kayseri_style.jpg) | E4024 | CC BY-SA 4.0 |
+| Bosnian coffee (mostar) | [Türk Kahvesi - Bakir Cezve](https://commons.wikimedia.org/wiki/File:T%C3%BCrk_Kahvesi_-_Bakir_Cezve.jpg) | Eaeeae | CC BY-SA 3.0 |
+| Haggis (edinburgh) | [Scotland Haggis](https://commons.wikimedia.org/wiki/File:Scotland_Haggis.jpg) | Chris Brown | CC BY 2.0 |
+| Cullen skink (edinburgh) | [Cullen Skink](https://commons.wikimedia.org/wiki/File:Cullen_Skink.JPG) | Metukkalihis | CC BY-SA 3.0 |
+| Shortbread (edinburgh) | [Shortbread House round biscuit](https://commons.wikimedia.org/wiki/File:Shortbread_House_round_biscuit_.jpg) | Elumineau | CC BY-SA 4.0 |
+| Scotch whisky (edinburgh) | [Bowmore whisky 12 years](https://commons.wikimedia.org/wiki/File:Bowmore_whisky_12_years.JPG) | Sansvase | CC BY-SA 3.0 |
+| Irn-Bru (edinburgh) | [Barr IRN-BRU Sugar Free (3 of 3)](https://commons.wikimedia.org/wiki/File:Barr_IRN-BRU_Sugar_Free_%283_of_3%29.jpg) | Ubcule | CC BY-SA 4.0 |
+| Takoyaki (osaka) | [ソースとポン酢のたこ焼き](https://commons.wikimedia.org/wiki/File:%E3%82%BD%E3%83%BC%E3%82%B9%E3%81%A8%E3%83%9D%E3%83%B3%E9%85%A2%E3%81%AE%E3%81%9F%E3%81%93%E7%84%BC%E3%81%8D.jpg) | 加茂川の民 | CC0 |
+| Okonomiyaki (osaka) | [Okonomiyaki 001](https://commons.wikimedia.org/wiki/File:Okonomiyaki_001.jpg) | ume-y | CC BY 2.0 |
+| Kushikatsu (osaka) | [KushikatsuDaruma01](https://commons.wikimedia.org/wiki/File:KushikatsuDaruma01.jpg) | Aiko99ann | CC BY-SA 3.0 |
+| Khao soi (chiang-mai) | [Khao Soi Northern Thai food ข้าวซอย ผักดอง](https://commons.wikimedia.org/wiki/File:Khao_Soi_Northern_Thai_food_%E0%B8%82%E0%B9%89%E0%B8%B2%E0%B8%A7%E0%B8%8B%E0%B8%AD%E0%B8%A2_%E0%B8%9C%E0%B8%B1%E0%B8%81%E0%B8%94%E0%B8%AD%E0%B8%87.jpg) | Chainwit. | CC BY-SA 4.0 |
+| Nam phrik num (chiang-mai) | [Nam phrik num](https://commons.wikimedia.org/wiki/File:Nam_phrik_num.jpg) | Takeaway | CC BY-SA 3.0 |
+| Mango sticky rice (chiang-mai) | [Mango sticy rice (3859549574)](https://commons.wikimedia.org/wiki/File:Mango_sticy_rice_%283859549574%29.jpg) | Dennis Wong from Hong Kong, Hong Kong | CC BY 2.0 |
+| Thai tea (chiang-mai) | [Cha yen](https://commons.wikimedia.org/wiki/File:Cha_yen.JPG) | Takeaway | CC BY-SA 3.0 |
+| Ta’ameya (luxor) | [Falafels 2](https://commons.wikimedia.org/wiki/File:Falafels_2.jpg) | Popo le Chien | CC BY-SA 3.0 |
+| Hamam mahshi (luxor) | [Hamam mahshi](https://commons.wikimedia.org/wiki/File:Hamam_mahshi.jpg) | medea_material | CC BY 2.0 |
+| Sugarcane juice (luxor) | [Sugar cane juice glass](https://commons.wikimedia.org/wiki/File:Sugar_cane_juice_glass.jpg) | Ph scale 56 | CC BY-SA 4.0 |
+| Mission burrito (san-francisco) | [Shredded pork burrito](https://commons.wikimedia.org/wiki/File:Shredded_pork_burrito.jpg) | Swift Benjamin from Campbell, ca, United States | CC BY 2.0 |
+| Clam chowder (san-francisco) | [Quail 07 bg 041506](https://commons.wikimedia.org/wiki/File:Quail_07_bg_041506.jpg) | Jon Sullivan | Public domain |
+| Dungeness crab (san-francisco) | [DungenessCrab](https://commons.wikimedia.org/wiki/File:DungenessCrab.jpg) | Dan Boone | Public domain |
+| Irish coffee (san-francisco) | [Buena Vista. Killer Irish coffees. Fisherman's Wharf, San Francisco](https://commons.wikimedia.org/wiki/File:Buena_Vista._Killer_Irish_coffees._Fisherman%27s_Wharf,_San_Francisco.jpg) | David | CC BY 2.0 |
+| Adjarian khachapuri (batumi) | [Khachapuri Adjaruli with egg and butter 2016](https://commons.wikimedia.org/wiki/File:Khachapuri_Adjaruli_with_egg_and_butter_2016.jpg) | Eugene Krasnaok | CC BY 4.0 |
+| Tarragon soda (batumi) | [龙蒿汽水](https://commons.wikimedia.org/wiki/File:%E9%BE%99%E8%92%BF%E6%B1%BD%E6%B0%B4.jpg) | 三猎 | CC BY-SA 4.0 |
+| Coffee on sand (batumi) | [Türk Kahvesi - Bakir Cezve](https://commons.wikimedia.org/wiki/File:T%C3%BCrk_Kahvesi_-_Bakir_Cezve.jpg) | Eaeeae | CC BY-SA 3.0 |

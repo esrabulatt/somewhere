@@ -1,6 +1,6 @@
 /**
- * The server address without a closing slash. Released builds accept only https, because
- * passwords travel over it; development also accepts a local http server.
+ * The server address without a closing slash. Released builds accept only https;
+ * development also accepts a local http server.
  */
 export function parseApiUrl(value: unknown, isDevelopment: boolean): string | undefined {
   const url = (typeof value === 'string' ? value : '').trim().replace(/\/+$/, '');

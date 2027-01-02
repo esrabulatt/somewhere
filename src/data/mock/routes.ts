@@ -1,4 +1,5 @@
 import { at } from './helpers';
+import { moreRoutes } from './moreRoutes';
 import { route } from './routeBuilder';
 import { themedRoutes } from './themedRoutes';
 import { worldRoutes } from './worldRoutes';
@@ -734,4 +735,5 @@ export const routes: RouteInput[] = [
   ]),
   ...themedRoutes,
   ...worldRoutes,
+  ...moreRoutes,
 ];

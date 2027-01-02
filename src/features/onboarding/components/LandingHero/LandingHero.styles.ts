@@ -8,7 +8,7 @@ export function makeStyles(theme: Theme) {
     root: { overflow: 'hidden', backgroundColor: colors.background },
     photo: { ...StyleSheet.absoluteFill },
     overlay: { flex: 1, paddingHorizontal: spacing.xl },
-    topBar: { flexDirection: 'row', justifyContent: 'flex-end' },
+    topBar: { flexDirection: 'row', justifyContent: 'space-between' },
     skip: {
       minHeight: sizes.touchTarget,
       minWidth: sizes.touchTarget,

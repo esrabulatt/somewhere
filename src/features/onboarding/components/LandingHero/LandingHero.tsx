@@ -10,6 +10,7 @@ import Animated, {
 } from 'react-native-reanimated';
 import { SafeAreaView } from 'react-native-safe-area-context';
 
+import { LanguageSwitch } from '@/features/settings';
 import { ImageScrim, KenBurnsImage, Text } from '@/shared/ui';
 import { useAppTheme, useThemedStyles } from '@/theme';
 import landingCover from '@assets/images/landing-cover.jpg';
@@ -72,6 +73,7 @@ export function LandingHero({ offset, height, onSkip, onScrollCue }: LandingHero
       <ImageScrim />
       <SafeAreaView style={styles.overlay}>
         <View style={styles.topBar}>
+          <LanguageSwitch isOnImage />
           <Pressable
             accessibilityRole="button"
             accessibilityLabel={t('onboarding.actions.skip')}

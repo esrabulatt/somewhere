@@ -290,4 +290,64 @@ export const CITY_GUIDES: Record<string, CityGuide> = {
     foods: ['iskender', 'kestane-sekeri', 'inegol'],
     drinks: ['sira', 'uludag-soda'],
   },
+  porto: {
+    stays: ['ribeira', 'cedofeita'],
+    foods: ['francesinha', 'caldo-verde', 'tripas'],
+    drinks: ['port', 'super-bock'],
+  },
+  florence: {
+    stays: ['santa-croce', 'oltrarno'],
+    foods: ['bistecca', 'lampredotto', 'ribollita'],
+    drinks: ['chianti', 'negroni'],
+  },
+  seville: {
+    stays: ['santa-cruz', 'triana'],
+    foods: ['salmorejo', 'espinacas', 'pescaito'],
+    drinks: ['tinto-de-verano', 'manzanilla'],
+  },
+  nice: {
+    stays: ['old-town', 'port'],
+    foods: ['socca', 'pissaladiere', 'pan-bagnat'],
+    drinks: ['rose', 'pastis'],
+  },
+  athens: {
+    stays: ['plaka', 'koukaki'],
+    foods: ['souvlaki', 'koulouri', 'moussaka'],
+    drinks: ['freddo', 'ouzo'],
+  },
+  mostar: {
+    stays: ['old-town', 'blagaj'],
+    foods: ['cevapi', 'japrak', 'trout'],
+    drinks: ['coffee', 'zilavka'],
+  },
+  edinburgh: {
+    stays: ['old-town', 'stockbridge'],
+    foods: ['haggis', 'cullen-skink', 'shortbread'],
+    drinks: ['whisky', 'irn-bru'],
+  },
+  osaka: {
+    stays: ['namba', 'nakazakicho'],
+    foods: ['takoyaki', 'okonomiyaki', 'kushikatsu'],
+    drinks: ['mixed-juice', 'highball'],
+  },
+  'chiang-mai': {
+    stays: ['old-city', 'nimman'],
+    foods: ['khao-soi', 'nam-phrik-num', 'mango-sticky-rice'],
+    drinks: ['thai-tea', 'hill-coffee'],
+  },
+  luxor: {
+    stays: ['east-bank', 'west-bank'],
+    foods: ['taameya', 'hamam-mahshi', 'fatta'],
+    drinks: ['karkadeh', 'sugarcane'],
+  },
+  'san-francisco': {
+    stays: ['north-beach', 'mission'],
+    foods: ['burrito', 'clam-chowder', 'dungeness-crab'],
+    drinks: ['irish-coffee', 'steam-beer'],
+  },
+  batumi: {
+    stays: ['old-town', 'gonio'],
+    foods: ['adjaruli', 'borano', 'sinori'],
+    drinks: ['tarkhuna', 'sand-coffee'],
+  },
 };

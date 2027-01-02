@@ -8,6 +8,7 @@ describe('createQueryClient', () => {
     expect(defaults?.gcTime).toBe(QUERY_DEFAULTS.gcTime);
     expect(defaults?.retry).toBe(QUERY_DEFAULTS.retry);
     expect(defaults?.refetchOnWindowFocus).toBe(false);
+    expect(defaults?.networkMode).toBe('always');
   });
 
   it('creates independent clients', () => {

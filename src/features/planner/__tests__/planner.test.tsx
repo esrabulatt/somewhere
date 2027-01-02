@@ -158,6 +158,7 @@ describe('My Journey tab', () => {
           removedStopIds: ['d1-s1'],
           dayOrder: {},
           packedItemIds: ['charger', 'medicine'],
+          startDate: null,
         },
       },
     });

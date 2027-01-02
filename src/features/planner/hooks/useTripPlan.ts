@@ -46,6 +46,7 @@ export function useTripPlan(city: City) {
     season,
     packing: packingItems(city, season),
     packedItemIds: draft.packedItemIds,
+    startDate: draft.startDate,
   };
 }
 

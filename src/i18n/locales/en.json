@@ -1,6 +1,6 @@
 {
   "app": {
-    "name": "Somewhere",
+    "name": "Gezi Rotam",
     "tagline": "Where should I go?"
   },
   "common": {
@@ -335,7 +335,8 @@
       "title": "No journey yet",
       "message": "Tap \"Add to my journey\" on a city’s page; your plan and packing list gather here.",
       "action": "Browse suggestions"
-    }
+    },
+    "offline": "Your plan is saved on this phone and opens without internet. Maps need a connection."
   },
   "profile": {
     "title": "Profile",
@@ -355,6 +356,9 @@
     "resetSelection": "Reset my picks",
     "clearFavorites": "Clear saved items",
     "showOnboarding": "Show the intro again",
+    "about": "About",
+    "photoCredits": "Photo credits",
+    "privacy": "Privacy policy",
     "version": "Version {{version}}",
     "confirm": {
       "selection": {
@@ -369,62 +373,6 @@
         "confirm": "Clear",
         "done": "Saved items cleared"
       }
-    }
-  },
-  "account": {
-    "eyebrow": "Membership",
-    "guest": {
-      "title": "Put your name on the journey",
-      "message": "Joining is optional. You can use the whole app without an account."
-    },
-    "signUp": {
-      "title": "Join us",
-      "subtitle": "Your name, email and a password are enough.",
-      "submit": "Sign up",
-      "toSignIn": "Already a member? Sign in"
-    },
-    "signIn": {
-      "title": "Welcome back",
-      "subtitle": "Continue with your email and password.",
-      "submit": "Sign in",
-      "forgot": "Forgot password",
-      "toSignUp": "No account yet? Sign up"
-    },
-    "forgot": {
-      "title": "Reset your password",
-      "subtitle": "Enter your email address and we will send you a reset link.",
-      "submit": "Send link",
-      "done": "If this address has an account, a reset link will arrive shortly. If not, check your spam folder too.",
-      "back": "Back to sign in"
-    },
-    "fields": {
-      "name": "Your name",
-      "email": "Email",
-      "password": "Password",
-      "newPassword": "Password",
-      "passwordHint": "At least {{count}} characters"
-    },
-    "fieldErrors": {
-      "nameRequired": "Enter your name",
-      "emailRequired": "Enter your email address",
-      "emailInvalid": "Enter a valid email address, such as name@example.com",
-      "passwordRequired": "Enter your password",
-      "passwordTooShort": "The password needs at least {{count}} characters"
-    },
-    "errors": {
-      "email-taken": "This email already has an account. Try signing in.",
-      "invalid-credentials": "The email or password is wrong.",
-      "invalid-input": "Your details were not accepted. Check them and try again.",
-      "session-expired": "Your session has ended. Sign out and sign in again.",
-      "too-many-requests": "Too many tries. Wait a little and try again.",
-      "unknown": "We could not connect. Please try again shortly."
-    },
-    "signOut": "Sign out",
-    "delete": {
-      "action": "Delete my account",
-      "title": "Delete your account?",
-      "message": "Your account will be deleted for good. Places saved on this device stay.",
-      "confirm": "Delete account"
     }
   },
   "planner": {
@@ -492,11 +440,11 @@
     },
     "share": {
       "title": "My {{city}} trip plan",
-      "footer": "Planned with Somewhere"
+      "footer": "Planned with Gezi Rotam"
     }
   },
   "home": {
-    "brand": "SOMEWHERE.",
+    "brand": "GEZİ ROTAM.",
     "menu": "Profile and settings",
     "eyebrow": "Your next chapter starts here",
     "title": "Where is your next story?",
@@ -543,5 +491,67 @@
     "between": "{{from}} → {{to}}",
     "centre": "City centre",
     "note": "Times are approximate; traffic, hills and water crossings are not counted. Road data: © OpenStreetMap contributors."
+  },
+  "search": {
+    "open": "Search cities",
+    "title": "Search cities",
+    "placeholder": "City or country",
+    "clear": "Clear search",
+    "empty": {
+      "title": "We could not find that city",
+      "message": "Check the spelling, or search by country."
+    }
+  },
+  "surprise": {
+    "title": "Surprise me",
+    "open": "Surprise me",
+    "openHint": "Picks a city that suits you",
+    "teaser": "Can't decide? Tap, or shake your phone.",
+    "match": "{{score}}% match with your picks",
+    "another": "Show another",
+    "visit": "Explore the city",
+    "shakeHint": "Shake your phone for a new one.",
+    "empty": {
+      "title": "Couldn't load the cities",
+      "message": "Check your connection and try again."
+    }
+  },
+  "weather": {
+    "title": "Weather",
+    "today": "Today",
+    "credit": "Data: MET Norway (CC BY 4.0)",
+    "day": "{{day}}: {{sky}}, high {{max}}, low {{min}} degrees",
+    "sky": {
+      "clear": "clear",
+      "partly-cloudy": "partly cloudy",
+      "cloudy": "cloudy",
+      "fog": "foggy",
+      "rain": "rain",
+      "snow": "snow",
+      "thunder": "thunderstorms"
+    }
+  },
+  "tripDate": {
+    "title": "When are you going?",
+    "pick": "Pick your trip date",
+    "change": "Change the date",
+    "remove": "Remove the date",
+    "previousMonth": "Previous month",
+    "nextMonth": "Next month",
+    "starts": "Starts on {{date}}",
+    "before_one": "{{count}} day to go",
+    "before_other": "{{count}} days to go",
+    "first": "Your trip starts today!",
+    "during": "Day {{day}} of your trip",
+    "after": "This trip is done"
+  },
+  "planCard": {
+    "open": "Share as a picture",
+    "title": "Your trip card",
+    "subtitle": "A picture to share in your story or messages.",
+    "share": "Share",
+    "failed": "Couldn't share the picture. Try again.",
+    "credit": "Photo credits: {{link}}",
+    "preview": "Trip card for {{city}}"
   }
 }
